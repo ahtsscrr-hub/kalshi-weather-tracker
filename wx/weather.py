@@ -1,0 +1,276 @@
+"""Weather collectors: NWS forecasts, Open-Meteo models, METAR observations, CLI reports."""
+import re
+from collections import defaultdict
+from datetime import datetime, timedelta, timezone
+
+from .config import CITIES, OPEN_METEO_MODELS
+from .util import (append_jsonl, c_to_f, daily_file, get_json, iso, local_std, now_utc,
+                   parse_iso, read_json, write_json)
+
+NWS = "https://api.weather.gov"
+
+
+# ---------------------------------------------------------------- NWS forecasts
+def _duration_hours(s):
+    m = re.match(r"P(?:(\d+)D)?(?:T(?:(\d+)H)?)?", s or "")
+    if not m:
+        return 1
+    return int(m.group(1) or 0) * 24 + int(m.group(2) or 0)
+
+
+def _points(city, c):
+    cache = read_json("meta/nws_points.json", default={}) or {}
+    if city in cache:
+        return cache[city]
+    js = get_json(f"{NWS}/points/{c['lat']:.4f},{c['lon']:.4f}")
+    p = js["properties"]
+    cache[city] = {k: p.get(k) for k in ("forecast", "forecastHourly", "forecastGridData", "gridId", "gridX", "gridY")}
+    write_json("meta/nws_points.json", cache)
+    return cache[city]
+
+
+def collect_nws(ts):
+    rows = []
+    for city, c in CITIES.items():
+        off = c["std_offset"]
+        try:
+            pts = _points(city, c)
+        except Exception as e:
+            print("nws points", city, e)
+            continue
+        # 1) gridpoint max/min temperature (the numbers behind the text forecast)
+        try:
+            g = get_json(pts["forecastGridData"])["properties"]
+            for key, kind in (("maxTemperature", "high"), ("minTemperature", "low")):
+                block = g.get(key) or {}
+                unit = block.get("uom", "")
+                for v in block.get("values", []):
+                    start_s, dur = v["validTime"].split("/")
+                    start = parse_iso(start_s)
+                    mid = start + timedelta(hours=_duration_hours(dur) / 2)
+                    val = v["value"]
+                    if val is None:
+                        continue
+                    f = c_to_f(val) if "degC" in unit else val
+                    rows.append(dict(ts=ts, city=city, source="nws_grid", kind=kind,
+                                     target=local_std(mid, off).date().isoformat(), value=round(f, 1)))
+        except Exception as e:
+            print("nws grid", city, e)
+        # 2) the 12-hour text forecast periods
+        try:
+            per = get_json(pts["forecast"])["properties"]["periods"]
+            for p in per:
+                start = local_std(parse_iso(p["startTime"]), off)
+                t = p["temperature"]
+                if isinstance(t, dict):
+                    t = t.get("value")
+                if t is None:
+                    continue
+                if p.get("temperatureUnit") == "C":
+                    t = c_to_f(t)
+                if p.get("isDaytime"):
+                    rows.append(dict(ts=ts, city=city, source="nws_text", kind="high",
+                                     target=start.date().isoformat(), value=float(t)))
+                else:
+                    tgt = start.date() + (timedelta(days=1) if start.hour >= 12 else timedelta(0))
+                    rows.append(dict(ts=ts, city=city, source="nws_text", kind="low",
+                                     target=tgt.isoformat(), value=float(t)))
+        except Exception as e:
+            print("nws text", city, e)
+        # 3) hourly forecast -> max/min per local standard day
+        try:
+            per = get_json(pts["forecastHourly"])["properties"]["periods"]
+            byday = defaultdict(list)
+            for p in per:
+                t = p["temperature"]
+                if isinstance(t, dict):
+                    t = t.get("value")
+                if t is None:
+                    continue
+                if p.get("temperatureUnit") == "C":
+                    t = c_to_f(t)
+                byday[local_std(parse_iso(p["startTime"]), off).date()].append(float(t))
+            for d, temps in byday.items():
+                rows.append(dict(ts=ts, city=city, source="nws_hourly", kind="high", target=d.isoformat(),
+                                 value=max(temps), n_hours=len(temps)))
+                rows.append(dict(ts=ts, city=city, source="nws_hourly", kind="low", target=d.isoformat(),
+                                 value=min(temps), n_hours=len(temps)))
+        except Exception as e:
+            print("nws hourly", city, e)
+    return rows
+
+
+# ---------------------------------------------------------------- Open-Meteo models
+def collect_open_meteo(ts):
+    rows = []
+    keys = list(CITIES)
+    lats = ",".join(f"{CITIES[k]['lat']:.4f}" for k in keys)
+    lons = ",".join(f"{CITIES[k]['lon']:.4f}" for k in keys)
+    for source, model in OPEN_METEO_MODELS.items():
+        try:
+            js = get_json("https://api.open-meteo.com/v1/forecast", {
+                "latitude": lats, "longitude": lons, "hourly": "temperature_2m",
+                "temperature_unit": "fahrenheit", "timezone": "GMT", "models": model,
+                "past_days": 1, "forecast_days": 4})
+        except Exception as e:
+            print("open-meteo", model, e)
+            continue
+        if isinstance(js, dict):
+            js = [js]
+        for city, loc in zip(keys, js):
+            off = CITIES[city]["std_offset"]
+            h = loc.get("hourly") or {}
+            byday = defaultdict(list)
+            for t, v in zip(h.get("time", []), h.get("temperature_2m", [])):
+                if v is None:
+                    continue
+                dt = datetime.fromisoformat(t).replace(tzinfo=timezone.utc)
+                byday[local_std(dt, off).date()].append(v)
+            for d, temps in byday.items():
+                if len(temps) < 20:  # need (nearly) the whole local day
+                    continue
+                rows.append(dict(ts=ts, city=city, source=source, kind="high", target=d.isoformat(),
+                                 value=round(max(temps), 1)))
+                rows.append(dict(ts=ts, city=city, source=source, kind="low", target=d.isoformat(),
+                                 value=round(min(temps), 1)))
+    return rows
+
+
+# ---------------------------------------------------------------- METAR observations
+T_GROUP = re.compile(r"\bT([01])(\d{3})([01])(\d{3})\b")
+MAX6 = re.compile(r"\b1([01])(\d{3})\b")
+MIN6 = re.compile(r"\b2([01])(\d{3})\b")
+
+
+def _tenths(sign, digits):
+    v = int(digits) / 10.0
+    return -v if sign == "1" else v
+
+
+def collect_metar(ts):
+    ids = ",".join(c["station"] for c in CITIES.values())
+    try:
+        js = get_json("https://aviationweather.gov/api/data/metar",
+                      {"ids": ids, "format": "json", "hours": 4})
+    except Exception as e:
+        print("metar", e)
+        return []
+    seen = read_json("meta/metar_seen.json", default={}) or {}
+    rows = []
+    for ob in js or []:
+        st = ob.get("icaoId")
+        raw = ob.get("rawOb") or ""
+        obs_time = ob.get("reportTime") or ob.get("obsTime")
+        if isinstance(obs_time, (int, float)):
+            obs_time = iso(datetime.fromtimestamp(obs_time, timezone.utc))
+        key = f"{st}|{obs_time}"
+        if key in seen:
+            continue
+        seen[key] = 1
+        temp_c = ob.get("temp")
+        m = T_GROUP.search(raw)
+        if m:
+            temp_c = _tenths(m.group(1), m.group(2))
+        rmk = raw.split("RMK", 1)[1] if "RMK" in raw else ""
+        mx = MAX6.search(rmk)
+        mn = MIN6.search(rmk)
+        rows.append(dict(ts=ts, station=st, obs_time=obs_time,
+                         temp_f=round(c_to_f(temp_c), 1) if temp_c is not None else None,
+                         max6_f=round(c_to_f(_tenths(*mx.groups())), 1) if mx else None,
+                         min6_f=round(c_to_f(_tenths(*mn.groups())), 1) if mn else None,
+                         raw=raw))
+    # keep the de-dupe set small
+    cutoff = iso(now_utc() - timedelta(days=3))
+    seen = {k: 1 for k in seen if k.split("|", 1)[1] >= cutoff}
+    write_json("meta/metar_seen.json", seen)
+    return rows
+
+
+# ---------------------------------------------------------------- CLI (NWS daily climate report)
+CLI_DATE = re.compile(r"CLIMATE SUMMARY FOR\s+([A-Z]+\s+\d{1,2}\s+\d{4})")
+CLI_MAX = re.compile(r"^\s*MAXIMUM\s+(-?\d+)", re.M)
+CLI_MIN = re.compile(r"^\s*MINIMUM\s+(-?\d+)", re.M)
+
+
+def collect_cli(ts):
+    """Latest NWS CLI products, plus the IEM archive as a backstop."""
+    store = read_json("meta/cli.json", default={}) or {}
+    new = 0
+    for city, c in CITIES.items():
+        try:
+            lst = get_json(f"{NWS}/products/types/CLI/locations/{c['cli']}")
+            for item in (lst.get("@graph") or [])[:3]:
+                pid = item.get("id")
+                if not pid or f"prod:{pid}" in store:
+                    continue
+                txt = get_json(f"{NWS}/products/{pid}").get("productText", "")
+                d, hi, lo = CLI_DATE.search(txt), CLI_MAX.search(txt), CLI_MIN.search(txt)
+                store[f"prod:{pid}"] = 1
+                if d and hi:
+                    day = datetime.strptime(d.group(1).title(), "%B %d %Y").date().isoformat()
+                    key = f"{city}|{day}"
+                    prev = store.get(key, {})
+                    # a later product for the same day (e.g. the final 1-2am report) wins
+                    if not prev or item.get("issuanceTime", "") >= prev.get("issued", ""):
+                        store[key] = dict(high=int(hi.group(1)), low=int(lo.group(1)) if lo else None,
+                                          issued=item.get("issuanceTime"), src="nws_cli")
+                        new += 1
+        except Exception as e:
+            print("cli", city, e)
+    # IEM archive fills gaps; once every 6 hours is plenty
+    year = now_utc().year
+    for city, c in (CITIES.items() if now_utc().hour % 6 == 0 or not store else []):
+        try:
+            js = get_json("https://mesonet.agron.iastate.edu/json/cli.py",
+                          {"station": c["station"], "year": year})
+            for r in js.get("results", []):
+                day = r.get("valid")
+                key = f"{city}|{day}"
+                if day and key not in store and r.get("high") not in (None, "M"):
+                    try:
+                        store[key] = dict(high=int(r["high"]), low=int(r["low"]) if r.get("low") not in (None, "M") else None,
+                                          src="iem_cli")
+                        new += 1
+                    except (TypeError, ValueError):
+                        pass
+        except Exception as e:
+            print("iem cli", city, e)
+    write_json("meta/cli.json", store)
+    print(f"cli: {new} new/updated daily reports")
+
+
+def _changed_only(rows, latest):
+    """Keep forecast rows for the next few days whose value changed since the last run.
+
+    data/meta/latest_forecasts.json always holds the current value of every
+    forecast, and the daily files hold every change, so the full history can be
+    rebuilt without storing thousands of identical rows per hour.
+    """
+    today = now_utc().date()
+    lo, hi = (today - timedelta(days=1)).isoformat(), (today + timedelta(days=3)).isoformat()
+    out = []
+    for r in rows:
+        if not (lo <= r["target"] <= hi):
+            continue
+        key = f"{r['city']}|{r['source']}|{r['kind']}|{r['target']}"
+        prev = latest.get(key)
+        latest[key] = dict(value=r["value"], ts=r["ts"], n_hours=r.get("n_hours"))
+        if prev is None or prev.get("value") != r["value"]:
+            out.append(r)
+    return out
+
+
+def collect():
+    ts = iso(now_utc())
+    f = daily_file()
+    latest = read_json("meta/latest_forecasts.json", default={}) or {}
+    cutoff = (now_utc().date() - timedelta(days=3)).isoformat()
+    latest = {k: v for k, v in latest.items() if k.split("|")[3] >= cutoff}
+    nws = collect_nws(ts)
+    om = collect_open_meteo(ts)
+    n1 = append_jsonl("forecasts/" + f, _changed_only(nws, latest))
+    n2 = append_jsonl("forecasts/" + f, _changed_only(om, latest))
+    write_json("meta/latest_forecasts.json", latest)
+    n3 = append_jsonl("obs/" + f, collect_metar(ts))
+    print(f"weather: NWS {len(nws)} values ({n1} changed), models {len(om)} values ({n2} changed), {n3} new METARs")
+    collect_cli(ts)
