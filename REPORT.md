@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-11 03:25 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-11 03:28 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **No settled bets yet.** Bets settle the morning after each market's day.
 
@@ -13,8 +13,8 @@ _Updated 2026-12-11 03:25 UTC. Paper trading only: no real orders. Each bet is 1
 | `blend_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($46.73) |
 | `blend_obs_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($46.73) |
 | `blend_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 1 ($9.44) |
-| `live_dead_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 4 ($21.94) |
-| `live_likely_yes` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 3 ($0.33) |
+| `live_dead_no` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
+| `live_likely_yes` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
 
 Money in = contract cost + fees. Money out = $1 per winning contract.
 
@@ -27,8 +27,6 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 | `blend_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($46.73) |
 | `blend_obs_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($46.73) |
 | `blend_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 1 ($9.44) |
-| `live_dead_no / D0_live` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 4 ($21.94) |
-| `live_likely_yes / D0_live` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 3 ($0.33) |
 | `market_favorite / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($80.51) |
 | `market_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 11 ($103.71) |
 | `nws_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($57.25) |
@@ -57,13 +55,6 @@ _None yet._
 
 | Day | City | High/low | Strategy | Window | Bucket | Side | Price | Model chance | In |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-10 | DEN | low | `live_likely_yes` | D0_live | 30° or above | YES | 0.01 | - | $0.11 |
-| 2026-12-10 | EWR | low | `live_likely_yes` | D0_live | 35° to 36° | YES | 0.01 | - | $0.11 |
-| 2026-12-10 | SEA | low | `live_dead_no` | D0_live | 36° or below | YES | 0.01 | 100% | $0.11 |
-| 2026-12-10 | SEA | low | `live_dead_no` | D0_live | 39° to 40° | NO | 0.78 | 100% | $7.93 |
-| 2026-12-10 | SEA | low | `live_dead_no` | D0_live | 41° to 42° | NO | 0.41 | 100% | $4.27 |
-| 2026-12-10 | SEA | low | `live_dead_no` | D0_live | 43° to 44° | NO | 0.96 | 100% | $9.63 |
-| 2026-12-10 | SFO | low | `live_likely_yes` | D0_live | 48° to 49° | YES | 0.01 | - | $0.11 |
 | 2026-12-11 | DEN | high | `blend_edge` | D-1_evening | 63° or above | NO | 0.62 | 93% | $6.37 |
 | 2026-12-11 | DEN | low | `blend_edge` | D-1_evening | 33° or above | YES | 0.06 | 42% | $0.64 |
 | 2026-12-11 | DEN | high | `blend_obs_edge` | D-1_evening | 63° or above | NO | 0.62 | 93% | $6.37 |
@@ -117,6 +108,13 @@ _None yet._
 | 2026-12-11 | SEA | high | `blend_edge` | D-1_evening | 46° to 47° | NO | 0.39 | 79% | $4.07 |
 | 2026-12-11 | SEA | low | `blend_edge` | D-1_evening | 37° to 38° | NO | 0.55 | 74% | $5.68 |
 | 2026-12-11 | SEA | high | `blend_obs_edge` | D-1_evening | 46° to 47° | NO | 0.39 | 79% | $4.07 |
+| 2026-12-11 | SEA | low | `blend_obs_edge` | D-1_evening | 37° to 38° | NO | 0.55 | 74% | $5.68 |
+| 2026-12-11 | SEA | high | `market_favorite` | D-1_evening | 46° to 47° | YES | 0.62 | - | $6.37 |
+| 2026-12-11 | SEA | low | `market_favorite` | D-1_evening | 37° to 38° | YES | 0.51 | - | $5.28 |
+| 2026-12-11 | SEA | high | `market_safe_no` | D-1_evening | 48° to 49° | NO | 0.96 | - | $9.63 |
+| 2026-12-11 | SEA | high | `nws_edge` | D-1_evening | 46° to 47° | NO | 0.39 | 77% | $4.07 |
+| 2026-12-11 | SEA | low | `nws_edge` | D-1_evening | 37° to 38° | NO | 0.55 | 77% | $5.68 |
+| 2026-12-11 | SFO | high | `blend_edge` | D-1_evening | 57° to 58° | NO | 0.36 | 79% | $3.77 |
 
 ## Strategies
 
@@ -133,9 +131,9 @@ _None yet._
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 1 | 2026-12-11 | 628 |
-| forecasts | 1 | 2026-12-11 | 1919 |
-| obs | 1 | 2026-12-11 | 400 |
+| kalshi | 1 | 2026-12-11 | 687 |
+| forecasts | 1 | 2026-12-11 | 1924 |
+| obs | 1 | 2026-12-11 | 508 |
 
 Kalshi temperature series seen: 126. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHHOU, KXHIGHOU, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTSDF, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWNYC, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTKSAN, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTSDF, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
 
