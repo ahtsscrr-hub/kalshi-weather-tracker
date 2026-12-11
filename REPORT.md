@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-11 23:34 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-11 23:45 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **No settled bets yet.** Bets settle the morning after each market's day.
 
@@ -48,31 +48,31 @@ Error = official value minus forecast, in °F. The market row uses the temperatu
 
 | Source | Window | Days | Avg miss °F | Bias °F (+ = ran cold) | Within 1°F |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| om_ecmwf | D-1_evening | 2 | 8.10 | -5.10 | 0% |
-| om_nbm | D-1_evening | 2 | 8.20 | -5.90 | 0% |
-| om_gem | D-1_evening | 2 | 8.95 | -5.85 | 0% |
-| nws_hourly | D-1_evening | 2 | 9.50 | -6.50 | 0% |
-| blend_edge (bias-corrected) | D-1_evening | 2 | 9.54 | -6.46 | 0% |
-| om_icon | D-1_evening | 2 | 9.55 | -8.15 | 0% |
-| nws_grid | D-1_evening | 2 | 10.00 | -7.00 | 0% |
-| nws_text | D-1_evening | 2 | 10.00 | -7.00 | 0% |
-| nws_edge (bias-corrected) | D-1_evening | 2 | 10.00 | -7.00 | 0% |
-| om_best | D-1_evening | 2 | 11.00 | -6.60 | 0% |
-| om_gfs | D-1_evening | 2 | 11.00 | -6.60 | 0% |
-| om_hrrr | D-1_evening | 2 | 11.00 | -6.60 | 0% |
-| market (price-implied) | D-1_evening | 2 | 12.69 | -6.81 | 0% |
-| market (price-implied) | D0_morning | 36 | 1.36 | -0.06 | 72% |
-| nws_grid | D0_morning | 36 | 1.83 | +0.39 | 28% |
-| nws_edge (bias-corrected) | D0_morning | 36 | 1.83 | +0.39 | 28% |
-| nws_text | D0_morning | 36 | 1.86 | +0.31 | 28% |
-| blend_edge (bias-corrected) | D0_morning | 36 | 2.27 | +0.69 | 33% |
-| om_icon | D0_morning | 36 | 2.29 | +0.36 | 25% |
-| om_nbm | D0_morning | 36 | 2.45 | -0.08 | 36% |
-| om_best | D0_morning | 36 | 2.54 | +0.69 | 28% |
-| om_gfs | D0_morning | 36 | 2.54 | +0.69 | 28% |
-| om_hrrr | D0_morning | 36 | 2.54 | +0.69 | 28% |
-| om_ecmwf | D0_morning | 36 | 3.46 | +0.59 | 14% |
-| om_gem | D0_morning | 36 | 3.59 | +2.21 | 11% |
+| om_icon | D-1_evening | 2 | 1.35 | +1.35 | 0% |
+| nws_grid | D-1_evening | 2 | 2.50 | +2.50 | 0% |
+| nws_text | D-1_evening | 2 | 2.50 | +2.50 | 0% |
+| nws_edge (bias-corrected) | D-1_evening | 2 | 2.50 | +2.50 | 0% |
+| om_best | D-1_evening | 2 | 2.90 | +2.90 | 0% |
+| om_gfs | D-1_evening | 2 | 2.90 | +2.90 | 0% |
+| om_hrrr | D-1_evening | 2 | 2.90 | +2.90 | 0% |
+| nws_hourly | D-1_evening | 2 | 3.00 | +3.00 | 0% |
+| blend_edge (bias-corrected) | D-1_evening | 2 | 3.04 | +3.04 | 0% |
+| market (price-implied) | D-1_evening | 2 | 3.19 | +2.69 | 50% |
+| om_nbm | D-1_evening | 2 | 3.60 | +3.60 | 0% |
+| om_gem | D-1_evening | 2 | 3.65 | +3.65 | 0% |
+| om_ecmwf | D-1_evening | 2 | 4.40 | +4.40 | 0% |
+| market (price-implied) | D0_morning | 36 | 0.84 | +0.47 | 75% |
+| nws_grid | D0_morning | 36 | 1.42 | +0.92 | 28% |
+| nws_edge (bias-corrected) | D0_morning | 36 | 1.42 | +0.92 | 28% |
+| nws_text | D0_morning | 36 | 1.44 | +0.83 | 28% |
+| om_icon | D0_morning | 36 | 1.86 | +0.88 | 25% |
+| blend_edge (bias-corrected) | D0_morning | 36 | 1.91 | +1.22 | 33% |
+| om_best | D0_morning | 36 | 2.09 | +1.21 | 28% |
+| om_gfs | D0_morning | 36 | 2.09 | +1.21 | 28% |
+| om_hrrr | D0_morning | 36 | 2.09 | +1.21 | 28% |
+| om_nbm | D0_morning | 36 | 2.16 | +0.45 | 36% |
+| om_ecmwf | D0_morning | 36 | 3.26 | +1.12 | 14% |
+| om_gem | D0_morning | 36 | 3.28 | +2.74 | 11% |
 
 ## Why: are the model's probabilities better than the market's?
 
@@ -164,8 +164,8 @@ _None yet._
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 1 | 2026-12-11 | 54231 |
-| forecasts | 1 | 2026-12-11 | 6997 |
+| kalshi | 1 | 2026-12-11 | 54850 |
+| forecasts | 1 | 2026-12-11 | 7138 |
 | obs | 1 | 2026-12-11 | 971 |
 
 Kalshi temperature series seen: 126. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHHOU, KXHIGHOU, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTSDF, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWNYC, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTKSAN, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTSDF, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
