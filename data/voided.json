@@ -1,0 +1,27 @@
+[
+ {
+  "strategy": "live_likely_yes",
+  "key": "KXLOWTBOS-26DEC11|KXLOWTBOS-26DEC11-B34.5",
+  "reason": "LIKELY flag within 1 degree of bracket edge (rule tightened 2026-12-11)"
+ },
+ {
+  "strategy": "live_likely_yes",
+  "key": "KXLOWTAUS-26DEC11|KXLOWTAUS-26DEC11-B32.5",
+  "reason": "LIKELY flag within 1 degree of bracket edge (rule tightened 2026-12-11)"
+ },
+ {
+  "strategy": "live_likely_yes",
+  "key": "KXLOWTHOU-26DEC11|KXLOWTHOU-26DEC11-B42.5",
+  "reason": "LIKELY flag within 1 degree of bracket edge (rule tightened 2026-12-11)"
+ },
+ {
+  "strategy": "live_likely_yes",
+  "key": "KXLOWTOKC-26DEC11|KXLOWTOKC-26DEC11-B38.5",
+  "reason": "LIKELY flag within 1 degree of bracket edge (rule tightened 2026-12-11)"
+ },
+ {
+  "strategy": "live_likely_yes",
+  "key": "KXLOWTSATX-26DEC11|KXLOWTSATX-26DEC11-B37.5",
+  "reason": "LIKELY flag within 1 degree of bracket edge (rule tightened 2026-12-11)"
+ }
+]

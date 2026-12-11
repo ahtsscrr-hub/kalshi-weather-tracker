@@ -83,9 +83,11 @@ def classify(m, kind, ob, rest_fc, local_now, target):
         peak_done = ob["complete"] and day_over or ob["complete"] and (local_now.hour >= HIGH_PEAK_DONE_HOUR and ob["now_temp"] <= ob["hi"] - 2
                                  and (rest_fc is None or rest_fc < ob["hi"] - 1))
         if peak_done and lo <= round(ob["hi"]) < hi:
-            edge = min(abs(ob["hi"] - lo), abs(hi - ob["hi"]))
-            return "LIKELY", ("day over" if day_over else "past peak") + f", high {ob['hi']:.1f}°" + \
-                (" (near bracket edge)" if edge < 0.7 else "")
+            # the true high can sit between hourly readings, so only trust it with a
+            # full degree of room below the bracket's top
+            if hi - ob["hi"] < 1.0:
+                return "LEANING", f"high {ob['hi']:.1f}° but within 1° of the next bracket up"
+            return "LIKELY", ("day over" if day_over else "past peak") + f", high {ob['hi']:.1f}°"
     else:
         l = ob["lo_ceil"]  # official low is at most this
         if lo >= l + 0.5:
@@ -95,9 +97,9 @@ def classify(m, kind, ob, rest_fc, local_now, target):
         trough_done = ob["complete"] and day_over or ob["complete"] and (local_now.hour >= LOW_TROUGH_DONE_HOUR and ob["now_temp"] >= ob["lo"] + 3
                                    and rest_fc is not None and rest_fc > ob["lo"] + 1)
         if trough_done and lo <= round(ob["lo"]) < hi:
-            edge = min(abs(ob["lo"] - lo), abs(hi - ob["lo"]))
-            return "LIKELY", ("day over" if day_over else "past low") + f", low {ob['lo']:.1f}°" + \
-                (" (near bracket edge)" if edge < 0.7 else "")
+            if ob["lo"] - lo < 1.0:
+                return "LEANING", f"low {ob['lo']:.1f}° but within 1° of the next bracket down"
+            return "LIKELY", ("day over" if day_over else "past low") + f", low {ob['lo']:.1f}°"
     return None, ""
 
 
@@ -164,7 +166,8 @@ def run(open_rows):
     append_jsonl("decisions.jsonl", new)
     out = ["# Live bracket tracker",
            f"_Updated {now:%Y-%m-%d %H:%M} UTC. DEAD = can no longer win. LOCKED = already won. "
-           "LIKELY = holds today's high/low and the peak (or low point) looks done. "
+           "LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. "
+           "LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). "
            "Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full "
            "degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._\n"]
     out += sections or ["_No market day is in progress right now._"]

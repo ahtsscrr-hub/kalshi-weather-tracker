@@ -30,7 +30,10 @@ def settle():
     """Attach outcomes to every bet; return flat list of bet records."""
     results = read_json("meta/results.json", default={}) or {}
     bets = []
+    void = {(v["strategy"], v["key"]) for v in (read_json("voided.json", default=[]) or [])}
     for d in read_jsonl("decisions.jsonl"):
+        if (d["strategy"], d.get("key", d["event"])) in void:
+            continue  # bets made by a rule that was later found to be buggy (see data/voided.json)
         for b in d.get("bets", []):
             r = results.get(b["ticker"])
             rec = dict(b, strategy=d["strategy"], window=d["window"], city=d["city"], kind=d["kind"],

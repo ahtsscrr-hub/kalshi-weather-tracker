@@ -201,9 +201,17 @@ def parse_metar(raw, ref_time):
 def collect_metar(ts):
     ids = ",".join(c["station"] for c in CITIES.values())
     seen = read_json("meta/metar_seen.json", default={}) or {}
-    have = {k.split("|")[0] for k in seen}
-    # backfill a full day for any station we have no recent readings for
-    hours = 26 if any(c["station"] not in have for c in CITIES.values()) else 4
+    # fetch back to the oldest "latest reading" across stations (catches up after gaps)
+    latest = {}
+    for k in seen:
+        st, t = k.split("|", 1)
+        if t > latest.get(st, ""):
+            latest[st] = t
+    if any(c["station"] not in latest for c in CITIES.values()):
+        hours = 26
+    else:
+        oldest = min(parse_iso(t) for t in latest.values())
+        hours = max(3, min(26, int((now_utc() - oldest).total_seconds() // 3600) + 2))
     try:
         js = get_json("https://aviationweather.gov/api/data/metar",
                       {"ids": ids, "format": "json", "hours": hours})
