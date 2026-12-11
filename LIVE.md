@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-11 05:13 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low and the peak (or low point) looks done. Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-11 05:23 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low and the peak (or low point) looks done. Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ### Austin (Bergstrom): high on Thu Dec 10
@@ -335,8 +335,8 @@ Station KAUS: so far high 69.1°F, low 39.0°F, now 39.9°F at 22:53 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 32° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 33° to 34° | 0.02 / 0.08 | 0.98 |  |  |  |
-| 35° to 36° | 0.92 / 0.97 | 0.08 |  |  |  |
+| 33° to 34° | 0.02 / 0.07 | 0.98 |  |  |  |
+| 35° to 36° | 0.89 / 0.95 | 0.11 |  |  |  |
 | 37° to 38° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 39° to 40° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 41° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 39.0° |  |
@@ -376,9 +376,9 @@ Station KDFW: so far high 63.0°F, low 46.0°F, now 46.9°F at 22:53 local std (
 | 36° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 39° to 40° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 41° to 42° | 0.03 / 0.07 | 0.97 |  |  |  |
-| 43° to 44° | 0.48 / 0.56 | 0.52 |  |  |  |
-| 45° or above | 0.36 / 0.44 | 0.64 |  |  |  |
+| 41° to 42° | 0.04 / 0.11 | 0.96 |  |  |  |
+| 43° to 44° | 0.48 / 0.58 | 0.52 |  |  |  |
+| 45° or above | 0.33 / 0.44 | 0.67 |  |  |  |
 
 ### Washington (DCA): low on Thu Dec 10
 
@@ -479,8 +479,8 @@ Station KMSP: so far high 41.0°F, low 27.0°F, now 27.0°F at 22:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 22° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 23° to 24° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 25° to 26° | 0.44 / 0.53 | 0.56 |  |  |  |
-| 27° to 28° | 0.37 / 0.47 | 0.63 |  |  |  |
+| 25° to 26° | 0.50 / 0.59 | 0.50 |  |  |  |
+| 27° to 28° | 0.37 / 0.49 | 0.63 |  |  |  |
 | 29° to 30° | 0.00 / 0.01 | 1.00 | DEAD | low already 27.0° |  |
 | 31° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 27.0° |  |
 
@@ -596,7 +596,7 @@ Station KSEA: so far high 57.9°F, low 42.1°F, now 42.1°F at 20:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 36° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 39° to 40° | 0.15 / 0.19 | 0.85 |  |  |  |
+| 39° to 40° | 0.15 / 0.16 | 0.85 |  |  |  |
 | 41° to 42° | 0.81 / 0.82 | 0.19 |  |  |  |
 | 43° to 44° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 45° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 42.1° |  |
