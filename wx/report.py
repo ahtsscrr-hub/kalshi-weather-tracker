@@ -8,7 +8,8 @@ from .config import CITIES, CONTRACTS_PER_BET, SERIES
 from .strategies import BLEND_SOURCES, MODEL_SOURCES, actual_for
 from .util import ROOT, now_utc, read_json, read_jsonl, write_json
 
-ORDER = ["market_favorite", "market_safe_no", "nws_edge", "blend_edge", "blend_obs_edge", "blend_safe_no"]
+ORDER = ["market_favorite", "market_safe_no", "nws_edge", "blend_edge", "blend_obs_edge", "blend_safe_no",
+         "live_dead_no", "live_likely_yes"]
 DESCR = {
     "market_favorite": "Buy YES on the bucket the market likes most (baseline: trust the crowd).",
     "market_safe_no": "Buy NO on every bucket priced 90-97c, no model (baseline for high-probability bets).",
@@ -16,6 +17,8 @@ DESCR = {
     "blend_edge": "Same, but the forecast is an average of NWS + GFS/HRRR/NBM/ECMWF/ICON/GEM, each corrected for its learned bias.",
     "blend_obs_edge": "Blend, plus today's observed max/min so far (the high can't finish below what's already happened).",
     "blend_safe_no": "Buy NO at 97c or less only where the blend+obs model says YES has a 3% chance or less.",
+    "live_dead_no": "Live: buy NO on a bracket the observed high/low has already passed (or YES on one already won), whenever it's under 99c.",
+    "live_likely_yes": "Live: after the afternoon peak (or morning low) looks done, buy YES on the bracket holding it if it's 90c or less.",
 }
 
 
@@ -169,7 +172,7 @@ def build():
     L.append("\nMoney in = contract cost + fees. Money out = $1 per winning contract.\n")
 
     L.append("## By decision time\n")
-    L.append("`D-1_evening` decides 4-9pm local the day before. `D0_morning` decides 7-11am local on the day.\n")
+    L.append("`D-1_evening` decides 4-9pm local the day before. `D0_morning` decides 7-11am local on the day. `D0_live` bets are placed whenever a live flag appears (see LIVE.md).\n")
     gw = scoreboard(bets, lambda b: f"{b['strategy']} / {b['window']}")
     L.append(table(["Strategy / window", "Settled bets", "Won", "Win %", "Money in", "Money out", "Net", "ROI", "Pending"],
                    score_rows(gw, sorted(gw))))

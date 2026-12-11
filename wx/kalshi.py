@@ -1,6 +1,6 @@
 """Kalshi public market data (no account needed, read-only)."""
 import re
-import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import timedelta
 
 from .config import KALSHI_API, SERIES
@@ -98,46 +98,56 @@ def discover_series(force=False):
     return meta
 
 
-def collect():
+def collect(full=True):
+    """full=False (the quick live pass) only refreshes open markets of mapped series."""
     ts = iso(now_utc())
-    meta = discover_series()
-    tickers = sorted(set(SERIES) | {t for t in meta if not t.startswith("_")})
+    if full:
+        meta = discover_series()
+        tickers = sorted(set(SERIES) | {t for t in meta if not t.startswith("_")})
+    else:
+        meta = read_json("meta/series.json", default={}) or {}
+        tickers = sorted(t for t in SERIES if t in meta) or sorted(SERIES)
     rows, rules = [], read_json("meta/event_rules.json", default={}) or {}
     results = read_json("meta/results.json", default={}) or {}
     new_results = 0
     min_close = int((now_utc() - timedelta(days=4)).timestamp())
     active_series = 0
-    for t in tickers:
-        got = False
+    def fetch(t):
+        out = {"t": t, "open": None, "settled": None}
         try:
-            js = get_json(KALSHI_API + "/events", {"series_ticker": t, "status": "open",
-                                                   "with_nested_markets": "true", "limit": 20})
-            for ev in js.get("events", []) or []:
-                for m in ev.get("markets", []) or []:
-                    rows.append(normalize_market(m, ts))
-                    got = True
-                if ev.get("event_ticker") and ev["event_ticker"] not in rules:
-                    ms = ev.get("markets") or [{}]
-                    rules[ev["event_ticker"]] = (ms[0].get("rules_primary") or "")[:600]
+            out["open"] = get_json(KALSHI_API + "/events", {"series_ticker": t, "status": "open",
+                                                            "with_nested_markets": "true", "limit": 20})
         except Exception as e:
             print("kalshi open", t, e)
-        # recently settled markets give the official outcome
-        try:
-            js = get_json(KALSHI_API + "/markets", {"series_ticker": t, "status": "settled",
-                                                    "min_close_ts": min_close, "limit": 200})
-            for m in js.get("markets", []) or []:
-                tk = m.get("ticker")
-                if tk and m.get("result") in ("yes", "no") and tk not in results:
-                    r = normalize_market(m, ts)
-                    r["expiration_value"] = m.get("expiration_value")
-                    r["settled_ts"] = m.get("settlement_ts") or m.get("close_time")
-                    results[tk] = r
-                    new_results += 1
+        if full:  # recently settled markets give the official outcome
+            try:
+                out["settled"] = get_json(KALSHI_API + "/markets", {"series_ticker": t, "status": "settled",
+                                                                    "min_close_ts": min_close, "limit": 200})
+            except Exception as e:
+                print("kalshi settled", t, e)
+        return out
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        fetched = list(ex.map(fetch, tickers))
+    for f in fetched:
+        got = False
+        for ev in (f["open"] or {}).get("events", []) or []:
+            for m in ev.get("markets", []) or []:
+                rows.append(normalize_market(m, ts))
                 got = True
-        except Exception as e:
-            print("kalshi settled", t, e)
+            if ev.get("event_ticker") and ev["event_ticker"] not in rules:
+                ms = ev.get("markets") or [{}]
+                rules[ev["event_ticker"]] = (ms[0].get("rules_primary") or "")[:600]
+        for m in (f["settled"] or {}).get("markets", []) or []:
+            tk = m.get("ticker")
+            got = True
+            if tk and m.get("result") in ("yes", "no") and tk not in results:
+                r = normalize_market(m, ts)
+                r["expiration_value"] = m.get("expiration_value")
+                r["settled_ts"] = m.get("settlement_ts") or m.get("close_time")
+                results[tk] = r
+                new_results += 1
         active_series += got
-        time.sleep(0.15)
     write_json("meta/event_rules.json", rules)
     write_json("meta/results.json", results)
     # meta/markets.json: static info + latest quote for every open market.

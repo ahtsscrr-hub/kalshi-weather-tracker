@@ -1,11 +1,14 @@
-"""Hourly pipeline: collect -> paper decisions -> settle -> report.
+"""Pipeline: collect -> paper decisions -> live bracket tracker -> settle -> report.
+
+  python run.py          full pass: every feed, decisions, settlement, reports
+  python run.py live     quick pass: open Kalshi markets + METAR + live tracker only
 
 Each step is isolated so one failing feed never stops the others.
 """
 import sys
 import traceback
 
-from wx import kalshi, report, strategies, weather
+from wx import kalshi, live, report, strategies, weather
 
 
 def step(name, fn, *a):
@@ -18,12 +21,10 @@ def step(name, fn, *a):
 
 
 if __name__ == "__main__":
-    only = sys.argv[1] if len(sys.argv) > 1 else "all"
-    rows = None
-    if only in ("all", "collect"):
-        rows = step("kalshi", kalshi.collect)
-        step("weather", weather.collect)
-    if only in ("all", "decide") and rows:
+    full = (sys.argv[1] if len(sys.argv) > 1 else "full") != "live"
+    rows = step("kalshi", kalshi.collect, full)
+    step("weather", weather.collect, full)
+    if rows:
         step("strategies", strategies.decide, rows)
-    if only in ("all", "report"):
-        step("report", report.build)
+        step("live", live.run, rows)
+    step("report", report.build)

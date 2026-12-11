@@ -1,9 +1,15 @@
 # Kalshi weather paper-trading tracker
 
 Collects weather forecasts, station observations, official climate reports and
-Kalshi daily temperature market prices every 30 minutes, makes **paper** picks with
+Kalshi daily temperature market prices (full pass hourly, quick live pass on the half hour), makes **paper** picks with
 six strategies side by side, settles them against Kalshi's official results
 (fees included) and writes [REPORT.md](REPORT.md).
+
+[LIVE.md](LIVE.md) is the live bracket tracker: for every market day in progress it shows
+the settlement station's high/low so far next to current prices, and flags brackets that
+are DEAD (already passed), LOCKED (already won) or LIKELY (holds the high after the
+afternoon peak). Two live paper strategies trade those flags so the report shows
+whether they pay after fees.
 
 No account, API key or real orders. Everything here is public data.
 
@@ -29,7 +35,7 @@ improve as data builds up.
 
 ## Running
 
-`python run.py` (stdlib only, Python 3.11+). GitHub Actions runs it on a schedule
+`python run.py` (full pass) or `python run.py live` (prices + station readings only). Stdlib only, Python 3.11+. GitHub Actions runs it on a schedule
 (`.github/workflows/collect.yml`) and commits the data back. Run it by hand from the
 Actions tab with "Run workflow".
 

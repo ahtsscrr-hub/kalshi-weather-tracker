@@ -1,5 +1,6 @@
 """Weather collectors: NWS forecasts, Open-Meteo models, METAR observations, CLI reports."""
 import re
+from concurrent.futures import ThreadPoolExecutor
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
@@ -30,14 +31,21 @@ def _points(city, c):
 
 
 def collect_nws(ts):
-    rows = []
-    for city, c in CITIES.items():
-        off = c["std_offset"]
+    pts_by_city = {}
+    for city, c in CITIES.items():  # cached after the first run; sequential so the cache file isn't raced
         try:
-            pts = _points(city, c)
+            pts_by_city[city] = _points(city, c)
         except Exception as e:
             print("nws points", city, e)
-            continue
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        parts = list(ex.map(lambda kv: _nws_city(ts, kv[0], CITIES[kv[0]], kv[1]), pts_by_city.items()))
+    return [r for p in parts for r in p]
+
+
+def _nws_city(ts, city, c, pts):
+    rows = []
+    off = c["std_offset"]
+    if True:
         # 1) gridpoint max/min temperature (the numbers behind the text forecast)
         try:
             g = get_json(pts["forecastGridData"])["properties"]
@@ -260,9 +268,13 @@ def _changed_only(rows, latest):
     return out
 
 
-def collect():
+def collect(full=True):
     ts = iso(now_utc())
     f = daily_file()
+    n3 = append_jsonl("obs/" + f, collect_metar(ts))
+    if not full:
+        print(f"weather (live pass): {n3} new METARs")
+        return
     latest = read_json("meta/latest_forecasts.json", default={}) or {}
     cutoff = (now_utc().date() - timedelta(days=3)).isoformat()
     latest = {k: v for k, v in latest.items() if k.split("|")[3] >= cutoff}
@@ -271,6 +283,5 @@ def collect():
     n1 = append_jsonl("forecasts/" + f, _changed_only(nws, latest))
     n2 = append_jsonl("forecasts/" + f, _changed_only(om, latest))
     write_json("meta/latest_forecasts.json", latest)
-    n3 = append_jsonl("obs/" + f, collect_metar(ts))
     print(f"weather: NWS {len(nws)} values ({n1} changed), models {len(om)} values ({n2} changed), {n3} new METARs")
     collect_cli(ts)

@@ -2,7 +2,7 @@ name: collect
 on:
   schedule:
     - cron: "7 * * * *"    # every hour at :07 (GitHub may run it a few minutes late)
-    - cron: "37 * * * *"   # second pass so a skipped run doesn't lose an hour
+    - cron: "37 * * * *"   # quick live pass: prices + station readings (METARs post around :51 each hour)
   workflow_dispatch: {}
 
 permissions:
@@ -15,19 +15,16 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
       - name: Collect, decide, settle, report
-        run: python run.py
+        run: python3 run.py ${{ github.event.schedule == '37 * * * *' && 'live' || 'full' }}
       - name: Commit data
         run: |
           git config user.name "weather-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data REPORT.md
+          git add -A data REPORT.md LIVE.md
           git diff --cached --quiet && exit 0
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
