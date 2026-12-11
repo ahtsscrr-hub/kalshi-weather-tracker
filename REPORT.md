@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-11 22:04 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-11 22:14 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **No settled bets yet.** Bets settle the morning after each market's day.
 
@@ -14,7 +14,7 @@ _Updated 2026-12-11 22:04 UTC. Paper trading only: no real orders. Each bet is 1
 | `blend_obs_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 95 ($230.68) |
 | `blend_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 11 ($99.72) |
 | `live_dead_no` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
-| `live_likely_yes` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 1 ($0.11) |
+| `live_likely_yes` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 2 ($0.22) |
 
 Money in = contract cost + fees. Money out = $1 per winning contract.
 
@@ -30,7 +30,7 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 | `blend_obs_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($107.11) |
 | `blend_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 7 ($64.59) |
 | `blend_safe_no / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 4 ($35.13) |
-| `live_likely_yes / D0_live` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 1 ($0.11) |
+| `live_likely_yes / D0_live` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 2 ($0.22) |
 | `market_favorite / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($262.22) |
 | `market_favorite / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 40 ($292.42) |
 | `market_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 40 ($379.38) |
@@ -61,18 +61,18 @@ Error = official value minus forecast, in °F. The market row uses the temperatu
 | om_gfs | D-1_evening | 2 | 11.00 | -6.60 | 0% |
 | om_hrrr | D-1_evening | 2 | 11.00 | -6.60 | 0% |
 | market (price-implied) | D-1_evening | 2 | 12.69 | -6.81 | 0% |
-| om_gem | D0_morning | 6 | 12.57 | -11.47 | 17% |
-| nws_grid | D0_morning | 6 | 12.83 | -11.83 | 33% |
-| nws_edge (bias-corrected) | D0_morning | 6 | 12.83 | -11.83 | 33% |
-| nws_text | D0_morning | 6 | 13.17 | -12.17 | 17% |
-| blend_edge (bias-corrected) | D0_morning | 6 | 13.37 | -12.59 | 0% |
-| om_best | D0_morning | 6 | 13.48 | -12.52 | 17% |
-| om_gfs | D0_morning | 6 | 13.48 | -12.52 | 17% |
-| om_hrrr | D0_morning | 6 | 13.48 | -12.52 | 17% |
-| market (price-implied) | D0_morning | 6 | 13.60 | -11.73 | 33% |
-| om_icon | D0_morning | 6 | 13.65 | -13.05 | 0% |
-| om_ecmwf | D0_morning | 6 | 13.88 | -13.38 | 0% |
-| om_nbm | D0_morning | 6 | 14.10 | -13.40 | 0% |
+| market (price-implied) | D0_morning | 24 | 4.00 | -2.63 | 67% |
+| nws_grid | D0_morning | 24 | 4.25 | -2.25 | 29% |
+| nws_edge (bias-corrected) | D0_morning | 24 | 4.25 | -2.25 | 29% |
+| nws_text | D0_morning | 24 | 4.38 | -2.29 | 25% |
+| om_nbm | D0_morning | 24 | 4.65 | -2.47 | 38% |
+| blend_edge (bias-corrected) | D0_morning | 24 | 4.68 | -1.86 | 29% |
+| om_icon | D0_morning | 24 | 4.71 | -2.10 | 25% |
+| om_ecmwf | D0_morning | 24 | 5.19 | -2.02 | 17% |
+| om_best | D0_morning | 24 | 5.20 | -1.73 | 21% |
+| om_gfs | D0_morning | 24 | 5.20 | -1.73 | 21% |
+| om_hrrr | D0_morning | 24 | 5.20 | -1.73 | 21% |
+| om_gem | D0_morning | 24 | 5.46 | -0.70 | 12% |
 
 ## Why: are the model's probabilities better than the market's?
 
@@ -100,6 +100,7 @@ _None yet._
 | 2026-12-11 | AUS | low | `blend_edge` | D0_morning | 30° to 31° | NO | 0.01 | 90% | $0.11 |
 | 2026-12-11 | AUS | high | `blend_obs_edge` | D0_morning | 66° or below | YES | 0.03 | 35% | $0.33 |
 | 2026-12-11 | AUS | low | `blend_obs_edge` | D0_morning | 30° to 31° | NO | 0.01 | 58% | $0.11 |
+| 2026-12-11 | AUS | high | `live_likely_yes` | D0_live | 69° to 70° | YES | 0.01 | - | $0.11 |
 | 2026-12-11 | AUS | high | `market_favorite` | D0_morning | 69° to 70° | YES | 0.59 | - | $6.07 |
 | 2026-12-11 | AUS | high | `market_safe_no` | D0_morning | 71° to 72° | NO | 0.92 | - | $9.26 |
 | 2026-12-11 | AUS | high | `nws_edge` | D0_morning | 69° to 70° | NO | 0.44 | 66% | $4.58 |
@@ -147,7 +148,6 @@ _None yet._
 | 2026-12-11 | DEN | low | `blend_edge` | D0_morning | 33° or above | YES | 0.25 | 53% | $2.64 |
 | 2026-12-11 | DEN | high | `blend_obs_edge` | D-1_evening | 63° or above | NO | 0.62 | 93% | $6.37 |
 | 2026-12-11 | DEN | low | `blend_obs_edge` | D-1_evening | 33° or above | YES | 0.06 | 42% | $0.64 |
-| 2026-12-11 | DEN | high | `blend_obs_edge` | D0_morning | 61° to 62° | NO | 0.54 | 89% | $5.58 |
 
 ## Strategies
 
@@ -164,10 +164,10 @@ _None yet._
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 1 | 2026-12-11 | 48414 |
-| forecasts | 1 | 2026-12-11 | 6497 |
+| kalshi | 1 | 2026-12-11 | 49131 |
+| forecasts | 1 | 2026-12-11 | 6839 |
 | obs | 1 | 2026-12-11 | 943 |
 
 Kalshi temperature series seen: 126. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHHOU, KXHIGHOU, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTSDF, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWNYC, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTKSAN, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTSDF, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
 
-CLI reports stored: 8251. Settled Kalshi markets stored: 1440.
+CLI reports stored: 8260. Settled Kalshi markets stored: 1440.
