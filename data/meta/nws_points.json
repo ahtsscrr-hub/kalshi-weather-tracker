@@ -159,6 +159,14 @@
   "gridX": 127,
   "gridY": 60
  },
+ "SDF": {
+  "forecast": "https://api.weather.gov/gridpoints/LMK/51,74/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/LMK/51,74",
+  "forecastHourly": "https://api.weather.gov/gridpoints/LMK/51,74/forecast/hourly",
+  "gridId": "LMK",
+  "gridX": 51,
+  "gridY": 74
+ },
  "SEA": {
   "forecast": "https://api.weather.gov/gridpoints/SEW/124,60/forecast",
   "forecastGridData": "https://api.weather.gov/gridpoints/SEW/124,60",

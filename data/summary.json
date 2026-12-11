@@ -24,12 +24,20 @@
    "pend_in": 9.44,
    "won": 0
   },
+  "live_dead_no": {
+   "mi": 0.0,
+   "mo": 0.0,
+   "n": 0,
+   "pend": 4,
+   "pend_in": 21.939999999999998,
+   "won": 0
+  },
   "live_likely_yes": {
    "mi": 0.0,
    "mo": 0.0,
    "n": 0,
-   "pend": 1,
-   "pend_in": 0.11,
+   "pend": 3,
+   "pend_in": 0.33,
    "won": 0
   },
   "market_favorite": {
@@ -57,5 +65,5 @@
    "won": 0
   }
  },
- "updated": "2026-12-11T03:23:19+00:00"
+ "updated": "2026-12-11T03:25:33+00:00"
 }
