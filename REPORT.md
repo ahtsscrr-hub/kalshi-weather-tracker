@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-11 15:54 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-11 16:04 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **No settled bets yet.** Bets settle the morning after each market's day.
 
@@ -14,7 +14,7 @@ _Updated 2026-12-11 15:54 UTC. Paper trading only: no real orders. Each bet is 1
 | `blend_obs_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 62 ($153.84) |
 | `blend_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 5 ($44.57) |
 | `live_dead_no` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
-| `live_likely_yes` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 1 ($8.02) |
+| `live_likely_yes` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 5 ($8.46) |
 
 Money in = contract cost + fees. Money out = $1 per winning contract.
 
@@ -30,7 +30,7 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 | `blend_obs_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($107.11) |
 | `blend_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 1 ($9.44) |
 | `blend_safe_no / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 4 ($35.13) |
-| `live_likely_yes / D0_live` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 1 ($8.02) |
+| `live_likely_yes / D0_live` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 5 ($8.46) |
 | `market_favorite / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($80.51) |
 | `market_favorite / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 40 ($292.42) |
 | `market_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 11 ($103.71) |
@@ -100,6 +100,7 @@ _None yet._
 | 2026-12-11 | AUS | low | `blend_edge` | D0_morning | 30° to 31° | NO | 0.01 | 90% | $0.11 |
 | 2026-12-11 | AUS | high | `blend_obs_edge` | D0_morning | 66° or below | YES | 0.03 | 35% | $0.33 |
 | 2026-12-11 | AUS | low | `blend_obs_edge` | D0_morning | 30° to 31° | NO | 0.01 | 58% | $0.11 |
+| 2026-12-11 | AUS | low | `live_likely_yes` | D0_live | 32° to 33° | YES | 0.01 | - | $0.11 |
 | 2026-12-11 | AUS | high | `market_favorite` | D0_morning | 69° to 70° | YES | 0.59 | - | $6.07 |
 | 2026-12-11 | AUS | high | `market_safe_no` | D0_morning | 71° to 72° | NO | 0.92 | - | $9.26 |
 | 2026-12-11 | AUS | high | `nws_edge` | D0_morning | 69° to 70° | NO | 0.44 | 66% | $4.58 |
@@ -147,7 +148,6 @@ _None yet._
 | 2026-12-11 | DEN | high | `blend_edge` | D0_morning | 61° to 62° | NO | 0.54 | 89% | $5.58 |
 | 2026-12-11 | DEN | low | `blend_edge` | D0_morning | 33° or above | YES | 0.25 | 53% | $2.64 |
 | 2026-12-11 | DEN | high | `blend_obs_edge` | D-1_evening | 63° or above | NO | 0.62 | 93% | $6.37 |
-| 2026-12-11 | DEN | low | `blend_obs_edge` | D-1_evening | 33° or above | YES | 0.06 | 42% | $0.64 |
 
 ## Strategies
 
@@ -164,9 +164,9 @@ _None yet._
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 1 | 2026-12-11 | 20309 |
+| kalshi | 1 | 2026-12-11 | 21272 |
 | forecasts | 1 | 2026-12-11 | 4731 |
-| obs | 1 | 2026-12-11 | 771 |
+| obs | 1 | 2026-12-11 | 789 |
 
 Kalshi temperature series seen: 126. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHHOU, KXHIGHOU, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTSDF, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWNYC, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTKSAN, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTSDF, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
 
