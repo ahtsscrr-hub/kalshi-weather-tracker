@@ -118,8 +118,12 @@ def read_json(relpath, default=None):
     path = os.path.join(DATA, relpath)
     if not os.path.exists(path):
         return default
-    with open(path) as f:
-        return json.load(f)
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except json.JSONDecodeError as e:  # e.g. a bad merge; don't let one file stop every run
+        print("WARNING unreadable", relpath, e)
+        return default
 
 
 def kalshi_fee(price, contracts):

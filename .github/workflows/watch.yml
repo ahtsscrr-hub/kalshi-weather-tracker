@@ -27,20 +27,28 @@ jobs:
         run: |
           git config user.name "weather-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # The previous watch job may have pushed after our checkout: start from the latest.
+          git pull -q --rebase
+          # Push helper: our commit wins any conflict (only one watcher writes at a time,
+          # so a conflict means a hand-off overlap of a minute or two).
+          push() {
+            git add -A data REPORT.md LIVE.md
+            git diff --cached --quiet && return 0
+            git commit -qm "data: $(date -u +%Y-%m-%dT%H:%MZ)"
+            for k in 1 2 3; do
+              if git pull -q --rebase -X theirs && git push -q; then return 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep 5
+            done
+            echo "push failed; will retry next cycle"
+          }
           end=$(( $(date +%s) + 345*60 ))
           i=0
           while [ $(date +%s) -lt $end ]; do
             start=$(date +%s)
             if [ $((i % 30)) -eq 0 ]; then python3 run.py full; else python3 run.py live; fi
-            if [ $((i % 10)) -eq 9 ]; then
-              git add -A data REPORT.md LIVE.md
-              if ! git diff --cached --quiet; then
-                git commit -qm "data: $(date -u +%Y-%m-%dT%H:%MZ)"
-                for k in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
-              fi
-            fi
+            if [ $((i % 10)) -eq 9 ]; then push; fi
             i=$((i + 1))
             sleep $(( 60 - ($(date +%s) - start) > 0 ? 60 - ($(date +%s) - start) : 1 ))
           done
-          git add -A data REPORT.md LIVE.md
-          git diff --cached --quiet || { git commit -qm "data: $(date -u +%Y-%m-%dT%H:%MZ)"; git pull -q --rebase && git push -q; }
+          push
