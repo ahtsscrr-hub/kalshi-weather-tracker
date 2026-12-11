@@ -1,0 +1,46 @@
+name: watch
+# Fast price watcher: one long job that checks open markets + station readings every
+# minute and pushes LIVE.md about every 10 minutes. A new job starts every 6 hours
+# (GitHub caps a job at 6h), so there is always one running.
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "3 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    # Only while the repo is public (unlimited free minutes). While private, the
+    # half-hourly "collect" workflow runs instead.
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v5
+      - name: Watch prices every minute for ~5h45m
+        run: |
+          git config user.name "weather-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          end=$(( $(date +%s) + 345*60 ))
+          i=0
+          while [ $(date +%s) -lt $end ]; do
+            start=$(date +%s)
+            if [ $((i % 30)) -eq 0 ]; then python3 run.py full; else python3 run.py live; fi
+            if [ $((i % 10)) -eq 9 ]; then
+              git add -A data REPORT.md LIVE.md
+              if ! git diff --cached --quiet; then
+                git commit -qm "data: $(date -u +%Y-%m-%dT%H:%MZ)"
+                for k in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+              fi
+            fi
+            i=$((i + 1))
+            sleep $(( 60 - ($(date +%s) - start) > 0 ? 60 - ($(date +%s) - start) : 1 ))
+          done
+          git add -A data REPORT.md LIVE.md
+          git diff --cached --quiet || { git commit -qm "data: $(date -u +%Y-%m-%dT%H:%MZ)"; git pull -q --rebase && git push -q; }
