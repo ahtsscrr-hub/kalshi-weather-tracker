@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-11 09:17 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-11 15:14 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **No settled bets yet.** Bets settle the morning after each market's day.
 
@@ -7,14 +7,14 @@ _Updated 2026-12-11 09:17 UTC. Paper trading only: no real orders. Each bet is 1
 
 | Strategy | Settled bets | Won | Win % | Money in | Money out | Net | ROI | Pending (at risk) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `market_favorite` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($80.51) |
-| `market_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 11 ($103.71) |
-| `nws_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($57.25) |
-| `blend_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($46.73) |
-| `blend_obs_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($46.73) |
-| `blend_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 1 ($9.44) |
+| `market_favorite` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 54 ($372.93) |
+| `market_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 41 ($389.03) |
+| `nws_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 62 ($170.06) |
+| `blend_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 62 ($159.92) |
+| `blend_obs_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 62 ($153.84) |
+| `blend_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 5 ($44.57) |
 | `live_dead_no` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
-| `live_likely_yes` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
+| `live_likely_yes` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 1 ($8.02) |
 
 Money in = contract cost + fees. Money out = $1 per winning contract.
 
@@ -25,11 +25,18 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 | Strategy / window | Settled bets | Won | Win % | Money in | Money out | Net | ROI | Pending |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `blend_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($46.73) |
+| `blend_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($113.19) |
 | `blend_obs_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($46.73) |
+| `blend_obs_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($107.11) |
 | `blend_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 1 ($9.44) |
+| `blend_safe_no / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 4 ($35.13) |
+| `live_likely_yes / D0_live` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 1 ($8.02) |
 | `market_favorite / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($80.51) |
+| `market_favorite / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 40 ($292.42) |
 | `market_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 11 ($103.71) |
+| `market_safe_no / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 30 ($285.32) |
 | `nws_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 14 ($57.25) |
+| `nws_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($112.81) |
 
 ## Net by city
 
@@ -39,7 +46,33 @@ _Nothing settled yet._
 
 Error = official value minus forecast, in °F. The market row uses the temperature implied by bucket prices. If a forecast source has lower error than the market, a strategy built on it has a real chance of an edge.
 
-_No settled days yet._
+| Source | Window | Days | Avg miss °F | Bias °F (+ = ran cold) | Within 1°F |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| om_ecmwf | D-1_evening | 2 | 8.10 | -5.10 | 0% |
+| om_nbm | D-1_evening | 2 | 8.20 | -5.90 | 0% |
+| om_gem | D-1_evening | 2 | 8.95 | -5.85 | 0% |
+| nws_hourly | D-1_evening | 2 | 9.50 | -6.50 | 0% |
+| blend_edge (bias-corrected) | D-1_evening | 2 | 9.54 | -6.46 | 0% |
+| om_icon | D-1_evening | 2 | 9.55 | -8.15 | 0% |
+| nws_grid | D-1_evening | 2 | 10.00 | -7.00 | 0% |
+| nws_text | D-1_evening | 2 | 10.00 | -7.00 | 0% |
+| nws_edge (bias-corrected) | D-1_evening | 2 | 10.00 | -7.00 | 0% |
+| om_best | D-1_evening | 2 | 11.00 | -6.60 | 0% |
+| om_gfs | D-1_evening | 2 | 11.00 | -6.60 | 0% |
+| om_hrrr | D-1_evening | 2 | 11.00 | -6.60 | 0% |
+| market (price-implied) | D-1_evening | 2 | 12.69 | -6.81 | 0% |
+| om_gem | D0_morning | 6 | 12.57 | -11.47 | 17% |
+| nws_grid | D0_morning | 6 | 12.83 | -11.83 | 33% |
+| nws_edge (bias-corrected) | D0_morning | 6 | 12.83 | -11.83 | 33% |
+| nws_text | D0_morning | 6 | 13.17 | -12.17 | 17% |
+| blend_edge (bias-corrected) | D0_morning | 6 | 13.37 | -12.59 | 0% |
+| om_best | D0_morning | 6 | 13.48 | -12.52 | 17% |
+| om_gfs | D0_morning | 6 | 13.48 | -12.52 | 17% |
+| om_hrrr | D0_morning | 6 | 13.48 | -12.52 | 17% |
+| market (price-implied) | D0_morning | 6 | 13.60 | -11.73 | 33% |
+| om_icon | D0_morning | 6 | 13.65 | -13.05 | 0% |
+| om_ecmwf | D0_morning | 6 | 13.88 | -13.38 | 0% |
+| om_nbm | D0_morning | 6 | 14.10 | -13.40 | 0% |
 
 ## Why: are the model's probabilities better than the market's?
 
@@ -55,66 +88,66 @@ _None yet._
 
 | Day | City | High/low | Strategy | Window | Bucket | Side | Price | Model chance | In |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026-12-11 | ATL | high | `blend_edge` | D0_morning | 54° to 55° | NO | 0.24 | 83% | $2.53 |
+| 2026-12-11 | ATL | low | `blend_edge` | D0_morning | 37° to 38° | NO | 0.02 | 66% | $0.22 |
+| 2026-12-11 | ATL | high | `blend_obs_edge` | D0_morning | 54° to 55° | NO | 0.24 | 83% | $2.53 |
+| 2026-12-11 | ATL | low | `blend_obs_edge` | D0_morning | 37° to 38° | NO | 0.02 | 41% | $0.22 |
+| 2026-12-11 | ATL | high | `market_favorite` | D0_morning | 54° to 55° | YES | 0.80 | - | $8.12 |
+| 2026-12-11 | ATL | high | `market_safe_no` | D0_morning | 56° or above | NO | 0.97 | - | $9.73 |
+| 2026-12-11 | ATL | high | `nws_edge` | D0_morning | 54° to 55° | NO | 0.24 | 81% | $2.53 |
+| 2026-12-11 | ATL | low | `nws_edge` | D0_morning | 37° to 38° | NO | 0.02 | 72% | $0.22 |
+| 2026-12-11 | AUS | high | `blend_edge` | D0_morning | 66° or below | YES | 0.03 | 35% | $0.33 |
+| 2026-12-11 | AUS | low | `blend_edge` | D0_morning | 30° to 31° | NO | 0.01 | 90% | $0.11 |
+| 2026-12-11 | AUS | high | `blend_obs_edge` | D0_morning | 66° or below | YES | 0.03 | 35% | $0.33 |
+| 2026-12-11 | AUS | low | `blend_obs_edge` | D0_morning | 30° to 31° | NO | 0.01 | 58% | $0.11 |
+| 2026-12-11 | AUS | high | `market_favorite` | D0_morning | 69° to 70° | YES | 0.59 | - | $6.07 |
+| 2026-12-11 | AUS | high | `market_safe_no` | D0_morning | 71° to 72° | NO | 0.92 | - | $9.26 |
+| 2026-12-11 | AUS | high | `nws_edge` | D0_morning | 69° to 70° | NO | 0.44 | 66% | $4.58 |
+| 2026-12-11 | AUS | low | `nws_edge` | D0_morning | 30° to 31° | NO | 0.01 | 66% | $0.11 |
+| 2026-12-11 | BOS | high | `blend_edge` | D0_morning | 46° to 47° | NO | 0.55 | 72% | $5.68 |
+| 2026-12-11 | BOS | low | `blend_edge` | D0_morning | 34° to 35° | NO | 0.24 | 70% | $2.53 |
+| 2026-12-11 | BOS | high | `blend_obs_edge` | D0_morning | 46° to 47° | NO | 0.55 | 72% | $5.68 |
+| 2026-12-11 | BOS | low | `blend_obs_edge` | D0_morning | 33° or below | YES | 0.23 | 76% | $2.43 |
+| 2026-12-11 | BOS | low | `live_likely_yes` | D0_live | 34° to 35° | YES | 0.79 | - | $8.02 |
+| 2026-12-11 | BOS | high | `market_favorite` | D0_morning | 44° to 45° | YES | 0.46 | - | $4.78 |
+| 2026-12-11 | BOS | low | `market_favorite` | D0_morning | 34° to 35° | YES | 0.79 | - | $8.02 |
+| 2026-12-11 | BOS | high | `market_safe_no` | D0_morning | 42° to 43° | NO | 0.96 | - | $9.63 |
+| 2026-12-11 | BOS | high | `nws_edge` | D0_morning | 48° to 49° | YES | 0.02 | 28% | $0.22 |
+| 2026-12-11 | BOS | low | `nws_edge` | D0_morning | 34° to 35° | NO | 0.24 | 72% | $2.53 |
+| 2026-12-11 | CHI | high | `blend_edge` | D0_morning | 43° to 44° | NO | 0.40 | 77% | $4.17 |
+| 2026-12-11 | CHI | low | `blend_edge` | D0_morning | 27° to 28° | NO | 0.01 | 69% | $0.11 |
+| 2026-12-11 | CHI | high | `blend_obs_edge` | D0_morning | 43° to 44° | NO | 0.40 | 77% | $4.17 |
+| 2026-12-11 | CHI | low | `blend_obs_edge` | D0_morning | 27° to 28° | NO | 0.01 | 34% | $0.11 |
+| 2026-12-11 | CHI | high | `market_favorite` | D0_morning | 43° to 44° | YES | 0.61 | - | $6.27 |
+| 2026-12-11 | CHI | high | `market_safe_no` | D0_morning | 45° to 46° | NO | 0.93 | - | $9.35 |
+| 2026-12-11 | CHI | high | `nws_edge` | D0_morning | 43° to 44° | NO | 0.40 | 72% | $4.17 |
+| 2026-12-11 | CHI | low | `nws_edge` | D0_morning | 27° to 28° | NO | 0.01 | 81% | $0.11 |
+| 2026-12-11 | DAL | high | `blend_edge` | D0_morning | 70° to 71° | NO | 0.24 | 86% | $2.53 |
+| 2026-12-11 | DAL | low | `blend_edge` | D0_morning | 40° to 41° | NO | 0.08 | 81% | $0.86 |
+| 2026-12-11 | DAL | high | `blend_obs_edge` | D0_morning | 70° to 71° | NO | 0.24 | 86% | $2.53 |
+| 2026-12-11 | DAL | low | `blend_obs_edge` | D0_morning | 40° to 41° | NO | 0.08 | 84% | $0.86 |
+| 2026-12-11 | DAL | high | `blend_safe_no` | D0_morning | 72° to 73° | NO | 0.87 | 97% | $8.78 |
+| 2026-12-11 | DAL | high | `market_favorite` | D0_morning | 70° to 71° | YES | 0.79 | - | $8.02 |
+| 2026-12-11 | DAL | low | `market_favorite` | D0_morning | 40° to 41° | YES | 0.98 | - | $9.82 |
+| 2026-12-11 | DAL | high | `market_safe_no` | D0_morning | 68° to 69° | NO | 0.92 | - | $9.26 |
+| 2026-12-11 | DAL | high | `nws_edge` | D0_morning | 70° to 71° | NO | 0.24 | 89% | $2.53 |
+| 2026-12-11 | DAL | low | `nws_edge` | D0_morning | 40° to 41° | NO | 0.08 | 81% | $0.86 |
+| 2026-12-11 | DCA | high | `blend_edge` | D0_morning | 54° to 55° | NO | 0.42 | 79% | $4.38 |
+| 2026-12-11 | DCA | low | `blend_edge` | D0_morning | 41° to 42° | NO | 0.07 | 76% | $0.75 |
+| 2026-12-11 | DCA | high | `blend_obs_edge` | D0_morning | 54° to 55° | NO | 0.42 | 79% | $4.38 |
+| 2026-12-11 | DCA | low | `blend_obs_edge` | D0_morning | 41° to 42° | NO | 0.07 | 75% | $0.75 |
+| 2026-12-11 | DCA | high | `market_favorite` | D0_morning | 54° to 55° | YES | 0.59 | - | $6.07 |
+| 2026-12-11 | DCA | low | `market_favorite` | D0_morning | 41° to 42° | YES | 0.98 | - | $9.82 |
+| 2026-12-11 | DCA | high | `market_safe_no` | D0_morning | 50° to 51° | NO | 0.96 | - | $9.63 |
+| 2026-12-11 | DCA | low | `market_safe_no` | D0_morning | 39° to 40° | NO | 0.96 | - | $9.63 |
+| 2026-12-11 | DCA | high | `nws_edge` | D0_morning | 54° to 55° | NO | 0.42 | 72% | $4.38 |
+| 2026-12-11 | DCA | low | `nws_edge` | D0_morning | 41° to 42° | NO | 0.07 | 66% | $0.75 |
 | 2026-12-11 | DEN | high | `blend_edge` | D-1_evening | 63° or above | NO | 0.62 | 93% | $6.37 |
 | 2026-12-11 | DEN | low | `blend_edge` | D-1_evening | 33° or above | YES | 0.06 | 42% | $0.64 |
+| 2026-12-11 | DEN | high | `blend_edge` | D0_morning | 61° to 62° | NO | 0.54 | 89% | $5.58 |
+| 2026-12-11 | DEN | low | `blend_edge` | D0_morning | 33° or above | YES | 0.25 | 53% | $2.64 |
 | 2026-12-11 | DEN | high | `blend_obs_edge` | D-1_evening | 63° or above | NO | 0.62 | 93% | $6.37 |
 | 2026-12-11 | DEN | low | `blend_obs_edge` | D-1_evening | 33° or above | YES | 0.06 | 42% | $0.64 |
-| 2026-12-11 | DEN | low | `blend_safe_no` | D-1_evening | 25° to 26° | NO | 0.94 | 97% | $9.44 |
-| 2026-12-11 | DEN | high | `market_favorite` | D-1_evening | 61° to 62° | YES | 0.45 | - | $4.68 |
-| 2026-12-11 | DEN | low | `market_favorite` | D-1_evening | 29° to 30° | YES | 0.34 | - | $3.56 |
-| 2026-12-11 | DEN | high | `market_safe_no` | D-1_evening | 57° to 58° | NO | 0.91 | - | $9.16 |
-| 2026-12-11 | DEN | low | `market_safe_no` | D-1_evening | 25° to 26° | NO | 0.94 | - | $9.44 |
-| 2026-12-11 | DEN | low | `market_safe_no` | D-1_evening | 33° or above | NO | 0.97 | - | $9.73 |
-| 2026-12-11 | DEN | high | `nws_edge` | D-1_evening | 63° or above | NO | 0.62 | 88% | $6.37 |
-| 2026-12-11 | DEN | low | `nws_edge` | D-1_evening | 33° or above | YES | 0.06 | 43% | $0.64 |
-| 2026-12-11 | LAS | high | `blend_edge` | D-1_evening | 58° to 59° | NO | 0.36 | 74% | $3.77 |
-| 2026-12-11 | LAS | low | `blend_edge` | D-1_evening | 36° or below | YES | 0.02 | 34% | $0.22 |
-| 2026-12-11 | LAS | high | `blend_obs_edge` | D-1_evening | 58° to 59° | NO | 0.36 | 74% | $3.77 |
-| 2026-12-11 | LAS | low | `blend_obs_edge` | D-1_evening | 36° or below | YES | 0.02 | 34% | $0.22 |
-| 2026-12-11 | LAS | high | `market_favorite` | D-1_evening | 58° to 59° | YES | 0.65 | - | $6.66 |
-| 2026-12-11 | LAS | low | `market_favorite` | D-1_evening | 41° to 42° | YES | 0.53 | - | $5.48 |
-| 2026-12-11 | LAS | low | `market_safe_no` | D-1_evening | 43° to 44° | NO | 0.97 | - | $9.73 |
-| 2026-12-11 | LAS | high | `nws_edge` | D-1_evening | 58° to 59° | NO | 0.36 | 74% | $3.77 |
-| 2026-12-11 | LAS | low | `nws_edge` | D-1_evening | 39° to 40° | NO | 0.53 | 86% | $5.48 |
-| 2026-12-11 | LAX | high | `blend_edge` | D-1_evening | 68° or below | YES | 0.03 | 25% | $0.33 |
-| 2026-12-11 | LAX | low | `blend_edge` | D-1_evening | 46° or below | YES | 0.01 | 36% | $0.11 |
-| 2026-12-11 | LAX | high | `blend_obs_edge` | D-1_evening | 68° or below | YES | 0.03 | 25% | $0.33 |
-| 2026-12-11 | LAX | low | `blend_obs_edge` | D-1_evening | 46° or below | YES | 0.01 | 36% | $0.11 |
-| 2026-12-11 | LAX | high | `market_favorite` | D-1_evening | 71° to 72° | YES | 0.48 | - | $4.98 |
-| 2026-12-11 | LAX | low | `market_favorite` | D-1_evening | 51° to 52° | YES | 0.46 | - | $4.78 |
-| 2026-12-11 | LAX | high | `market_safe_no` | D-1_evening | 73° to 74° | NO | 0.92 | - | $9.26 |
-| 2026-12-11 | LAX | low | `market_safe_no` | D-1_evening | 53° to 54° | NO | 0.92 | - | $9.26 |
-| 2026-12-11 | LAX | high | `nws_edge` | D-1_evening | 71° to 72° | NO | 0.53 | 74% | $5.48 |
-| 2026-12-11 | LAX | low | `nws_edge` | D-1_evening | 55° or above | YES | 0.02 | 20% | $0.22 |
-| 2026-12-11 | PHX | high | `blend_edge` | D-1_evening | 71° to 72° | NO | 0.25 | 74% | $2.64 |
-| 2026-12-11 | PHX | low | `blend_edge` | D-1_evening | 47° or above | NO | 0.16 | 72% | $1.70 |
-| 2026-12-11 | PHX | high | `blend_obs_edge` | D-1_evening | 71° to 72° | NO | 0.25 | 74% | $2.64 |
-| 2026-12-11 | PHX | low | `blend_obs_edge` | D-1_evening | 47° or above | NO | 0.16 | 72% | $1.70 |
-| 2026-12-11 | PHX | high | `market_favorite` | D-1_evening | 71° to 72° | YES | 0.76 | - | $7.73 |
-| 2026-12-11 | PHX | low | `market_favorite` | D-1_evening | 47° or above | YES | 0.85 | - | $8.59 |
-| 2026-12-11 | PHX | high | `market_safe_no` | D-1_evening | 69° to 70° | NO | 0.95 | - | $9.54 |
-| 2026-12-11 | PHX | high | `nws_edge` | D-1_evening | 71° to 72° | NO | 0.25 | 74% | $2.64 |
-| 2026-12-11 | PHX | low | `nws_edge` | D-1_evening | 47° or above | NO | 0.16 | 57% | $1.70 |
-| 2026-12-11 | SAN | high | `blend_edge` | D-1_evening | 69° to 70° | NO | 0.57 | 79% | $5.88 |
-| 2026-12-11 | SAN | low | `blend_edge` | D-1_evening | 47° to 48° | NO | 0.63 | 88% | $6.47 |
-| 2026-12-11 | SAN | high | `blend_obs_edge` | D-1_evening | 69° to 70° | NO | 0.57 | 79% | $5.88 |
-| 2026-12-11 | SAN | low | `blend_obs_edge` | D-1_evening | 47° to 48° | NO | 0.63 | 88% | $6.47 |
-| 2026-12-11 | SAN | high | `market_favorite` | D-1_evening | 71° to 72° | YES | 0.51 | - | $5.28 |
-| 2026-12-11 | SAN | low | `market_favorite` | D-1_evening | 47° to 48° | YES | 0.46 | - | $4.78 |
-| 2026-12-11 | SAN | low | `market_safe_no` | D-1_evening | 46° or below | NO | 0.95 | - | $9.54 |
-| 2026-12-11 | SAN | low | `market_safe_no` | D-1_evening | 51° to 52° | NO | 0.93 | - | $9.35 |
-| 2026-12-11 | SAN | high | `nws_edge` | D-1_evening | 69° to 70° | NO | 0.57 | 81% | $5.88 |
-| 2026-12-11 | SAN | low | `nws_edge` | D-1_evening | 47° to 48° | NO | 0.63 | 95% | $6.47 |
-| 2026-12-11 | SEA | high | `blend_edge` | D-1_evening | 46° to 47° | NO | 0.39 | 79% | $4.07 |
-| 2026-12-11 | SEA | low | `blend_edge` | D-1_evening | 37° to 38° | NO | 0.55 | 74% | $5.68 |
-| 2026-12-11 | SEA | high | `blend_obs_edge` | D-1_evening | 46° to 47° | NO | 0.39 | 79% | $4.07 |
-| 2026-12-11 | SEA | low | `blend_obs_edge` | D-1_evening | 37° to 38° | NO | 0.55 | 74% | $5.68 |
-| 2026-12-11 | SEA | high | `market_favorite` | D-1_evening | 46° to 47° | YES | 0.62 | - | $6.37 |
-| 2026-12-11 | SEA | low | `market_favorite` | D-1_evening | 37° to 38° | YES | 0.51 | - | $5.28 |
-| 2026-12-11 | SEA | high | `market_safe_no` | D-1_evening | 48° to 49° | NO | 0.96 | - | $9.63 |
-| 2026-12-11 | SEA | high | `nws_edge` | D-1_evening | 46° to 47° | NO | 0.39 | 77% | $4.07 |
-| 2026-12-11 | SEA | low | `nws_edge` | D-1_evening | 37° to 38° | NO | 0.55 | 77% | $5.68 |
-| 2026-12-11 | SFO | high | `blend_edge` | D-1_evening | 57° to 58° | NO | 0.36 | 79% | $3.77 |
 
 ## Strategies
 
@@ -131,10 +164,10 @@ _None yet._
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 1 | 2026-12-11 | 15234 |
-| forecasts | 1 | 2026-12-11 | 3784 |
-| obs | 1 | 2026-12-11 | 662 |
+| kalshi | 1 | 2026-12-11 | 16878 |
+| forecasts | 1 | 2026-12-11 | 4731 |
+| obs | 1 | 2026-12-11 | 764 |
 
 Kalshi temperature series seen: 126. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHHOU, KXHIGHOU, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTSDF, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWNYC, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTKSAN, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTSDF, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
 
-CLI reports stored: 8248. Settled Kalshi markets stored: 1152.
+CLI reports stored: 8251. Settled Kalshi markets stored: 1380.
