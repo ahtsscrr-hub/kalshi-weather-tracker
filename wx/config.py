@@ -33,6 +33,7 @@ CITIES = {
     "OKC": dict(name="Oklahoma City", station="KOKC", lat=35.3889, lon=-97.6006, std_offset=-6, cli="OKC"),
     "SAT": dict(name="San Antonio", station="KSAT", lat=29.5443, lon=-98.4839, std_offset=-6, cli="SAT"),
     "EWR": dict(name="Newark", station="KEWR", lat=40.6825, lon=-74.1694, std_offset=-5, cli="EWR"),
+    "SDF": dict(name="Louisville", station="KSDF", lat=38.1744, lon=-85.7361, std_offset=-5, cli="SDF"),
     "TTN": dict(name="Trenton", station="KTTN", lat=40.2767, lon=-74.8135, std_offset=-5, cli="TTN"),
 }
 
@@ -62,6 +63,9 @@ SERIES = {
     "KXHIGHTSATX": ("SAT", "high"), "KXLOWTSATX": ("SAT", "low"),
     "KXHIGHTEWR": ("EWR", "high"), "KXLOWTEWR": ("EWR", "low"),
     "KXHIGHTTTN": ("TTN", "high"), "KXLOWTTTN": ("TTN", "low"),
+    "KXHIGHTSDF": ("SDF", "high"), "KXLOWTSDF": ("SDF", "low"),
+    "KXHIGHHOU": ("HOU", "high"), "KXHIGHOU": ("HOU", "high"),
+    "KXLOWNYC": ("NYC", "low"), "KXLOWTKSAN": ("SAN", "low"),
 }
 
 # Open-Meteo model ids. Each is requested separately so a bad id can't break the rest.

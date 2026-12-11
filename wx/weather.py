@@ -157,13 +157,16 @@ def _tenths(sign, digits):
 
 def collect_metar(ts):
     ids = ",".join(c["station"] for c in CITIES.values())
+    seen = read_json("meta/metar_seen.json", default={}) or {}
+    have = {k.split("|")[0] for k in seen}
+    # backfill a full day for any station we have no recent readings for
+    hours = 26 if any(c["station"] not in have for c in CITIES.values()) else 4
     try:
         js = get_json("https://aviationweather.gov/api/data/metar",
-                      {"ids": ids, "format": "json", "hours": 4})
+                      {"ids": ids, "format": "json", "hours": hours})
     except Exception as e:
         print("metar", e)
         return []
-    seen = read_json("meta/metar_seen.json", default={}) or {}
     rows = []
     for ob in js or []:
         st = ob.get("icaoId")
