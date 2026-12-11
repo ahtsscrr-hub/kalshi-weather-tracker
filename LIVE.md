@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-11 05:33 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low and the peak (or low point) looks done. Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-11 05:43 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low and the peak (or low point) looks done. Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ### Austin (Bergstrom): high on Thu Dec 10
@@ -18,7 +18,7 @@ Station KAUS: so far high 69.1°F, low 39.0°F, now 39.9°F at 22:53 local std (
 
 ### Chicago (Midway): high on Thu Dec 10
 
-Station KMDW: so far high 46.0°F, low 32.0°F, now 37.9°F at 22:53 local std (23 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 36°F.
+Station KMDW: so far high 46.0°F, low 32.0°F, now 37.9°F at 22:53 local std (23 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 35°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -122,7 +122,7 @@ Station KBOS: so far high 46.9°F, low 33.1°F, now 37.9°F at 23:54 local std (
 
 ### Dallas (DFW): high on Thu Dec 10
 
-Station KDFW: so far high 63.0°F, low 46.0°F, now 46.9°F at 22:53 local std (22 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 45°F.
+Station KDFW: so far high 63.0°F, low 46.0°F, now 46.9°F at 22:53 local std (22 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 44°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -161,7 +161,7 @@ Station KEWR: so far high 51.1°F, low 35.1°F, now 44.1°F at 23:51 local std (
 
 ### Houston (Hobby): high on Thu Dec 10
 
-Station KHOU: so far high 69.1°F, low 45.0°F, now 48.9°F at 22:53 local std (21 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 51°F.
+Station KHOU: so far high 69.1°F, low 45.0°F, now 48.9°F at 22:53 local std (21 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 50°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -174,12 +174,12 @@ Station KHOU: so far high 69.1°F, low 45.0°F, now 48.9°F at 22:53 local std (
 
 ### Las Vegas: high on Thu Dec 10
 
-Station KLAS: so far high 62.1°F, low 42.1°F, now 48.9°F at 20:56 local std (22 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 51°F.
+Station KLAS: so far high 62.1°F, low 42.1°F, now 48.9°F at 20:56 local std (22 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 50°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 60° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 62.1° |  |
-| 61° to 62° | 0.99 / 1.00 | 0.01 |  |  |  |
+| 61° to 62° | 0.98 / 1.00 | 0.02 |  |  |  |
 | 63° to 64° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 65° to 66° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 67° to 68° | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -187,7 +187,7 @@ Station KLAS: so far high 62.1°F, low 42.1°F, now 48.9°F at 20:56 local std (
 
 ### Minneapolis: high on Thu Dec 10
 
-Station KMSP: so far high 41.0°F, low 27.0°F, now 27.0°F at 22:53 local std (22 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 30°F.
+Station KMSP: so far high 41.0°F, low 27.0°F, now 27.0°F at 22:53 local std (22 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 28°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -226,7 +226,7 @@ Station KOKC: so far high 57.0°F, low 37.9°F, now 41.0°F at 22:52 local std (
 
 ### Phoenix: high on Thu Dec 10
 
-Station KPHX: so far high 73.9°F, low 48.9°F, now 61.0°F at 21:51 local std (21 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 57°F.
+Station KPHX: so far high 73.9°F, low 48.9°F, now 61.0°F at 21:51 local std (21 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 56°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -239,7 +239,7 @@ Station KPHX: so far high 73.9°F, low 48.9°F, now 61.0°F at 21:51 local std (
 
 ### San Diego: high on Thu Dec 10
 
-Station KSAN: so far high 77.0°F, low 46.0°F, now 61.0°F at 20:51 local std (22 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 63°F.
+Station KSAN: so far high 77.0°F, low 46.0°F, now 61.0°F at 20:51 local std (22 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 61°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -276,6 +276,19 @@ Station KSDF: so far high 54.0°F, low 32.0°F, now 42.1°F at 23:56 local std (
 | 52° to 53° | 0.00 / 0.01 | 1.00 | DEAD | high already 54.0° |  |
 | 54° or above | 0.99 / 1.00 | 0.01 | LOCKED | high already 54.0° |  |
 
+### Louisville: high on Fri Dec 11
+
+Station KSDF: so far high 41.0°F, low 41.0°F, now 41.0°F at 00:41 local std (1 readings).
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 43° or below | 0.01 / 0.02 | 0.99 |  |  |  |
+| 44° to 45° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 46° to 47° | 0.05 / 0.06 | 0.95 |  |  |  |
+| 48° to 49° | 0.60 / 0.61 | 0.40 |  |  |  |
+| 50° to 51° | 0.28 / 0.30 | 0.72 |  |  |  |
+| 52° or above | 0.00 / 0.01 | 1.00 |  |  |  |
+
 ### Seattle: high on Thu Dec 10
 
 Station KSEA: so far high 57.9°F, low 42.1°F, now 42.1°F at 20:53 local std (27 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 43°F.
@@ -291,7 +304,7 @@ Station KSEA: so far high 57.9°F, low 42.1°F, now 42.1°F at 20:53 local std (
 
 ### San Francisco (SFO): high on Thu Dec 10
 
-Station KSFO: so far high 54.0°F, low 46.0°F, now 52.0°F at 20:56 local std (35 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 54°F.
+Station KSFO: so far high 54.0°F, low 46.0°F, now 52.0°F at 20:56 local std (35 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 53°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -335,8 +348,8 @@ Station KAUS: so far high 69.1°F, low 39.0°F, now 39.9°F at 22:53 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 32° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 33° to 34° | 0.03 / 0.09 | 0.97 |  |  |  |
-| 35° to 36° | 0.89 / 0.97 | 0.11 |  |  |  |
+| 33° to 34° | 0.01 / 0.02 | 0.99 |  |  |  |
+| 35° to 36° | 0.97 / 0.99 | 0.03 |  |  |  |
 | 37° to 38° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 39° to 40° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 41° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 39.0° |  |
@@ -375,10 +388,10 @@ Station KDFW: so far high 63.0°F, low 46.0°F, now 46.9°F at 22:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 36° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 39° to 40° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 41° to 42° | 0.04 / 0.11 | 0.96 |  |  |  |
-| 43° to 44° | 0.38 / 0.44 | 0.62 |  |  |  |
-| 45° or above | 0.45 / 0.56 | 0.55 |  |  |  |
+| 39° to 40° | 0.00 / 0.02 | 1.00 |  |  |  |
+| 41° to 42° | 0.02 / 0.03 | 0.98 |  |  |  |
+| 43° to 44° | 0.34 / 0.40 | 0.66 |  |  |  |
+| 45° or above | 0.42 / 0.60 | 0.58 |  |  |  |
 
 ### Washington (DCA): low on Thu Dec 10
 
@@ -429,7 +442,7 @@ Station KHOU: so far high 69.1°F, low 45.0°F, now 48.9°F at 22:53 local std (
 | 39° to 40° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 41° to 42° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 43° to 44° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 45° to 46° | 0.94 / 0.99 | 0.06 |  |  |  |
+| 45° to 46° | 0.98 / 0.99 | 0.02 |  |  |  |
 | 47° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 45.0° |  |
 
 ### Los Angeles (LAX): low on Thu Dec 10
@@ -473,14 +486,14 @@ Station KMIA: so far high 87.1°F, low 71.1°F, now 71.1°F at 23:53 local std (
 
 ### Minneapolis: low on Thu Dec 10
 
-Station KMSP: so far high 41.0°F, low 27.0°F, now 27.0°F at 22:53 local std (22 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day bottoms near 29°F.
+Station KMSP: so far high 41.0°F, low 27.0°F, now 27.0°F at 22:53 local std (22 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day bottoms near 28°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 22° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 23° to 24° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 25° to 26° | 0.53 / 0.61 | 0.47 |  |  |  |
-| 27° to 28° | 0.36 / 0.45 | 0.64 |  |  |  |
+| 25° to 26° | 0.27 / 0.48 | 0.73 |  |  |  |
+| 27° to 28° | 0.47 / 0.66 | 0.53 |  |  |  |
 | 29° to 30° | 0.00 / 0.01 | 1.00 | DEAD | low already 27.0° |  |
 | 31° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 27.0° |  |
 
@@ -519,7 +532,7 @@ Station KOKC: so far high 57.0°F, low 37.9°F, now 41.0°F at 22:52 local std (
 | 32° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 33° to 34° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 35° to 36° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 37° to 38° | 0.96 / 1.00 | 0.04 |  |  |  |
+| 37° to 38° | 0.97 / 1.00 | 0.03 |  |  |  |
 | 39° to 40° | 0.00 / 0.01 | 1.00 | DEAD | low already 37.9° |  |
 | 41° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 37.9° |  |
 
@@ -588,6 +601,19 @@ Station KSDF: so far high 54.0°F, low 32.0°F, now 42.1°F at 23:56 local std (
 | 32° to 33° | 0.99 / 1.00 | 0.01 |  |  |  |
 | 34° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 32.0° |  |
 
+### Louisville: low on Fri Dec 11
+
+Station KSDF: so far high 41.0°F, low 41.0°F, now 41.0°F at 00:41 local std (1 readings).
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 25° or below | 0.00 / 0.01 | 1.00 |  |  |  |
+| 26° to 27° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 28° to 29° | 0.00 / 0.03 | 1.00 |  |  |  |
+| 30° to 31° | 0.05 / 0.16 | 0.95 |  |  |  |
+| 32° to 33° | 0.06 / 0.33 | 0.94 |  |  |  |
+| 34° or above | 0.50 / 0.92 | 0.50 |  |  |  |
+
 ### Seattle: low on Thu Dec 10
 
 Station KSEA: so far high 57.9°F, low 42.1°F, now 42.1°F at 20:53 local std (27 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day bottoms near 42°F.
@@ -596,14 +622,14 @@ Station KSEA: so far high 57.9°F, low 42.1°F, now 42.1°F at 20:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 36° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 39° to 40° | 0.15 / 0.19 | 0.85 |  |  |  |
-| 41° to 42° | 0.81 / 0.82 | 0.19 |  |  |  |
+| 39° to 40° | 0.16 / 0.24 | 0.84 |  |  |  |
+| 41° to 42° | 0.74 / 0.82 | 0.26 |  |  |  |
 | 43° to 44° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 45° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 42.1° |  |
 
 ### San Francisco (SFO): low on Thu Dec 10
 
-Station KSFO: so far high 54.0°F, low 46.0°F, now 52.0°F at 20:56 local std (35 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day bottoms near 54°F.
+Station KSFO: so far high 54.0°F, low 46.0°F, now 52.0°F at 20:56 local std (35 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day bottoms near 52°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
