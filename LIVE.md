@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-11 03:28 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low and the peak (or low point) looks done. Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-11 03:43 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low and the peak (or low point) looks done. Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ### Austin (Bergstrom): high on Thu Dec 10
@@ -44,7 +44,7 @@ Station KDEN: so far high 57.0°F, low 30.0°F, now 42.1°F at 19:53 local std (
 
 ### Los Angeles (LAX): high on Thu Dec 10
 
-Station KLAX: so far high 82.0°F, low 55.0°F, now 68.0°F at 18:53 local std (20 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 65°F.
+Station KLAX: so far high 82.0°F, low 55.0°F, now 68.0°F at 18:53 local std (20 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 64°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ Station KLAX: so far high 82.0°F, low 55.0°F, now 68.0°F at 18:53 local std (
 
 ### Miami: high on Thu Dec 10
 
-Station KMIA: so far high 87.1°F, low 73.0°F, now 75.9°F at 21:53 local std (20 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 76°F.
+Station KMIA: so far high 87.1°F, low 73.0°F, now 75.9°F at 21:53 local std (20 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 74°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -70,7 +70,7 @@ Station KMIA: so far high 87.1°F, low 73.0°F, now 75.9°F at 21:53 local std (
 
 ### New York (Central Park): high on Thu Dec 10
 
-Station KNYC: so far high 50.0°F, low 39.9°F, now 46.9°F at 22:19 local std (23 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 47°F.
+Station KNYC: so far high 50.0°F, low 39.9°F, now 46.9°F at 22:19 local std (23 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 46°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -109,7 +109,7 @@ Station KATL: so far high 59.0°F, low 48.0°F, now 48.0°F at 21:52 local std (
 
 ### Boston: high on Thu Dec 10
 
-Station KBOS: so far high 46.9°F, low 33.1°F, now 39.0°F at 21:54 local std (19 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 43°F.
+Station KBOS: so far high 46.9°F, low 33.1°F, now 39.0°F at 21:54 local std (19 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 42°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -148,7 +148,7 @@ Station KDCA: so far high 52.0°F, low 43.0°F, now 46.0°F at 21:52 local std (
 
 ### Newark: high on Thu Dec 10
 
-Station KEWR: so far high 51.1°F, low 35.1°F, now 46.0°F at 21:51 local std (19 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 47°F.
+Station KEWR: so far high 51.1°F, low 35.1°F, now 46.0°F at 21:51 local std (19 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 46°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -324,9 +324,9 @@ Station KATL: so far high 59.0°F, low 48.0°F, now 48.0°F at 21:52 local std (
 | 37° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 38° to 39° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 40° to 41° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 42° to 43° | 0.02 / 0.08 | 0.98 |  |  |  |
-| 44° to 45° | 0.31 / 0.39 | 0.69 |  |  |  |
-| 46° or above | 0.58 / 0.63 | 0.42 |  |  |  |
+| 42° to 43° | 0.01 / 0.09 | 0.99 |  |  |  |
+| 44° to 45° | 0.46 / 0.55 | 0.54 |  |  |  |
+| 46° or above | 0.51 / 0.56 | 0.49 |  |  |  |
 
 ### Austin (Bergstrom): low on Thu Dec 10
 
@@ -376,9 +376,9 @@ Station KDFW: so far high 63.0°F, low 46.0°F, now 48.9°F at 20:53 local std (
 | 36° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 39° to 40° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 41° to 42° | 0.16 / 0.24 | 0.84 |  |  |  |
-| 43° to 44° | 0.52 / 0.62 | 0.48 |  |  |  |
-| 45° or above | 0.15 / 0.26 | 0.85 |  |  |  |
+| 41° to 42° | 0.16 / 0.23 | 0.84 |  |  |  |
+| 43° to 44° | 0.53 / 0.62 | 0.47 |  |  |  |
+| 45° or above | 0.16 / 0.26 | 0.84 |  |  |  |
 
 ### Washington (DCA): low on Thu Dec 10
 
@@ -429,7 +429,7 @@ Station KHOU: so far high 69.1°F, low 45.0°F, now 55.9°F at 20:53 local std (
 | 39° to 40° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 41° to 42° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 43° to 44° | 0.01 / 0.03 | 0.99 |  |  |  |
-| 45° to 46° | 0.96 / 0.99 | 0.04 |  |  |  |
+| 45° to 46° | 0.96 / 1.00 | 0.04 |  |  |  |
 | 47° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 45.0° |  |
 
 ### Los Angeles (LAX): low on Thu Dec 10
@@ -467,9 +467,9 @@ Station KMIA: so far high 87.1°F, low 73.0°F, now 75.9°F at 21:53 local std (
 | 63° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 64° to 65° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 66° to 67° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 68° to 69° | 0.03 / 0.04 | 0.97 |  |  |  |
-| 70° to 71° | 0.49 / 0.50 | 0.51 |  |  |  |
-| 72° or above | 0.41 / 0.47 | 0.59 |  |  |  |
+| 68° to 69° | 0.05 / 0.07 | 0.95 |  |  |  |
+| 70° to 71° | 0.47 / 0.57 | 0.53 |  |  |  |
+| 72° or above | 0.36 / 0.45 | 0.64 |  |  |  |
 
 ### Minneapolis: low on Thu Dec 10
 
@@ -479,8 +479,8 @@ Station KMSP: so far high 41.0°F, low 28.0°F, now 30.9°F at 20:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 22° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 23° to 24° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 25° to 26° | 0.03 / 0.14 | 0.97 |  |  |  |
-| 27° to 28° | 0.87 / 0.94 | 0.13 |  |  |  |
+| 25° to 26° | 0.02 / 0.09 | 0.98 |  |  |  |
+| 27° to 28° | 0.89 / 0.94 | 0.11 |  |  |  |
 | 29° to 30° | 0.00 / 0.01 | 1.00 | DEAD | low already 28.0° |  |
 | 31° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 28.0° |  |
 
@@ -596,8 +596,8 @@ Station KSEA: so far high 57.9°F, low 44.1°F, now 44.1°F at 18:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 36° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 39° to 40° | 0.23 / 0.31 | 0.77 |  |  |  |
-| 41° to 42° | 0.63 / 0.66 | 0.37 |  |  |  |
+| 39° to 40° | 0.24 / 0.36 | 0.76 |  |  |  |
+| 41° to 42° | 0.55 / 0.68 | 0.45 |  |  |  |
 | 43° to 44° | 0.04 / 0.08 | 0.96 |  |  |  |
 | 45° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
