@@ -1,0 +1,61 @@
+{
+ "strategies": {
+  "blend_edge": {
+   "mi": 0.0,
+   "mo": 0.0,
+   "n": 0,
+   "pend": 14,
+   "pend_in": 46.73,
+   "won": 0
+  },
+  "blend_obs_edge": {
+   "mi": 0.0,
+   "mo": 0.0,
+   "n": 0,
+   "pend": 14,
+   "pend_in": 46.73,
+   "won": 0
+  },
+  "blend_safe_no": {
+   "mi": 0.0,
+   "mo": 0.0,
+   "n": 0,
+   "pend": 1,
+   "pend_in": 9.44,
+   "won": 0
+  },
+  "live_likely_yes": {
+   "mi": 0.0,
+   "mo": 0.0,
+   "n": 0,
+   "pend": 1,
+   "pend_in": 0.11,
+   "won": 0
+  },
+  "market_favorite": {
+   "mi": 0.0,
+   "mo": 0.0,
+   "n": 0,
+   "pend": 14,
+   "pend_in": 80.51000000000002,
+   "won": 0
+  },
+  "market_safe_no": {
+   "mi": 0.0,
+   "mo": 0.0,
+   "n": 0,
+   "pend": 11,
+   "pend_in": 103.71000000000001,
+   "won": 0
+  },
+  "nws_edge": {
+   "mi": 0.0,
+   "mo": 0.0,
+   "n": 0,
+   "pend": 14,
+   "pend_in": 57.24999999999999,
+   "won": 0
+  }
+ },
+ "updated": "2026-12-11T03:23:19+00:00"
+}

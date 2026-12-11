@@ -1,0 +1,1649 @@
+{
+ "KXHIGHAUS": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Highest temperature in Austin"
+ },
+ "KXHIGHCEBBR": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Brussels daily high temperature (\u00b0C)"
+ },
+ "KXHIGHCEDDB": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Berlin daily high temperature (\u00b0C)"
+ },
+ "KXHIGHCEGLL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "London daily high temperature (\u00b0C)"
+ },
+ "KXHIGHCEHAM": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Amsterdam daily high temperature (\u00b0C)"
+ },
+ "KXHIGHCHI": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Highest temperature in Chicago"
+ },
+ "KXHIGHCLSGG": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Geneva daily high temperature (\u00b0C)"
+ },
+ "KXHIGHCLTFM": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Istanbul daily high temperature (\u00b0C)"
+ },
+ "KXHIGHCMMMX": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Mexico City daily high temperature (\u00b0C)"
+ },
+ "KXHIGHCRJTT": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Tokyo daily high temperature (\u00b0C)"
+ },
+ "KXHIGHCRKSI": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Seoul daily high temperature (\u00b0C)"
+ },
+ "KXHIGHCSBGR": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "S\u00e3o Paulo daily high temperature (\u00b0C)"
+ },
+ "KXHIGHCVHHH": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Hong Kong daily high temperature (\u00b0C)"
+ },
+ "KXHIGHDEN": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Highest temperature in Denver"
+ },
+ "KXHIGHHOU": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "NWS Climatological Report Houston",
+    "url": "https://forecast.weather.gov/product.php?site=HGX&product=CLI&issuedby=HOU"
+   }
+  ],
+  "title": "Highest temperature in Houston"
+ },
+ "KXHIGHLAX": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Highest temperature in Los Angeles"
+ },
+ "KXHIGHMIA": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Highest temperature in Miami"
+ },
+ "KXHIGHNY": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Highest temperature in NYC"
+ },
+ "KXHIGHOU": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "NWS Climatological Report Houston",
+    "url": "https://forecast.weather.gov/product.php?site=HGX&product=CLI&issuedby=HOU"
+   }
+  ],
+  "title": "Highest temperature in Houston"
+ },
+ "KXHIGHPHIL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Highest temperature in Philadelphia"
+ },
+ "KXHIGHTATL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Atlanta Max Temperature"
+ },
+ "KXHIGHTBOS": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Boston Maximum Daily Temperature"
+ },
+ "KXHIGHTCYYZ": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Toronto"
+ },
+ "KXHIGHTDAL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Dallas Maximum Temperature"
+ },
+ "KXHIGHTDC": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Washington DC Daily Max Temp"
+ },
+ "KXHIGHTEBBR": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Brussels"
+ },
+ "KXHIGHTEDDB": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Berlin"
+ },
+ "KXHIGHTEDDF": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Frankfurt"
+ },
+ "KXHIGHTEGLL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp London "
+ },
+ "KXHIGHTEHAM": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Amsterdam Daily High Temperature"
+ },
+ "KXHIGHTEMPDEN": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "custom",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "NWS Climatological Report",
+    "url": "https://forecast.weather.gov/product.php?site=BOU&product=CLI&issuedby=DEN"
+   }
+  ],
+  "title": "High temperature denver"
+ },
+ "KXHIGHTEWR": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Newark, NJ (EWR) Daily Max Temp"
+ },
+ "KXHIGHTHOU": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily High Temperature Houston"
+ },
+ "KXHIGHTKSAN": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily High Temperature San Diego"
+ },
+ "KXHIGHTLFPG": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Paris"
+ },
+ "KXHIGHTLSGG": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Geneva"
+ },
+ "KXHIGHTLTFM": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Istanbul"
+ },
+ "KXHIGHTLV": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Las Vegas Max Daily Temperature"
+ },
+ "KXHIGHTMIN": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Minneapolis Daily High Temperature"
+ },
+ "KXHIGHTMMMX": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Mexico City"
+ },
+ "KXHIGHTNOLA": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "New Orleans Max temp Daily"
+ },
+ "KXHIGHTOKC": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Oklahoma City Maximum High Temperature"
+ },
+ "KXHIGHTOMDB": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Dubai"
+ },
+ "KXHIGHTPHX": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Phoenix High Temperature Daily"
+ },
+ "KXHIGHTRJTT": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Tokyo"
+ },
+ "KXHIGHTRKSI": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Seoul"
+ },
+ "KXHIGHTSAN": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "High Temperature San Diego"
+ },
+ "KXHIGHTSATX": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "San Antonio Daily Maximum Temperature"
+ },
+ "KXHIGHTSBGR": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daly high temp Sao Paulo"
+ },
+ "KXHIGHTSDF": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "HIGHEST Temperature Louisville"
+ },
+ "KXHIGHTSEA": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Seattle Maximum Temperature Daily"
+ },
+ "KXHIGHTSFO": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "San Francisco High Temperature Daily"
+ },
+ "KXHIGHTTTN": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Trenton, NJ Daily Max Temp"
+ },
+ "KXHIGHTVABB": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Mumbai"
+ },
+ "KXHIGHTVHHH": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Hong Kong"
+ },
+ "KXHIGHTWSSS": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Singapore"
+ },
+ "KXHIGHTYSSY": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Sydney"
+ },
+ "KXHIGHTZBAA": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Beijing Daily High Temperature"
+ },
+ "KXHIGHTZSPD": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily high temp Shanghai"
+ },
+ "KXHIGHUS": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "National Weather Service (US High)",
+    "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=nathilo&version=0&fmt=reg"
+   }
+  ],
+  "title": "High temp in United States"
+ },
+ "KXLOWAUS": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "National Weather Service",
+    "url": "https://www.weather.gov/srh/nwsoffices"
+   }
+  ],
+  "title": "Lowest temperature in Austin"
+ },
+ "KXLOWCEBBR": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Brussels daily low temperature (\u00b0C)"
+ },
+ "KXLOWCEDDB": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Berlin daily low temperature (\u00b0C)"
+ },
+ "KXLOWCEGLL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "London daily low temperature (\u00b0C)"
+ },
+ "KXLOWCEHAM": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Amsterdam daily low temperature (\u00b0C)"
+ },
+ "KXLOWCHI": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "National Weather Service",
+    "url": "https://www.weather.gov/srh/nwsoffices"
+   }
+  ],
+  "title": "Lowest temperature in Chicago"
+ },
+ "KXLOWCLSGG": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Geneva daily low temperature (\u00b0C)"
+ },
+ "KXLOWCLTFM": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Istanbul daily low temperature (\u00b0C)"
+ },
+ "KXLOWCMMMX": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Mexico City daily low temperature (\u00b0C)"
+ },
+ "KXLOWCRJTT": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Tokyo daily low temperature (\u00b0C)"
+ },
+ "KXLOWCRKSI": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Seoul daily low temperature (\u00b0C)"
+ },
+ "KXLOWCSBGR": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "S\u00e3o Paulo daily low temperature (\u00b0C)"
+ },
+ "KXLOWCVHHH": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Hong Kong daily low temperature (\u00b0C)"
+ },
+ "KXLOWDEN": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "National Weather Service",
+    "url": "https://www.weather.gov/srh/nwsoffices"
+   }
+  ],
+  "title": "Lowest temperature in Denver"
+ },
+ "KXLOWLAX": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "National Weather Service",
+    "url": "https://www.weather.gov/srh/nwsoffices"
+   }
+  ],
+  "title": "Lowest temperature in Los Angeles"
+ },
+ "KXLOWMIA": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "National Weather Service",
+    "url": "https://www.weather.gov/srh/nwsoffices"
+   }
+  ],
+  "title": "Lowest temperature in Miami"
+ },
+ "KXLOWNY": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest Temperature in NYC"
+ },
+ "KXLOWNYC": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "National Weather Service",
+    "url": "https://www.weather.gov/srh/nwsoffices"
+   }
+  ],
+  "title": "Lowest temperature in New York"
+ },
+ "KXLOWPHIL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "National Weather Service",
+    "url": "https://www.weather.gov/srh/nwsoffices"
+   }
+  ],
+  "title": "Lowest temperature in Philadelphia"
+ },
+ "KXLOWTATL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Low Temperature Atlanta"
+ },
+ "KXLOWTAUS": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest temperature in Austin"
+ },
+ "KXLOWTBOS": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Low Temperature Boston"
+ },
+ "KXLOWTCHI": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest Temperature Chicago"
+ },
+ "KXLOWTCYYZ": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Toronto"
+ },
+ "KXLOWTDAL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest temperature Dallas"
+ },
+ "KXLOWTDC": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest Temperature DC "
+ },
+ "KXLOWTDEN": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest temperature in Denver"
+ },
+ "KXLOWTEBBR": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Brussels"
+ },
+ "KXLOWTEDDB": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily Low Temp Berlin "
+ },
+ "KXLOWTEDDF": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Frankfurt"
+ },
+ "KXLOWTEGLL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp London"
+ },
+ "KXLOWTEHAM": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Amsterdam Daily Low Temperature"
+ },
+ "KXLOWTEWR": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Newark, NJ (EWR) Daily Low Temp"
+ },
+ "KXLOWTHOU": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Low Temperature Houston"
+ },
+ "KXLOWTKSAN": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Low Temperature San Diego"
+ },
+ "KXLOWTLAX": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest Temperature in LA"
+ },
+ "KXLOWTLFPG": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Paris "
+ },
+ "KXLOWTLSGG": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temperature Geneva"
+ },
+ "KXLOWTLSSG": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "National Weather Service",
+    "url": "https://www.weather.gov"
+   },
+   {
+    "name": "the national weather service for area (e.g. Australian Bureau of Meteorology, the Met Office, etc.)",
+    "url": "https://kalshi.com"
+   }
+  ],
+  "title": "Daily low temp Geneva"
+ },
+ "KXLOWTLTFM": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Istanbul"
+ },
+ "KXLOWTLV": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Las Vegas Daily Low Temperature"
+ },
+ "KXLOWTMIA": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest temperature in Miami"
+ },
+ "KXLOWTMIN": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Low temperature Minneapolis"
+ },
+ "KXLOWTMMMX": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Mexico City"
+ },
+ "KXLOWTNOLA": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "NOLA Low Temperature"
+ },
+ "KXLOWTNYC": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest temperature in NYC"
+ },
+ "KXLOWTOKC": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Low Temperature Oklahoma City"
+ },
+ "KXLOWTOMDB": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Dubai"
+ },
+ "KXLOWTPERIOD": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "custom",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   },
+   {
+    "name": "National Weather Service",
+    "url": "https://www.weather.gov"
+   }
+  ],
+  "title": "Lowest temperature over a period"
+ },
+ "KXLOWTPHIL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest temperature in Philadelphia"
+ },
+ "KXLOWTPHX": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Low Temperature Phoenix"
+ },
+ "KXLOWTRJTT": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Tokyo"
+ },
+ "KXLOWTRKSI": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Seoul"
+ },
+ "KXLOWTSAN": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Low Temperature San Diego"
+ },
+ "KXLOWTSATX": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest Temperature SATX"
+ },
+ "KXLOWTSBGR": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Sao Paulo "
+ },
+ "KXLOWTSDF": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest Temperature SDF"
+ },
+ "KXLOWTSEA": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Low Temperature Seattle"
+ },
+ "KXLOWTSFO": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest Temperature San Francisco"
+ },
+ "KXLOWTTTN": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": true,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Trenton Daily low temp "
+ },
+ "KXLOWTVABB": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Mumbai"
+ },
+ "KXLOWTVHHH": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Hong Kong"
+ },
+ "KXLOWTWSSS": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Singapore"
+ },
+ "KXLOWTYSSY": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Sydney"
+ },
+ "KXLOWTZBAA": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Beijing Daily Low Temperature"
+ },
+ "KXLOWTZSPD": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Daily low temp Shanghai"
+ },
+ "_refreshed": "2026-12-11"
+}

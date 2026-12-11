@@ -1,0 +1,186 @@
+{
+ "ATL": {
+  "forecast": "https://api.weather.gov/gridpoints/FFC/49,81/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/FFC/49,81",
+  "forecastHourly": "https://api.weather.gov/gridpoints/FFC/49,81/forecast/hourly",
+  "gridId": "FFC",
+  "gridX": 49,
+  "gridY": 81
+ },
+ "AUS": {
+  "forecast": "https://api.weather.gov/gridpoints/EWX/158,87/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/EWX/158,87",
+  "forecastHourly": "https://api.weather.gov/gridpoints/EWX/158,87/forecast/hourly",
+  "gridId": "EWX",
+  "gridX": 158,
+  "gridY": 87
+ },
+ "BOS": {
+  "forecast": "https://api.weather.gov/gridpoints/BOX/73,101/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/BOX/73,101",
+  "forecastHourly": "https://api.weather.gov/gridpoints/BOX/73,101/forecast/hourly",
+  "gridId": "BOX",
+  "gridX": 73,
+  "gridY": 101
+ },
+ "CHI": {
+  "forecast": "https://api.weather.gov/gridpoints/LOT/72,69/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/LOT/72,69",
+  "forecastHourly": "https://api.weather.gov/gridpoints/LOT/72,69/forecast/hourly",
+  "gridId": "LOT",
+  "gridX": 72,
+  "gridY": 69
+ },
+ "DAL": {
+  "forecast": "https://api.weather.gov/gridpoints/FWD/80,109/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/FWD/80,109",
+  "forecastHourly": "https://api.weather.gov/gridpoints/FWD/80,109/forecast/hourly",
+  "gridId": "FWD",
+  "gridX": 80,
+  "gridY": 109
+ },
+ "DCA": {
+  "forecast": "https://api.weather.gov/gridpoints/LWX/97,69/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/LWX/97,69",
+  "forecastHourly": "https://api.weather.gov/gridpoints/LWX/97,69/forecast/hourly",
+  "gridId": "LWX",
+  "gridX": 97,
+  "gridY": 69
+ },
+ "DEN": {
+  "forecast": "https://api.weather.gov/gridpoints/BOU/75,66/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/BOU/75,66",
+  "forecastHourly": "https://api.weather.gov/gridpoints/BOU/75,66/forecast/hourly",
+  "gridId": "BOU",
+  "gridX": 75,
+  "gridY": 66
+ },
+ "EWR": {
+  "forecast": "https://api.weather.gov/gridpoints/OKX/28,40/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/OKX/28,40",
+  "forecastHourly": "https://api.weather.gov/gridpoints/OKX/28,40/forecast/hourly",
+  "gridId": "OKX",
+  "gridX": 28,
+  "gridY": 40
+ },
+ "HOU": {
+  "forecast": "https://api.weather.gov/gridpoints/HGX/66,89/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/HGX/66,89",
+  "forecastHourly": "https://api.weather.gov/gridpoints/HGX/66,89/forecast/hourly",
+  "gridId": "HGX",
+  "gridX": 66,
+  "gridY": 89
+ },
+ "LAS": {
+  "forecast": "https://api.weather.gov/gridpoints/VEF/121,94/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/VEF/121,94",
+  "forecastHourly": "https://api.weather.gov/gridpoints/VEF/121,94/forecast/hourly",
+  "gridId": "VEF",
+  "gridX": 121,
+  "gridY": 94
+ },
+ "LAX": {
+  "forecast": "https://api.weather.gov/gridpoints/LOX/149,41/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/LOX/149,41",
+  "forecastHourly": "https://api.weather.gov/gridpoints/LOX/149,41/forecast/hourly",
+  "gridId": "LOX",
+  "gridX": 149,
+  "gridY": 41
+ },
+ "MIA": {
+  "forecast": "https://api.weather.gov/gridpoints/MFL/105,51/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/MFL/105,51",
+  "forecastHourly": "https://api.weather.gov/gridpoints/MFL/105,51/forecast/hourly",
+  "gridId": "MFL",
+  "gridX": 105,
+  "gridY": 51
+ },
+ "MSP": {
+  "forecast": "https://api.weather.gov/gridpoints/MPX/110,68/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/MPX/110,68",
+  "forecastHourly": "https://api.weather.gov/gridpoints/MPX/110,68/forecast/hourly",
+  "gridId": "MPX",
+  "gridX": 110,
+  "gridY": 68
+ },
+ "MSY": {
+  "forecast": "https://api.weather.gov/gridpoints/LIX/60,90/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/LIX/60,90",
+  "forecastHourly": "https://api.weather.gov/gridpoints/LIX/60,90/forecast/hourly",
+  "gridId": "LIX",
+  "gridX": 60,
+  "gridY": 90
+ },
+ "NYC": {
+  "forecast": "https://api.weather.gov/gridpoints/OKX/34,45/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/OKX/34,45",
+  "forecastHourly": "https://api.weather.gov/gridpoints/OKX/34,45/forecast/hourly",
+  "gridId": "OKX",
+  "gridX": 34,
+  "gridY": 45
+ },
+ "OKC": {
+  "forecast": "https://api.weather.gov/gridpoints/OUN/94,90/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/OUN/94,90",
+  "forecastHourly": "https://api.weather.gov/gridpoints/OUN/94,90/forecast/hourly",
+  "gridId": "OUN",
+  "gridX": 94,
+  "gridY": 90
+ },
+ "PHL": {
+  "forecast": "https://api.weather.gov/gridpoints/PHI/48,75/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/PHI/48,75",
+  "forecastHourly": "https://api.weather.gov/gridpoints/PHI/48,75/forecast/hourly",
+  "gridId": "PHI",
+  "gridX": 48,
+  "gridY": 75
+ },
+ "PHX": {
+  "forecast": "https://api.weather.gov/gridpoints/PSR/161,57/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/PSR/161,57",
+  "forecastHourly": "https://api.weather.gov/gridpoints/PSR/161,57/forecast/hourly",
+  "gridId": "PSR",
+  "gridX": 161,
+  "gridY": 57
+ },
+ "SAN": {
+  "forecast": "https://api.weather.gov/gridpoints/SGX/56,15/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/SGX/56,15",
+  "forecastHourly": "https://api.weather.gov/gridpoints/SGX/56,15/forecast/hourly",
+  "gridId": "SGX",
+  "gridX": 56,
+  "gridY": 15
+ },
+ "SAT": {
+  "forecast": "https://api.weather.gov/gridpoints/EWX/127,60/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/EWX/127,60",
+  "forecastHourly": "https://api.weather.gov/gridpoints/EWX/127,60/forecast/hourly",
+  "gridId": "EWX",
+  "gridX": 127,
+  "gridY": 60
+ },
+ "SEA": {
+  "forecast": "https://api.weather.gov/gridpoints/SEW/124,60/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/SEW/124,60",
+  "forecastHourly": "https://api.weather.gov/gridpoints/SEW/124,60/forecast/hourly",
+  "gridId": "SEW",
+  "gridX": 124,
+  "gridY": 60
+ },
+ "SFO": {
+  "forecast": "https://api.weather.gov/gridpoints/MTR/85,98/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/MTR/85,98",
+  "forecastHourly": "https://api.weather.gov/gridpoints/MTR/85,98/forecast/hourly",
+  "gridId": "MTR",
+  "gridX": 85,
+  "gridY": 98
+ },
+ "TTN": {
+  "forecast": "https://api.weather.gov/gridpoints/PHI/60,95/forecast",
+  "forecastGridData": "https://api.weather.gov/gridpoints/PHI/60,95",
+  "forecastHourly": "https://api.weather.gov/gridpoints/PHI/60,95/forecast/hourly",
+  "gridId": "PHI",
+  "gridX": 60,
+  "gridY": 95
+ }
+}
