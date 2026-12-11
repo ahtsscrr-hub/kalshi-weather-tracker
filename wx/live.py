@@ -21,6 +21,7 @@ from datetime import timedelta
 
 from .config import CITIES, SERIES
 from .strategies import bucket_bounds, make_bet
+from .weather import parse_metar
 from .util import ROOT, append_jsonl, iso, local_std, now_utc, parse_event_date, parse_iso, read_dir_jsonl, read_json, read_jsonl
 
 HIGH_PEAK_DONE_HOUR = 16   # local standard time; daily highs are nearly always in by then
@@ -30,14 +31,17 @@ LOW_TROUGH_DONE_HOUR = 10  # lows usually come around sunrise (but not always: c
 def day_obs(city, target, rows):
     c = CITIES[city]
     off = c["std_offset"]
-    temps, maxes, mins = [], [], []
+    temps, maxes, mins, times = [], [], [], []
     last = None
     for r in rows:
         if r.get("station") != c["station"] or not r.get("obs_time"):
             continue
+        if r.get("raw"):
+            r = dict(r, **{k: v for k, v in parse_metar(r["raw"], parse_iso(r["obs_time"])).items() if k != "obs_time" or v})
         t = parse_iso(r["obs_time"])
         if local_std(t, off).date() != target:
             continue
+        times.append(t)
         if r.get("temp_f") is not None:
             temps.append(r["temp_f"])
             if last is None or t > last[0]:
@@ -53,7 +57,13 @@ def day_obs(city, target, rows):
         return None
     hi = max(temps + maxes)
     lo = min(temps + mins)
-    return dict(hi=hi, lo=lo, hi_floor=math.floor(hi + 1e-9), lo_ceil=math.ceil(lo - 1e-9),
+    # "complete" = readings from within 90 minutes of local midnight and no gap over 3 hours.
+    # LIKELY flags need it; DEAD/LOCKED don't (a reading that's already past the line is real).
+    times.sort()
+    start = local_std(times[0], off)
+    gaps = [(b - a).total_seconds() / 3600 for a, b in zip(times, times[1:])]
+    complete = start.hour * 60 + start.minute <= 90 and (max(gaps) if gaps else 0) <= 3
+    return dict(complete=complete, hi=hi, lo=lo, hi_floor=math.floor(hi + 1e-9), lo_ceil=math.ceil(lo - 1e-9),
                 now_temp=last[1], now_time=last[0], n=len(temps))
 
 
@@ -70,7 +80,7 @@ def classify(m, kind, ob, rest_fc, local_now, target):
             return "DEAD", f"high already {ob['hi']:.1f}°"
         if math.isinf(hi) and lo <= h - 0.5:
             return "LOCKED", f"high already {ob['hi']:.1f}°"
-        peak_done = day_over or (local_now.hour >= HIGH_PEAK_DONE_HOUR and ob["now_temp"] <= ob["hi"] - 2
+        peak_done = ob["complete"] and day_over or ob["complete"] and (local_now.hour >= HIGH_PEAK_DONE_HOUR and ob["now_temp"] <= ob["hi"] - 2
                                  and (rest_fc is None or rest_fc < ob["hi"] - 1))
         if peak_done and lo <= round(ob["hi"]) < hi:
             edge = min(abs(ob["hi"] - lo), abs(hi - ob["hi"]))
@@ -82,7 +92,7 @@ def classify(m, kind, ob, rest_fc, local_now, target):
             return "DEAD", f"low already {ob['lo']:.1f}°"
         if math.isinf(lo) and hi >= l + 0.5:
             return "LOCKED", f"low already {ob['lo']:.1f}°"
-        trough_done = day_over or (local_now.hour >= LOW_TROUGH_DONE_HOUR and ob["now_temp"] >= ob["lo"] + 3
+        trough_done = ob["complete"] and day_over or ob["complete"] and (local_now.hour >= LOW_TROUGH_DONE_HOUR and ob["now_temp"] >= ob["lo"] + 3
                                    and rest_fc is not None and rest_fc > ob["lo"] + 1)
         if trough_done and lo <= round(ob["lo"]) < hi:
             edge = min(abs(ob["lo"] - lo), abs(hi - ob["lo"]))
@@ -145,7 +155,7 @@ def run(open_rows):
         head = (f"### {CITIES[city]['name']}: {kind} on {target:%a %b %d}\n\n"
                 f"Station {CITIES[city]['station']}: so far high {ob['hi']:.1f}°F, low {ob['lo']:.1f}°F, "
                 f"now {ob['now_temp']:.1f}°F at {local_std(ob['now_time'], CITIES[city]['std_offset']):%H:%M} local std "
-                f"({ob['n']} readings)." + (f" NWS hourly says the rest of the day {'peaks' if kind == 'high' else 'bottoms'} "
+                f"({ob['n']} readings" + ("" if ob["complete"] else ", day not fully covered yet so no LIKELY flags") + ")." + (f" NWS hourly says the rest of the day {'peaks' if kind == 'high' else 'bottoms'} "
                                             f"near {rest_fc:.0f}°F." if rest_fc is not None else "") + "\n")
         table = ["| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |",
                  "| :--- | ---: | ---: | :--- | :--- | :--- |"] + rows

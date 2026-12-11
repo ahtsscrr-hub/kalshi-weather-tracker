@@ -145,14 +145,57 @@ def collect_open_meteo(ts):
 
 
 # ---------------------------------------------------------------- METAR observations
-T_GROUP = re.compile(r"\bT([01])(\d{3})([01])(\d{3})\b")
-MAX6 = re.compile(r"\b1([01])(\d{3})\b")
-MIN6 = re.compile(r"\b2([01])(\d{3})\b")
+T_GROUP = re.compile(r"^T([01])(\d{3})([01])(\d{3})$")
+SIX_HR = re.compile(r"^([12])([01])(\d{3})$")
+TIME_GROUP = re.compile(r"\b(\d{2})(\d{2})(\d{2})Z\b")
 
 
 def _tenths(sign, digits):
     v = int(digits) / 10.0
     return -v if sign == "1" else v
+
+
+def parse_metar(raw, ref_time):
+    """Exact observation time, temperature and 6-hour max/min (all in F) from a raw METAR.
+
+    ref_time (any datetime near the observation) supplies the year and month.
+    The 6-hour max (1sTTT) and min (2sTTT) groups only appear in the reports just
+    before 00, 06, 12 and 18 UTC; anywhere else a 5-digit token starting with 1 or 2
+    is something else (peak wind "PK WND 21030/1506", etc.), so it is ignored.
+    """
+    out = dict(obs_time=None, temp_f=None, max6_f=None, min6_f=None)
+    toks = raw.split()
+    tg = TIME_GROUP.search(raw)
+    obs = None
+    if tg:
+        day, hh, mm = int(tg.group(1)), int(tg.group(2)), int(tg.group(3))
+        cand = ref_time.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+        for months_back in (0, 1):
+            c = cand
+            if months_back:
+                c = (cand - timedelta(days=1)).replace(day=1)
+            try:
+                t = c.replace(day=day, hour=hh, minute=mm)
+            except ValueError:
+                continue
+            if t <= ref_time + timedelta(hours=2):
+                obs = t
+                break
+    if obs:
+        out["obs_time"] = iso(obs)
+    if "RMK" in toks:
+        rmk = toks[toks.index("RMK") + 1:]
+        synoptic = obs is not None and ((obs.hour % 6 == 5 and obs.minute >= 40) or (obs.hour % 6 == 0 and obs.minute <= 15))
+        for i, tok in enumerate(rmk):
+            m = T_GROUP.match(tok)
+            if m:
+                out["temp_f"] = round(c_to_f(_tenths(m.group(1), m.group(2))), 1)
+                continue
+            m = SIX_HR.match(tok)
+            if m and synoptic and (i == 0 or rmk[i - 1] != "WND") and "/" not in tok:
+                v = round(c_to_f(_tenths(m.group(2), m.group(3))), 1)
+                out["max6_f" if m.group(1) == "1" else "min6_f"] = v
+    return out
 
 
 def collect_metar(ts):
@@ -171,25 +214,17 @@ def collect_metar(ts):
     for ob in js or []:
         st = ob.get("icaoId")
         raw = ob.get("rawOb") or ""
-        obs_time = ob.get("reportTime") or ob.get("obsTime")
-        if isinstance(obs_time, (int, float)):
-            obs_time = iso(datetime.fromtimestamp(obs_time, timezone.utc))
-        key = f"{st}|{obs_time}"
+        rep = ob.get("reportTime") or ob.get("obsTime")
+        ref = datetime.fromtimestamp(rep, timezone.utc) if isinstance(rep, (int, float)) else (parse_iso(rep) if rep else now_utc())
+        p = parse_metar(raw, ref)
+        if p["temp_f"] is None and ob.get("temp") is not None:
+            p["temp_f"] = round(c_to_f(ob["temp"]), 1)
+        p["obs_time"] = p["obs_time"] or iso(ref)
+        key = f"{st}|{p['obs_time']}"
         if key in seen:
             continue
         seen[key] = 1
-        temp_c = ob.get("temp")
-        m = T_GROUP.search(raw)
-        if m:
-            temp_c = _tenths(m.group(1), m.group(2))
-        rmk = raw.split("RMK", 1)[1] if "RMK" in raw else ""
-        mx = MAX6.search(rmk)
-        mn = MIN6.search(rmk)
-        rows.append(dict(ts=ts, station=st, obs_time=obs_time,
-                         temp_f=round(c_to_f(temp_c), 1) if temp_c is not None else None,
-                         max6_f=round(c_to_f(_tenths(*mx.groups())), 1) if mx else None,
-                         min6_f=round(c_to_f(_tenths(*mn.groups())), 1) if mn else None,
-                         raw=raw))
+        rows.append(dict(ts=ts, station=st, raw=raw, **p))
     # keep the de-dupe set small
     cutoff = iso(now_utc() - timedelta(days=3))
     seen = {k: 1 for k in seen if k.split("|", 1)[1] >= cutoff}
