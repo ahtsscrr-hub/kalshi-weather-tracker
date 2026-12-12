@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-12 13:25 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-12 13:35 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Leader so far: `live_likely_yes`**, $0.71 on $9.29 put in across 3 settled bets (+7.6%). Live: after the afternoon peak (or morning low) looks done, buy YES on the bracket holding it if it's 90c or less.
 
@@ -70,11 +70,11 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_edge` | 142 | $350.80 | $14.93 | $6.60 (33 bets) | 26% | 16% | 64% | 6.1% |
 | `blend_obs_edge` | 140 | $340.60 | $14.68 | $6.55 (31 bets) | 25% | 16% | 61% | 6.2% |
 | `blend_safe_no` | 15 | $137.20 | $0.87 | $0.25 (2 bets) | 92% | 0% | 98% | 0.8% |
-| `blend_maker` | 35 | $134.00 | $1.53 | -$12.55 | 39% | - | 71% | -8.2% |
+| `blend_maker` | 36 | $137.90 | $1.58 | -$12.65 | 39% | - | 71% | -8.0% |
 | `live_likely_yes` | 3 | $9.20 | $0.09 | not logged yet | 31% | 33% | - | 1.0% |
 | `ladder_arb` | 6 | $9.50 | $0.44 | $1.95 | 17% | - | - | 25.2% |
 
-Maker orders: 79 placed, 35 filled, 26 expired unfilled, 18 still resting (fill rate 57% of decided orders).
+Maker orders: 79 placed, 36 filled, 26 expired unfilled, 17 still resting (fill rate 58% of decided orders).
 
 ## Bias correction by station
 
@@ -267,7 +267,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 2 | 2026-12-12 | 35363 |
+| kalshi | 2 | 2026-12-12 | 35681 |
 | forecasts | 2 | 2026-12-12 | 4171 |
 | obs | 2 | 2026-12-12 | 329 |
 
