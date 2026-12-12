@@ -3820,3 +3820,4 @@
 {"city":"SDF","kind":"high","source":"om_hrrr","target":"2026-12-12","ts":"2026-12-12T11:33:39Z","value":54.1}
 {"city":"SDF","kind":"low","source":"om_hrrr","target":"2026-12-12","ts":"2026-12-12T11:33:39Z","value":36.6}
 {"city":"TTN","kind":"low","source":"om_hrrr","target":"2026-12-12","ts":"2026-12-12T11:33:39Z","value":33.5}
+{"city":"SFO","kind":"high","source":"om_nbm","target":"2026-12-13","ts":"2026-12-12T12:03:53Z","value":55.3}
