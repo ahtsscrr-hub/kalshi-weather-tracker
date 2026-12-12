@@ -6903,8 +6903,9 @@
  },
  "CHI|2026-12-11": {
   "high": 43,
-  "issued": "2026-12-11T22:34:00+00:00",
+  "issued": "2026-12-12T06:36:00+00:00",
   "low": 28,
+  "prelim": false,
   "src": "nws_cli"
  },
  "DAL|2026-01-01": {
@@ -41473,6 +41474,7 @@
  "prod:2bc67ce5-ea6d-4b3e-a80d-8e9eabcc7bc3": 1,
  "prod:2c7748ab-a40a-4087-922e-93d4fe97a4b4": 1,
  "prod:2c7963c7-0404-4bb2-9049-bcbee7baa181": 1,
+ "prod:2f40e075-e77b-4cb4-aa99-5bb7975d965e": 1,
  "prod:2f719455-b7df-4d4b-865b-30d2079f747c": 1,
  "prod:30c6e38b-ffa3-436d-a21c-d9d1254aaca4": 1,
  "prod:30c73aa0-2c9f-4182-aab5-c756469cfac9": 1,
