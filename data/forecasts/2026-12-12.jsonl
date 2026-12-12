@@ -4709,3 +4709,17 @@
 {"city":"TTN","kind":"low","source":"om_nbm","target":"2026-12-13","ts":"2026-12-12T15:17:43Z","value":28.4}
 {"city":"TTN","kind":"high","source":"om_nbm","target":"2026-12-14","ts":"2026-12-12T15:17:43Z","value":62.1}
 {"city":"TTN","kind":"low","source":"om_nbm","target":"2026-12-14","ts":"2026-12-12T15:17:43Z","value":45.9}
+{"city":"AUS","kind":"low","n_hours":15,"source":"nws_hourly","target":"2026-12-12","ts":"2026-12-12T15:47:51Z","value":56.0}
+{"city":"PHX","kind":"low","n_hours":16,"source":"nws_hourly","target":"2026-12-12","ts":"2026-12-12T15:47:51Z","value":46.0}
+{"city":"ATL","kind":"low","n_hours":14,"source":"nws_hourly","target":"2026-12-12","ts":"2026-12-12T15:47:51Z","value":45.0}
+{"city":"DCA","kind":"low","n_hours":14,"source":"nws_hourly","target":"2026-12-12","ts":"2026-12-12T15:47:51Z","value":41.0}
+{"city":"MSY","kind":"high","source":"nws_grid","target":"2026-12-12","ts":"2026-12-12T15:47:51Z","value":68.0}
+{"city":"MSY","kind":"high","source":"nws_text","target":"2026-12-12","ts":"2026-12-12T15:47:51Z","value":68.0}
+{"city":"MSY","kind":"low","n_hours":15,"source":"nws_hourly","target":"2026-12-12","ts":"2026-12-12T15:47:51Z","value":61.0}
+{"city":"MSY","kind":"high","n_hours":24,"source":"nws_hourly","target":"2026-12-13","ts":"2026-12-12T15:47:51Z","value":70.0}
+{"city":"MSY","kind":"high","n_hours":24,"source":"nws_hourly","target":"2026-12-14","ts":"2026-12-12T15:47:51Z","value":66.0}
+{"city":"MSY","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-14","ts":"2026-12-12T15:47:51Z","value":47.0}
+{"city":"MSY","kind":"high","n_hours":24,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-12T15:47:51Z","value":52.0}
+{"city":"MSY","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-12T15:47:51Z","value":41.0}
+{"city":"SAT","kind":"low","n_hours":15,"source":"nws_hourly","target":"2026-12-12","ts":"2026-12-12T15:47:51Z","value":55.0}
+{"city":"SDF","kind":"low","n_hours":14,"source":"nws_hourly","target":"2026-12-12","ts":"2026-12-12T15:47:51Z","value":46.0}
