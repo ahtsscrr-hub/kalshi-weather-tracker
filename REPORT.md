@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-12 12:14 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-12 12:24 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **No settled bets yet.** Bets settle the morning after each market's day.
 
@@ -59,11 +59,11 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_edge` | 127 | $321.40 | $13.65 | $4.55 (18 bets) | 26% | - | 64% | 5.7% |
 | `blend_obs_edge` | 127 | $313.10 | $13.52 | $5.40 (18 bets) | 26% | - | 61% | 6.0% |
 | `blend_safe_no` | 13 | $118.00 | $0.80 | not logged yet | 91% | - | 98% | 0.7% |
-| `blend_maker` | 24 | $101.70 | $1.14 | -$4.10 | 43% | - | 75% | -2.9% |
+| `blend_maker` | 25 | $104.30 | $1.18 | -$5.75 | 42% | - | 75% | -4.4% |
 | `live_likely_yes` | 3 | $9.20 | $0.09 | not logged yet | 31% | - | - | 1.0% |
 | `ladder_arb` | 6 | $9.50 | $0.44 | $1.95 | 17% | - | - | 25.2% |
 
-Maker orders: 66 placed, 24 filled, 26 expired unfilled, 16 still resting (fill rate 48% of decided orders).
+Maker orders: 66 placed, 25 filled, 26 expired unfilled, 15 still resting (fill rate 49% of decided orders).
 
 ## Bias correction by station
 
@@ -220,8 +220,8 @@ _None yet._
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 2 | 2026-12-12 | 33083 |
-| forecasts | 2 | 2026-12-12 | 3823 |
+| kalshi | 2 | 2026-12-12 | 33366 |
+| forecasts | 2 | 2026-12-12 | 3908 |
 | obs | 2 | 2026-12-12 | 302 |
 
 Kalshi temperature series seen: 126. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
