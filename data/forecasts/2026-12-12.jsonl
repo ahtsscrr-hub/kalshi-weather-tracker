@@ -2131,3 +2131,6 @@
 {"city":"SDF","kind":"high","source":"om_hrrr","target":"2026-12-12","ts":"2026-12-12T05:48:12Z","value":53.5}
 {"city":"TTN","kind":"low","source":"om_hrrr","target":"2026-12-11","ts":"2026-12-12T05:48:12Z","value":40.4}
 {"city":"TTN","kind":"high","source":"om_hrrr","target":"2026-12-12","ts":"2026-12-12T05:48:12Z","value":46.8}
+{"city":"PHX","kind":"high","n_hours":1,"source":"nws_hourly","target":"2026-12-11","ts":"2026-12-12T06:18:18Z","value":53.0}
+{"city":"SFO","kind":"high","n_hours":2,"source":"nws_hourly","target":"2026-12-11","ts":"2026-12-12T06:18:18Z","value":47.0}
+{"city":"MIA","kind":"high","source":"om_nbm","target":"2026-12-13","ts":"2026-12-12T06:18:18Z","value":81.1}
