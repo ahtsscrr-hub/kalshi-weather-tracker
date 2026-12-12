@@ -7,7 +7,7 @@ import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
-from .config import TAKER_FEE_RATE, USER_AGENT
+from .config import MAKER_FEE_RATE, TAKER_FEE_RATE, USER_AGENT
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -126,9 +126,12 @@ def read_json(relpath, default=None):
         return default
 
 
-def kalshi_fee(price, contracts):
-    """Kalshi taker trading fee in dollars, rounded up to the next cent."""
-    raw = TAKER_FEE_RATE * contracts * price * (1 - price)
+def kalshi_fee(price, contracts, maker=False):
+    """Kalshi trading fee in dollars, rounded up to the next cent (the conservative
+    rounding non-direct members see). Taker 0.07*C*P*(1-P); maker 0.0175*C*P*(1-P)
+    (many series charge makers nothing, so the maker figure is a worst case)."""
+    rate = MAKER_FEE_RATE if maker else TAKER_FEE_RATE
+    raw = rate * contracts * price * (1 - price)
     return math.ceil(round(raw * 100, 6)) / 100
 
 

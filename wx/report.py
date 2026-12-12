@@ -5,11 +5,12 @@ from collections import defaultdict
 from datetime import timedelta
 
 from .config import CITIES, CONTRACTS_PER_BET, SERIES
-from .strategies import BLEND_SOURCES, MODEL_SOURCES, actual_for
+from .maker import order_key
+from .strategies import BLEND_SOURCES, MODEL_SOURCES, actual_for, get_bias, learn
 from .util import ROOT, now_utc, read_json, read_jsonl, write_json
 
 ORDER = ["market_favorite", "market_safe_no", "nws_edge", "blend_edge", "blend_obs_edge", "blend_safe_no",
-         "live_dead_no", "live_likely_yes"]
+         "blend_maker", "live_dead_no", "live_likely_yes", "ladder_arb"]
 DESCR = {
     "market_favorite": "Buy YES on the bucket the market likes most (baseline: trust the crowd).",
     "market_safe_no": "Buy NO on every bucket priced 90-97c, no model (baseline for high-probability bets).",
@@ -17,6 +18,8 @@ DESCR = {
     "blend_edge": "Same, but the forecast is an average of NWS + GFS/HRRR/NBM/ECMWF/ICON/GEM, each corrected for its learned bias.",
     "blend_obs_edge": "Blend, plus today's observed max/min so far (the high can't finish below what's already happened).",
     "blend_safe_no": "Buy NO at 97c or less only where the blend+obs model says YES has a 3% chance or less.",
+    "blend_maker": "Same model as blend_obs_edge, but a resting buy at the bid (3c edge needed). Counts only if a later price snapshot trades through it within 6 hours; unfilled orders cost nothing.",
+    "ladder_arb": "Buy YES on every bracket (or NO on every bracket) of a city/day when the whole set costs less than it's guaranteed to pay, after fees.",
     "live_dead_no": "Live: buy NO on a bracket the observed high/low has already passed (or YES on one already won), whenever it's under 99c.",
     "live_likely_yes": "Live: after the afternoon peak (or morning low) looks done, buy YES on the bracket holding it if it's 90c or less.",
 }
@@ -29,6 +32,7 @@ def money(x):
 def settle():
     """Attach outcomes to every bet; return flat list of bet records."""
     results = read_json("meta/results.json", default={}) or {}
+    fills = read_json("maker_fills.json", default={}) or {}
     bets = []
     void = {(v["strategy"], v["key"]) for v in (read_json("voided.json", default=[]) or [])}
     for d in read_jsonl("decisions.jsonl"):
@@ -38,6 +42,16 @@ def settle():
             r = results.get(b["ticker"])
             rec = dict(b, strategy=d["strategy"], window=d["window"], city=d["city"], kind=d["kind"],
                        target=d["target"], event=d["event"], money_in=round(b["cost"] + b["fee"], 2))
+            if b.get("order") == "maker":
+                f = fills.get(order_key(d, b), {}).get("status")
+                rec["fill"] = f or "resting"
+                if f != "filled":
+                    rec["settled"] = False
+                    rec["unfilled"] = f == "expired"
+                    if rec["unfilled"]:
+                        rec["money_in"] = 0.0
+                    bets.append(rec)
+                    continue
             if r and r.get("result") in ("yes", "no"):
                 rec["settled"] = True
                 rec["won"] = r["result"] == b["side"]
@@ -65,7 +79,7 @@ def scoreboard(bets, key):
             s["won"] += b["won"]
             s["mi"] += b["money_in"]
             s["mo"] += b["money_out"]
-        else:
+        elif not b.get("unfilled"):
             s["pend"] += 1
             s["pend_in"] += b["money_in"]
     return g
@@ -190,6 +204,55 @@ def build():
         L.append(table(["Strategy"] + cities, rows))
     else:
         L.append("_Nothing settled yet._")
+
+    # ---- costs
+    L.append("\n## What each bet really costs\n")
+    L.append("Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask minus the bid/ask midpoint, "
+             "the hidden cost of crossing the spread. Breakeven = the win rate the bets need just to get money back "
+             "after fees. A strategy only makes money if its actual win rate beats its breakeven.\n")
+    rows = []
+    for st in ORDER:
+        bs = [b for b in bets if b["strategy"] == st and not b.get("unfilled") and b.get("fill") != "resting"]
+        if not bs:
+            continue
+        n = len(bs)
+        fees = sum(b["fee"] for b in bs)
+        sp_bs = [b for b in bs if b.get("spread_cost") is not None]
+        spread = sum(b["spread_cost"] for b in sp_bs)
+        cost = sum(b["cost"] for b in bs)
+        be = sum(b.get("breakeven", b["price"] + b["fee"] / b["contracts"]) for b in bs) / n
+        st_set = [b for b in bs if b["settled"]]
+        wr = f"{100 * sum(b['won'] for b in st_set) / len(st_set):.0f}%" if st_set else "-"
+        pm = [b["p_model"] for b in bs if b.get("p_model") is not None]
+        rows.append([f"`{st}`", n, money(cost), money(fees),
+                     money(spread) + ("" if len(sp_bs) == n else f" ({len(sp_bs)} bets)") if sp_bs else "not logged yet",
+                     f"{100 * be:.0f}%", wr,
+                     f"{100 * sum(pm) / len(pm):.0f}%" if pm else "-",
+                     f"{100 * (fees + spread) / cost:.1f}%" if cost else "-"])
+    L.append(table(["Strategy", "Bets", "Contract cost", "Fees", "Spread paid", "Breakeven win rate", "Actual win rate",
+                    "Model's win chance", "Fees+spread as % of cost"], rows) if rows else "_No bets yet._")
+    mk = [b for b in bets if b.get("order") == "maker"]
+    if mk:
+        nf = sum(1 for b in mk if b.get("fill") == "filled")
+        ne = sum(1 for b in mk if b.get("fill") == "expired")
+        L.append(f"\nMaker orders: {len(mk)} placed, {nf} filled, {ne} expired unfilled, {len(mk) - nf - ne} still resting"
+                 + (f" (fill rate {100 * nf / (nf + ne):.0f}% of decided orders)." if nf + ne else "."))
+
+    # ---- per-station bias
+    L.append("\n## Bias correction by station\n")
+    L.append("Average correction added to the blend's forecasts for each settlement station, in °F (+ means the "
+             "forecasts have been running cold there, so they get nudged up). It starts from a 60-day backfill of model "
+             "forecasts against the NWS climate report and keeps learning from each settled day.\n")
+    bias, _ = learn(decisions, results_by_event, cli)
+    rows = []
+    for city in [c for c in CITIES if c in {v[0] for v in SERIES.values()}]:
+        r = [city]
+        for kind in ("high", "low"):
+            for w in ("D-1_evening", "D0_morning"):
+                vals = [get_bias(bias, s, kind, w, city) for s in BLEND_SOURCES if (s, kind, w) in bias]
+                r.append(f"{sum(vals) / len(vals):+.1f}" if vals else "-")
+        rows.append(r)
+    L.append(table(["Station", "High, day before", "High, morning of", "Low, day before", "Low, morning of"], rows))
 
     # ---- why
     L.append("\n## Why: who forecast the temperature best\n")

@@ -266,13 +266,18 @@ def collect_cli(ts):
                     prev = store.get(key, {})
                     # a later product for the same day (e.g. the final 1-2am report) wins
                     if not prev or item.get("issuanceTime", "") >= prev.get("issued", ""):
+                        up = txt.upper()
+                        prelim = "VALID TODAY" in up or ("YESTERDAY" not in up and "TODAY" in up)
                         store[key] = dict(high=int(hi.group(1)), low=int(lo.group(1)) if lo else None,
-                                          issued=item.get("issuanceTime"), src="nws_cli")
+                                          issued=item.get("issuanceTime"), src="nws_cli", prelim=prelim)
                         new += 1
         except Exception as e:
             print("cli", city, e)
     # IEM archive fills gaps; once every 6 hours is plenty
     year = now_utc().year
+    recent_cutoff = (now_utc().date() - timedelta(days=2)).isoformat()
+    for k in [k for k, v in store.items() if "|" in k and v.get("src") == "iem_cli" and k.split("|")[1] > recent_cutoff]:
+        del store[k]
     for city, c in (CITIES.items() if now_utc().hour % 6 == 0 or not store else []):
         try:
             js = get_json("https://mesonet.agron.iastate.edu/json/cli.py",
@@ -280,7 +285,10 @@ def collect_cli(ts):
             for r in js.get("results", []):
                 day = r.get("valid")
                 key = f"{city}|{day}"
-                if day and key not in store and r.get("high") not in (None, "M"):
+                # the last two days may still be preliminary in the archive; NWS products cover those
+                if not day or day > recent_cutoff:
+                    continue
+                if (key not in store or store[key].get("src") == "iem_cli") and r.get("high") not in (None, "M"):
                     try:
                         store[key] = dict(high=int(r["high"]), low=int(r["low"]) if r.get("low") not in (None, "M") else None,
                                           src="iem_cli")

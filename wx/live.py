@@ -22,6 +22,7 @@ from datetime import timedelta
 from .config import CITIES, SERIES
 from .strategies import bucket_bounds, make_bet
 from .weather import parse_metar
+from . import ladder
 from .util import ROOT, append_jsonl, iso, local_std, now_utc, parse_event_date, parse_iso, read_dir_jsonl, read_json, read_jsonl
 
 HIGH_PEAK_DONE_HOUR = 16   # local standard time; daily highs are nearly always in by then
@@ -163,6 +164,10 @@ def run(open_rows):
                  "| :--- | ---: | ---: | :--- | :--- | :--- |"] + rows
         sections.append(head + "\n" + "\n".join(table))
 
+    # bracket-sum check across every complete ladder (all cities, all days)
+    lrows = ladder.check(open_rows)
+    lnew = ladder.paper_bets(lrows, done)
+    new += lnew
     append_jsonl("decisions.jsonl", new)
     out = ["# Live bracket tracker",
            f"_Updated {now:%Y-%m-%d %H:%M} UTC. DEAD = can no longer win. LOCKED = already won. "
@@ -170,8 +175,12 @@ def run(open_rows):
            "LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). "
            "Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full "
            "degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._\n"]
+    out += ["## Bracket-sum check", "Exactly one bracket in each city/day pays $1. If buying YES on all of them costs "
+            "under $1 a set after fees (or NO on all of them costs under $N-1), the profit is locked in. Prices are the "
+            "current asks; the public feed doesn't show how many contracts are available at them.\n",
+            ladder.table(lrows), "## Today's brackets vs observations"]
     out += sections or ["_No market day is in progress right now._"]
     with open(os.path.join(ROOT, "LIVE.md"), "w") as f:
         f.write("\n\n".join(out) + "\n")
-    print(f"live: {len(sections)} market days tracked, {len(new)} new live paper bets")
+    print(f"live: {len(sections)} market days tracked, {len(new) - len(lnew)} new live paper bets, {len(lrows)} ladders checked, {len(lnew)} ladder arbs")
     return new

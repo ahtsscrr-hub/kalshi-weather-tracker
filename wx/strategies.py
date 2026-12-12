@@ -16,6 +16,7 @@ MODEL_SOURCES = ["nws_grid", "nws_text", "nws_hourly", "om_best", "om_gfs", "om_
                  "om_nbm", "om_ecmwf", "om_icon", "om_gem"]
 # The blend skips sources that duplicate another (NWS text = grid, best_match = a mix of the others)
 BLEND_SOURCES = ["nws_grid", "nws_hourly", "om_gfs", "om_hrrr", "om_nbm", "om_ecmwf", "om_icon", "om_gem"]
+MAKER_MIN_EDGE = 0.03  # maker orders also face adverse selection, which the fill test measures
 MIN_EDGE = 0.05  # dollars of expected value per contract, after fees
 
 
@@ -68,16 +69,37 @@ def actual_for(event, kind, city, target, results_by_event, cli):
         except (TypeError, ValueError):
             pass
     c = cli.get(f"{city}|{target}")
-    if c:
+    if c and not cli_is_prelim(c, target):
         v = c.get("high" if kind == "high" else "low")
         if v is not None:
             return float(v)
     return None
 
 
+def cli_is_prelim(c, target):
+    """NWS issues a same-afternoon CLI before the day is over; only the one issued after
+    local midnight (08Z covers every CONUS zone) is final."""
+    if c.get("prelim") is not None:
+        return c["prelim"]
+    issued = c.get("issued")
+    if c.get("src") == "nws_cli" and issued:
+        t = target if isinstance(target, str) else target.isoformat()
+        nxt = (date.fromisoformat(t) + timedelta(days=1)).isoformat()
+        return issued < f"{nxt}T08:00"
+    return False
+
+
+BIAS_K_POOL = 10   # pooled bias shrinks toward 0 until it has ~10 days behind it
+BIAS_K_CITY = 5    # a station's own bias shrinks toward the pooled one until ~5 days
+
+
 def learn(decisions, results_by_event, cli):
-    """Per-source bias and per-strategy error spread from settled history."""
-    src_err = defaultdict(list)       # (source, kind, window) -> actual - forecast
+    """Per-source bias (pooled and per station) and per-strategy error spread.
+
+    Errors are official value minus forecast, so a positive bias means the source ran
+    cold and gets nudged up. History comes from the tracker's own decisions plus a
+    60-day backfill of model forecasts (data/meta/backfill_errors.json)."""
+    src_err = defaultdict(list)       # (source, kind, window, city) -> actual - forecast
     strat_err = defaultdict(list)     # (strategy, window) -> actual - mu
     seen_src = set()
     for d in decisions:
@@ -90,11 +112,20 @@ def learn(decisions, results_by_event, cli):
         if k not in seen_src:
             seen_src.add(k)
             for s, v in (d.get("sources") or {}).items():
-                src_err[(s, d["kind"], d["window"])].append(a - v)
+                src_err[(s, d["kind"], d["window"], d["city"])].append(a - v)
+    for key, errs in (read_json("meta/backfill_errors.json", default={}) or {}).items():
+        s, kind, window, city = key.split("|")
+        src_err[(s, kind, window, city)].extend(errs)
+    pooled = defaultdict(list)
+    for (s, kind, window, city), errs in src_err.items():
+        pooled[(s, kind, window)].extend(errs)
     bias = {}
-    for k, errs in src_err.items():
+    for k, errs in pooled.items():
         n = len(errs)
-        bias[k] = (sum(errs) / n) * n / (n + 10)  # shrink toward 0 until there's history
+        bias[k] = sum(errs) / (n + BIAS_K_POOL)
+    for (s, kind, window, city), errs in src_err.items():
+        pb = bias[(s, kind, window)]
+        bias[(s, kind, window, city)] = (sum(errs) + BIAS_K_CITY * pb) / (len(errs) + BIAS_K_CITY)
     spread = {}
     for k, errs in strat_err.items():
         n = len(errs)
@@ -130,15 +161,27 @@ def obs_extremes(target, city):
 
 
 # ------------------------------------------------------------------ bet helpers
-def make_bet(m, side, p_side):
-    price = m["yes_ask"] if side == "yes" else m["no_ask"]
+def make_bet(m, side, p_side, order="taker", limit=None):
+    """A paper order for CONTRACTS_PER_BET contracts.
+
+    Taker: buys at the ask now. Maker: rests a buy at `limit` (default: the current bid)
+    and only counts if the market later trades through it (see wx/maker.py).
+    Every bet records bid, ask, spread cost, fee and its true breakeven win rate.
+    """
+    bid = m["yes_bid"] if side == "yes" else m["no_bid"]
+    ask = m["yes_ask"] if side == "yes" else m["no_ask"]
+    price = ask if order == "taker" else (limit if limit is not None else bid)
     if price is None or price <= 0 or price >= 1:
         return None
-    fee = kalshi_fee(price, CONTRACTS_PER_BET)
+    fee = kalshi_fee(price, CONTRACTS_PER_BET, maker=(order == "maker"))
     cost = round(price * CONTRACTS_PER_BET, 2)
+    mid = round((bid + ask) / 2, 4) if bid is not None and ask is not None else None
     ev = None if p_side is None else round(p_side - price - fee / CONTRACTS_PER_BET, 4)
-    return dict(ticker=m["ticker"], sub=m.get("sub"), side=side, price=price, contracts=CONTRACTS_PER_BET,
-                cost=cost, fee=fee, p_model=None if p_side is None else round(p_side, 4), ev_per_contract=ev)
+    return dict(ticker=m["ticker"], sub=m.get("sub"), side=side, order=order, price=price, bid=bid, ask=ask,
+                mid=mid, contracts=CONTRACTS_PER_BET, cost=cost, fee=fee,
+                spread_cost=None if mid is None else round((price - mid) * CONTRACTS_PER_BET, 3),
+                breakeven=round(price + fee / CONTRACTS_PER_BET, 4),
+                p_model=None if p_side is None else round(p_side, 4), ev_per_contract=ev)
 
 
 def best_edge_bet(markets, probs, min_edge=MIN_EDGE):
@@ -155,11 +198,15 @@ def best_edge_bet(markets, probs, min_edge=MIN_EDGE):
 
 
 # ------------------------------------------------------------------ strategies
-def model_mu(sources, kind, window, bias, use):
+def get_bias(bias, s, kind, window, city):
+    return bias.get((s, kind, window, city), bias.get((s, kind, window), 0.0))
+
+
+def model_mu(sources, kind, window, bias, use, city=None):
     vals = []
     for s in use:
         if s in sources:
-            vals.append(sources[s] + bias.get((s, kind, window), 0.0))
+            vals.append(sources[s] + get_bias(bias, s, kind, window, city))
     if not vals:
         return None, None
     mu = sum(vals) / len(vals)
@@ -197,13 +244,13 @@ def run_strategies(ctx):
     # 3. NWS only
     nws = sources.get("nws_grid", sources.get("nws_text"))
     if nws is not None:
-        mu = nws + bias.get(("nws_grid" if "nws_grid" in sources else "nws_text", kind, window), 0.0)
+        mu = nws + get_bias(bias, "nws_grid" if "nws_grid" in sources else "nws_text", kind, window, ctx["city"])
         sg = calibrated_sigma("nws_edge", window, spread)
         pr = probs_for(mu, sg, False)
         out["nws_edge"] = (mu, sg, pr, best_edge_bet(mk, pr), "NWS forecast vs price, best +EV bet")
 
     # 4. Blend of every forecast source (bias-corrected)
-    mu, sp = model_mu(sources, kind, window, bias, BLEND_SOURCES)
+    mu, sp = model_mu(sources, kind, window, bias, BLEND_SOURCES, ctx["city"])
     if mu is not None:
         sg = max(calibrated_sigma("blend_edge", window, spread), sp)
         pr = probs_for(mu, sg, False)
@@ -224,6 +271,19 @@ def run_strategies(ctx):
                 if b and b["ev_per_contract"] > 0:
                     bets.append(b)
         out["blend_safe_no"] = (mu, sg2, pr2, bets, "NO at <=97c only where the blend says <=3% YES")
+
+        # 7. Same blend+obs model, but as a resting maker order at the bid
+        best = None
+        for m in mk:
+            p = pr2.get(m["ticker"])
+            if p is None:
+                continue
+            for side, ps in (("yes", p), ("no", 1 - p)):
+                b = make_bet(m, side, ps, order="maker")
+                if b and b["ev_per_contract"] >= MAKER_MIN_EDGE and (best is None or b["ev_per_contract"] > best["ev_per_contract"]):
+                    best = b
+        out["blend_maker"] = (mu, sg2, pr2, [best] if best else [],
+                              "blend+obs, resting buy at the bid; counts only if filled")
     return out
 
 
@@ -269,7 +329,7 @@ def decide(open_rows):
                     continue
                 sources[s] = v["value"]
             omax, omin = obs_extremes(target, city) if w["day_offset"] == 0 else (None, None)
-            ctx = dict(markets=mk, kind=kind, window=wname, sources=sources, bias=bias, spread=spread,
+            ctx = dict(markets=mk, kind=kind, window=wname, city=city, sources=sources, bias=bias, spread=spread,
                        obs_max=omax, obs_min=omin)
             for strat, (mu, sg, pr, bets, note) in run_strategies(ctx).items():
                 if (strat, wname, event) in done:
@@ -280,9 +340,12 @@ def decide(open_rows):
                                 mu=None if mu is None else round(mu, 2),
                                 sigma=None if sg is None else round(sg, 2),
                                 market_mean=market_mean, sources=sources, obs_max=omax, obs_min=omin,
+                                bias={s: round(get_bias(bias, s, kind, wname, city), 2) for s in sources},
                                 probs={k.split("-")[-1]: round(v, 3) for k, v in pr.items() if v is not None},
                                 mkt={m["ticker"].split("-")[-1]: round((m["yes_bid"] + m["yes_ask"]) / 2, 3)
                                      for m in mk if m.get("yes_bid") is not None and m.get("yes_ask") is not None},
+                                mkt_bid={m["ticker"].split("-")[-1]: m.get("yes_bid") for m in mk},
+                                mkt_ask={m["ticker"].split("-")[-1]: m.get("yes_ask") for m in mk},
                                 bets=bets))
     append_jsonl("decisions.jsonl", new)
     nb = sum(len(d["bets"]) for d in new)

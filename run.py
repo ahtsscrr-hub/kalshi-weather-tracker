@@ -8,7 +8,7 @@ Each step is isolated so one failing feed never stops the others.
 import sys
 import traceback
 
-from wx import kalshi, live, report, strategies, weather
+from wx import backfill, kalshi, live, maker, report, strategies, weather
 
 
 def step(name, fn, *a):
@@ -24,7 +24,10 @@ if __name__ == "__main__":
     full = (sys.argv[1] if len(sys.argv) > 1 else "full") != "live"
     rows = step("kalshi", kalshi.collect, full)
     step("weather", weather.collect, full)
+    if full:
+        step("backfill", backfill.run)
     if rows:
         step("strategies", strategies.decide, rows)
         step("live", live.run, rows)
+        step("maker", maker.update, rows)
     step("report", report.build)

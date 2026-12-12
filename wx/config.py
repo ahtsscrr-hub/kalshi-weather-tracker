@@ -82,6 +82,7 @@ OPEN_METEO_MODELS = {
 # Paper trading
 CONTRACTS_PER_BET = 10
 TAKER_FEE_RATE = 0.07  # Kalshi fee = ceil_to_cent(0.07 * C * P * (1 - P))
+MAKER_FEE_RATE = 0.0175  # worst case; many series charge makers 0
 
 # Decision windows, in local standard time of the city. A strategy decides once
 # per (event, window): on the first hourly run that falls inside the window.
