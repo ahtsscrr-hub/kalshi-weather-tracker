@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-12 05:06 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-12 05:16 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **No settled bets yet.** Bets settle the morning after each market's day.
 
@@ -57,10 +57,10 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_edge` | 109 | $276.80 | $11.63 | not logged yet | 26% | - | 65% | 4.2% |
 | `blend_obs_edge` | 109 | $270.90 | $11.45 | not logged yet | 26% | - | 62% | 4.2% |
 | `blend_safe_no` | 13 | $118.00 | $0.80 | not logged yet | 91% | - | 98% | 0.7% |
-| `blend_maker` | 14 | $59.50 | $0.67 | -$2.25 | 43% | - | 76% | -2.7% |
+| `blend_maker` | 18 | $74.80 | $0.85 | -$2.85 | 42% | - | 76% | -2.7% |
 | `live_likely_yes` | 3 | $9.20 | $0.09 | not logged yet | 31% | - | - | 1.0% |
 
-Maker orders: 48 placed, 14 filled, 0 expired unfilled, 34 still resting (fill rate 100% of decided orders).
+Maker orders: 48 placed, 18 filled, 0 expired unfilled, 30 still resting (fill rate 100% of decided orders).
 
 ## Bias correction by station
 
@@ -191,7 +191,7 @@ _None yet._
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 2 | 2026-12-12 | 16373 |
+| kalshi | 2 | 2026-12-12 | 16889 |
 | forecasts | 2 | 2026-12-12 | 1578 |
 | obs | 2 | 2026-12-12 | 122 |
 

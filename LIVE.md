@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-12 05:06 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-12 05:16 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -12,21 +12,21 @@ Checked 78 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| KXHIGHAUS-26DEC12 | 6 | 0.98 | 0.89 | $-0.21 | - |
-| KXLOWTNOLA-26DEC11 | 6 | 1.04 | 0.92 | $-0.54 | - |
-| KXHIGHNY-26DEC12 | 6 | 1.02 | 0.96 | $-0.56 | - |
-| KXHIGHTDC-26DEC12 | 6 | 1.03 | 0.95 | $-0.61 | - |
-| KXLOWTDAL-26DEC12 | 6 | 1.01 | 0.84 | $-0.62 | - |
-| KXHIGHTSFO-26DEC12 | 6 | 1.03 | 0.94 | $-0.64 | - |
-| KXLOWTMIA-26DEC12 | 6 | 1.02 | 0.83 | $-0.67 | - |
-| KXLOWTAUS-26DEC12 | 6 | 1.01 | 0.90 | $-0.68 | $-1.51 |
-| KXLOWTNOLA-26DEC12 | 6 | 1.02 | 0.77 | $-0.68 | - |
-| KXLOWTSFO-26DEC11 | 6 | 1.06 | 0.98 | $-0.71 | - |
-| KXLOWTOKC-26DEC12 | 6 | 1.02 | 0.82 | $-0.74 | - |
-| KXLOWTCHI-26DEC12 | 6 | 1.03 | 0.89 | $-0.75 | - |
-| KXHIGHCHI-26DEC12 | 6 | 1.04 | 0.98 | $-0.82 | - |
-| KXHIGHLAX-26DEC12 | 6 | 1.04 | 0.97 | $-0.83 | - |
-| KXLOWTNYC-26DEC12 | 6 | 1.04 | 0.81 | $-0.85 | - |
+| KXHIGHAUS-26DEC12 | 6 | 0.98 | 0.91 | $-0.20 | - |
+| KXHIGHCHI-26DEC12 | 6 | 1.01 | 0.95 | $-0.52 | - |
+| KXLOWTCHI-26DEC12 | 6 | 1.02 | 0.87 | $-0.65 | - |
+| KXLOWTAUS-26DEC12 | 6 | 1.01 | 0.91 | $-0.68 | $-1.42 |
+| KXLOWTNOLA-26DEC12 | 6 | 1.02 | 0.76 | $-0.68 | - |
+| KXHIGHTBOS-26DEC12 | 6 | 1.04 | 0.98 | $-0.70 | - |
+| KXLOWTSFO-26DEC11 | 6 | 1.06 | 0.99 | $-0.71 | - |
+| KXLOWTDAL-26DEC12 | 6 | 1.02 | 0.84 | $-0.72 | - |
+| KXHIGHNY-26DEC12 | 6 | 1.04 | 0.97 | $-0.76 | - |
+| KXHIGHMIA-26DEC12 | 6 | 1.04 | 0.97 | $-0.82 | - |
+| KXHIGHLAX-26DEC12 | 6 | 1.04 | 0.96 | $-0.83 | - |
+| KXLOWTNYC-26DEC12 | 6 | 1.04 | 0.82 | $-0.85 | - |
+| KXHIGHTMIN-26DEC12 | 6 | 1.04 | 0.94 | $-0.86 | - |
+| KXHIGHTDC-26DEC12 | 6 | 1.06 | 0.97 | $-0.89 | - |
+| KXHIGHTLV-26DEC12 | 6 | 1.06 | 0.99 | $-0.98 | - |
 
 ## Today's brackets vs observations
 
@@ -272,9 +272,9 @@ Station KDEN: so far high 61.0°F, low 32.0°F, now 32.0°F at 21:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 24° or below | 0.01 / 0.02 | 0.99 |  |  |  |
 | 25° to 26° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 27° to 28° | 0.08 / 0.17 | 0.92 |  |  |  |
-| 29° to 30° | 0.57 / 0.62 | 0.43 |  |  |  |
-| 31° to 32° | 0.23 / 0.29 | 0.77 |  |  |  |
+| 27° to 28° | 0.12 / 0.18 | 0.88 |  |  |  |
+| 29° to 30° | 0.47 / 0.58 | 0.53 |  |  |  |
+| 31° to 32° | 0.22 / 0.27 | 0.78 |  |  |  |
 | 33° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 32.0° |  |
 
 ### Houston (Hobby): low on Fri Dec 11
@@ -338,8 +338,8 @@ Station KMSY: so far high 62.1°F, low 45.0°F, now 45.0°F at 22:53 local std (
 | 37° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 38° to 39° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 40° to 41° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 42° to 43° | 0.04 / 0.07 | 0.96 |  |  |  |
-| 44° to 45° | 0.88 / 0.93 | 0.12 |  |  |  |
+| 42° to 43° | 0.06 / 0.23 | 0.94 |  |  |  |
+| 44° to 45° | 0.79 / 0.93 | 0.21 |  |  |  |
 | 46° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 45.0° |  |
 
 ### Oklahoma City: low on Fri Dec 11
@@ -402,8 +402,8 @@ Station KSEA: so far high 44.1°F, low 39.9°F, now 39.9°F at 20:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 34° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 35° to 36° | 0.02 / 0.05 | 0.98 |  |  |  |
-| 37° to 38° | 0.34 / 0.44 | 0.66 |  |  |  |
-| 39° to 40° | 0.42 / 0.53 | 0.58 |  |  |  |
+| 37° to 38° | 0.49 / 0.57 | 0.51 |  |  |  |
+| 39° to 40° | 0.33 / 0.46 | 0.67 |  |  |  |
 | 41° to 42° | 0.00 / 0.01 | 1.00 | DEAD | low already 39.9° |  |
 | 43° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 39.9° |  |
 
@@ -416,6 +416,6 @@ Station KSFO: so far high 55.9°F, low 46.9°F, now 52.0°F at 20:56 local std (
 | 42° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 43° to 44° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 45° to 46° | 0.03 / 0.05 | 0.97 |  |  |  |
-| 47° to 48° | 0.95 / 0.97 | 0.05 |  |  |  |
+| 47° to 48° | 0.96 / 0.97 | 0.04 |  |  |  |
 | 49° to 50° | 0.00 / 0.01 | 1.00 | DEAD | low already 46.9° |  |
 | 51° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 46.9° |  |
