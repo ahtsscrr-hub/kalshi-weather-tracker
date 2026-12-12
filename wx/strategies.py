@@ -241,6 +241,11 @@ def run_strategies(ctx):
             for b in [make_bet(m, "no", None)] if b]
     out["market_safe_no"] = (None, None, {}, bets, "buy NO on every bucket priced 90-97c")
 
+    # 2b. Strict safe NO: only 97-99c
+    bets = [b for m in mk if m.get("no_ask") and 0.97 <= m["no_ask"] <= 0.99
+            for b in [make_bet(m, "no", None)] if b]
+    out["market_safe_no_97"] = (None, None, {}, bets, "buy NO on every bucket priced 97-99c")
+
     # 3. NWS only
     nws = sources.get("nws_grid", sources.get("nws_text"))
     if nws is not None:
@@ -284,6 +289,34 @@ def run_strategies(ctx):
                     best = b
         out["blend_maker"] = (mu, sg2, pr2, [best] if best else [],
                               "blend+obs, resting buy at the bid; counts only if filled")
+    # 8. Calibrated edge: the model has been overconfident, so shrink its odds halfway
+    #    to the market's midpoint and bet only if a 3c edge still remains after fees
+    if "blend_obs_edge" in out:
+        mu2, sg2, pr2 = out["blend_obs_edge"][:3]
+        cal = {}
+        for m in mk:
+            p = pr2.get(m["ticker"])
+            if p is None or m.get("yes_bid") is None or m.get("yes_ask") is None:
+                continue
+            cal[m["ticker"]] = 0.5 * p + 0.5 * (m["yes_bid"] + m["yes_ask"]) / 2
+        out["calib_edge"] = (mu2, sg2, cal, best_edge_bet(mk, cal, min_edge=0.03),
+                             "blend+obs odds averaged 50/50 with the market midpoint, bet if 3c edge remains")
+
+    # 9. Fade the edge picks: buy the other side of every nws_edge / blend_edge bet
+    by_ticker = {m["ticker"]: m for m in mk}
+    for src, name in (("nws_edge", "fade_nws_edge"), ("blend_edge", "fade_blend_edge")):
+        if src not in out:
+            continue
+        mu_s, sg_s, pr_s, bets_s, _ = out[src]
+        fades = []
+        for b in bets_s:
+            m = by_ticker.get(b["ticker"])
+            other = "no" if b["side"] == "yes" else "yes"
+            p = pr_s.get(b["ticker"])
+            fb = m and make_bet(m, other, None if p is None else (1 - p if other == "yes" else p))
+            if fb:
+                fades.append(fb)
+        out[name] = (mu_s, sg_s, pr_s, fades, f"the opposite side of each {src} bet")
     return out
 
 

@@ -9,8 +9,8 @@ from .maker import order_key
 from .strategies import BLEND_SOURCES, MODEL_SOURCES, actual_for, get_bias, learn
 from .util import ROOT, now_utc, read_json, read_jsonl, write_json
 
-ORDER = ["market_favorite", "market_safe_no", "nws_edge", "blend_edge", "blend_obs_edge", "blend_safe_no",
-         "blend_maker", "live_dead_no", "live_likely_yes", "ladder_arb"]
+ORDER = ["market_favorite", "market_safe_no", "market_safe_no_97", "nws_edge", "blend_edge", "blend_obs_edge", "blend_safe_no",
+         "blend_maker", "calib_edge", "fade_nws_edge", "fade_blend_edge", "live_dead_no", "live_likely_yes", "ladder_arb"]
 DESCR = {
     "market_favorite": "Buy YES on the bucket the market likes most (baseline: trust the crowd).",
     "market_safe_no": "Buy NO on every bucket priced 90-97c, no model (baseline for high-probability bets).",
@@ -19,6 +19,10 @@ DESCR = {
     "blend_obs_edge": "Blend, plus today's observed max/min so far (the high can't finish below what's already happened).",
     "blend_safe_no": "Buy NO at 97c or less only where the blend+obs model says YES has a 3% chance or less.",
     "blend_maker": "Same model as blend_obs_edge, but a resting buy at the bid (3c edge needed). Counts only if a later price snapshot trades through it within 6 hours; unfilled orders cost nothing.",
+    "market_safe_no_97": "Stricter safe NO: buy NO only on buckets priced 97-99c (no model).",
+    "calib_edge": "Blend+obs model odds averaged 50/50 with the market's midpoint (the raw model has been overconfident); bet only where a 3c edge remains after fees.",
+    "fade_nws_edge": "Take the opposite side of every nws_edge bet, at the ask.",
+    "fade_blend_edge": "Take the opposite side of every blend_edge bet, at the ask.",
     "ladder_arb": "Buy YES on every bracket (or NO on every bracket) of a city/day when the whole set costs less than it's guaranteed to pay, after fees.",
     "live_dead_no": "Live: buy NO on a bracket the observed high/low has already passed (or YES on one already won), whenever it's under 99c.",
     "live_likely_yes": "Live: after the afternoon peak (or morning low) looks done, buy YES on the bracket holding it if it's 90c or less.",
