@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-12 11:52 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-12 12:02 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **No settled bets yet.** Bets settle the morning after each market's day.
 
@@ -7,13 +7,13 @@ _Updated 2026-12-12 11:52 UTC. Paper trading only: no real orders. Each bet is 1
 
 | Strategy | Settled bets | Won | Win % | Money in | Money out | Net | ROI | Pending (at risk) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `market_favorite` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 102 ($638.06) |
-| `market_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 83 ($788.43) |
-| `nws_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 109 ($308.71) |
-| `blend_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 109 ($288.43) |
-| `blend_obs_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 109 ($282.35) |
+| `market_favorite` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 120 ($775.01) |
+| `market_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 97 ($920.75) |
+| `nws_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 126 ($343.56) |
+| `blend_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 127 ($335.05) |
+| `blend_obs_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 127 ($326.62) |
 | `blend_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 13 ($118.80) |
-| `blend_maker` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 22 ($96.75) |
+| `blend_maker` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 40 ($138.32) |
 | `live_dead_no` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
 | `live_likely_yes` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 3 ($9.29) |
 | `ladder_arb` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 6 ($9.94) |
@@ -27,20 +27,21 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 | Strategy / window | Settled bets | Won | Win % | Money in | Money out | Net | ROI | Pending |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `blend_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 61 ($175.24) |
-| `blend_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($113.19) |
+| `blend_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 66 ($159.81) |
 | `blend_maker / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 22 ($96.75) |
+| `blend_maker / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 18 ($41.57) |
 | `blend_obs_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 61 ($175.24) |
-| `blend_obs_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($107.11) |
+| `blend_obs_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 66 ($151.38) |
 | `blend_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 9 ($83.67) |
 | `blend_safe_no / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 4 ($35.13) |
 | `ladder_arb / ladder` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 6 ($9.94) |
 | `live_likely_yes / D0_live` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 3 ($9.29) |
 | `market_favorite / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 62 ($345.64) |
-| `market_favorite / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 40 ($292.42) |
+| `market_favorite / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 58 ($429.37) |
 | `market_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 53 ($503.11) |
-| `market_safe_no / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 30 ($285.32) |
+| `market_safe_no / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 44 ($417.64) |
 | `nws_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 61 ($195.90) |
-| `nws_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($112.81) |
+| `nws_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 65 ($147.66) |
 
 ## Net by city
 
@@ -52,17 +53,17 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 
 | Strategy | Bets | Contract cost | Fees | Spread paid | Breakeven win rate | Actual win rate | Model's win chance | Fees+spread as % of cost |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `market_favorite` | 102 | $622.50 | $15.56 | not logged yet | 63% | - | - | 2.5% |
-| `market_safe_no` | 83 | $785.00 | $3.43 | not logged yet | 95% | - | - | 0.4% |
-| `nws_edge` | 109 | $296.40 | $12.31 | not logged yet | 28% | - | 66% | 4.2% |
-| `blend_edge` | 109 | $276.80 | $11.63 | not logged yet | 26% | - | 65% | 4.2% |
-| `blend_obs_edge` | 109 | $270.90 | $11.45 | not logged yet | 26% | - | 62% | 4.2% |
+| `market_favorite` | 120 | $757.30 | $17.71 | $16.15 (18 bets) | 65% | - | - | 4.5% |
+| `market_safe_no` | 97 | $916.70 | $4.05 | $13.35 (14 bets) | 95% | - | - | 1.9% |
+| `nws_edge` | 126 | $329.60 | $13.96 | $3.70 (17 bets) | 27% | - | 64% | 5.4% |
+| `blend_edge` | 127 | $321.40 | $13.65 | $4.55 (18 bets) | 26% | - | 64% | 5.7% |
+| `blend_obs_edge` | 127 | $313.10 | $13.52 | $5.40 (18 bets) | 26% | - | 61% | 6.0% |
 | `blend_safe_no` | 13 | $118.00 | $0.80 | not logged yet | 91% | - | 98% | 0.7% |
-| `blend_maker` | 22 | $95.70 | $1.05 | -$3.95 | 44% | - | 76% | -3.0% |
+| `blend_maker` | 23 | $98.00 | $1.09 | -$4.00 | 43% | - | 75% | -3.0% |
 | `live_likely_yes` | 3 | $9.20 | $0.09 | not logged yet | 31% | - | - | 1.0% |
 | `ladder_arb` | 6 | $9.50 | $0.44 | $1.95 | 17% | - | - | 25.2% |
 
-Maker orders: 48 placed, 22 filled, 26 expired unfilled, 0 still resting (fill rate 46% of decided orders).
+Maker orders: 66 placed, 23 filled, 26 expired unfilled, 17 still resting (fill rate 47% of decided orders).
 
 ## Bias correction by station
 
@@ -219,9 +220,9 @@ _None yet._
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 2 | 2026-12-12 | 32178 |
+| kalshi | 2 | 2026-12-12 | 32604 |
 | forecasts | 2 | 2026-12-12 | 3822 |
-| obs | 2 | 2026-12-12 | 278 |
+| obs | 2 | 2026-12-12 | 302 |
 
 Kalshi temperature series seen: 126. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
 
