@@ -83,7 +83,7 @@ def classify(m, kind, ob, rest_fc, local_now, target):
             return "LOCKED", f"high already {ob['hi']:.1f}°"
         peak_done = ob["complete"] and day_over or ob["complete"] and (local_now.hour >= HIGH_PEAK_DONE_HOUR and ob["now_temp"] <= ob["hi"] - 2
                                  and (rest_fc is None or rest_fc < ob["hi"] - 1))
-        if peak_done and lo <= round(ob["hi"]) < hi:
+        if peak_done and lo <= math.floor(ob["hi"] + 0.5) < hi:
             # the true high can sit between hourly readings, so only trust it with a
             # full degree of room below the bracket's top
             if hi - ob["hi"] < 1.0:
@@ -97,7 +97,7 @@ def classify(m, kind, ob, rest_fc, local_now, target):
             return "LOCKED", f"low already {ob['lo']:.1f}°"
         trough_done = ob["complete"] and day_over or ob["complete"] and (local_now.hour >= LOW_TROUGH_DONE_HOUR and ob["now_temp"] >= ob["lo"] + 3
                                    and rest_fc is not None and rest_fc > ob["lo"] + 1)
-        if trough_done and lo <= round(ob["lo"]) < hi:
+        if trough_done and lo <= math.floor(ob["lo"] + 0.5) < hi:
             if ob["lo"] - lo < 1.0:
                 return "LEANING", f"low {ob['lo']:.1f}° but within 1° of the next bracket down"
             return "LIKELY", ("day over" if day_over else "past low") + f", low {ob['lo']:.1f}°"

@@ -75,10 +75,11 @@ def table(headers, rows, align=None):
 
 
 def scoreboard(bets, key):
-    g = defaultdict(lambda: dict(n=0, won=0, mi=0.0, mo=0.0, pend=0, pend_in=0.0))
+    g = defaultdict(lambda: dict(n=0, won=0, mi=0.0, mo=0.0, pend=0, pend_in=0.0, rets=[]))
     for b in bets:
         s = g[key(b)]
         if b["settled"]:
+            s["rets"].append((b["money_out"] - b["money_in"]) / b["money_in"] if b["money_in"] else 0.0)
             s["n"] += 1
             s["won"] += b["won"]
             s["mi"] += b["money_in"]
@@ -89,6 +90,20 @@ def scoreboard(bets, key):
     return g
 
 
+def roi_se(s):
+    """Standard error of ROI from per-bet returns (bets are equal size, so the mean
+    per-bet return approximates ROI). ROI within about 2 SE of zero is noise."""
+    r = s.get("rets") or []
+    n = len(r)
+    if n < 2:
+        return None
+    m = sum(r) / n
+    return (sum((x - m) ** 2 for x in r) / (n - 1)) ** 0.5 / n ** 0.5
+
+
+MIN_BETS_FOR_LEADER = 30
+
+
 def score_rows(g, keys):
     rows = []
     for k in keys:
@@ -97,10 +112,11 @@ def score_rows(g, keys):
             rows.append([f"`{k}`" if isinstance(k, str) else k, 0, "-", "-", "$0.00", "$0.00", "$0.00", "-", 0])
             continue
         net = s["mo"] - s["mi"]
+        se = roi_se(s)
         rows.append([f"`{k}`" if isinstance(k, str) else k, s["n"], s["won"],
                      f"{100 * s['won'] / s['n']:.0f}%" if s["n"] else "-",
                      money(s["mi"]), money(s["mo"]), money(net),
-                     f"{100 * net / s['mi']:+.1f}%" if s["mi"] else "-",
+                     (f"{100 * net / s['mi']:+.1f}%" + ("" if se is None else f" ± {100 * se:.0f}%")) if s["mi"] else "-",
                      f"{s['pend']} ({money(s['pend_in'])})"])
     return rows
 
@@ -175,17 +191,26 @@ def build():
 
     # ---- headline
     g = scoreboard(bets, lambda b: b["strategy"])
-    ranked = sorted((k for k in g if g[k]["mi"] > 0), key=lambda k: (g[k]["mo"] - g[k]["mi"]) / g[k]["mi"], reverse=True)
+    # Rank by how sure we are the strategy beats zero (ROI / its standard error), not raw ROI,
+    # and only once it has enough settled bets. A strategy selling insurance can top a raw ROI
+    # ranking right up until the day it doesn't.
+    eligible = [k for k in g if g[k]["mi"] > 0 and g[k]["n"] >= MIN_BETS_FOR_LEADER and roi_se(g[k])]
+    ranked = sorted(eligible, key=lambda k: ((g[k]["mo"] - g[k]["mi"]) / g[k]["mi"]) / roi_se(g[k]), reverse=True)
     if ranked:
         best = ranked[0]
         s = g[best]
-        L.append(f"**Leader so far: `{best}`**, {money(s['mo'] - s['mi'])} on {money(s['mi'])} put in "
-                 f"across {s['n']} settled bets ({100 * (s['mo'] - s['mi']) / s['mi']:+.1f}%). "
+        roi, se = (s["mo"] - s["mi"]) / s["mi"], roi_se(s)
+        verdict = ("clearly ahead of breaking even" if roi > 2 * se else
+                   "clearly losing" if roi < -2 * se else "not yet distinguishable from breaking even")
+        L.append(f"**Most convincing so far: `{best}`**, {money(s['mo'] - s['mi'])} on {money(s['mi'])} put in "
+                 f"across {s['n']} settled bets ({100 * roi:+.1f}% ± {100 * se:.0f}%), {verdict}. "
                  f"{DESCR.get(best, '')}\n")
-        if sum(g[k]["n"] for k in g) < 100:
-            L.append("_Small sample: under 100 settled bets in total, so the ranking can still flip easily._\n")
+    elif any(g[k]["n"] for k in g):
+        L.append(f"**No leader yet:** no strategy has {MIN_BETS_FOR_LEADER} settled bets.\n")
     else:
         L.append("**No settled bets yet.** Bets settle the morning after each market's day.\n")
+    L.append("_ROI ± is one standard error. Anything within about two standard errors of 0% could still be luck. "
+             "Strategies that collect small amounts most days (safe NOs, dead-bracket NOs) can look great until one bad loss._\n")
 
     L.append("## Money in vs money out, by strategy\n")
     L.append(table(["Strategy", "Settled bets", "Won", "Win %", "Money in", "Money out", "Net", "ROI", "Pending (at risk)"],
@@ -306,6 +331,10 @@ def build():
     L.append(f"\nKalshi temperature series seen: {sum(1 for t in meta if not t.startswith('_'))}. "
              f"Tracked with weather data: {sum(1 for t in meta if t in SERIES)}. "
              f"Prices only (not mapped to a US station yet): {', '.join(unmapped) if unmapped else 'none'}.")
+    voided = read_json("voided.json", default=[]) or []
+    if voided:
+        L.append(f"\nVoided paper decisions (made by a rule later found buggy, excluded from all scoring): {len(voided)}. "
+                 "Reasons: " + "; ".join(sorted({v.get('reason', '') for v in voided})) + ". See data/voided.json.")
     L.append(f"\nCLI reports stored: {sum(1 for k in cli if '|' in k)}. Settled Kalshi markets stored: {len(results)}.")
 
     with open(os.path.join(ROOT, "REPORT.md"), "w") as f:

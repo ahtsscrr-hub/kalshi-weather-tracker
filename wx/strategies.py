@@ -157,7 +157,7 @@ def obs_extremes(target, city):
             temps.append(r["temp_f"])
     if not temps:
         return None, None
-    return round(max(temps)), round(min(temps))
+    return math.floor(max(temps) + 0.5), math.floor(min(temps) + 0.5)  # half-up, not banker's rounding
 
 
 # ------------------------------------------------------------------ bet helpers
@@ -313,7 +313,7 @@ def run_strategies(ctx):
             m = by_ticker.get(b["ticker"])
             other = "no" if b["side"] == "yes" else "yes"
             p = pr_s.get(b["ticker"])
-            fb = m and make_bet(m, other, None if p is None else (1 - p if other == "yes" else p))
+            fb = m and make_bet(m, other, None if p is None else (p if other == "yes" else 1 - p))
             if fb:
                 fades.append(fb)
         out[name] = (mu_s, sg_s, pr_s, fades, f"the opposite side of each {src} bet")
