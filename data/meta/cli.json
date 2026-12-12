@@ -18986,9 +18986,9 @@
  },
  "LAX|2026-12-11": {
   "high": 70,
-  "issued": "2026-12-12T01:41:00+00:00",
+  "issued": "2026-12-12T09:50:00+00:00",
   "low": 51,
-  "prelim": true,
+  "prelim": false,
   "src": "nws_cli"
  },
  "MIA|2026-01-01": {
@@ -41536,6 +41536,7 @@
  "prod:7ced16bd-6a99-4d37-b63b-df57f2b94579": 1,
  "prod:7ea4dc92-886a-4f77-a758-f3c73e530c14": 1,
  "prod:82b85325-424a-4205-ac86-061d27dac661": 1,
+ "prod:83a4bbf1-8c5f-4db6-aea4-ab23a19fd805": 1,
  "prod:83a7041a-30d9-49f2-a63f-dcfa918e89e2": 1,
  "prod:847027ac-0b6f-404d-b81d-baae40eef13c": 1,
  "prod:85b48101-f653-42e8-827c-e13496785e6b": 1,
