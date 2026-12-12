@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-12 00:25 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-12 00:35 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **No settled bets yet.** Bets settle the morning after each market's day.
 
@@ -164,7 +164,7 @@ _None yet._
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 2 | 2026-12-12 | 1699 |
+| kalshi | 2 | 2026-12-12 | 2291 |
 | forecasts | 2 | 2026-12-12 | 459 |
 | obs | 1 | 2026-12-11 | 995 |
 
