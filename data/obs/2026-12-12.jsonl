@@ -348,3 +348,10 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-12T13:52:00Z","raw":"METAR KDCA 121352Z 17006KT 10SM CLR 05/M01 A3032 RMK AO2 SLP266 T00501011","station":"KDCA","temp_f":41.0,"ts":"2026-12-12T13:55:34Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-12T13:52:00Z","raw":"METAR KATL 121352Z 00000KT 10SM SCT200 BKN250 07/01 A3028 RMK AO2 SLP259 T00670006 $","station":"KATL","temp_f":44.1,"ts":"2026-12-12T13:55:34Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-12T13:52:00Z","raw":"METAR KOKC 121352Z 21009KT 10SM FEW020 SCT180 SCT250 11/07 A2971 RMK AO2 SLP057 T01060072","station":"KOKC","temp_f":51.1,"ts":"2026-12-12T13:55:34Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-12T13:53:00Z","raw":"METAR KSEA 121353Z 13004KT 10SM FEW014 BKN041 03/01 A3032 RMK AO2 SLP278 T00280011 $","station":"KSEA","temp_f":37.0,"ts":"2026-12-12T13:56:35Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-12T13:54:00Z","raw":"METAR KPHL 121354Z 25007KT 10SM CLR 05/M02 A3027 RMK AO2 SLP250 T00501017","station":"KPHL","temp_f":41.0,"ts":"2026-12-12T13:57:35Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-12T13:54:00Z","raw":"METAR KBOS 121354Z 27010KT 10SM FEW085 05/M01 A3010 RMK AO2 SLP192 T00501011 $","station":"KBOS","temp_f":41.0,"ts":"2026-12-12T13:57:35Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-12T13:56:00Z","raw":"METAR KLAS 121356Z 05006KT 10SM SCT200 07/M11 A3005 RMK AO2 SLP172 T00671106 $","station":"KLAS","temp_f":44.1,"ts":"2026-12-12T13:58:32Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-12T13:56:00Z","raw":"METAR KSFO 121356Z 21003KT 10SM FEW200 06/03 A3015 RMK AO2 SLP208 T00560028 $","station":"KSFO","temp_f":42.1,"ts":"2026-12-12T13:58:32Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-12T13:56:00Z","raw":"METAR KSDF 121356Z 14007KT 10SM FEW250 06/M01 A3013 RMK AO2 SLP206 T00561006","station":"KSDF","temp_f":42.1,"ts":"2026-12-12T13:58:32Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-12T14:00:00Z","raw":"SPECI KSAT 121400Z 31003KT 2 1/2SM BR BKN003 10/09 A2992 RMK AO2 T01000094 $","station":"KSAT","temp_f":50.0,"ts":"2026-12-12T14:02:35Z"}
