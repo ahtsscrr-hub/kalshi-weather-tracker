@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-12 07:20 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-12 07:30 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **No settled bets yet.** Bets settle the morning after each market's day.
 
@@ -16,7 +16,7 @@ _Updated 2026-12-12 07:20 UTC. Paper trading only: no real orders. Each bet is 1
 | `blend_maker` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 22 ($96.75) |
 | `live_dead_no` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
 | `live_likely_yes` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 3 ($9.29) |
-| `ladder_arb` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
+| `ladder_arb` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 6 ($9.94) |
 
 Money in = contract cost + fees. Money out = $1 per winning contract.
 
@@ -33,6 +33,7 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 | `blend_obs_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($107.11) |
 | `blend_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 9 ($83.67) |
 | `blend_safe_no / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 4 ($35.13) |
+| `ladder_arb / ladder` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 6 ($9.94) |
 | `live_likely_yes / D0_live` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 3 ($9.29) |
 | `market_favorite / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 62 ($345.64) |
 | `market_favorite / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 40 ($292.42) |
@@ -59,6 +60,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_safe_no` | 13 | $118.00 | $0.80 | not logged yet | 91% | - | 98% | 0.7% |
 | `blend_maker` | 22 | $95.70 | $1.05 | -$3.95 | 44% | - | 76% | -3.0% |
 | `live_likely_yes` | 3 | $9.20 | $0.09 | not logged yet | 31% | - | - | 1.0% |
+| `ladder_arb` | 6 | $9.50 | $0.44 | $1.95 | 17% | - | - | 25.2% |
 
 Maker orders: 48 placed, 22 filled, 26 expired unfilled, 0 still resting (fill rate 46% of decided orders).
 
@@ -204,7 +206,7 @@ _None yet._
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 2 | 2026-12-12 | 22086 |
+| kalshi | 2 | 2026-12-12 | 22465 |
 | forecasts | 2 | 2026-12-12 | 2362 |
 | obs | 2 | 2026-12-12 | 171 |
 
