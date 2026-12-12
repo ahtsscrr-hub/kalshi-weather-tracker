@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-12 00:35 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-12 00:53 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **No settled bets yet.** Bets settle the morning after each market's day.
 
@@ -13,8 +13,10 @@ _Updated 2026-12-12 00:35 UTC. Paper trading only: no real orders. Each bet is 1
 | `blend_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 109 ($288.43) |
 | `blend_obs_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 109 ($282.35) |
 | `blend_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 13 ($118.80) |
+| `blend_maker` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($203.89) |
 | `live_dead_no` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
 | `live_likely_yes` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 3 ($9.29) |
+| `ladder_arb` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
 
 Money in = contract cost + fees. Money out = $1 per winning contract.
 
@@ -26,6 +28,7 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `blend_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 61 ($175.24) |
 | `blend_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($113.19) |
+| `blend_maker / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($203.89) |
 | `blend_obs_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 61 ($175.24) |
 | `blend_obs_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($107.11) |
 | `blend_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 9 ($83.67) |
@@ -42,37 +45,59 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 
 _Nothing settled yet._
 
+## What each bet really costs
+
+Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask minus the bid/ask midpoint, the hidden cost of crossing the spread. Breakeven = the win rate the bets need just to get money back after fees. A strategy only makes money if its actual win rate beats its breakeven.
+
+| Strategy | Bets | Contract cost | Fees | Spread paid | Breakeven win rate | Actual win rate | Model's win chance | Fees+spread as % of cost |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `market_favorite` | 102 | $622.50 | $15.56 | not logged yet | 63% | - | - | 2.5% |
+| `market_safe_no` | 83 | $785.00 | $3.43 | not logged yet | 95% | - | - | 0.4% |
+| `nws_edge` | 109 | $296.40 | $12.31 | not logged yet | 28% | - | 66% | 4.2% |
+| `blend_edge` | 109 | $276.80 | $11.63 | not logged yet | 26% | - | 65% | 4.2% |
+| `blend_obs_edge` | 109 | $270.90 | $11.45 | not logged yet | 26% | - | 62% | 4.2% |
+| `blend_safe_no` | 13 | $118.00 | $0.80 | not logged yet | 91% | - | 98% | 0.7% |
+| `blend_maker` | 2 | $8.50 | $0.10 | -$0.10 | 43% | - | 75% | 0.0% |
+| `live_likely_yes` | 3 | $9.20 | $0.09 | not logged yet | 31% | - | - | 1.0% |
+
+Maker orders: 48 placed, 2 filled, 0 expired unfilled, 46 still resting (fill rate 100% of decided orders).
+
+## Bias correction by station
+
+Average correction added to the blend's forecasts for each settlement station, in °F (+ means the forecasts have been running cold there, so they get nudged up). It starts from a 60-day backfill of model forecasts against the NWS climate report and keeps learning from each settled day.
+
+| Station | High, day before | High, morning of | Low, day before | Low, morning of |
+| :--- | ---: | ---: | ---: | ---: |
+| NYC | +0.9 | - | +2.9 | - |
+| CHI | +1.5 | - | +0.8 | - |
+| MIA | +2.1 | - | +1.5 | - |
+| AUS | +1.7 | - | -2.9 | - |
+| DEN | +1.1 | - | -0.8 | - |
+| LAX | +1.0 | - | +3.6 | - |
+| PHL | +2.2 | - | +1.8 | - |
+| HOU | +1.4 | - | +0.3 | - |
+| DAL | +2.4 | - | +0.5 | - |
+| PHX | +2.1 | - | +4.6 | - |
+| SAN | +0.6 | - | +0.9 | - |
+| SEA | +1.7 | - | +0.1 | - |
+| SFO | +1.3 | - | +1.0 | - |
+| ATL | +1.9 | - | +1.0 | - |
+| BOS | +1.8 | - | +1.9 | - |
+| DCA | +1.7 | - | +1.5 | - |
+| LAS | +0.9 | - | +3.3 | - |
+| MSP | +2.1 | - | +0.5 | - |
+| MSY | +1.3 | - | -0.5 | - |
+| OKC | +1.4 | - | -1.5 | - |
+| SAT | +1.2 | - | -0.5 | - |
+| EWR | +2.1 | - | +1.0 | - |
+| SDF | +1.8 | - | +0.5 | - |
+| TTN | +1.8 | - | -0.7 | - |
+
 ## Why: who forecast the temperature best
 
 Error = official value minus forecast, in °F. The market row uses the temperature implied by bucket prices. If a forecast source has lower error than the market, a strategy built on it has a real chance of an edge.
 
-| Source | Window | Days | Avg miss °F | Bias °F (+ = ran cold) | Within 1°F |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| om_icon | D-1_evening | 2 | 1.35 | +1.35 | 0% |
-| nws_grid | D-1_evening | 2 | 2.50 | +2.50 | 0% |
-| nws_text | D-1_evening | 2 | 2.50 | +2.50 | 0% |
-| nws_edge (bias-corrected) | D-1_evening | 2 | 2.50 | +2.50 | 0% |
-| om_best | D-1_evening | 2 | 2.90 | +2.90 | 0% |
-| om_gfs | D-1_evening | 2 | 2.90 | +2.90 | 0% |
-| om_hrrr | D-1_evening | 2 | 2.90 | +2.90 | 0% |
-| nws_hourly | D-1_evening | 2 | 3.00 | +3.00 | 0% |
-| blend_edge (bias-corrected) | D-1_evening | 2 | 3.04 | +3.04 | 0% |
-| market (price-implied) | D-1_evening | 2 | 3.19 | +2.69 | 50% |
-| om_nbm | D-1_evening | 2 | 3.60 | +3.60 | 0% |
-| om_gem | D-1_evening | 2 | 3.65 | +3.65 | 0% |
-| om_ecmwf | D-1_evening | 2 | 4.40 | +4.40 | 0% |
-| market (price-implied) | D0_morning | 36 | 0.84 | +0.47 | 75% |
-| nws_grid | D0_morning | 36 | 1.42 | +0.92 | 28% |
-| nws_edge (bias-corrected) | D0_morning | 36 | 1.42 | +0.92 | 28% |
-| nws_text | D0_morning | 36 | 1.44 | +0.83 | 28% |
-| om_icon | D0_morning | 36 | 1.86 | +0.88 | 25% |
-| blend_edge (bias-corrected) | D0_morning | 36 | 1.91 | +1.22 | 33% |
-| om_best | D0_morning | 36 | 2.09 | +1.21 | 28% |
-| om_gfs | D0_morning | 36 | 2.09 | +1.21 | 28% |
-| om_hrrr | D0_morning | 36 | 2.09 | +1.21 | 28% |
-| om_nbm | D0_morning | 36 | 2.16 | +0.45 | 36% |
-| om_ecmwf | D0_morning | 36 | 3.26 | +1.12 | 14% |
-| om_gem | D0_morning | 36 | 3.28 | +2.74 | 11% |
+_No settled days yet._
 
 ## Why: are the model's probabilities better than the market's?
 
@@ -157,17 +182,19 @@ _None yet._
 - `blend_edge`: Same, but the forecast is an average of NWS + GFS/HRRR/NBM/ECMWF/ICON/GEM, each corrected for its learned bias.
 - `blend_obs_edge`: Blend, plus today's observed max/min so far (the high can't finish below what's already happened).
 - `blend_safe_no`: Buy NO at 97c or less only where the blend+obs model says YES has a 3% chance or less.
+- `blend_maker`: Same model as blend_obs_edge, but a resting buy at the bid (3c edge needed). Counts only if a later price snapshot trades through it within 6 hours; unfilled orders cost nothing.
 - `live_dead_no`: Live: buy NO on a bracket the observed high/low has already passed (or YES on one already won), whenever it's under 99c.
 - `live_likely_yes`: Live: after the afternoon peak (or morning low) looks done, buy YES on the bracket holding it if it's 90c or less.
+- `ladder_arb`: Buy YES on every bracket (or NO on every bracket) of a city/day when the whole set costs less than it's guaranteed to pay, after fees.
 
 ## Data collected
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 2 | 2026-12-12 | 2291 |
-| forecasts | 2 | 2026-12-12 | 459 |
+| kalshi | 2 | 2026-12-12 | 2835 |
+| forecasts | 2 | 2026-12-12 | 464 |
 | obs | 1 | 2026-12-11 | 995 |
 
 Kalshi temperature series seen: 126. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
 
-CLI reports stored: 8266. Settled Kalshi markets stored: 1440.
+CLI reports stored: 8270. Settled Kalshi markets stored: 1440.

@@ -1,0 +1,13 @@
+{
+ "days": 60,
+ "models": [
+  "om_best",
+  "om_gfs",
+  "om_hrrr",
+  "om_nbm",
+  "om_ecmwf",
+  "om_icon",
+  "om_gem"
+ ],
+ "ran": "2026-12-12"
+}
