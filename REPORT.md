@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-11 23:55 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-12 00:05 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **No settled bets yet.** Bets settle the morning after each market's day.
 
@@ -7,11 +7,11 @@ _Updated 2026-12-11 23:55 UTC. Paper trading only: no real orders. Each bet is 1
 
 | Strategy | Settled bets | Won | Win % | Money in | Money out | Net | ROI | Pending (at risk) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `market_favorite` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 92 ($578.07) |
-| `market_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 74 ($703.14) |
-| `nws_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 99 ($276.24) |
-| `blend_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 99 ($250.14) |
-| `blend_obs_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 99 ($244.06) |
+| `market_favorite` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 102 ($638.06) |
+| `market_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 83 ($788.43) |
+| `nws_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 109 ($308.71) |
+| `blend_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 109 ($288.43) |
+| `blend_obs_edge` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 109 ($282.35) |
 | `blend_safe_no` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 13 ($118.80) |
 | `live_dead_no` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
 | `live_likely_yes` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 3 ($9.29) |
@@ -24,18 +24,18 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 
 | Strategy / window | Settled bets | Won | Win % | Money in | Money out | Net | ROI | Pending |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `blend_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 51 ($136.95) |
+| `blend_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 61 ($175.24) |
 | `blend_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($113.19) |
-| `blend_obs_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 51 ($136.95) |
+| `blend_obs_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 61 ($175.24) |
 | `blend_obs_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($107.11) |
 | `blend_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 9 ($83.67) |
 | `blend_safe_no / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 4 ($35.13) |
 | `live_likely_yes / D0_live` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 3 ($9.29) |
-| `market_favorite / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 52 ($285.65) |
+| `market_favorite / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 62 ($345.64) |
 | `market_favorite / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 40 ($292.42) |
-| `market_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 44 ($417.82) |
+| `market_safe_no / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 53 ($503.11) |
 | `market_safe_no / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 30 ($285.32) |
-| `nws_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 51 ($163.43) |
+| `nws_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 61 ($195.90) |
 | `nws_edge / D0_morning` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 48 ($112.81) |
 
 ## Net by city
@@ -164,9 +164,9 @@ _None yet._
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 1 | 2026-12-11 | 55484 |
+| kalshi | 2 | 2026-12-12 | 476 |
 | forecasts | 1 | 2026-12-11 | 7138 |
-| obs | 1 | 2026-12-11 | 979 |
+| obs | 1 | 2026-12-11 | 995 |
 
 Kalshi temperature series seen: 126. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHHOU, KXHIGHOU, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTSDF, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWNYC, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTKSAN, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTSDF, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
 
