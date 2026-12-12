@@ -4,6 +4,16 @@
   "status": "filled",
   "ts": "2026-12-12T00:47:35Z"
  },
+ "blend_maker|KXHIGHNY-26DEC12|D-1_evening|KXHIGHNY-26DEC12-B48.5": {
+  "ask_seen": 0.47,
+  "status": "filled",
+  "ts": "2026-12-12T01:02:39Z"
+ },
+ "blend_maker|KXHIGHTBOS-26DEC12|D-1_evening|KXHIGHTBOS-26DEC12-B48.5": {
+  "ask_seen": 0.23,
+  "status": "filled",
+  "ts": "2026-12-12T00:57:39Z"
+ },
  "blend_maker|KXLOWTCHI-26DEC12|D-1_evening|KXLOWTCHI-26DEC12-B38.5": {
   "ask_seen": 0.44,
   "status": "filled",
