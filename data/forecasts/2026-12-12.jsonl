@@ -6480,3 +6480,4 @@
 {"city":"TTN","kind":"high","n_hours":24,"source":"nws_hourly","target":"2026-12-14","ts":"2026-12-12T21:22:48Z","value":64.0}
 {"city":"TTN","kind":"high","n_hours":24,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-12T21:22:48Z","value":64.0}
 {"city":"TTN","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-12T21:22:48Z","value":47.0}
+{"city":"NYC","kind":"high","n_hours":8,"source":"nws_hourly","target":"2026-12-12","ts":"2026-12-12T21:52:54Z","value":46.0}
