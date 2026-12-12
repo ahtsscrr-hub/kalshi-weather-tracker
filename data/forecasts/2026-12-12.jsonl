@@ -1288,3 +1288,4 @@
 {"city":"TTN","kind":"low","source":"om_nbm","target":"2026-12-13","ts":"2026-12-12T03:16:33Z","value":29.3}
 {"city":"TTN","kind":"high","source":"om_nbm","target":"2026-12-14","ts":"2026-12-12T03:16:33Z","value":61.6}
 {"city":"TTN","kind":"low","source":"om_nbm","target":"2026-12-14","ts":"2026-12-12T03:16:33Z","value":45.4}
+{"city":"CHI","kind":"low","source":"nws_grid","target":"2026-12-12","ts":"2026-12-12T03:47:13Z","value":38.0}
