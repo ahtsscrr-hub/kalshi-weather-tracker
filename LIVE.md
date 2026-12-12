@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-12 01:34 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-12 01:44 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -13,20 +13,20 @@ Checked 96 complete ladders. Locked-in profit available on 0.
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | KXHIGHTLV-26DEC12 | 6 | 0.99 | 0.92 | $-0.25 | - |
-| KXHIGHTBOS-26DEC12 | 6 | 1.03 | 0.95 | $-0.59 | - |
-| KXHIGHLAX-26DEC12 | 6 | 1.02 | 0.96 | $-0.62 | - |
-| KXHIGHTSFO-26DEC12 | 6 | 1.03 | 0.93 | $-0.65 | - |
+| KXHIGHTBOS-26DEC12 | 6 | 1.03 | 0.96 | $-0.58 | - |
+| KXLOWTMIN-26DEC12 | 6 | 1.02 | 0.88 | $-0.67 | - |
 | KXHIGHCHI-26DEC12 | 6 | 1.03 | 0.97 | $-0.71 | - |
-| KXHIGHMIA-26DEC12 | 6 | 1.03 | 0.97 | $-0.73 | - |
-| KXLOWTMIN-26DEC12 | 6 | 1.03 | 0.89 | $-0.78 | - |
-| KXHIGHNY-26DEC12 | 6 | 1.04 | 0.98 | $-0.82 | - |
-| KXHIGHTATL-26DEC12 | 6 | 1.04 | 0.94 | $-0.84 | - |
-| KXHIGHDEN-26DEC12 | 6 | 1.04 | 0.93 | $-0.85 | - |
+| KXHIGHTATL-26DEC12 | 6 | 1.03 | 0.94 | $-0.74 | - |
+| KXHIGHMIA-26DEC12 | 6 | 1.04 | 0.97 | $-0.83 | - |
+| KXHIGHTMIN-26DEC12 | 6 | 1.04 | 0.91 | $-0.84 | - |
+| KXHIGHTSATX-26DEC12 | 6 | 1.04 | 0.91 | $-0.84 | - |
+| KXHIGHNY-26DEC12 | 6 | 1.04 | 0.98 | $-0.85 | - |
+| KXHIGHTSFO-26DEC12 | 6 | 1.05 | 0.94 | $-0.85 | - |
 | KXHIGHPHIL-26DEC12 | 6 | 1.05 | 0.93 | $-0.88 | - |
+| KXLOWTAUS-26DEC12 | 6 | 1.03 | 0.84 | $-0.88 | $-2.10 |
 | KXHIGHTTTN-26DEC12 | 6 | 1.06 | 0.91 | $-0.92 | - |
-| KXLOWTPHIL-26DEC11 | 6 | 1.05 | 0.90 | $-0.93 | - |
+| KXLOWTDEN-26DEC11 | 6 | 1.09 | 0.96 | $-1.47 | $-0.93 |
 | KXHIGHAUS-26DEC12 | 6 | 1.05 | 0.95 | $-0.94 | - |
-| KXHIGHTMIN-26DEC12 | 6 | 1.05 | 0.90 | $-0.95 | - |
 
 ## Today's brackets vs observations
 
@@ -350,8 +350,8 @@ Station KATL: so far high 55.0°F, low 37.9°F, now 45.0°F at 19:52 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 32° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 33° to 34° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 35° to 36° | 0.01 / 0.03 | 0.99 |  |  |  |
-| 37° to 38° | 0.98 / 1.00 | 0.02 | LIKELY | past low, low 37.9° |  |
+| 35° to 36° | 0.01 / 0.04 | 0.99 |  |  |  |
+| 37° to 38° | 0.97 / 1.00 | 0.03 | LIKELY | past low, low 37.9° |  |
 | 39° to 40° | 0.00 / 0.01 | 1.00 | DEAD | low already 37.9° |  |
 | 41° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 37.9° |  |
 
@@ -416,8 +416,8 @@ Station KDCA: so far high 54.0°F, low 41.0°F, now 45.0°F at 19:52 local std (
 | 34° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 35° to 36° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 39° to 40° | 0.18 / 0.22 | 0.82 |  |  |  |
-| 41° to 42° | 0.80 / 0.81 | 0.20 |  |  |  |
+| 39° to 40° | 0.18 / 0.23 | 0.82 |  |  |  |
+| 41° to 42° | 0.72 / 0.80 | 0.28 |  |  |  |
 | 43° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 41.0° |  |
 
 ### Denver: low on Fri Dec 11
@@ -428,10 +428,10 @@ Station KDEN: so far high 61.0°F, low 35.1°F, now 39.9°F at 17:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 24° or below | 0.01 / 0.02 | 0.99 |  |  |  |
 | 25° to 26° | 0.02 / 0.03 | 0.98 |  |  |  |
-| 27° to 28° | 0.12 / 0.15 | 0.88 |  |  |  |
-| 29° to 30° | 0.15 / 0.16 | 0.85 |  |  |  |
-| 31° to 32° | 0.35 / 0.40 | 0.65 |  |  |  |
-| 33° or above | 0.30 / 0.33 | 0.70 |  |  |  |
+| 27° to 28° | 0.14 / 0.15 | 0.86 |  |  |  |
+| 29° to 30° | 0.18 / 0.19 | 0.82 |  |  |  |
+| 31° to 32° | 0.34 / 0.39 | 0.66 |  |  |  |
+| 33° or above | 0.27 / 0.31 | 0.73 |  |  |  |
 
 ### Newark: low on Fri Dec 11
 
@@ -494,9 +494,9 @@ Station KMIA: so far high 70.0°F, low 63.0°F, now 64.0°F at 19:53 local std (
 | 52° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 53° to 54° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 55° to 56° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 57° to 58° | 0.15 / 0.23 | 0.85 |  |  |  |
-| 59° to 60° | 0.65 / 0.73 | 0.35 |  |  |  |
-| 61° or above | 0.07 / 0.13 | 0.93 |  |  |  |
+| 57° to 58° | 0.16 / 0.25 | 0.84 |  |  |  |
+| 59° to 60° | 0.65 / 0.72 | 0.35 |  |  |  |
+| 61° or above | 0.06 / 0.15 | 0.94 |  |  |  |
 
 ### Minneapolis: low on Fri Dec 11
 
@@ -520,8 +520,8 @@ Station KMSY: so far high 62.1°F, low 46.9°F, now 52.0°F at 18:53 local std (
 | 37° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 38° to 39° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 40° to 41° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 42° to 43° | 0.08 / 0.15 | 0.92 |  |  |  |
-| 44° to 45° | 0.87 / 0.92 | 0.13 |  |  |  |
+| 42° to 43° | 0.09 / 0.17 | 0.91 |  |  |  |
+| 44° to 45° | 0.83 / 0.89 | 0.17 |  |  |  |
 | 46° or above | 0.00 / 0.01 | 1.00 | LIKELY | past low, low 46.9° | **YES at 0.01** |
 
 ### New York (Central Park): low on Fri Dec 11
@@ -532,8 +532,8 @@ Station KNYC: so far high 50.0°F, low 42.1°F, now 46.0°F at 19:51 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 36° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 39° to 40° | 0.12 / 0.19 | 0.88 |  |  |  |
-| 41° to 42° | 0.82 / 0.87 | 0.18 | LIKELY | past low, low 42.1° | **YES at 0.87** |
+| 39° to 40° | 0.15 / 0.21 | 0.85 |  |  |  |
+| 41° to 42° | 0.81 / 0.83 | 0.19 | LIKELY | past low, low 42.1° | **YES at 0.83** |
 | 43° to 44° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 45° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 42.1° |  |
 
@@ -559,8 +559,8 @@ Station KPHL: so far high 48.9°F, low 43.0°F, now 46.0°F at 19:54 local std (
 | 36° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 39° to 40° | 0.03 / 0.05 | 0.97 |  |  |  |
-| 41° to 42° | 0.42 / 0.47 | 0.58 |  |  |  |
-| 43° to 44° | 0.45 / 0.50 | 0.55 |  |  |  |
+| 41° to 42° | 0.41 / 0.46 | 0.59 |  |  |  |
+| 43° to 44° | 0.47 / 0.52 | 0.53 |  |  |  |
 | 45° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 43.0° |  |
 
 ### Phoenix: low on Fri Dec 11
@@ -624,7 +624,7 @@ Station KSEA: so far high 44.1°F, low 41.0°F, now 44.1°F at 16:53 local std (
 | 34° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 35° to 36° | 0.26 / 0.33 | 0.74 |  |  |  |
 | 37° to 38° | 0.51 / 0.57 | 0.49 |  |  |  |
-| 39° to 40° | 0.17 / 0.23 | 0.83 |  |  |  |
+| 39° to 40° | 0.17 / 0.22 | 0.83 |  |  |  |
 | 41° to 42° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 43° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 41.0° |  |
 
@@ -637,7 +637,7 @@ Station KSFO: so far high 55.9°F, low 46.9°F, now 54.0°F at 16:56 local std (
 | 42° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 43° to 44° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 45° to 46° | 0.08 / 0.14 | 0.92 |  |  |  |
-| 47° to 48° | 0.83 / 0.91 | 0.17 |  |  |  |
+| 47° to 48° | 0.83 / 0.90 | 0.17 |  |  |  |
 | 49° to 50° | 0.00 / 0.01 | 1.00 | DEAD | low already 46.9° |  |
 | 51° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 46.9° |  |
 
@@ -650,6 +650,6 @@ Station KTTN: so far high 48.9°F, low 41.0°F, now 43.0°F at 19:53 local std (
 | 33° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 34° to 35° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 36° to 37° | 0.01 / 0.03 | 0.99 |  |  |  |
-| 38° to 39° | 0.12 / 0.32 | 0.88 |  |  |  |
-| 40° to 41° | 0.48 / 0.89 | 0.52 |  |  |  |
+| 38° to 39° | 0.14 / 0.24 | 0.86 |  |  |  |
+| 40° to 41° | 0.53 / 0.88 | 0.47 |  |  |  |
 | 42° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 41.0° |  |
