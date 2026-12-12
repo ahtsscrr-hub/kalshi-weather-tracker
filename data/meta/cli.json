@@ -1723,8 +1723,9 @@
  },
  "ATL|2026-12-11": {
   "high": 55,
-  "issued": "2026-12-11T21:34:00+00:00",
+  "issued": "2026-12-12T01:37:00+00:00",
   "low": 38,
+  "prelim": true,
   "src": "nws_cli"
  },
  "AUS|2026-01-01": {
@@ -41513,6 +41514,7 @@
  "prod:b89a7957-e97a-4f01-8af0-9647e88736a7": 1,
  "prod:baad29cf-17b4-4a6f-bd1c-f74d596a0a5c": 1,
  "prod:badc3c09-4b8d-4b56-a19f-32ea006ff93f": 1,
+ "prod:baf9de33-b219-4d46-b35e-568717dea86a": 1,
  "prod:bf86745f-8e69-4e12-9b00-f25242af62ce": 1,
  "prod:c4796bc9-04a0-4415-9d5c-33ce1911795c": 1,
  "prod:c6c939a8-5dfc-4945-ae99-26e068941cef": 1,
