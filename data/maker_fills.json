@@ -37,6 +37,11 @@
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
  },
+ "blend_maker|KXHIGHMIA-26DEC12|D0_morning|KXHIGHMIA-26DEC12-B79.5": {
+  "ask_seen": 0.45,
+  "status": "filled",
+  "ts": "2026-12-12T16:02:33Z"
+ },
  "blend_maker|KXHIGHNY-26DEC12|D-1_evening|KXHIGHNY-26DEC12-B48.5": {
   "ask_seen": 0.47,
   "status": "filled",
@@ -70,6 +75,10 @@
   "ask_seen": 0.23,
   "status": "filled",
   "ts": "2026-12-12T00:57:39Z"
+ },
+ "blend_maker|KXHIGHTBOS-26DEC12|D0_morning|KXHIGHTBOS-26DEC12-B48.5": {
+  "status": "expired",
+  "ts": "2026-12-12T15:59:14Z"
  },
  "blend_maker|KXHIGHTDAL-26DEC12|D-1_evening|KXHIGHTDAL-26DEC12-B76.5": {
   "ask_seen": 0.53,
@@ -148,6 +157,10 @@
   "status": "filled",
   "ts": "2026-12-12T02:03:17Z"
  },
+ "blend_maker|KXHIGHTPHX-26DEC12|D0_morning|KXHIGHTPHX-26DEC12-B68.5": {
+  "status": "expired",
+  "ts": "2026-12-12T16:06:37Z"
+ },
  "blend_maker|KXHIGHTSAN-26DEC12|D-1_evening|KXHIGHTSAN-26DEC12-B69.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
@@ -211,6 +224,10 @@
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
  },
+ "blend_maker|KXLOWTDAL-26DEC12|D0_morning|KXLOWTDAL-26DEC12-B49.5": {
+  "status": "expired",
+  "ts": "2026-12-12T16:05:37Z"
+ },
  "blend_maker|KXLOWTDC-26DEC12|D-1_evening|KXLOWTDC-26DEC12-B34.5": {
   "ask_seen": 0.53,
   "status": "filled",
@@ -229,6 +246,10 @@
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
  },
+ "blend_maker|KXLOWTEWR-26DEC12|D0_morning|KXLOWTEWR-26DEC12-T37": {
+  "status": "expired",
+  "ts": "2026-12-12T16:05:37Z"
+ },
  "blend_maker|KXLOWTHOU-26DEC12|D-1_evening|KXLOWTHOU-26DEC12-B60.5": {
   "ask_seen": 0.53,
   "status": "filled",
@@ -237,6 +258,10 @@
  "blend_maker|KXLOWTLAX-26DEC12|D-1_evening|KXLOWTLAX-26DEC12-B51.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
+ },
+ "blend_maker|KXLOWTLAX-26DEC12|D0_morning|KXLOWTLAX-26DEC12-B51.5": {
+  "status": "expired",
+  "ts": "2026-12-12T15:59:37Z"
  },
  "blend_maker|KXLOWTLV-26DEC12|D-1_evening|KXLOWTLV-26DEC12-B40.5": {
   "status": "expired",
