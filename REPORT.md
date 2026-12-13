@@ -1,7 +1,7 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-13 15:07 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-13 15:17 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
-**Most convincing so far: `market_favorite`**, -$15.03 on $815.03 put in across 125 settled bets (-1.8% ± 7%), not yet distinguishable from breaking even. Buy YES on the bucket the market likes most (baseline: trust the crowd).
+**Most convincing so far: `fade_blend_edge`**, $23.64 on $266.36 put in across 35 settled bets (+8.9% ± 10%), not yet distinguishable from breaking even. Take the opposite side of every blend_edge bet, at the ask.
 
 _ROI ± is one standard error. Anything within about two standard errors of 0% could still be luck. Strategies that collect small amounts most days (safe NOs, dead-bracket NOs) can look great until one bad loss._
 
@@ -9,19 +9,19 @@ _ROI ± is one standard error. Anything within about two standard errors of 0% c
 
 | Strategy | Settled bets | Won | Win % | Money in | Money out | Net | ROI | Pending (at risk) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `market_favorite` | 125 | 80 | 64% | $815.03 | $800.00 | -$15.03 | -1.8% ± 7% | 115 ($731.95) |
-| `market_safe_no` | 96 | 89 | 93% | $911.10 | $890.00 | -$21.10 | -2.3% ± 3% | 94 ($889.40) |
-| `market_safe_no_97` | 27 | 27 | 100% | $266.22 | $270.00 | $3.78 | +1.4% ± 0% | 85 ($837.22) |
-| `nws_edge` | 134 | 26 | 19% | $346.92 | $260.00 | -$86.92 | -25.1% ± 13% | 114 ($356.48) |
-| `blend_edge` | 134 | 22 | 16% | $337.65 | $220.00 | -$117.65 | -34.8% ± 12% | 116 ($403.81) |
-| `blend_obs_edge` | 132 | 22 | 17% | $327.20 | $220.00 | -$107.20 | -32.8% ± 12% | 114 ($411.39) |
+| `market_favorite` | 144 | 95 | 66% | $942.55 | $950.00 | $7.45 | +0.8% ± 7% | 96 ($604.43) |
+| `market_safe_no` | 113 | 105 | 93% | $1,072.51 | $1,050.00 | -$22.51 | -2.1% ± 3% | 77 ($727.99) |
+| `market_safe_no_97` | 35 | 34 | 97% | $344.87 | $340.00 | -$4.87 | -1.4% ± 3% | 77 ($758.57) |
+| `nws_edge` | 154 | 29 | 19% | $410.49 | $290.00 | -$120.49 | -29.4% ± 11% | 94 ($292.91) |
+| `blend_edge` | 154 | 26 | 17% | $407.04 | $260.00 | -$147.04 | -36.1% ± 11% | 96 ($334.42) |
+| `blend_obs_edge` | 151 | 26 | 17% | $396.48 | $260.00 | -$136.48 | -34.4% ± 11% | 95 ($342.11) |
 | `blend_safe_no` | 13 | 11 | 85% | $118.99 | $110.00 | -$8.99 | -7.6% ± 12% | 7 ($55.37) |
-| `blend_maker` | 41 | 10 | 24% | $150.73 | $100.00 | -$50.73 | -33.7% ± 16% | 70 ($216.10) |
-| `calib_edge` | 34 | 5 | 15% | $73.59 | $50.00 | -$23.59 | -32.1% ± 16% | 97 ($274.53) |
-| `fade_nws_edge` | 26 | 19 | 73% | $198.46 | $190.00 | -$8.46 | -4.3% ± 12% | 83 ($593.37) |
-| `fade_blend_edge` | 26 | 21 | 81% | $193.38 | $210.00 | $16.62 | +8.6% ± 13% | 92 ($651.26) |
+| `blend_maker` | 52 | 12 | 23% | $186.17 | $120.00 | -$66.17 | -35.5% ± 39% | 59 ($180.66) |
+| `calib_edge` | 43 | 6 | 14% | $95.93 | $60.00 | -$35.93 | -37.5% ± 44% | 88 ($252.19) |
+| `fade_nws_edge` | 34 | 26 | 76% | $261.53 | $260.00 | -$1.53 | -0.6% ± 10% | 75 ($530.30) |
+| `fade_blend_edge` | 35 | 29 | 83% | $266.36 | $290.00 | $23.64 | +8.9% ± 10% | 83 ($578.28) |
 | `live_dead_no` | 0 | - | - | $0.00 | $0.00 | $0.00 | - | 0 |
-| `live_likely_yes` | 3 | 1 | 33% | $9.29 | $10.00 | $0.71 | +7.6% ± 37% | 1 ($8.69) |
+| `live_likely_yes` | 4 | 1 | 25% | $17.98 | $10.00 | -$7.98 | -44.4% ± 28% | 0 ($0.00) |
 | `ladder_arb` | 18 | 3 | 17% | $29.91 | $30.00 | $0.09 | +0.3% ± 19% | 0 ($0.00) |
 
 Money in = contract cost + fees. Money out = $1 per winning contract.
@@ -32,48 +32,48 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 
 | Strategy / window | Settled bets | Won | Win % | Money in | Money out | Net | ROI | Pending |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `blend_edge / D-1_evening` | 50 | 12 | 24% | $135.46 | $120.00 | -$15.46 | -11.4% ± 13% | 58 ($235.57) |
-| `blend_edge / D0_morning` | 84 | 10 | 12% | $202.19 | $100.00 | -$102.19 | -50.5% ± 18% | 58 ($168.24) |
-| `blend_maker / D-1_evening` | 17 | 7 | 41% | $76.02 | $70.00 | -$6.02 | -7.9% ± 29% | 18 ($79.12) |
-| `blend_maker / D0_morning` | 24 | 3 | 12% | $74.71 | $30.00 | -$44.71 | -59.8% ± 16% | 52 ($136.98) |
-| `blend_obs_edge / D-1_evening` | 50 | 12 | 24% | $135.46 | $120.00 | -$15.46 | -11.4% ± 13% | 58 ($235.57) |
-| `blend_obs_edge / D0_morning` | 82 | 10 | 12% | $191.74 | $100.00 | -$91.74 | -47.8% ± 19% | 56 ($175.82) |
+| `blend_edge / D-1_evening` | 60 | 14 | 23% | $173.75 | $140.00 | -$33.75 | -19.4% ± 11% | 48 ($197.28) |
+| `blend_edge / D0_morning` | 94 | 12 | 13% | $233.29 | $120.00 | -$113.29 | -48.6% ± 17% | 48 ($137.14) |
+| `blend_maker / D-1_evening` | 22 | 8 | 36% | $96.75 | $80.00 | -$16.75 | -17.3% ± 25% | 13 ($58.39) |
+| `blend_maker / D0_morning` | 30 | 4 | 13% | $89.42 | $40.00 | -$49.42 | -55.3% ± 66% | 46 ($122.27) |
+| `blend_obs_edge / D-1_evening` | 60 | 14 | 23% | $173.75 | $140.00 | -$33.75 | -19.4% ± 11% | 48 ($197.28) |
+| `blend_obs_edge / D0_morning` | 91 | 12 | 13% | $222.73 | $120.00 | -$102.73 | -46.1% ± 17% | 47 ($144.83) |
 | `blend_safe_no / D-1_evening` | 7 | 6 | 86% | $64.59 | $60.00 | -$4.59 | -7.1% ± 16% | 3 ($26.52) |
 | `blend_safe_no / D0_morning` | 6 | 5 | 83% | $54.40 | $50.00 | -$4.40 | -8.1% ± 19% | 4 ($28.85) |
 | `calib_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 43 ($138.45) |
-| `calib_edge / D0_morning` | 34 | 5 | 15% | $73.59 | $50.00 | -$23.59 | -32.1% ± 16% | 54 ($136.08) |
+| `calib_edge / D0_morning` | 43 | 6 | 14% | $95.93 | $60.00 | -$35.93 | -37.5% ± 44% | 45 ($113.74) |
 | `fade_blend_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 43 ($273.44) |
-| `fade_blend_edge / D0_morning` | 26 | 21 | 81% | $193.38 | $210.00 | $16.62 | +8.6% ± 13% | 49 ($377.82) |
+| `fade_blend_edge / D0_morning` | 35 | 29 | 83% | $266.36 | $290.00 | $23.64 | +8.9% ± 10% | 40 ($304.84) |
 | `fade_nws_edge / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 39 ($255.08) |
-| `fade_nws_edge / D0_morning` | 26 | 19 | 73% | $198.46 | $190.00 | -$8.46 | -4.3% ± 12% | 44 ($338.29) |
+| `fade_nws_edge / D0_morning` | 34 | 26 | 76% | $261.53 | $260.00 | -$1.53 | -0.6% ± 10% | 36 ($275.22) |
 | `ladder_arb / ladder` | 18 | 3 | 17% | $29.91 | $30.00 | $0.09 | +0.3% ± 19% | 0 ($0.00) |
-| `live_likely_yes / D0_live` | 3 | 1 | 33% | $9.29 | $10.00 | $0.71 | +7.6% ± 37% | 1 ($8.69) |
-| `market_favorite / D-1_evening` | 51 | 26 | 51% | $282.70 | $260.00 | -$22.70 | -8.0% ± 14% | 59 ($333.16) |
-| `market_favorite / D0_morning` | 74 | 54 | 73% | $532.33 | $540.00 | $7.67 | +1.4% ± 8% | 56 ($398.79) |
-| `market_safe_no / D-1_evening` | 42 | 40 | 95% | $398.74 | $400.00 | $1.26 | +0.3% ± 4% | 50 ($473.00) |
-| `market_safe_no / D0_morning` | 54 | 49 | 91% | $512.36 | $490.00 | -$22.36 | -4.4% ± 4% | 44 ($416.40) |
+| `live_likely_yes / D0_live` | 4 | 1 | 25% | $17.98 | $10.00 | -$7.98 | -44.4% ± 28% | 0 ($0.00) |
+| `market_favorite / D-1_evening` | 61 | 34 | 56% | $342.69 | $340.00 | -$2.69 | -0.8% ± 12% | 49 ($273.17) |
+| `market_favorite / D0_morning` | 83 | 61 | 73% | $599.86 | $610.00 | $10.14 | +1.7% ± 8% | 47 ($331.26) |
+| `market_safe_no / D-1_evening` | 51 | 49 | 96% | $484.03 | $490.00 | $5.97 | +1.2% ± 3% | 41 ($387.71) |
+| `market_safe_no / D0_morning` | 62 | 56 | 90% | $588.48 | $560.00 | -$28.48 | -4.8% ± 4% | 36 ($340.28) |
 | `market_safe_no_97 / D-1_evening` | 0 | 0 | - | $0.00 | $0.00 | $0.00 | - | 43 ($423.61) |
-| `market_safe_no_97 / D0_morning` | 27 | 27 | 100% | $266.22 | $270.00 | $3.78 | +1.4% ± 0% | 42 ($413.61) |
-| `nws_edge / D-1_evening` | 50 | 15 | 30% | $161.94 | $150.00 | -$11.94 | -7.4% ± 15% | 57 ($198.92) |
-| `nws_edge / D0_morning` | 84 | 11 | 13% | $184.98 | $110.00 | -$74.98 | -40.5% ± 19% | 57 ($157.56) |
+| `market_safe_no_97 / D0_morning` | 35 | 34 | 97% | $344.87 | $340.00 | -$4.87 | -1.4% ± 3% | 34 ($334.96) |
+| `nws_edge / D-1_evening` | 60 | 16 | 27% | $194.41 | $160.00 | -$34.41 | -17.7% ± 13% | 47 ($166.45) |
+| `nws_edge / D0_morning` | 94 | 13 | 14% | $216.08 | $130.00 | -$86.08 | -39.8% ± 17% | 47 ($126.46) |
 
 ## Net by city
 
 | Strategy | ATL | AUS | BOS | CHI | DAL | DCA | DEN | EWR | HOU | KXHIGHDEN | KXLOWTATL | KXLOWTEWR | LAS | LAX | MIA | MSP | MSY | NYC | OKC | PHL | PHX | SAN | SAT | SDF | SEA | SFO | TTN |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `market_favorite` | $6.86 | -$1.56 | -$1.38 | -$3.31 | -$9.25 | -$3.78 | $20.27 | $2.48 | $9.91 | - | - | - | $1.88 | -$3.90 | -$0.75 | -$8.94 | $21.40 | $9.45 | -$17.37 | -$9.89 | -$2.96 | $4.52 | -$21.99 | -$2.36 | -$4.39 | -$5.96 | $5.99 |
-| `market_safe_no` | $1.38 | -$18.99 | $2.49 | $1.86 | $2.58 | -$8.33 | $2.87 | $3.61 | $4.38 | - | - | - | $0.27 | $2.87 | $0.91 | $1.84 | $2.13 | $2.22 | $2.12 | $1.75 | -$18.44 | $1.76 | -$8.05 | -$6.94 | $1.01 | $1.30 | $2.30 |
-| `market_safe_no_97` | $0.18 | $0.18 | - | $0.09 | $0.27 | $0.09 | $0.18 | $0.27 | $0.09 | - | - | - | - | - | $0.18 | $0.27 | $0.27 | $0.27 | $0.45 | - | $0.18 | - | $0.27 | - | - | - | $0.54 |
-| `nws_edge` | -$6.69 | -$3.89 | -$10.87 | -$5.34 | $1.57 | $2.77 | -$13.37 | $1.03 | $2.09 | - | - | - | -$13.85 | -$4.83 | $9.49 | $2.41 | -$8.16 | -$11.55 | -$4.44 | -$8.37 | -$3.17 | -$2.79 | $12.74 | -$9.68 | $0.60 | $6.97 | -$19.59 |
-| `blend_edge` | -$6.69 | -$7.48 | -$11.30 | -$11.07 | $1.57 | $2.77 | -$13.37 | -$7.00 | -$8.02 | - | - | - | -$5.91 | -$3.92 | -$3.18 | $2.41 | -$3.99 | -$10.41 | $1.09 | -$8.37 | -$3.17 | -$2.79 | $6.37 | -$13.52 | $0.60 | $1.50 | -$13.77 |
-| `blend_obs_edge` | -$6.69 | -$7.37 | -$11.20 | -$11.07 | $1.57 | $2.77 | -$13.37 | -$7.00 | -$8.02 | - | - | - | -$5.91 | -$3.92 | -$0.45 | $2.41 | -$3.99 | -$5.32 | $1.09 | -$8.37 | -$3.17 | -$4.80 | $8.28 | -$13.63 | $5.86 | $1.50 | -$16.40 |
+| `market_favorite` | $6.86 | -$1.56 | -$1.38 | -$3.31 | -$9.25 | -$3.78 | $20.27 | $2.48 | $9.91 | - | - | - | $3.63 | -$11.66 | -$0.75 | -$8.94 | $21.40 | $9.45 | -$17.37 | -$9.89 | -$2.96 | $11.92 | -$21.99 | -$2.36 | $5.36 | $5.38 | $5.99 |
+| `market_safe_no` | $1.38 | -$18.99 | $2.49 | $1.86 | $2.58 | -$8.33 | $2.87 | $3.61 | $4.38 | - | - | - | -$8.16 | $4.24 | $0.91 | $1.84 | $2.13 | $2.22 | $2.12 | $1.75 | -$18.44 | $3.60 | -$8.05 | -$6.94 | $3.24 | $2.88 | $2.30 |
+| `market_safe_no_97` | $0.18 | $0.18 | - | $0.09 | $0.27 | $0.09 | $0.18 | $0.27 | $0.09 | - | - | - | -$9.46 | $0.18 | $0.18 | $0.27 | $0.27 | $0.27 | $0.45 | - | $0.18 | $0.63 | $0.27 | - | - | - | $0.54 |
+| `nws_edge` | -$6.69 | -$3.89 | -$10.87 | -$5.34 | $1.57 | $2.77 | -$13.37 | $1.03 | $2.09 | - | - | - | -$21.44 | $4.17 | $9.49 | $2.41 | -$8.16 | -$11.55 | -$4.44 | -$8.37 | -$3.17 | -$19.37 | $12.74 | -$9.68 | -$5.53 | -$5.30 | -$19.59 |
+| `blend_edge` | -$6.69 | -$7.48 | -$11.30 | -$11.07 | $1.57 | $2.77 | -$13.37 | -$7.00 | -$8.02 | - | - | - | -$13.50 | $5.08 | -$3.18 | $2.41 | -$3.99 | -$10.41 | $1.09 | -$8.37 | -$3.17 | -$15.19 | $6.37 | -$13.52 | -$5.53 | -$10.77 | -$13.77 |
+| `blend_obs_edge` | -$6.69 | -$7.37 | -$11.20 | -$11.07 | $1.57 | $2.77 | -$13.37 | -$7.00 | -$8.02 | - | - | - | -$13.50 | $5.08 | -$0.45 | $2.41 | -$3.99 | -$5.32 | $1.09 | -$8.37 | -$3.17 | -$17.20 | $8.28 | -$13.63 | -$0.27 | -$10.66 | -$16.40 |
 | `blend_safe_no` | - | -$9.73 | $0.74 | - | -$8.41 | - | $4.21 | - | - | - | - | - | - | - | - | $0.27 | - | - | $2.52 | - | - | - | - | $1.41 | - | - | - |
-| `blend_maker` | -$9.52 | -$7.90 | $2.71 | $0.69 | -$9.30 | -$0.33 | -$8.80 | -$2.24 | $2.95 | - | - | - | - | - | -$9.81 | -$2.94 | -$5.95 | -$13.65 | $11.40 | -$4.76 | $4.52 | - | $5.55 | -$1.22 | - | - | -$2.13 |
-| `calib_edge` | $3.32 | -$4.07 | -$7.62 | -$4.90 | -$4.81 | -$2.13 | -$3.36 | -$2.74 | -$0.11 | - | - | - | - | - | -$5.09 | -$2.23 | -$0.54 | -$5.13 | $5.81 | -$3.98 | $6.72 | - | $5.70 | $4.21 | - | - | -$2.64 |
-| `fade_nws_edge` | -$4.17 | $3.43 | $6.39 | $4.21 | $3.80 | $1.49 | $2.95 | -$5.36 | $0.56 | - | - | - | - | - | $0.65 | $1.31 | -$5.08 | $3.83 | -$6.57 | $3.04 | -$7.55 | - | -$6.47 | -$5.38 | - | - | $0.46 |
-| `fade_blend_edge` | -$4.17 | $3.43 | $6.39 | $4.21 | $3.80 | $4.46 | $2.95 | $1.60 | $5.93 | - | - | - | - | - | $4.52 | $1.31 | $0.27 | $4.39 | -$6.57 | $3.04 | -$7.55 | - | -$6.47 | -$5.38 | - | - | $0.46 |
+| `blend_maker` | -$9.52 | -$7.90 | $2.71 | $0.69 | -$9.30 | -$0.33 | -$8.80 | -$2.24 | $2.95 | - | - | - | $5.34 | $5.55 | -$9.81 | -$2.94 | -$5.95 | -$13.65 | $11.40 | -$4.76 | $4.52 | -$3.85 | $5.55 | -$1.22 | -$10.52 | -$11.96 | -$2.13 |
+| `calib_edge` | $3.32 | -$4.07 | -$7.62 | -$4.90 | -$4.81 | -$2.13 | -$3.36 | -$2.74 | -$0.11 | - | - | - | $5.29 | -$7.21 | -$5.09 | -$2.23 | -$0.54 | -$5.13 | $5.81 | -$3.98 | $6.72 | -$4.38 | $5.70 | $4.21 | -$2.55 | -$3.49 | -$2.64 |
+| `fade_nws_edge` | -$4.17 | $3.43 | $6.39 | $4.21 | $3.80 | $1.49 | $2.95 | -$5.36 | $0.56 | - | - | - | -$6.18 | $5.16 | $0.65 | $1.31 | -$5.08 | $3.83 | -$6.57 | $3.04 | -$7.55 | $3.34 | -$6.47 | -$5.38 | $1.88 | $2.73 | $0.46 |
+| `fade_blend_edge` | -$4.17 | $3.43 | $6.39 | $4.21 | $3.80 | $4.46 | $2.95 | $1.60 | $5.93 | - | - | - | -$6.18 | $5.16 | $4.52 | $1.31 | $0.27 | $4.39 | -$6.57 | $3.04 | -$7.55 | $3.43 | -$6.47 | -$5.38 | $1.88 | $2.73 | $0.46 |
 | `live_dead_no` | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| `live_likely_yes` | - | -$0.11 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | -$0.11 | $0.93 | - | - | - | - | - | - | - | - | - |
+| `live_likely_yes` | - | -$0.11 | - | - | - | - | - | - | - | - | - | - | -$8.69 | - | - | - | -$0.11 | $0.93 | - | - | - | - | - | - | - | - | - |
 | `ladder_arb` | - | - | - | - | - | - | - | - | - | $0.02 | $0.06 | $0.01 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 
 ## What each bet really costs
@@ -82,21 +82,21 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 
 | Strategy | Bets | Contract cost | Fees | Spread paid | Breakeven win rate | Actual win rate | Model's win chance | Fees+spread as % of cost |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `market_favorite` | 240 | $1,511.60 | $35.38 | $73.35 (138 bets) | 64% | 64% | - | 7.2% |
+| `market_favorite` | 240 | $1,511.60 | $35.38 | $73.35 (138 bets) | 64% | 66% | - | 7.2% |
 | `market_safe_no` | 190 | $1,792.40 | $8.10 | $42.95 (107 bets) | 95% | 93% | - | 2.8% |
-| `market_safe_no_97` | 112 | $1,101.60 | $1.84 | $16.40 | 99% | 100% | - | 1.7% |
+| `market_safe_no_97` | 112 | $1,101.60 | $1.84 | $16.40 | 99% | 97% | - | 1.7% |
 | `nws_edge` | 248 | $675.50 | $27.90 | $36.40 (139 bets) | 28% | 19% | 65% | 9.5% |
-| `blend_edge` | 250 | $712.70 | $28.76 | $40.70 (141 bets) | 30% | 16% | 63% | 9.7% |
+| `blend_edge` | 250 | $712.70 | $28.76 | $40.70 (141 bets) | 30% | 17% | 63% | 9.7% |
 | `blend_obs_edge` | 246 | $709.80 | $28.79 | $42.95 (137 bets) | 30% | 17% | 62% | 10.1% |
 | `blend_safe_no` | 20 | $173.00 | $1.36 | $4.80 (7 bets) | 87% | 85% | 98% | 3.6% |
-| `blend_maker` | 87 | $299.90 | $3.50 | -$32.25 | 35% | 24% | 70% | -9.6% |
-| `calib_edge` | 131 | $333.90 | $14.22 | $23.15 | 27% | 15% | 40% | 11.2% |
-| `fade_nws_edge` | 109 | $778.50 | $13.33 | $30.80 | 73% | 73% | 43% | 5.7% |
-| `fade_blend_edge` | 118 | $829.90 | $14.74 | $34.35 | 72% | 81% | 42% | 5.9% |
-| `live_likely_yes` | 4 | $17.80 | $0.18 | $0.15 (1 bets) | 45% | 33% | - | 1.9% |
+| `blend_maker` | 88 | $300.60 | $3.52 | -$32.40 | 35% | 23% | 70% | -9.6% |
+| `calib_edge` | 131 | $333.90 | $14.22 | $23.15 | 27% | 14% | 40% | 11.2% |
+| `fade_nws_edge` | 109 | $778.50 | $13.33 | $30.80 | 73% | 76% | 43% | 5.7% |
+| `fade_blend_edge` | 118 | $829.90 | $14.74 | $34.35 | 72% | 83% | 42% | 5.9% |
+| `live_likely_yes` | 4 | $17.80 | $0.18 | $0.15 (1 bets) | 45% | 25% | - | 1.9% |
 | `ladder_arb` | 18 | $28.80 | $1.11 | $2.95 | 17% | 17% | - | 14.1% |
 
-Maker orders: 186 placed, 87 filled, 75 expired unfilled, 24 still resting (fill rate 54% of decided orders).
+Maker orders: 186 placed, 88 filled, 75 expired unfilled, 23 still resting (fill rate 54% of decided orders).
 
 ## Bias correction by station
 
@@ -167,19 +167,19 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Strategy | Window | Buckets | Model Brier | Market Brier | Better |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| `blend_edge` | D-1_evening | 306 | 0.1472 | 0.0930 | market |
-| `blend_edge` | D0_morning | 510 | 0.1235 | 0.0590 | market |
-| `blend_maker` | D-1_evening | 222 | 0.1256 | 0.0985 | market |
-| `blend_maker` | D0_morning | 222 | 0.1111 | 0.0609 | market |
-| `blend_obs_edge` | D-1_evening | 306 | 0.1472 | 0.0930 | market |
-| `blend_obs_edge` | D0_morning | 510 | 0.1148 | 0.0590 | market |
-| `blend_safe_no` | D-1_evening | 306 | 0.1472 | 0.0930 | market |
-| `blend_safe_no` | D0_morning | 510 | 0.1148 | 0.0590 | market |
-| `calib_edge` | D0_morning | 222 | 0.0727 | 0.0566 | market |
-| `fade_blend_edge` | D0_morning | 222 | 0.1201 | 0.0566 | market |
-| `fade_nws_edge` | D0_morning | 222 | 0.1333 | 0.0566 | market |
-| `nws_edge` | D-1_evening | 306 | 0.1470 | 0.0930 | market |
-| `nws_edge` | D0_morning | 510 | 0.1263 | 0.0590 | market |
+| `blend_edge` | D-1_evening | 366 | 0.1439 | 0.0889 | market |
+| `blend_edge` | D0_morning | 570 | 0.1225 | 0.0590 | market |
+| `blend_maker` | D-1_evening | 282 | 0.1241 | 0.0916 | market |
+| `blend_maker` | D0_morning | 282 | 0.1091 | 0.0605 | market |
+| `blend_obs_edge` | D-1_evening | 366 | 0.1439 | 0.0889 | market |
+| `blend_obs_edge` | D0_morning | 570 | 0.1135 | 0.0590 | market |
+| `blend_safe_no` | D-1_evening | 366 | 0.1439 | 0.0889 | market |
+| `blend_safe_no` | D0_morning | 570 | 0.1135 | 0.0590 | market |
+| `calib_edge` | D0_morning | 282 | 0.0724 | 0.0581 | market |
+| `fade_blend_edge` | D0_morning | 282 | 0.1187 | 0.0581 | market |
+| `fade_nws_edge` | D0_morning | 282 | 0.1283 | 0.0581 | market |
+| `nws_edge` | D-1_evening | 366 | 0.1426 | 0.0889 | market |
+| `nws_edge` | D0_morning | 570 | 0.1246 | 0.0590 | market |
 
 ## Recent settled bets
 
@@ -251,35 +251,35 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 | 2026-12-12 | EWR | low | `blend_maker` | D-1_evening | 36° to 37° | NO | 0.49 | 74% | $0.00 |
 | 2026-12-12 | EWR | high | `blend_maker` | D0_morning | 49° to 50° | NO | 0.18 | 64% | $0.00 |
 | 2026-12-12 | EWR | low | `blend_maker` | D0_morning | 38° or above | NO | 0.07 | 84% | $0.00 |
-| 2026-12-12 | LAS | high | `blend_edge` | D-1_evening | 53° to 54° | NO | 0.35 | 76% | $3.66 |
-| 2026-12-12 | LAS | low | `blend_edge` | D-1_evening | 40° to 41° | NO | 0.54 | 80% | $5.58 |
-| 2026-12-12 | LAS | high | `blend_edge` | D0_morning | 53° to 54° | NO | 0.42 | 72% | $4.38 |
-| 2026-12-12 | LAS | low | `blend_edge` | D0_morning | 42° to 43° | NO | 0.38 | 78% | $3.97 |
 | 2026-12-12 | LAS | high | `blend_maker` | D-1_evening | 53° to 54° | NO | 0.33 | 77% | $0.00 |
 | 2026-12-12 | LAS | low | `blend_maker` | D-1_evening | 40° to 41° | NO | 0.46 | 74% | $0.00 |
-| 2026-12-12 | LAS | high | `blend_maker` | D0_morning | 53° to 54° | NO | 0.41 | 72% | $4.15 |
-| 2026-12-12 | LAS | low | `blend_maker` | D0_morning | 42° to 43° | NO | 0.05 | 76% | $0.51 |
-| 2026-12-12 | LAS | high | `blend_obs_edge` | D-1_evening | 53° to 54° | NO | 0.35 | 76% | $3.66 |
-| 2026-12-12 | LAS | low | `blend_obs_edge` | D-1_evening | 40° to 41° | NO | 0.54 | 80% | $5.58 |
-| 2026-12-12 | LAS | high | `blend_obs_edge` | D0_morning | 53° to 54° | NO | 0.42 | 72% | $4.38 |
-| 2026-12-12 | LAS | low | `blend_obs_edge` | D0_morning | 42° to 43° | NO | 0.38 | 76% | $3.97 |
-| 2026-12-12 | LAS | high | `calib_edge` | D0_morning | 53° to 54° | NO | 0.40 | 56% | $4.17 |
-| 2026-12-12 | LAS | low | `calib_edge` | D0_morning | 42° to 43° | NO | 0.05 | 41% | $0.54 |
-| 2026-12-12 | LAS | high | `fade_blend_edge` | D0_morning | 53° to 54° | YES | 0.61 | 72% | $6.27 |
-| 2026-12-12 | LAS | low | `fade_blend_edge` | D0_morning | 42° to 43° | YES | 0.99 | 80% | $9.91 |
-| 2026-12-12 | LAS | high | `fade_nws_edge` | D0_morning | 53° to 54° | YES | 0.61 | 74% | $6.27 |
-| 2026-12-12 | LAS | low | `fade_nws_edge` | D0_morning | 42° to 43° | YES | 0.99 | 66% | $9.91 |
-| 2026-12-12 | LAS | low | `live_likely_yes` | D0_live | 42° to 43° | YES | 0.86 | - | $8.69 |
-| 2026-12-12 | LAS | high | `market_favorite` | D-1_evening | 53° to 54° | YES | 0.66 | - | $6.76 |
-| 2026-12-12 | LAS | low | `market_favorite` | D-1_evening | 40° to 41° | YES | 0.57 | - | $5.88 |
-| 2026-12-12 | LAS | high | `market_favorite` | D0_morning | 53° to 54° | YES | 0.59 | - | $6.07 |
-| 2026-12-12 | LAS | low | `market_favorite` | D0_morning | 42° to 43° | YES | 0.95 | - | $9.54 |
-| 2026-12-12 | LAS | high | `market_safe_no` | D-1_evening | 57° to 58° | NO | 0.97 | - | $9.73 |
-| 2026-12-12 | LAS | low | `market_safe_no` | D-1_evening | 38° to 39° | NO | 0.90 | - | $9.07 |
-| 2026-12-12 | LAS | low | `market_safe_no` | D0_morning | 40° to 41° | NO | 0.96 | - | $9.63 |
-| 2026-12-12 | LAS | high | `market_safe_no_97` | D0_morning | 57° to 58° | NO | 0.97 | - | $9.73 |
-| 2026-12-12 | LAS | low | `market_safe_no_97` | D0_morning | 38° to 39° | NO | 0.99 | - | $9.91 |
-| 2026-12-12 | LAS | low | `market_safe_no_97` | D0_morning | 40° to 41° | NO | 0.98 | - | $9.82 |
+| 2026-12-12 | LAX | low | `blend_maker` | D-1_evening | 51° to 52° | NO | 0.45 | 74% | $0.00 |
+| 2026-12-12 | LAX | high | `blend_maker` | D0_morning | 69° to 70° | NO | 0.36 | 65% | $0.00 |
+| 2026-12-12 | LAX | low | `blend_maker` | D0_morning | 51° to 52° | NO | 0.05 | 84% | $0.00 |
+| 2026-12-12 | MIA | high | `blend_maker` | D-1_evening | 79° to 80° | NO | 0.50 | 75% | $0.00 |
+| 2026-12-12 | MSP | low | `blend_maker` | D0_morning | 25° to 26° | NO | 0.54 | 92% | $0.00 |
+| 2026-12-12 | MSY | high | `blend_maker` | D-1_evening | 66° to 67° | NO | 0.63 | 79% | $0.00 |
+| 2026-12-12 | MSY | low | `blend_maker` | D-1_evening | 42° to 43° | YES | 0.01 | 10% | $0.00 |
+| 2026-12-12 | NYC | low | `blend_maker` | D-1_evening | 38° to 39° | NO | 0.47 | 74% | $0.00 |
+| 2026-12-12 | OKC | low | `blend_maker` | D-1_evening | 38° to 39° | NO | 0.61 | 85% | $0.00 |
+| 2026-12-12 | OKC | low | `blend_maker` | D0_morning | 40° to 41° | NO | 0.49 | 82% | $0.00 |
+| 2026-12-12 | PHL | high | `blend_maker` | D-1_evening | 48° to 49° | NO | 0.38 | 74% | $0.00 |
+| 2026-12-12 | PHL | low | `blend_maker` | D-1_evening | 35° to 36° | NO | 0.46 | 74% | $0.00 |
+| 2026-12-12 | PHX | low | `blend_maker` | D-1_evening | 45° to 46° | NO | 0.37 | 74% | $0.00 |
+| 2026-12-12 | PHX | high | `blend_maker` | D0_morning | 68° to 69° | NO | 0.22 | 64% | $0.00 |
+| 2026-12-12 | SAN | high | `blend_maker` | D-1_evening | 69° to 70° | NO | 0.37 | 74% | $0.00 |
+| 2026-12-12 | SAN | low | `blend_maker` | D-1_evening | 54° to 55° | NO | 0.54 | 74% | $0.00 |
+| 2026-12-12 | SAN | low | `blend_maker` | D0_morning | 56° to 57° | NO | 0.50 | 83% | $0.00 |
+| 2026-12-12 | SAT | high | `blend_maker` | D-1_evening | 74° to 75° | NO | 0.53 | 78% | $0.00 |
+| 2026-12-12 | SAT | low | `blend_maker` | D-1_evening | 55° or above | YES | 0.03 | 28% | $0.00 |
+| 2026-12-12 | SAT | low | `blend_maker` | D0_morning | 49° to 50° | NO | 0.01 | 19% | $0.00 |
+| 2026-12-12 | SDF | high | `blend_maker` | D-1_evening | 58° to 59° | NO | 0.43 | 81% | $0.00 |
+| 2026-12-12 | SDF | low | `blend_maker` | D-1_evening | 36° to 37° | NO | 0.50 | 74% | $0.00 |
+| 2026-12-12 | TTN | high | `blend_maker` | D-1_evening | 48° to 49° | NO | 0.23 | 76% | $0.00 |
+| 2026-12-12 | TTN | low | `blend_maker` | D-1_evening | 32° to 33° | NO | 0.54 | 75% | $0.00 |
+| 2026-12-12 | TTN | low | `blend_maker` | D0_morning | 30° to 31° | NO | 0.19 | 90% | $0.00 |
+| 2026-12-13 | ATL | high | `blend_edge` | D-1_evening | 56° or below | NO | 0.35 | 77% | $3.66 |
+| 2026-12-13 | ATL | low | `blend_edge` | D-1_evening | 45° or above | NO | 0.47 | 64% | $4.88 |
 
 ## Strategies
 
@@ -302,12 +302,12 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 3 | 2026-12-13 | 41437 |
-| forecasts | 3 | 2026-12-13 | 4476 |
+| kalshi | 3 | 2026-12-13 | 42460 |
+| forecasts | 3 | 2026-12-13 | 4747 |
 | obs | 3 | 2026-12-13 | 405 |
 
 Kalshi temperature series seen: 126. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
 
 Voided paper decisions (made by a rule later found buggy, excluded from all scoring): 5. Reasons: LIKELY flag within 1 degree of bracket edge (rule tightened 2026-12-11). See data/voided.json.
 
-CLI reports stored: 8299. Settled Kalshi markets stored: 1950.
+CLI reports stored: 8299. Settled Kalshi markets stored: 2010.
