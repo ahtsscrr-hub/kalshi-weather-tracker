@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-13 13:26 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-13 13:36 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `market_favorite`**, $2.02 on $427.98 put in across 62 settled bets (+0.5% ± 10%), not yet distinguishable from breaking even. Buy YES on the bucket the market likes most (baseline: trust the crowd).
 
@@ -89,14 +89,14 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_edge` | 236 | $671.30 | $27.05 | $35.00 (127 bets) | 30% | 19% | 64% | 9.2% |
 | `blend_obs_edge` | 232 | $664.70 | $26.92 | $35.65 (123 bets) | 30% | 19% | 62% | 9.4% |
 | `blend_safe_no` | 19 | $163.80 | $1.30 | $3.25 (6 bets) | 87% | 80% | 98% | 2.8% |
-| `blend_maker` | 79 | $272.90 | $3.18 | -$29.70 | 35% | 0% | 70% | -9.7% |
+| `blend_maker` | 81 | $283.60 | $3.28 | -$29.85 | 35% | 0% | 71% | -9.4% |
 | `calib_edge` | 118 | $303.10 | $12.83 | $20.35 | 27% | 0% | 41% | 10.9% |
 | `fade_nws_edge` | 98 | $703.50 | $11.79 | $25.45 | 73% | 100% | 44% | 5.3% |
 | `fade_blend_edge` | 107 | $749.90 | $13.33 | $28.95 | 71% | 100% | 43% | 5.6% |
 | `live_likely_yes` | 4 | $17.80 | $0.18 | $0.15 (1 bets) | 45% | 33% | - | 1.9% |
 | `ladder_arb` | 18 | $28.80 | $1.11 | $2.95 | 17% | - | - | 14.1% |
 
-Maker orders: 173 placed, 79 filled, 75 expired unfilled, 19 still resting (fill rate 51% of decided orders).
+Maker orders: 173 placed, 81 filled, 75 expired unfilled, 17 still resting (fill rate 52% of decided orders).
 
 ## Bias correction by station
 
@@ -302,7 +302,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 3 | 2026-12-13 | 36759 |
+| kalshi | 3 | 2026-12-13 | 37156 |
 | forecasts | 3 | 2026-12-13 | 4172 |
 | obs | 3 | 2026-12-13 | 351 |
 
