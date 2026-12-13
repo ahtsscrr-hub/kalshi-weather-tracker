@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-13 10:35 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-13 10:45 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `market_favorite`**, -$2.93 on $372.93 put in across 54 settled bets (-0.8% ± 10%), not yet distinguishable from breaking even. Buy YES on the bucket the market likes most (baseline: trust the crowd).
 
@@ -105,24 +105,24 @@ Average correction added to the blend's forecasts for each settlement station, i
 | Station | High, day before | High, morning of | Low, day before | Low, morning of |
 | :--- | ---: | ---: | ---: | ---: |
 | NYC | +0.8 | +1.0 | +2.2 | +1.0 |
-| CHI | +1.3 | +1.3 | +0.6 | +0.3 |
+| CHI | +1.3 | +1.3 | +0.6 | +0.4 |
 | MIA | +1.7 | +1.0 | +1.0 | +1.0 |
 | AUS | +1.4 | +1.5 | -2.6 | -1.6 |
-| DEN | +1.2 | +1.5 | -0.8 | -0.2 |
+| DEN | +1.2 | +1.5 | -0.8 | -0.1 |
 | LAX | +0.7 | +0.7 | +2.6 | +1.1 |
 | PHL | +1.8 | +1.0 | +1.3 | +0.4 |
-| HOU | +1.2 | +1.0 | +0.1 | -0.0 |
+| HOU | +1.2 | +1.0 | +0.1 | +0.0 |
 | DAL | +2.1 | +1.7 | +0.2 | +0.3 |
 | PHX | +1.5 | +0.8 | +3.6 | +1.8 |
-| SAN | +0.5 | +0.8 | +0.3 | -0.2 |
-| SEA | +1.3 | +0.8 | -0.1 | +0.1 |
+| SAN | +0.5 | +0.8 | +0.5 | +0.3 |
+| SEA | +1.3 | +0.8 | -0.1 | +0.2 |
 | SFO | +1.0 | +1.0 | +0.6 | +0.1 |
 | ATL | +1.5 | +1.3 | +0.7 | +0.4 |
-| BOS | +1.5 | +1.4 | +1.4 | +0.9 |
-| DCA | +1.5 | +1.3 | +1.1 | +0.6 |
-| LAS | +0.6 | +0.7 | +2.3 | +0.6 |
+| BOS | +1.5 | +1.4 | +1.4 | +1.0 |
+| DCA | +1.4 | +1.3 | +1.2 | +0.6 |
+| LAS | +0.6 | +0.7 | +2.4 | +0.6 |
 | MSP | +1.5 | +0.8 | +0.0 | -0.1 |
-| MSY | +1.1 | +1.2 | -0.5 | +0.1 |
+| MSY | +1.1 | +1.2 | -0.5 | +0.2 |
 | OKC | +1.0 | +1.0 | -1.3 | -0.2 |
 | SAT | +1.0 | +0.6 | -0.7 | -0.8 |
 | EWR | +1.7 | +1.3 | +0.7 | +0.8 |
@@ -135,31 +135,31 @@ Error = official value minus forecast, in °F. The market row uses the temperatu
 
 | Source | Window | Days | Avg miss °F | Bias °F (+ = ran cold) | Within 1°F |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| market (price-implied) | D-1_evening | 60 | 1.11 | -0.06 | 62% |
-| nws_hourly | D-1_evening | 60 | 1.70 | +0.10 | 20% |
-| om_nbm | D-1_evening | 60 | 1.87 | +0.17 | 33% |
-| nws_grid | D-1_evening | 60 | 2.02 | -0.15 | 15% |
-| nws_text | D-1_evening | 60 | 2.02 | -0.15 | 15% |
-| nws_edge (bias-corrected) | D-1_evening | 60 | 2.29 | +0.23 | 27% |
-| blend_edge (bias-corrected) | D-1_evening | 60 | 2.30 | +1.29 | 32% |
-| om_best | D-1_evening | 60 | 2.45 | +1.39 | 25% |
-| om_gfs | D-1_evening | 60 | 2.45 | +1.39 | 25% |
-| om_hrrr | D-1_evening | 60 | 2.45 | +1.39 | 25% |
-| om_icon | D-1_evening | 60 | 2.48 | +0.90 | 22% |
-| om_ecmwf | D-1_evening | 60 | 2.58 | +1.00 | 25% |
-| om_gem | D-1_evening | 60 | 3.96 | +2.82 | 22% |
-| market (price-implied) | D0_morning | 94 | 0.74 | +0.13 | 79% |
-| blend_edge (bias-corrected) | D0_morning | 94 | 1.62 | +0.45 | 45% |
-| nws_grid | D0_morning | 94 | 1.63 | -0.01 | 22% |
-| nws_edge (bias-corrected) | D0_morning | 94 | 1.63 | -0.10 | 30% |
-| nws_text | D0_morning | 94 | 1.64 | -0.04 | 22% |
-| om_nbm | D0_morning | 94 | 1.76 | -0.06 | 41% |
-| om_best | D0_morning | 94 | 1.91 | +0.94 | 31% |
-| om_gfs | D0_morning | 94 | 1.91 | +0.94 | 31% |
-| om_hrrr | D0_morning | 94 | 1.91 | +0.94 | 31% |
-| om_icon | D0_morning | 94 | 1.99 | +0.49 | 27% |
-| om_ecmwf | D0_morning | 94 | 2.80 | +0.90 | 21% |
-| om_gem | D0_morning | 94 | 3.41 | +2.41 | 22% |
+| market (price-implied) | D-1_evening | 62 | 1.12 | -0.01 | 61% |
+| nws_hourly | D-1_evening | 62 | 1.68 | +0.13 | 21% |
+| om_nbm | D-1_evening | 62 | 1.86 | +0.22 | 34% |
+| nws_grid | D-1_evening | 62 | 1.98 | -0.11 | 16% |
+| nws_text | D-1_evening | 62 | 1.98 | -0.11 | 16% |
+| nws_edge (bias-corrected) | D-1_evening | 62 | 2.25 | +0.24 | 27% |
+| blend_edge (bias-corrected) | D-1_evening | 62 | 2.27 | +1.29 | 32% |
+| om_best | D-1_evening | 62 | 2.43 | +1.40 | 24% |
+| om_gfs | D-1_evening | 62 | 2.43 | +1.40 | 24% |
+| om_hrrr | D-1_evening | 62 | 2.43 | +1.40 | 24% |
+| om_icon | D-1_evening | 62 | 2.47 | +0.93 | 23% |
+| om_ecmwf | D-1_evening | 62 | 2.52 | +0.97 | 26% |
+| om_gem | D-1_evening | 62 | 3.97 | +2.85 | 23% |
+| market (price-implied) | D0_morning | 96 | 0.74 | +0.14 | 78% |
+| nws_grid | D0_morning | 96 | 1.61 | +0.01 | 23% |
+| nws_text | D0_morning | 96 | 1.62 | -0.02 | 23% |
+| blend_edge (bias-corrected) | D0_morning | 96 | 1.63 | +0.48 | 45% |
+| nws_edge (bias-corrected) | D0_morning | 96 | 1.63 | -0.07 | 30% |
+| om_nbm | D0_morning | 96 | 1.76 | -0.03 | 41% |
+| om_best | D0_morning | 96 | 1.91 | +0.96 | 30% |
+| om_gfs | D0_morning | 96 | 1.91 | +0.96 | 30% |
+| om_hrrr | D0_morning | 96 | 1.91 | +0.96 | 30% |
+| om_icon | D0_morning | 96 | 1.99 | +0.52 | 27% |
+| om_ecmwf | D0_morning | 96 | 2.76 | +0.89 | 22% |
+| om_gem | D0_morning | 96 | 3.43 | +2.44 | 23% |
 
 ## Why: are the model's probabilities better than the market's?
 
@@ -297,7 +297,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 3 | 2026-12-13 | 29944 |
+| kalshi | 3 | 2026-12-13 | 30252 |
 | forecasts | 3 | 2026-12-13 | 3394 |
 | obs | 3 | 2026-12-13 | 269 |
 
