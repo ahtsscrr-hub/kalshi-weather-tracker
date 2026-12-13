@@ -19063,7 +19063,7 @@
  },
  "LAX|2026-12-12": {
   "high": 68,
-  "issued": "2026-12-13T01:41:00+00:00",
+  "issued": "2026-12-13T03:20:00+00:00",
   "low": 51,
   "prelim": true,
   "src": "nws_cli"
@@ -41789,6 +41789,7 @@
  "prod:e4c3941f-e168-4a44-b0ed-d706088cbd46": 1,
  "prod:e75b4496-72e3-48f3-bdcb-d2c94570c1a3": 1,
  "prod:e769b699-bec4-43fd-bbb2-2351ff1b87d1": 1,
+ "prod:e99c4fae-c62c-47e2-a186-13bb553426d2": 1,
  "prod:e99e74e2-9720-4e8e-b6b9-8175fab992ba": 1,
  "prod:eb755c0d-14dc-494e-a680-380ec17cd2f5": 1,
  "prod:eba1f563-0736-4df7-a1fa-8cbd38fe4802": 1,
