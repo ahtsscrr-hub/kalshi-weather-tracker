@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-13 04:17 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-13 04:19 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -13,20 +13,20 @@ Checked 96 complete ladders. Locked-in profit available on 0.
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | KXHIGHPHIL-26DEC13 | 6 | 1.01 | 0.94 | $-0.42 | - |
-| KXLOWTLAX-26DEC13 | 6 | 1.00 | 0.80 | $-0.55 | - |
-| KXLOWTNYC-26DEC13 | 6 | 1.01 | 0.81 | $-0.57 | - |
+| KXLOWTAUS-26DEC13 | 6 | 1.00 | 0.83 | $-0.55 | - |
+| KXLOWTNYC-26DEC13 | 6 | 1.01 | 0.82 | $-0.57 | - |
+| KXHIGHTBOS-26DEC13 | 6 | 1.02 | 0.96 | $-0.59 | - |
 | KXHIGHTDAL-26DEC13 | 6 | 1.01 | 0.88 | $-0.60 | - |
 | KXHIGHTSATX-26DEC13 | 6 | 1.04 | 0.95 | $-0.66 | - |
+| KXLOWTLAX-26DEC13 | 6 | 1.01 | 0.78 | $-0.66 | - |
 | KXHIGHMIA-26DEC13 | 6 | 1.03 | 0.94 | $-0.67 | - |
-| KXHIGHTBOS-26DEC13 | 6 | 1.03 | 0.96 | $-0.69 | - |
 | KXHIGHTPHX-26DEC13 | 6 | 1.03 | 0.94 | $-0.72 | - |
 | KXHIGHTSEA-26DEC13 | 6 | 1.03 | 0.89 | $-0.73 | - |
-| KXLOWTLV-26DEC12 | 6 | 1.06 | 0.96 | $-0.80 | - |
+| KXHIGHCHI-26DEC13 | 6 | 1.03 | 0.95 | $-0.79 | - |
 | KXHIGHNY-26DEC13 | 6 | 1.04 | 0.97 | $-0.82 | - |
 | KXHIGHTDC-26DEC13 | 6 | 1.04 | 0.91 | $-0.84 | - |
-| KXLOWTAUS-26DEC13 | 6 | 1.03 | 0.83 | $-0.85 | - |
-| KXLOWTPHIL-26DEC13 | 6 | 1.04 | 0.85 | $-0.88 | - |
-| KXLOWTDAL-26DEC13 | 6 | 1.04 | 0.88 | $-0.89 | - |
+| KXLOWTLV-26DEC12 | 6 | 1.07 | 0.96 | $-0.90 | - |
+| KXHIGHTLV-26DEC13 | 6 | 1.05 | 0.99 | $-0.91 | - |
 
 ## Today's brackets vs observations
 
@@ -403,8 +403,8 @@ Station KDFW: so far high 75.9°F, low 54.0°F, now 54.0°F at 21:53 local std (
 | 44° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 45° to 46° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 47° to 48° | 0.03 / 0.08 | 0.97 |  |  |  |
-| 49° to 50° | 0.55 / 0.63 | 0.45 |  |  |  |
-| 51° to 52° | 0.26 / 0.40 | 0.74 |  |  |  |
+| 49° to 50° | 0.52 / 0.61 | 0.48 |  |  |  |
+| 51° to 52° | 0.32 / 0.44 | 0.68 |  |  |  |
 | 53° or above | 0.04 / 0.06 | 0.96 |  |  |  |
 
 ### Washington (DCA): low on Sat Dec 12
@@ -429,9 +429,9 @@ Station KDEN: so far high 36.0°F, low 24.1°F, now 24.1°F at 20:53 local std (
 | 15° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 16° to 17° | 0.00 / 0.03 | 1.00 |  |  |  |
 | 18° to 19° | 0.06 / 0.07 | 0.94 |  |  |  |
-| 20° to 21° | 0.57 / 0.65 | 0.43 |  |  |  |
+| 20° to 21° | 0.58 / 0.64 | 0.42 |  |  |  |
 | 22° to 23° | 0.25 / 0.30 | 0.75 |  |  |  |
-| 24° or above | 0.04 / 0.11 | 0.96 |  |  |  |
+| 24° or above | 0.04 / 0.14 | 0.96 |  |  |  |
 
 ### Newark: low on Sat Dec 12
 
@@ -443,8 +443,8 @@ Station KEWR: so far high 50.0°F, low 37.9°F, now 39.0°F at 22:51 local std (
 | 30° to 31° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 32° to 33° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 34° to 35° | 0.00 / 0.03 | 1.00 |  |  |  |
-| 36° to 37° | 0.29 / 0.63 | 0.71 |  |  |  |
-| 38° or above | 0.32 / 0.71 | 0.68 |  |  |  |
+| 36° to 37° | 0.30 / 0.63 | 0.70 |  |  |  |
+| 38° or above | 0.30 / 0.65 | 0.70 |  |  |  |
 
 ### Houston (Hobby): low on Sat Dec 12
 
@@ -481,7 +481,7 @@ Station KLAS: so far high 53.1°F, low 43.0°F, now 48.9°F at 19:56 local std (
 | 35° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 36° to 37° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 38° to 39° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 40° to 41° | 0.07 / 0.12 | 0.93 |  |  |  |
+| 40° to 41° | 0.07 / 0.13 | 0.93 |  |  |  |
 | 42° to 43° | 0.88 / 0.89 | 0.12 | LIKELY | past low, low 43.0° | **YES at 0.89** |
 | 44° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 43.0° |  |
 
@@ -533,8 +533,8 @@ Station KNYC: so far high 48.0°F, low 39.9°F, now 45.0°F at 22:51 local std (
 | 33° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 34° to 35° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 36° to 37° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 38° to 39° | 0.03 / 0.09 | 0.97 |  |  |  |
-| 40° to 41° | 0.92 / 0.96 | 0.08 | LEANING | low 39.9° but within 1° of the next bracket down |  |
+| 38° to 39° | 0.02 / 0.03 | 0.98 |  |  |  |
+| 40° to 41° | 0.94 / 1.00 | 0.06 | LEANING | low 39.9° but within 1° of the next bracket down |  |
 | 42° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 39.9° |  |
 
 ### Oklahoma City: low on Sat Dec 12
@@ -546,9 +546,9 @@ Station KOKC: so far high 55.0°F, low 46.0°F, now 46.0°F at 21:52 local std (
 | 35° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 36° to 37° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 38° to 39° | 0.00 / 0.03 | 1.00 |  |  |  |
-| 40° to 41° | 0.07 / 0.19 | 0.93 |  |  |  |
-| 42° to 43° | 0.44 / 0.56 | 0.56 |  |  |  |
-| 44° or above | 0.24 / 0.37 | 0.76 |  |  |  |
+| 40° to 41° | 0.10 / 0.20 | 0.90 |  |  |  |
+| 42° to 43° | 0.37 / 0.54 | 0.63 |  |  |  |
+| 44° or above | 0.26 / 0.37 | 0.74 |  |  |  |
 
 ### Philadelphia: low on Sat Dec 12
 
@@ -585,7 +585,7 @@ Station KSAN: so far high 69.1°F, low 59.0°F, now 61.0°F at 19:51 local std (
 | 49° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 50° to 51° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 52° to 53° | 0.07 / 0.14 | 0.93 |  |  |  |
-| 54° to 55° | 0.49 / 0.52 | 0.51 |  |  |  |
+| 54° to 55° | 0.49 / 0.51 | 0.51 |  |  |  |
 | 56° to 57° | 0.29 / 0.34 | 0.71 |  |  |  |
 | 58° or above | 0.02 / 0.06 | 0.98 |  |  |  |
 
