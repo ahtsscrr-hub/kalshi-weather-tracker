@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-13 14:26 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-13 14:36 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `market_favorite`**, -$15.03 on $815.03 put in across 125 settled bets (-1.8% ± 7%), not yet distinguishable from breaking even. Buy YES on the bucket the market likes most (baseline: trust the crowd).
 
@@ -89,14 +89,14 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_edge` | 240 | $679.70 | $27.48 | $36.65 (131 bets) | 29% | 16% | 63% | 9.4% |
 | `blend_obs_edge` | 236 | $673.10 | $27.35 | $37.30 (127 bets) | 30% | 17% | 61% | 9.6% |
 | `blend_safe_no` | 19 | $163.80 | $1.30 | $3.25 (6 bets) | 87% | 85% | 98% | 2.8% |
-| `blend_maker` | 85 | $294.90 | $3.43 | -$31.95 | 35% | 24% | 71% | -9.7% |
+| `blend_maker` | 86 | $297.00 | $3.46 | -$32.00 | 35% | 24% | 71% | -9.6% |
 | `calib_edge` | 122 | $311.50 | $13.26 | $22.00 | 27% | 15% | 40% | 11.3% |
 | `fade_nws_edge` | 101 | $723.40 | $12.19 | $26.85 | 73% | 73% | 44% | 5.4% |
 | `fade_blend_edge` | 110 | $774.80 | $13.60 | $30.40 | 72% | 81% | 43% | 5.7% |
 | `live_likely_yes` | 4 | $17.80 | $0.18 | $0.15 (1 bets) | 45% | 33% | - | 1.9% |
 | `ladder_arb` | 18 | $28.80 | $1.11 | $2.95 | 17% | 17% | - | 14.1% |
 
-Maker orders: 177 placed, 85 filled, 75 expired unfilled, 17 still resting (fill rate 53% of decided orders).
+Maker orders: 177 placed, 86 filled, 75 expired unfilled, 16 still resting (fill rate 53% of decided orders).
 
 ## Bias correction by station
 
@@ -302,9 +302,9 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 3 | 2026-12-13 | 38965 |
+| kalshi | 3 | 2026-12-13 | 39381 |
 | forecasts | 3 | 2026-12-13 | 4188 |
-| obs | 3 | 2026-12-13 | 377 |
+| obs | 3 | 2026-12-13 | 378 |
 
 Kalshi temperature series seen: 126. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
 
