@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-13 15:27 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-13 15:37 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `fade_blend_edge`**, $23.64 on $266.36 put in across 35 settled bets (+8.9% ± 10%), not yet distinguishable from breaking even. Take the opposite side of every blend_edge bet, at the ask.
 
@@ -89,14 +89,14 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_edge` | 250 | $712.70 | $28.76 | $40.70 (141 bets) | 30% | 17% | 63% | 9.7% |
 | `blend_obs_edge` | 246 | $709.80 | $28.79 | $42.95 (137 bets) | 30% | 17% | 62% | 10.1% |
 | `blend_safe_no` | 20 | $173.00 | $1.36 | $4.80 (7 bets) | 87% | 85% | 98% | 3.6% |
-| `blend_maker` | 89 | $304.60 | $3.57 | -$32.65 | 35% | 23% | 70% | -9.5% |
+| `blend_maker` | 91 | $314.60 | $3.67 | -$32.75 | 35% | 23% | 70% | -9.2% |
 | `calib_edge` | 131 | $333.90 | $14.22 | $23.15 | 27% | 14% | 40% | 11.2% |
 | `fade_nws_edge` | 109 | $778.50 | $13.33 | $30.80 | 73% | 76% | 43% | 5.7% |
 | `fade_blend_edge` | 118 | $829.90 | $14.74 | $34.35 | 72% | 83% | 42% | 5.9% |
 | `live_likely_yes` | 4 | $17.80 | $0.18 | $0.15 (1 bets) | 45% | 25% | - | 1.9% |
 | `ladder_arb` | 18 | $28.80 | $1.11 | $2.95 | 17% | 17% | - | 14.1% |
 
-Maker orders: 186 placed, 89 filled, 75 expired unfilled, 22 still resting (fill rate 54% of decided orders).
+Maker orders: 186 placed, 91 filled, 75 expired unfilled, 20 still resting (fill rate 55% of decided orders).
 
 ## Bias correction by station
 
@@ -302,7 +302,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 3 | 2026-12-13 | 43146 |
+| kalshi | 3 | 2026-12-13 | 44152 |
 | forecasts | 3 | 2026-12-13 | 4747 |
 | obs | 3 | 2026-12-13 | 405 |
 
