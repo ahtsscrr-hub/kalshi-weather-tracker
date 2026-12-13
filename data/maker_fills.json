@@ -268,6 +268,10 @@
   "status": "expired",
   "ts": "2026-12-13T04:00:20Z"
  },
+ "blend_maker|KXHIGHTMIN-26DEC13|D0_morning|KXHIGHTMIN-26DEC13-B29.5": {
+  "status": "expired",
+  "ts": "2026-12-13T18:17:34Z"
+ },
  "blend_maker|KXHIGHTNOLA-26DEC12|D-1_evening|KXHIGHTNOLA-26DEC12-B66.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
