@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-13 06:20 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-13 06:30 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `market_favorite`**, -$2.93 on $372.93 put in across 54 settled bets (-0.8% ± 10%), not yet distinguishable from breaking even. Buy YES on the bucket the market likes most (baseline: trust the crowd).
 
@@ -104,30 +104,30 @@ Average correction added to the blend's forecasts for each settlement station, i
 
 | Station | High, day before | High, morning of | Low, day before | Low, morning of |
 | :--- | ---: | ---: | ---: | ---: |
-| NYC | +0.7 | +0.9 | +2.1 | +0.8 |
-| CHI | +1.1 | +1.1 | +0.5 | +0.3 |
-| MIA | +1.6 | +0.9 | +1.0 | +1.1 |
-| AUS | +1.3 | +1.4 | -2.3 | -0.3 |
-| DEN | +1.0 | +1.3 | -0.8 | -0.0 |
-| LAX | +0.7 | +0.8 | +2.6 | +0.9 |
-| PHL | +1.6 | +0.8 | +1.2 | +0.7 |
-| HOU | +1.1 | +1.1 | +0.1 | +0.4 |
-| DAL | +1.8 | +1.6 | +0.2 | +0.5 |
-| PHX | +1.5 | +0.9 | +3.5 | +1.5 |
-| SAN | +0.4 | +0.7 | +0.3 | -0.0 |
-| SEA | +1.2 | +0.7 | -0.1 | +0.4 |
-| SFO | +0.9 | +0.9 | +0.6 | +0.5 |
-| ATL | +1.4 | +1.4 | +0.6 | +0.4 |
-| BOS | +1.5 | +1.4 | +1.4 | +1.1 |
-| DCA | +1.3 | +1.1 | +1.0 | +0.5 |
-| LAS | +0.6 | +1.0 | +2.2 | +0.6 |
-| MSP | +1.5 | +1.1 | +0.3 | +0.7 |
-| MSY | +0.9 | +1.0 | -0.5 | +0.4 |
-| OKC | +1.1 | +1.3 | -1.2 | -0.0 |
-| SAT | +0.9 | +0.7 | -0.5 | -0.2 |
-| EWR | +1.6 | +1.1 | +0.6 | +0.7 |
-| SDF | +1.3 | +1.2 | +0.3 | +0.5 |
-| TTN | +1.3 | +0.8 | -0.6 | +0.8 |
+| NYC | +0.8 | +0.9 | +2.2 | +1.2 |
+| CHI | +1.2 | +1.1 | +0.5 | +0.4 |
+| MIA | +1.6 | +0.9 | +1.1 | +1.2 |
+| AUS | +1.3 | +1.5 | -2.3 | -0.2 |
+| DEN | +1.0 | +1.3 | -0.7 | +0.1 |
+| LAX | +0.7 | +0.8 | +2.6 | +1.0 |
+| PHL | +1.7 | +0.8 | +1.3 | +0.8 |
+| HOU | +1.1 | +1.1 | +0.1 | +0.5 |
+| DAL | +1.9 | +1.6 | +0.3 | +0.6 |
+| PHX | +1.5 | +1.0 | +3.6 | +1.6 |
+| SAN | +0.5 | +0.8 | +0.4 | +0.1 |
+| SEA | +1.2 | +0.8 | -0.1 | +0.5 |
+| SFO | +1.0 | +0.9 | +0.7 | +0.6 |
+| ATL | +1.5 | +1.4 | +0.7 | +0.5 |
+| BOS | +1.5 | +1.4 | +1.4 | +1.2 |
+| DCA | +1.3 | +1.1 | +1.0 | +0.6 |
+| LAS | +0.7 | +1.0 | +2.3 | +0.7 |
+| MSP | +1.6 | +1.1 | +0.3 | +0.8 |
+| MSY | +1.0 | +1.1 | -0.5 | +0.5 |
+| OKC | +1.1 | +1.3 | -1.2 | +0.1 |
+| SAT | +1.0 | +0.7 | -0.5 | -0.1 |
+| EWR | +1.7 | +1.3 | +0.8 | +1.0 |
+| SDF | +1.4 | +1.3 | +0.3 | +0.6 |
+| TTN | +1.4 | +0.8 | -0.6 | +0.9 |
 
 ## Why: who forecast the temperature best
 
@@ -135,31 +135,31 @@ Error = official value minus forecast, in °F. The market row uses the temperatu
 
 | Source | Window | Days | Avg miss °F | Bias °F (+ = ran cold) | Within 1°F |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| market (price-implied) | D-1_evening | 16 | 0.95 | +0.02 | 69% |
-| nws_hourly | D-1_evening | 16 | 1.62 | -0.38 | 25% |
-| nws_grid | D-1_evening | 16 | 1.69 | -0.56 | 12% |
-| nws_text | D-1_evening | 16 | 1.69 | -0.56 | 12% |
-| nws_edge (bias-corrected) | D-1_evening | 16 | 1.77 | -0.48 | 19% |
-| om_nbm | D-1_evening | 16 | 1.89 | +0.16 | 44% |
-| blend_edge (bias-corrected) | D-1_evening | 16 | 1.97 | +1.10 | 50% |
-| om_ecmwf | D-1_evening | 16 | 2.41 | +0.76 | 31% |
-| om_best | D-1_evening | 16 | 2.49 | +1.11 | 25% |
-| om_gfs | D-1_evening | 16 | 2.49 | +1.11 | 25% |
-| om_hrrr | D-1_evening | 16 | 2.49 | +1.11 | 25% |
-| om_icon | D-1_evening | 16 | 2.52 | +1.37 | 38% |
-| om_gem | D-1_evening | 16 | 5.20 | +4.67 | 19% |
-| market (price-implied) | D0_morning | 50 | 0.72 | +0.16 | 78% |
-| nws_grid | D0_morning | 50 | 1.44 | +0.28 | 24% |
-| nws_edge (bias-corrected) | D0_morning | 50 | 1.44 | +0.28 | 24% |
-| nws_text | D0_morning | 50 | 1.46 | +0.22 | 24% |
-| blend_edge (bias-corrected) | D0_morning | 50 | 1.74 | +1.00 | 42% |
-| om_icon | D0_morning | 50 | 1.92 | +0.78 | 28% |
-| om_best | D0_morning | 50 | 1.93 | +1.04 | 32% |
-| om_gfs | D0_morning | 50 | 1.93 | +1.04 | 32% |
-| om_hrrr | D0_morning | 50 | 1.93 | +1.04 | 32% |
-| om_nbm | D0_morning | 50 | 1.95 | +0.18 | 38% |
-| om_ecmwf | D0_morning | 50 | 2.87 | +0.76 | 22% |
-| om_gem | D0_morning | 50 | 3.66 | +3.11 | 16% |
+| market (price-implied) | D-1_evening | 20 | 0.92 | +0.14 | 65% |
+| nws_hourly | D-1_evening | 20 | 1.55 | -0.05 | 20% |
+| nws_grid | D-1_evening | 20 | 1.60 | -0.20 | 10% |
+| nws_text | D-1_evening | 20 | 1.60 | -0.20 | 10% |
+| nws_edge (bias-corrected) | D-1_evening | 20 | 1.79 | -0.01 | 25% |
+| om_nbm | D-1_evening | 20 | 1.81 | +0.42 | 40% |
+| blend_edge (bias-corrected) | D-1_evening | 20 | 2.25 | +1.56 | 40% |
+| om_icon | D-1_evening | 20 | 2.50 | +1.58 | 30% |
+| om_ecmwf | D-1_evening | 20 | 2.63 | +1.31 | 25% |
+| om_best | D-1_evening | 20 | 2.82 | +1.71 | 20% |
+| om_gfs | D-1_evening | 20 | 2.82 | +1.71 | 20% |
+| om_hrrr | D-1_evening | 20 | 2.82 | +1.71 | 20% |
+| om_gem | D-1_evening | 20 | 4.99 | +4.57 | 15% |
+| market (price-implied) | D0_morning | 54 | 0.69 | +0.18 | 80% |
+| nws_edge (bias-corrected) | D0_morning | 54 | 1.38 | +0.30 | 28% |
+| nws_grid | D0_morning | 54 | 1.39 | +0.31 | 26% |
+| nws_text | D0_morning | 54 | 1.41 | +0.26 | 26% |
+| blend_edge (bias-corrected) | D0_morning | 54 | 1.71 | +1.02 | 41% |
+| om_nbm | D0_morning | 54 | 1.86 | +0.21 | 41% |
+| om_icon | D0_morning | 54 | 1.88 | +0.82 | 28% |
+| om_best | D0_morning | 54 | 1.98 | +1.13 | 33% |
+| om_gfs | D0_morning | 54 | 1.98 | +1.13 | 33% |
+| om_hrrr | D0_morning | 54 | 1.98 | +1.13 | 33% |
+| om_ecmwf | D0_morning | 54 | 2.96 | +1.00 | 20% |
+| om_gem | D0_morning | 54 | 3.63 | +3.13 | 15% |
 
 ## Why: are the model's probabilities better than the market's?
 
@@ -297,8 +297,8 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 3 | 2026-12-13 | 19761 |
-| forecasts | 3 | 2026-12-13 | 2086 |
+| kalshi | 3 | 2026-12-13 | 20123 |
+| forecasts | 3 | 2026-12-13 | 2123 |
 | obs | 3 | 2026-12-13 | 165 |
 
 Kalshi temperature series seen: 126. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
