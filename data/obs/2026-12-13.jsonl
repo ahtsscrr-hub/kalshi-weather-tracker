@@ -431,3 +431,4 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-13T16:09:00Z","raw":"SPECI KAUS 131609Z 02009KT 10SM OVC014 14/06 A2985 RMK AO2 T01440061 $","station":"KAUS","temp_f":57.9,"ts":"2026-12-13T16:11:54Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-13T16:13:00Z","raw":"SPECI KMSP 131613Z 25009G17KT 10SM OVC029 M05/M11 A2996 RMK AO2 T10501111","station":"KMSP","temp_f":23.0,"ts":"2026-12-13T16:15:53Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-13T16:19:00Z","raw":"SPECI KSEA 131619Z 23009G16KT 10SM OVC009 07/06 A3014 RMK AO2 T00720056 $","station":"KSEA","temp_f":45.0,"ts":"2026-12-13T16:22:42Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-13T16:34:00Z","raw":"SPECI KHOU 131634Z 11008KT 2 1/2SM FG BR OVC003 19/18 A2982 RMK AO2 LTG DSNT SE AND S T01890183 $","station":"KHOU","temp_f":66.0,"ts":"2026-12-13T16:37:06Z"}
