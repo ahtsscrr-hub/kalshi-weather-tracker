@@ -194,6 +194,10 @@
   "status": "filled",
   "ts": "2026-12-13T22:39:14Z"
  },
+ "blend_maker|KXHIGHPHIL-26DEC14|D0_morning|KXHIGHPHIL-26DEC14-B64.5": {
+  "status": "expired",
+  "ts": "2026-12-14T18:01:02Z"
+ },
  "blend_maker|KXHIGHTATL-26DEC12|D-1_evening|KXHIGHTATL-26DEC12-B55.5": {
   "ask_seen": 0.38,
   "status": "filled",
@@ -217,6 +221,10 @@
   "ask_seen": 0.64,
   "status": "filled",
   "ts": "2026-12-13T21:19:08Z"
+ },
+ "blend_maker|KXHIGHTATL-26DEC14|D0_morning|KXHIGHTATL-26DEC14-B64.5": {
+  "status": "expired",
+  "ts": "2026-12-14T18:01:02Z"
  },
  "blend_maker|KXHIGHTBOS-26DEC12|D-1_evening|KXHIGHTBOS-26DEC12-B48.5": {
   "ask_seen": 0.23,
@@ -595,6 +603,11 @@
   "status": "filled",
   "ts": "2026-12-14T00:11:08Z"
  },
+ "blend_maker|KXHIGHTSEA-26DEC14|D0_morning|KXHIGHTSEA-26DEC14-B52.5": {
+  "ask_seen": 0.25,
+  "status": "filled",
+  "ts": "2026-12-14T18:06:00Z"
+ },
  "blend_maker|KXHIGHTSFO-26DEC12|D-1_evening|KXHIGHTSFO-26DEC12-B57.5": {
   "ask_seen": 0.25,
   "status": "filled",
@@ -646,6 +659,10 @@
   "status": "expired",
   "ts": "2026-12-13T21:32:19Z"
  },
+ "blend_maker|KXHIGHTTTN-26DEC14|D0_morning|KXHIGHTTTN-26DEC14-B63.5": {
+  "status": "expired",
+  "ts": "2026-12-14T18:01:02Z"
+ },
  "blend_maker|KXLOWTATL-26DEC12|D-1_evening|KXLOWTATL-26DEC12-B35.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
@@ -668,6 +685,10 @@
   "ask_seen": 0.02,
   "status": "filled",
   "ts": "2026-12-13T21:17:08Z"
+ },
+ "blend_maker|KXLOWTATL-26DEC14|D0_morning|KXLOWTATL-26DEC14-B55.5": {
+  "status": "expired",
+  "ts": "2026-12-14T18:01:02Z"
  },
  "blend_maker|KXLOWTAUS-26DEC12|D-1_evening|KXLOWTAUS-26DEC12-B47.5": {
   "status": "expired",
@@ -1131,6 +1152,10 @@
  "blend_maker|KXLOWTSDF-26DEC14|D-1_evening|KXLOWTSDF-26DEC14-B36.5": {
   "status": "expired",
   "ts": "2026-12-14T03:00:15Z"
+ },
+ "blend_maker|KXLOWTSDF-26DEC14|D0_morning|KXLOWTSDF-26DEC14-B36.5": {
+  "status": "expired",
+  "ts": "2026-12-14T18:01:02Z"
  },
  "blend_maker|KXLOWTSEA-26DEC12|D-1_evening|KXLOWTSEA-26DEC12-B34.5": {
   "ask_seen": 0.54,
