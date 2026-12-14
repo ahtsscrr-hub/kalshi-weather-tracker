@@ -286,6 +286,11 @@
   "status": "expired",
   "ts": "2026-12-14T03:00:15Z"
  },
+ "blend_maker|KXHIGHTEWR-26DEC14|D0_morning|KXHIGHTEWR-26DEC14-B62.5": {
+  "ask_seen": 0.56,
+  "status": "filled",
+  "ts": "2026-12-14T12:57:58Z"
+ },
  "blend_maker|KXHIGHTHOU-26DEC12|D-1_evening|KXHIGHTHOU-26DEC12-B77.5": {
   "ask_seen": 0.54,
   "status": "filled",
