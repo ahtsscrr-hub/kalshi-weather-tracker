@@ -145,3 +145,4 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-14T05:16:00Z","raw":"SPECI KSDF 140516Z 34005KT 2 1/2SM -RA BR OVC006 08/08 A2992 RMK AO2 P0002 T00830078","station":"KSDF","temp_f":46.9,"ts":"2026-12-14T05:19:34Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-14T05:21:00Z","raw":"SPECI KSDF 140521Z 33006KT 3SM -RA BR OVC006 08/08 A2992 RMK AO2 P0002 T00830078","station":"KSDF","temp_f":46.9,"ts":"2026-12-14T05:23:34Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-14T05:21:00Z","raw":"SPECI KOKC 140521Z 34011KT 10SM FEW011 BKN021 OVC070 02/01 A2997 RMK AO2 T00220006","station":"KOKC","temp_f":36.0,"ts":"2026-12-14T05:23:34Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-14T05:30:00Z","raw":"SPECI KSDF 140530Z 34007KT 2 1/2SM -RA BR OVC005 08/08 A2991 RMK AO2 P0003 T00830078","station":"KSDF","temp_f":46.9,"ts":"2026-12-14T05:32:44Z"}
