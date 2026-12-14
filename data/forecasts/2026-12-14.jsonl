@@ -6658,3 +6658,6 @@
 {"city":"TTN","kind":"high","source":"om_gem","target":"2026-12-15","ts":"2026-12-14T22:42:26Z","value":65.5}
 {"city":"TTN","kind":"low","source":"om_gem","target":"2026-12-15","ts":"2026-12-14T22:42:26Z","value":58.7}
 {"city":"TTN","kind":"high","source":"om_gem","target":"2026-12-16","ts":"2026-12-14T22:42:26Z","value":57.0}
+{"city":"LAX","kind":"high","n_hours":9,"source":"nws_hourly","target":"2026-12-14","ts":"2026-12-14T23:12:38Z","value":72.0}
+{"city":"OKC","kind":"high","n_hours":7,"source":"nws_hourly","target":"2026-12-14","ts":"2026-12-14T23:12:38Z","value":46.0}
+{"city":"SAT","kind":"high","n_hours":7,"source":"nws_hourly","target":"2026-12-14","ts":"2026-12-14T23:12:38Z","value":53.0}
