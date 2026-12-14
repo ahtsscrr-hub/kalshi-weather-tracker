@@ -3493,7 +3493,7 @@
  },
  "AUS|2026-12-14": {
   "high": 54,
-  "issued": "2026-12-14T22:32:00+00:00",
+  "issued": "2026-12-14T23:41:00+00:00",
   "low": 41,
   "prelim": true,
   "src": "nws_cli"
@@ -12221,9 +12221,9 @@
   "src": "nws_cli"
  },
  "DEN|2026-12-14": {
-  "high": 29,
-  "issued": "2026-12-14T14:29:00+00:00",
-  "low": 25,
+  "high": 35,
+  "issued": "2026-12-14T23:29:00+00:00",
+  "low": 24,
   "prelim": true,
   "src": "nws_cli"
  },
@@ -42050,6 +42050,7 @@
  "prod:67fd8416-0662-48f3-84d4-d7fb9fdea565": 1,
  "prod:6bc99b12-0d9a-4660-85af-5049648e7611": 1,
  "prod:6c75eafd-1c1b-458b-9637-71a9e1fa264a": 1,
+ "prod:6c90562b-9f6e-43fa-8d9f-6e057fb1387a": 1,
  "prod:6d46a8ba-291d-43d1-b024-3d47ee9b75be": 1,
  "prod:6efea11a-0cc6-4183-b4e0-e2baf04107f5": 1,
  "prod:6f13d0ac-add7-4304-a014-4c911b05e91f": 1,
@@ -42069,6 +42070,7 @@
  "prod:7c4d78f3-39c1-4020-be4f-98b044616ce8": 1,
  "prod:7c668989-11ae-432f-91a8-094e861bd843": 1,
  "prod:7ced16bd-6a99-4d37-b63b-df57f2b94579": 1,
+ "prod:7df4d1e1-b741-4eb8-a033-75253c04c4e7": 1,
  "prod:7ea4dc92-886a-4f77-a758-f3c73e530c14": 1,
  "prod:82b85325-424a-4205-ac86-061d27dac661": 1,
  "prod:83a4bbf1-8c5f-4db6-aea4-ab23a19fd805": 1,
