@@ -764,6 +764,10 @@
   "status": "filled",
   "ts": "2026-12-13T12:26:17Z"
  },
+ "blend_maker|KXLOWTNYC-26DEC14|D-1_evening|KXLOWTNYC-26DEC14-B46.5": {
+  "status": "expired",
+  "ts": "2026-12-14T00:40:23Z"
+ },
  "blend_maker|KXLOWTOKC-26DEC12|D-1_evening|KXLOWTOKC-26DEC12-B38.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
