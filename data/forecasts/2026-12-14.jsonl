@@ -5069,3 +5069,7 @@
 {"city":"TTN","kind":"high","source":"om_gem","target":"2026-12-15","ts":"2026-12-14T16:57:11Z","value":63.8}
 {"city":"TTN","kind":"low","source":"om_gem","target":"2026-12-15","ts":"2026-12-14T16:57:11Z","value":57.9}
 {"city":"TTN","kind":"high","source":"om_gem","target":"2026-12-16","ts":"2026-12-14T16:57:11Z","value":57.9}
+{"city":"NYC","kind":"low","n_hours":12,"source":"nws_hourly","target":"2026-12-14","ts":"2026-12-14T17:27:25Z","value":60.0}
+{"city":"MIA","kind":"low","source":"om_nbm","target":"2026-12-15","ts":"2026-12-14T17:27:25Z","value":69.5}
+{"city":"ATL","kind":"low","source":"om_nbm","target":"2026-12-15","ts":"2026-12-14T17:27:25Z","value":37.9}
+{"city":"TTN","kind":"low","source":"om_nbm","target":"2026-12-15","ts":"2026-12-14T17:27:25Z","value":52.3}
