@@ -5265,3 +5265,17 @@
 {"city":"SDF","kind":"high","source":"om_hrrr","target":"2026-12-14","ts":"2026-12-14T17:57:38Z","value":48.5}
 {"city":"TTN","kind":"high","source":"om_hrrr","target":"2026-12-14","ts":"2026-12-14T17:57:38Z","value":63.7}
 {"city":"TTN","kind":"high","source":"om_hrrr","target":"2026-12-15","ts":"2026-12-14T17:57:38Z","value":63.6}
+{"city":"NYC","kind":"low","n_hours":11,"source":"nws_hourly","target":"2026-12-14","ts":"2026-12-14T18:27:49Z","value":61.0}
+{"city":"MIA","kind":"high","source":"nws_grid","target":"2026-12-15","ts":"2026-12-14T18:27:49Z","value":81.0}
+{"city":"MIA","kind":"high","source":"nws_grid","target":"2026-12-16","ts":"2026-12-14T18:27:49Z","value":68.0}
+{"city":"MIA","kind":"high","source":"nws_grid","target":"2026-12-17","ts":"2026-12-14T18:27:49Z","value":73.0}
+{"city":"MIA","kind":"low","source":"nws_grid","target":"2026-12-16","ts":"2026-12-14T18:27:49Z","value":59.0}
+{"city":"MIA","kind":"low","source":"nws_grid","target":"2026-12-17","ts":"2026-12-14T18:27:49Z","value":63.0}
+{"city":"HOU","kind":"low","n_hours":12,"source":"nws_hourly","target":"2026-12-14","ts":"2026-12-14T18:27:49Z","value":44.0}
+{"city":"HOU","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-14T18:27:49Z","value":36.0}
+{"city":"HOU","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-16","ts":"2026-12-14T18:27:49Z","value":36.0}
+{"city":"NYC","kind":"high","source":"om_nbm","target":"2026-12-16","ts":"2026-12-14T18:27:49Z","value":55.9}
+{"city":"CHI","kind":"low","source":"om_nbm","target":"2026-12-15","ts":"2026-12-14T18:27:49Z","value":22.6}
+{"city":"MIA","kind":"high","source":"om_nbm","target":"2026-12-16","ts":"2026-12-14T18:27:49Z","value":68.8}
+{"city":"EWR","kind":"high","source":"om_nbm","target":"2026-12-16","ts":"2026-12-14T18:27:49Z","value":55.8}
+{"city":"TTN","kind":"high","source":"om_nbm","target":"2026-12-16","ts":"2026-12-14T18:27:49Z","value":51.1}
