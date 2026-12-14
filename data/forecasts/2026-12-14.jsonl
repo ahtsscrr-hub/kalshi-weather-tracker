@@ -1980,3 +1980,6 @@
 {"city":"EWR","kind":"low","source":"om_hrrr","target":"2026-12-14","ts":"2026-12-14T05:55:32Z","value":44.3}
 {"city":"SDF","kind":"high","source":"om_hrrr","target":"2026-12-14","ts":"2026-12-14T05:55:32Z","value":53.2}
 {"city":"TTN","kind":"low","source":"om_hrrr","target":"2026-12-14","ts":"2026-12-14T05:55:32Z","value":43.6}
+{"city":"NYC","kind":"high","source":"om_nbm","target":"2026-12-15","ts":"2026-12-14T06:25:46Z","value":64.7}
+{"city":"PHL","kind":"high","source":"om_nbm","target":"2026-12-15","ts":"2026-12-14T06:25:46Z","value":65.8}
+{"city":"DCA","kind":"high","source":"om_nbm","target":"2026-12-15","ts":"2026-12-14T06:25:46Z","value":65.1}
