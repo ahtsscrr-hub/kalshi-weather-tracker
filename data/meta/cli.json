@@ -8738,7 +8738,7 @@
  },
  "DAL|2026-12-14": {
   "high": 51,
-  "issued": "2026-12-14T22:30:00+00:00",
+  "issued": "2026-12-15T00:31:00+00:00",
   "low": 38,
   "prelim": true,
   "src": "nws_cli"
@@ -17463,6 +17463,13 @@
   "issued": "2026-12-14T08:22:00+00:00",
   "low": 39,
   "prelim": false,
+  "src": "nws_cli"
+ },
+ "LAS|2026-12-14": {
+  "high": 58,
+  "issued": "2026-12-15T00:25:00+00:00",
+  "low": 36,
+  "prelim": true,
   "src": "nws_cli"
  },
  "LAX|2026-01-01": {
@@ -27949,7 +27956,7 @@
  },
  "OKC|2026-12-14": {
   "high": 48,
-  "issued": "2026-12-14T22:25:00+00:00",
+  "issued": "2026-12-15T00:11:00+00:00",
   "low": 32,
   "prelim": true,
   "src": "nws_cli"
@@ -31442,6 +31449,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "PHX|2026-12-14": {
+  "high": 61,
+  "issued": "2026-12-15T00:21:00+00:00",
+  "low": 41,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "SAN|2026-01-01": {
   "high": 66,
   "low": 59,
@@ -33178,6 +33192,13 @@
   "issued": "2026-12-14T11:41:00+00:00",
   "low": 46,
   "prelim": false,
+  "src": "nws_cli"
+ },
+ "SAN|2026-12-14": {
+  "high": 71,
+  "issued": "2026-12-15T00:33:00+00:00",
+  "low": 43,
+  "prelim": true,
   "src": "nws_cli"
  },
  "SAT|2026-01-01": {
@@ -36674,8 +36695,8 @@
  },
  "SDF|2026-12-14": {
   "high": 49,
-  "issued": "2026-12-14T21:28:00+00:00",
-  "low": 41,
+  "issued": "2026-12-15T00:23:00+00:00",
+  "low": 39,
   "prelim": true,
   "src": "nws_cli"
  },
@@ -40165,6 +40186,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "SFO|2026-12-14": {
+  "high": 58,
+  "issued": "2026-12-15T00:30:00+00:00",
+  "low": 43,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "TTN|2026-01-01": {
   "high": 34,
   "low": 20,
@@ -41923,8 +41951,10 @@
  "prod:04332893-4fe5-43e9-992a-78c1099126ca": 1,
  "prod:048628b8-1b18-4bff-b29d-ce8fa3b3cec1": 1,
  "prod:04bd08df-d5ac-4421-8e9b-478e2c5e4ac7": 1,
+ "prod:0500ea67-6108-410a-92d7-cece1535cc0f": 1,
  "prod:05682e56-fa28-4845-bad8-3a71ccd0aad0": 1,
  "prod:0601661e-371a-4819-a845-9992b656c40c": 1,
+ "prod:070f8fc8-bcb9-4d6e-ba1f-7a2f3615bf2e": 1,
  "prod:084d9e6e-0212-412c-84c7-eef1fab79ddb": 1,
  "prod:08782272-3bf6-4486-8a66-a9f7b010461c": 1,
  "prod:08ddec28-b356-46d1-8a35-ba51c2628fc7": 1,
@@ -41937,6 +41967,7 @@
  "prod:0e3b2f61-ba3a-4062-8499-9b40cba58294": 1,
  "prod:0eb459f3-6362-4106-a280-1c98c018882f": 1,
  "prod:0eb77cca-01b2-496b-98d8-13da9a94ab3f": 1,
+ "prod:1110322b-461b-4909-b9f8-529b284384b9": 1,
  "prod:12e215d9-7c62-49fe-9cbc-8474776420eb": 1,
  "prod:13c0a135-e121-4e69-b3e2-a236d2677370": 1,
  "prod:1413923f-66e4-4a36-93bc-00c43ecb3120": 1,
@@ -41975,6 +42006,7 @@
  "prod:29578a24-897a-47ed-8cab-713222dd8592": 1,
  "prod:29964c25-45b4-43e7-b877-e60c9da6e982": 1,
  "prod:2b359b35-aa6c-48bc-a33a-e23ce84166d2": 1,
+ "prod:2b6c4621-31e6-4f01-8776-14e994ddc3d0": 1,
  "prod:2b99c970-4018-43ba-87a4-6a4d414ddd65": 1,
  "prod:2b9c177f-383e-4cac-b2f2-c25ce47c5671": 1,
  "prod:2bc67ce5-ea6d-4b3e-a80d-8e9eabcc7bc3": 1,
@@ -42019,6 +42051,7 @@
  "prod:44fe09eb-2c16-4557-91dd-7317577a1dbf": 1,
  "prod:4525a5e4-9276-4c10-99e4-cb6970e52fcf": 1,
  "prod:46040516-d883-4877-8c42-7e618f91132a": 1,
+ "prod:46b8fdf9-4fd0-45a2-b5c5-d190f4aefb06": 1,
  "prod:47306500-474e-403e-b747-b27041c39a1a": 1,
  "prod:47e4ada8-fe49-4585-9703-f3871cef0128": 1,
  "prod:4a1c390d-673c-410c-99e0-9a4f4993711d": 1,
@@ -42067,6 +42100,7 @@
  "prod:791f05b7-9f0e-4e37-8596-9dcdb52d8ea0": 1,
  "prod:7b2a039e-157f-4eb8-82eb-db74d19322b3": 1,
  "prod:7bd547f1-2415-4c9c-9379-36bc94c3b5f3": 1,
+ "prod:7c48615a-0912-488e-b45d-04e5976bbc9a": 1,
  "prod:7c4d78f3-39c1-4020-be4f-98b044616ce8": 1,
  "prod:7c668989-11ae-432f-91a8-094e861bd843": 1,
  "prod:7ced16bd-6a99-4d37-b63b-df57f2b94579": 1,
@@ -42115,6 +42149,7 @@
  "prod:a4b041be-23e9-4732-bafa-e47cf30c08cb": 1,
  "prod:a4ebd95d-3b71-43b0-940e-eeb3942503db": 1,
  "prod:a71ce66f-3878-467f-bcb0-4ec49678141b": 1,
+ "prod:a8ad3a57-7fc7-4458-9e7d-fb5b014fcb08": 1,
  "prod:a92b2002-dad5-4dc8-9407-73f7e55bd411": 1,
  "prod:a9b168fe-2c47-421e-bac9-ec1bcea2b54f": 1,
  "prod:acc1f0f2-534d-4882-9d2f-17de3b2e6900": 1,
