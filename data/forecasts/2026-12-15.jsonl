@@ -6073,3 +6073,8 @@
 {"city":"EWR","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-17","ts":"2026-12-15T19:31:30Z","value":32.0}
 {"city":"EWR","kind":"high","n_hours":24,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-15T19:31:30Z","value":47.0}
 {"city":"EWR","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-15T19:31:30Z","value":32.0}
+{"city":"MIA","kind":"high","n_hours":10,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-15T19:43:58Z","value":79.0}
+{"city":"EWR","kind":"high","source":"nws_grid","target":"2026-12-16","ts":"2026-12-15T19:43:58Z","value":46.0}
+{"city":"EWR","kind":"high","source":"nws_grid","target":"2026-12-17","ts":"2026-12-15T19:43:58Z","value":44.0}
+{"city":"EWR","kind":"low","source":"nws_grid","target":"2026-12-16","ts":"2026-12-15T19:43:58Z","value":42.0}
+{"city":"EWR","kind":"low","source":"nws_grid","target":"2026-12-17","ts":"2026-12-15T19:43:58Z","value":32.0}
