@@ -83,3 +83,6 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-15T02:28:00Z","raw":"SPECI KDCA 150228Z 19010KT 1 1/4SM R01/3000VP6000FT BR OVC005 15/14 A2958 RMK AO2 T01500144","station":"KDCA","temp_f":59.0,"ts":"2026-12-15T02:30:50Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-15T02:30:00Z","raw":"SPECI KMDW 150230Z 01006KT 2SM -SN BR BKN028 OVC034 01/M01 A2978 RMK AO2 P0000 T00111011","station":"KMDW","temp_f":34.0,"ts":"2026-12-15T02:32:50Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-15T02:32:00Z","raw":"SPECI KDCA 150232Z 19011KT 3SM BR OVC007 16/15 A2958 RMK AO2 T01560150","station":"KDCA","temp_f":60.1,"ts":"2026-12-15T02:34:52Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-15T02:37:00Z","raw":"SPECI KSDF 150237Z 31009KT 10SM FEW007 SCT012 OVC015 03/02 A2964 RMK AO2 T00330017","station":"KSDF","temp_f":37.9,"ts":"2026-12-15T02:39:48Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-15T02:37:00Z","raw":"SPECI KATL 150237Z 22010KT 10SM BKN026 OVC200 16/13 A2968 RMK AO2 T01610133 $","station":"KATL","temp_f":61.0,"ts":"2026-12-15T02:39:48Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-15T02:37:00Z","raw":"SPECI KDCA 150237Z 19011KT 10SM OVC007 16/15 A2959 RMK AO2 T01560150","station":"KDCA","temp_f":60.1,"ts":"2026-12-15T02:39:48Z"}
