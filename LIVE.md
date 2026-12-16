@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-16 05:01 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-16 05:11 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -12,21 +12,21 @@ Checked 78 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| KXLOWTBOS-26DEC16 | 6 | 0.96 | 0.78 | $-0.06 | - |
-| KXLOWTMIA-26DEC16 | 6 | 0.99 | 0.83 | $-0.38 | - |
-| KXHIGHTBOS-26DEC16 | 6 | 1.00 | 0.92 | $-0.39 | - |
 | KXHIGHTLV-26DEC16 | 6 | 1.01 | 0.95 | $-0.40 | - |
-| KXLOWTSFO-26DEC15 | 6 | 1.01 | 0.85 | $-0.57 | - |
-| KXHIGHNY-26DEC16 | 6 | 1.04 | 0.97 | $-0.70 | - |
-| KXHIGHTOKC-26DEC16 | 6 | 1.03 | 0.94 | $-0.73 | - |
-| KXHIGHTEWR-26DEC16 | 6 | 1.06 | 0.97 | $-0.74 | - |
+| KXLOWTBOS-26DEC16 | 6 | 1.00 | 0.75 | $-0.45 | - |
+| KXLOWTMIA-26DEC16 | 6 | 1.00 | 0.79 | $-0.48 | - |
+| KXLOWTHOU-26DEC16 | 6 | 1.01 | 0.84 | $-0.59 | - |
+| KXHIGHTEWR-26DEC16 | 6 | 1.05 | 0.95 | $-0.63 | - |
+| KXLOWTNOLA-26DEC15 | 6 | 1.06 | 0.85 | $-0.74 | - |
 | KXHIGHTSFO-26DEC16 | 6 | 1.03 | 0.96 | $-0.79 | - |
-| KXLOWTDEN-26DEC16 | 6 | 1.04 | 0.86 | $-0.79 | - |
-| KXLOWTMIN-26DEC16 | 6 | 1.04 | 0.86 | $-0.81 | - |
+| KXLOWTAUS-26DEC15 | 6 | 1.07 | 1.00 | $-0.79 | - |
 | KXLOWTSEA-26DEC16 | 6 | 1.07 | 0.98 | $-0.81 | - |
-| KXLOWTOKC-26DEC16 | 6 | 1.03 | 0.84 | $-0.83 | - |
-| KXLOWTLV-26DEC16 | 6 | 1.04 | 0.87 | $-0.84 | - |
-| KXHIGHTATL-26DEC16 | 6 | 1.05 | 0.95 | $-0.90 | - |
+| KXHIGHNY-26DEC16 | 6 | 1.06 | 1.00 | $-0.83 | - |
+| KXHIGHLAX-26DEC16 | 6 | 1.04 | 0.97 | $-0.84 | - |
+| KXLOWTLV-26DEC16 | 6 | 1.04 | 0.85 | $-0.84 | - |
+| KXHIGHTOKC-26DEC16 | 6 | 1.04 | 0.93 | $-0.85 | - |
+| KXLOWTTTN-26DEC16 | 6 | 1.04 | 0.77 | $-0.92 | - |
+| KXHIGHTMIN-26DEC16 | 6 | 1.05 | 0.89 | $-0.94 | - |
 
 ## Today's brackets vs observations
 
@@ -58,7 +58,7 @@ Station KMDW: so far high 33.1°F, low 21.9°F, now 21.9°F at 22:53 local std (
 
 ### Denver: high on Tue Dec 15
 
-Station KDEN: so far high 54.0°F, low 17.1°F, now 32.0°F at 21:53 local std (22 readings). NWS hourly says the rest of the day peaks near 34°F.
+Station KDEN: so far high 54.0°F, low 17.1°F, now 32.0°F at 21:53 local std (22 readings). NWS hourly says the rest of the day peaks near 33°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -71,7 +71,7 @@ Station KDEN: so far high 54.0°F, low 17.1°F, now 32.0°F at 21:53 local std (
 
 ### Los Angeles (LAX): high on Tue Dec 15
 
-Station KLAX: so far high 75.0°F, low 52.0°F, now 61.0°F at 20:53 local std (21 readings). NWS hourly says the rest of the day peaks near 64°F.
+Station KLAX: so far high 75.0°F, low 52.0°F, now 61.0°F at 20:53 local std (21 readings). NWS hourly says the rest of the day peaks near 62°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -149,7 +149,7 @@ Station KMSY: so far high 55.9°F, low 42.1°F, now 43.0°F at 22:53 local std (
 
 ### Oklahoma City: high on Tue Dec 15
 
-Station KOKC: so far high 53.1°F, low 24.1°F, now 35.1°F at 22:52 local std (22 readings). NWS hourly says the rest of the day peaks near 41°F.
+Station KOKC: so far high 53.1°F, low 24.1°F, now 35.1°F at 22:52 local std (22 readings). NWS hourly says the rest of the day peaks near 40°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -233,8 +233,8 @@ Station KAUS: so far high 57.9°F, low 30.9°F, now 37.9°F at 22:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 25° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 26° to 27° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 28° to 29° | 0.02 / 0.04 | 0.98 |  |  |  |
-| 30° to 31° | 0.95 / 0.99 | 0.05 | LIKELY | past low, low 30.9° |  |
+| 28° to 29° | 0.01 / 0.02 | 0.99 |  |  |  |
+| 30° to 31° | 0.98 / 0.99 | 0.02 | LIKELY | past low, low 30.9° |  |
 | 32° to 33° | 0.00 / 0.01 | 1.00 | DEAD | low already 30.9° |  |
 | 34° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 30.9° |  |
 
@@ -246,8 +246,8 @@ Station KMDW: so far high 33.1°F, low 21.9°F, now 21.9°F at 22:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 16° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 17° to 18° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 19° to 20° | 0.18 / 0.42 | 0.82 |  |  |  |
-| 21° to 22° | 0.59 / 0.83 | 0.41 |  |  |  |
+| 19° to 20° | 0.16 / 0.34 | 0.84 |  |  |  |
+| 21° to 22° | 0.62 / 0.83 | 0.38 |  |  |  |
 | 23° to 24° | 0.00 / 0.01 | 1.00 | DEAD | low already 21.9° |  |
 | 25° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 21.9° |  |
 
@@ -338,9 +338,9 @@ Station KMSY: so far high 55.9°F, low 42.1°F, now 43.0°F at 22:53 local std (
 | 33° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 34° to 35° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 36° to 37° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 38° to 39° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 40° to 41° | 0.05 / 0.12 | 0.95 |  |  |  |
-| 42° or above | 0.74 / 0.94 | 0.26 |  |  |  |
+| 38° to 39° | 0.02 / 0.08 | 0.98 |  |  |  |
+| 40° to 41° | 0.83 / 0.94 | 0.17 |  |  |  |
+| 42° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### Oklahoma City: low on Tue Dec 15
 
@@ -366,7 +366,7 @@ Station KPHX: so far high 66.9°F, low 44.1°F, now 53.1°F at 21:51 local std (
 | 38° to 39° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 40° to 41° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 42° to 43° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 44° or above | 0.99 / 1.00 | 0.01 | LEANING | low 44.1° but within 1° of the next bracket down |  |
+| 44° or above | 0.98 / 1.00 | 0.02 | LEANING | low 44.1° but within 1° of the next bracket down |  |
 
 ### San Diego: low on Tue Dec 15
 
@@ -391,7 +391,7 @@ Station KSAT: so far high 61.0°F, low 33.1°F, now 39.0°F at 22:51 local std (
 | 26° to 27° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 28° to 29° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 30° to 31° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 32° to 33° | 0.99 / 1.00 | 0.01 | LIKELY | past low, low 33.1° |  |
+| 32° to 33° | 0.98 / 1.00 | 0.02 | LIKELY | past low, low 33.1° |  |
 | 34° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### Seattle: low on Tue Dec 15
@@ -403,8 +403,8 @@ Station KSEA: so far high 48.9°F, low 41.0°F, now 43.0°F at 20:53 local std (
 | 34° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 35° to 36° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 39° to 40° | 0.22 / 0.30 | 0.78 |  |  |  |
-| 41° to 42° | 0.68 / 0.76 | 0.32 |  |  |  |
+| 39° to 40° | 0.22 / 0.31 | 0.78 |  |  |  |
+| 41° to 42° | 0.68 / 0.77 | 0.32 |  |  |  |
 | 43° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 41.0° |  |
 
 ### San Francisco (SFO): low on Tue Dec 15
@@ -415,7 +415,7 @@ Station KSFO: so far high 57.0°F, low 51.1°F, now 51.1°F at 20:56 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 42° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 43° to 44° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 45° to 46° | 0.18 / 0.22 | 0.82 |  |  |  |
-| 47° to 48° | 0.48 / 0.53 | 0.52 |  |  |  |
-| 49° to 50° | 0.19 / 0.23 | 0.81 |  |  |  |
+| 45° to 46° | 0.20 / 0.31 | 0.80 |  |  |  |
+| 47° to 48° | 0.46 / 0.54 | 0.54 |  |  |  |
+| 49° to 50° | 0.19 / 0.20 | 0.81 |  |  |  |
 | 51° or above | 0.00 / 0.01 | 1.00 |  |  |  |
