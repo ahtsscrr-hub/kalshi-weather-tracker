@@ -33336,9 +33336,9 @@
  },
  "SAN|2026-12-15": {
   "high": 72,
-  "issued": "2026-12-16T00:32:00+00:00",
+  "issued": "2026-12-16T11:35:00+00:00",
   "low": 46,
-  "prelim": true,
+  "prelim": false,
   "src": "nws_cli"
  },
  "SAT|2026-01-01": {
@@ -42442,6 +42442,7 @@
  "prod:cb8a5810-eab4-4032-91a8-ace45f448915": 1,
  "prod:cd868422-85d5-47e6-abf3-2c2312c11b06": 1,
  "prod:ce54d0ff-a064-415d-9cee-9479dae28023": 1,
+ "prod:ce85f659-1ac5-4ac3-b78d-72793f4b2ea9": 1,
  "prod:ced17d49-935f-4b18-8b4b-1e651eb412e1": 1,
  "prod:cf85dff2-0c95-43ff-a082-66bd5d6b08e5": 1,
  "prod:cf955552-05ea-4733-9ea7-fcc9cd02ead9": 1,
