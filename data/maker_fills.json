@@ -645,6 +645,11 @@
   "status": "filled",
   "ts": "2026-12-16T01:58:17Z"
  },
+ "blend_maker|KXHIGHTLV-26DEC16|D0_morning|KXHIGHTLV-26DEC16-B58.5": {
+  "ask_seen": 0.31,
+  "status": "filled",
+  "ts": "2026-12-16T16:03:12Z"
+ },
  "blend_maker|KXHIGHTMIN-26DEC12|D-1_evening|KXHIGHTMIN-26DEC12-B41.5": {
   "ask_seen": 0.46,
   "status": "filled",
