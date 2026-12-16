@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-16 14:01 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-16 14:11 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `fade_blend_edge`**, $3.88 on $1,896.12 put in across 265 settled bets (+0.2% ± 4%), not yet distinguishable from breaking even. Take the opposite side of every blend_edge bet, at the ask.
 
@@ -90,7 +90,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_edge` | 518 | $1,560.90 | $62.23 | $111.95 (409 bets) | 31% | 23% | 63% | 11.2% |
 | `blend_obs_edge` | 509 | $1,542.10 | $61.63 | $110.15 (400 bets) | 32% | 24% | 61% | 11.1% |
 | `blend_safe_no` | 27 | $239.50 | $1.64 | $5.90 (14 bets) | 89% | 77% | 98% | 3.1% |
-| `blend_maker` | 241 | $762.10 | $9.10 | -$82.30 | 32% | 28% | 67% | -9.6% |
+| `blend_maker` | 246 | $777.10 | $9.30 | -$82.70 | 32% | 28% | 67% | -9.4% |
 | `calib_edge` | 380 | $987.70 | $41.89 | $70.15 | 27% | 22% | 40% | 11.3% |
 | `fade_nws_edge` | 344 | $2,394.90 | $43.65 | $102.30 | 71% | 69% | 31% | 6.1% |
 | `fade_blend_edge` | 365 | $2,594.20 | $44.64 | $102.75 | 72% | 72% | 38% | 5.7% |
@@ -98,7 +98,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `live_likely_yes` | 12 | $47.90 | $0.76 | $2.75 (9 bets) | 41% | 42% | - | 7.3% |
 | `ladder_arb` | 24 | $38.30 | $1.48 | $3.60 | 17% | 17% | - | 13.3% |
 
-Maker orders: 457 placed, 241 filled, 200 expired unfilled, 16 still resting (fill rate 55% of decided orders).
+Maker orders: 457 placed, 246 filled, 200 expired unfilled, 11 still resting (fill rate 55% of decided orders).
 
 ## Bias correction by station
 
@@ -307,12 +307,12 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 6 | 2026-12-16 | 34332 |
-| forecasts | 6 | 2026-12-16 | 4220 |
-| obs | 6 | 2026-12-16 | 438 |
+| kalshi | 6 | 2026-12-16 | 34745 |
+| forecasts | 6 | 2026-12-16 | 4508 |
+| obs | 6 | 2026-12-16 | 440 |
 
 Kalshi temperature series seen: 128. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTORL, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTORL, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
 
 Voided paper decisions (made by a rule later found buggy, excluded from all scoring): 5. Reasons: LIKELY flag within 1 degree of bracket edge (rule tightened 2026-12-11). See data/voided.json.
 
-CLI reports stored: 8369. Settled Kalshi markets stored: 2790.
+CLI reports stored: 8371. Settled Kalshi markets stored: 2790.
