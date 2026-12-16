@@ -558,6 +558,19 @@
   ],
   "title": "Daily high temp Dubai"
  },
+ "KXHIGHTORL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Highest temperature in Orlando"
+ },
  "KXHIGHTPHX": {
   "fee_multiplier": 1,
   "fee_type": "quadratic",
@@ -1407,6 +1420,19 @@
   ],
   "title": "Daily low temp Dubai"
  },
+ "KXLOWTORL": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest temperature in Orlando"
+ },
  "KXLOWTPERIOD": {
   "fee_multiplier": 1,
   "fee_type": "quadratic",
@@ -1645,5 +1671,5 @@
   ],
   "title": "Daily low temp Shanghai"
  },
- "_refreshed": "2026-12-15"
+ "_refreshed": "2026-12-16"
 }
