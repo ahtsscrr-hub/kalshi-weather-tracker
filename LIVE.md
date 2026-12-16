@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-16 10:28 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-16 10:38 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -12,21 +12,21 @@ Checked 48 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| KXHIGHTEWR-26DEC16 | 6 | 1.05 | 0.93 | $-0.57 | - |
+| KXHIGHTNOLA-26DEC16 | 6 | 1.01 | 0.94 | $-0.49 | - |
+| KXHIGHTEWR-26DEC16 | 6 | 1.05 | 0.94 | $-0.57 | - |
 | KXLOWTSEA-26DEC16 | 6 | 1.05 | 0.99 | $-0.57 | - |
-| KXHIGHTTTN-26DEC16 | 6 | 1.03 | 0.72 | $-0.58 | - |
-| KXHIGHTSAN-26DEC16 | 6 | 1.03 | 0.85 | $-0.67 | - |
+| KXHIGHTTTN-26DEC16 | 6 | 1.03 | 0.89 | $-0.58 | - |
+| KXLOWTNYC-26DEC16 | 6 | 1.01 | 0.85 | $-0.59 | - |
+| KXLOWTBOS-26DEC16 | 6 | 1.02 | 0.77 | $-0.67 | - |
 | KXHIGHTBOS-26DEC16 | 6 | 1.06 | 0.98 | $-0.69 | - |
-| KXHIGHTNOLA-26DEC16 | 6 | 1.03 | 0.92 | $-0.70 | - |
-| KXHIGHLAX-26DEC16 | 6 | 1.03 | 0.97 | $-0.72 | - |
-| KXHIGHTSATX-26DEC16 | 6 | 1.03 | 0.90 | $-0.73 | - |
+| KXHIGHLAX-26DEC16 | 6 | 1.03 | 0.96 | $-0.72 | - |
+| KXHIGHTSATX-26DEC16 | 6 | 1.03 | 0.93 | $-0.73 | - |
 | KXHIGHCHI-26DEC16 | 6 | 1.04 | 0.97 | $-0.76 | - |
 | KXHIGHPHIL-26DEC16 | 6 | 1.07 | 0.96 | $-0.78 | - |
-| KXLOWTNYC-26DEC16 | 6 | 1.03 | 0.90 | $-0.80 | - |
-| KXHIGHAUS-26DEC16 | 6 | 1.05 | 0.99 | $-0.83 | - |
+| KXHIGHTSAN-26DEC16 | 6 | 1.04 | 0.89 | $-0.78 | - |
+| KXHIGHAUS-26DEC16 | 6 | 1.05 | 0.98 | $-0.83 | - |
 | KXHIGHTLV-26DEC16 | 6 | 1.05 | 0.95 | $-0.83 | - |
-| KXLOWTMIA-26DEC16 | 6 | 1.04 | 0.88 | $-0.88 | - |
-| KXHIGHTDAL-26DEC16 | 6 | 1.05 | 0.97 | $-0.97 | - |
+| KXHIGHTOKC-26DEC16 | 6 | 1.04 | 0.95 | $-0.85 | - |
 
 ## Today's brackets vs observations
 
@@ -39,7 +39,7 @@ Station KAUS: so far high 36.0°F, low 30.9°F, now 30.9°F at 03:53 local std (
 | 64° or below | 0.01 / 0.02 | 0.99 |  |  |  |
 | 65° to 66° | 0.10 / 0.11 | 0.90 |  |  |  |
 | 67° to 68° | 0.75 / 0.76 | 0.25 |  |  |  |
-| 69° to 70° | 0.13 / 0.14 | 0.87 |  |  |  |
+| 69° to 70° | 0.12 / 0.14 | 0.88 |  |  |  |
 | 71° to 72° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 73° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
@@ -64,7 +64,7 @@ Station KDEN: so far high 34.0°F, low 30.9°F, now 30.9°F at 02:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 38° or below | 0.12 / 0.13 | 0.88 |  |  |  |
 | 39° to 40° | 0.64 / 0.65 | 0.36 |  |  |  |
-| 41° to 42° | 0.27 / 0.28 | 0.73 |  |  |  |
+| 41° to 42° | 0.25 / 0.28 | 0.75 |  |  |  |
 | 43° to 44° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 45° to 46° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 47° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -79,7 +79,7 @@ Station KLAX: so far high 57.0°F, low 55.0°F, now 57.0°F at 01:53 local std (
 | 71° to 72° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 73° to 74° | 0.04 / 0.05 | 0.96 |  |  |  |
 | 75° to 76° | 0.59 / 0.60 | 0.41 |  |  |  |
-| 77° to 78° | 0.32 / 0.33 | 0.68 |  |  |  |
+| 77° to 78° | 0.31 / 0.33 | 0.69 |  |  |  |
 | 79° or above | 0.02 / 0.03 | 0.98 |  |  |  |
 
 ### Miami: high on Wed Dec 16
@@ -101,8 +101,8 @@ Station KNYC: so far high 57.0°F, low 46.9°F, now 46.9°F at 05:01 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 56° or below | 0.21 / 0.23 | 0.79 | DEAD | high already 57.0° | **NO at 0.79** |
-| 57° to 58° | 0.75 / 0.80 | 0.25 |  |  |  |
+| 56° or below | 0.17 / 0.20 | 0.83 | DEAD | high already 57.0° | **NO at 0.83** |
+| 57° to 58° | 0.79 / 0.83 | 0.21 |  |  |  |
 | 59° to 60° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 61° to 62° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 63° to 64° | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -129,9 +129,9 @@ Station KATL: so far high 33.1°F, low 32.0°F, now 32.0°F at 04:52 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 43° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 44° to 45° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 46° to 47° | 0.07 / 0.09 | 0.93 |  |  |  |
+| 46° to 47° | 0.06 / 0.08 | 0.94 |  |  |  |
 | 48° to 49° | 0.68 / 0.69 | 0.32 |  |  |  |
-| 50° to 51° | 0.22 / 0.24 | 0.78 |  |  |  |
+| 50° to 51° | 0.25 / 0.26 | 0.75 |  |  |  |
 | 52° or above | 0.01 / 0.02 | 0.99 |  |  |  |
 
 ### Boston: high on Wed Dec 16
@@ -158,7 +158,7 @@ Station KDFW: so far high 44.1°F, low 42.1°F, now 42.1°F at 03:53 local std (
 | 63° to 64° | 0.06 / 0.09 | 0.94 |  |  |  |
 | 65° to 66° | 0.45 / 0.46 | 0.55 |  |  |  |
 | 67° to 68° | 0.44 / 0.45 | 0.56 |  |  |  |
-| 69° or above | 0.01 / 0.02 | 0.99 |  |  |  |
+| 69° or above | 0.01 / 0.03 | 0.99 |  |  |  |
 
 ### Washington (DCA): high on Wed Dec 16
 
@@ -168,8 +168,8 @@ Station KDCA: so far high 44.1°F, low 42.1°F, now 42.1°F at 04:52 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 43° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 44.1° |  |
 | 44° to 45° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 46° to 47° | 0.75 / 0.80 | 0.25 |  |  |  |
-| 48° to 49° | 0.21 / 0.26 | 0.79 |  |  |  |
+| 46° to 47° | 0.79 / 0.81 | 0.21 |  |  |  |
+| 48° to 49° | 0.21 / 0.23 | 0.79 |  |  |  |
 | 50° to 51° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 52° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
@@ -179,7 +179,7 @@ Station KEWR: so far high 53.1°F, low 48.0°F, now 48.0°F at 04:58 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 56° or below | 0.92 / 0.99 | 0.08 |  |  |  |
+| 56° or below | 0.93 / 0.99 | 0.07 |  |  |  |
 | 57° to 58° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 59° to 60° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 61° to 62° | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -220,7 +220,7 @@ Station KMSP: so far high 16.0°F, low 14.0°F, now 14.0°F at 03:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 28° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 29° to 30° | 0.26 / 0.27 | 0.74 |  |  |  |
-| 31° to 32° | 0.61 / 0.70 | 0.39 |  |  |  |
+| 31° to 32° | 0.62 / 0.70 | 0.38 |  |  |  |
 | 33° to 34° | 0.06 / 0.07 | 0.94 |  |  |  |
 | 35° to 36° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -234,8 +234,8 @@ Station KMSY: so far high 39.9°F, low 37.9°F, now 37.9°F at 03:53 local std (
 | 53° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 54° to 55° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 56° to 57° | 0.03 / 0.04 | 0.97 |  |  |  |
-| 58° to 59° | 0.30 / 0.33 | 0.70 |  |  |  |
-| 60° to 61° | 0.58 / 0.62 | 0.42 |  |  |  |
+| 58° to 59° | 0.30 / 0.31 | 0.70 |  |  |  |
+| 60° to 61° | 0.60 / 0.62 | 0.40 |  |  |  |
 | 62° or above | 0.01 / 0.02 | 0.99 |  |  |  |
 
 ### Oklahoma City: high on Wed Dec 16
@@ -244,9 +244,9 @@ Station KOKC: so far high 32.0°F, low 30.9°F, now 30.9°F at 03:52 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 51° or below | 0.04 / 0.05 | 0.96 |  |  |  |
-| 52° to 53° | 0.30 / 0.34 | 0.70 |  |  |  |
-| 54° to 55° | 0.55 / 0.59 | 0.45 |  |  |  |
+| 51° or below | 0.04 / 0.06 | 0.96 |  |  |  |
+| 52° to 53° | 0.32 / 0.33 | 0.68 |  |  |  |
+| 54° to 55° | 0.53 / 0.56 | 0.47 |  |  |  |
 | 56° to 57° | 0.06 / 0.07 | 0.94 |  |  |  |
 | 58° to 59° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 60° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -271,7 +271,7 @@ Station KSAN: so far high 53.1°F, low 51.1°F, now 51.1°F at 01:51 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 71° or below | 0.01 / 0.02 | 0.99 |  |  |  |
-| 72° to 73° | 0.12 / 0.19 | 0.88 |  |  |  |
+| 72° to 73° | 0.16 / 0.20 | 0.84 |  |  |  |
 | 74° to 75° | 0.62 / 0.69 | 0.38 |  |  |  |
 | 76° to 77° | 0.10 / 0.11 | 0.90 |  |  |  |
 | 78° to 79° | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -286,18 +286,18 @@ Station KSAT: so far high 34.0°F, low 32.0°F, now 32.0°F at 03:51 local std (
 | 62° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 63° to 64° | 0.03 / 0.04 | 0.97 |  |  |  |
 | 65° to 66° | 0.36 / 0.37 | 0.64 |  |  |  |
-| 67° to 68° | 0.50 / 0.57 | 0.50 |  |  |  |
+| 67° to 68° | 0.53 / 0.57 | 0.47 |  |  |  |
 | 69° to 70° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 71° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### Louisville: high on Wed Dec 16
 
-Station KSDF: so far high 30.9°F, low 30.0°F, now 30.9°F at 04:56 local std (10 readings). NWS hourly says the rest of the day peaks near 40°F.
+Station KSDF: so far high 30.9°F, low 30.0°F, now 30.0°F at 05:34 local std (11 readings). NWS hourly says the rest of the day peaks near 40°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 38° or below | 0.01 / 0.02 | 0.99 |  |  |  |
-| 39° to 40° | 0.18 / 0.23 | 0.82 |  |  |  |
+| 39° to 40° | 0.20 / 0.25 | 0.80 |  |  |  |
 | 41° to 42° | 0.73 / 0.77 | 0.27 |  |  |  |
 | 43° to 44° | 0.03 / 0.06 | 0.97 |  |  |  |
 | 45° to 46° | 0.00 / 0.02 | 1.00 |  |  |  |
@@ -322,7 +322,7 @@ Station KSFO: so far high 46.9°F, low 45.0°F, now 45.0°F at 01:56 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 56° or below | 0.16 / 0.17 | 0.84 |  |  |  |
+| 56° or below | 0.16 / 0.18 | 0.84 |  |  |  |
 | 57° to 58° | 0.46 / 0.48 | 0.54 |  |  |  |
 | 59° to 60° | 0.29 / 0.30 | 0.71 |  |  |  |
 | 61° to 62° | 0.07 / 0.08 | 0.93 |  |  |  |
@@ -335,8 +335,8 @@ Station KTTN: so far high 51.1°F, low 46.9°F, now 46.9°F at 04:53 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 51° or below | 0.70 / 0.79 | 0.30 |  |  |  |
-| 52° to 53° | 0.02 / 0.20 | 0.98 |  |  |  |
+| 51° or below | 0.73 / 0.79 | 0.27 |  |  |  |
+| 52° to 53° | 0.16 / 0.20 | 0.84 |  |  |  |
 | 54° to 55° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 56° to 57° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 58° to 59° | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -350,8 +350,8 @@ Station KATL: so far high 33.1°F, low 32.0°F, now 32.0°F at 04:52 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 25° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 26° to 27° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 28° to 29° | 0.06 / 0.25 | 0.94 |  |  |  |
-| 30° to 31° | 0.72 / 0.94 | 0.28 |  |  |  |
+| 28° to 29° | 0.07 / 0.20 | 0.93 |  |  |  |
+| 30° to 31° | 0.76 / 0.91 | 0.24 |  |  |  |
 | 32° to 33° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 34° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 32.0° |  |
 
@@ -361,9 +361,9 @@ Station KAUS: so far high 36.0°F, low 30.9°F, now 30.9°F at 03:53 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 26° or below | 0.13 / 0.34 | 0.87 |  |  |  |
-| 27° to 28° | 0.26 / 0.69 | 0.74 |  |  |  |
-| 29° to 30° | 0.26 / 0.50 | 0.74 |  |  |  |
+| 26° or below | 0.09 / 0.30 | 0.91 |  |  |  |
+| 27° to 28° | 0.35 / 0.74 | 0.65 |  |  |  |
+| 29° to 30° | 0.26 / 0.45 | 0.74 |  |  |  |
 | 31° to 32° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 33° to 34° | 0.00 / 0.01 | 1.00 | DEAD | low already 30.9° |  |
 | 35° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 30.9° |  |
@@ -375,9 +375,9 @@ Station KBOS: so far high 60.1°F, low 55.9°F, now 55.9°F at 04:54 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 31° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 32° to 33° | 0.05 / 0.10 | 0.95 |  |  |  |
-| 34° to 35° | 0.43 / 0.52 | 0.57 |  |  |  |
-| 36° to 37° | 0.28 / 0.36 | 0.72 |  |  |  |
+| 32° to 33° | 0.06 / 0.10 | 0.94 |  |  |  |
+| 34° to 35° | 0.42 / 0.52 | 0.58 |  |  |  |
+| 36° to 37° | 0.28 / 0.33 | 0.72 |  |  |  |
 | 38° to 39° | 0.01 / 0.05 | 0.99 |  |  |  |
 | 40° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
@@ -388,9 +388,9 @@ Station KMDW: so far high 21.0°F, low 19.0°F, now 19.0°F at 03:53 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 14° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 15° to 16° | 0.03 / 0.28 | 0.97 |  |  |  |
+| 15° to 16° | 0.02 / 0.26 | 0.98 |  |  |  |
 | 17° to 18° | 0.27 / 0.73 | 0.73 |  |  |  |
-| 19° to 20° | 0.29 / 0.44 | 0.71 |  |  |  |
+| 19° to 20° | 0.29 / 0.45 | 0.71 |  |  |  |
 | 21° to 22° | 0.00 / 0.01 | 1.00 | DEAD | low already 19.0° |  |
 | 23° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 19.0° |  |
 
@@ -401,9 +401,9 @@ Station KDFW: so far high 44.1°F, low 42.1°F, now 42.1°F at 03:53 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 35° or below | 0.01 / 0.05 | 0.99 |  |  |  |
-| 36° to 37° | 0.12 / 0.22 | 0.88 |  |  |  |
-| 38° to 39° | 0.26 / 0.63 | 0.74 |  |  |  |
-| 40° to 41° | 0.22 / 0.53 | 0.78 |  |  |  |
+| 36° to 37° | 0.12 / 0.24 | 0.88 |  |  |  |
+| 38° to 39° | 0.26 / 0.55 | 0.74 |  |  |  |
+| 40° to 41° | 0.26 / 0.53 | 0.74 |  |  |  |
 | 42° to 43° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 44° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 42.1° |  |
 
@@ -416,7 +416,7 @@ Station KDCA: so far high 44.1°F, low 42.1°F, now 42.1°F at 04:52 local std (
 | 28° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 29° to 30° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 31° to 32° | 0.02 / 0.03 | 0.98 |  |  |  |
-| 33° to 34° | 0.25 / 0.28 | 0.75 |  |  |  |
+| 33° to 34° | 0.26 / 0.30 | 0.74 |  |  |  |
 | 35° to 36° | 0.43 / 0.44 | 0.57 |  |  |  |
 | 37° or above | 0.27 / 0.34 | 0.73 |  |  |  |
 
@@ -426,10 +426,10 @@ Station KDEN: so far high 34.0°F, low 30.9°F, now 30.9°F at 02:53 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 20° or below | 0.45 / 0.57 | 0.55 |  |  |  |
+| 20° or below | 0.47 / 0.59 | 0.53 |  |  |  |
 | 21° to 22° | 0.22 / 0.28 | 0.78 |  |  |  |
-| 23° to 24° | 0.13 / 0.22 | 0.87 |  |  |  |
-| 25° to 26° | 0.02 / 0.06 | 0.98 |  |  |  |
+| 23° to 24° | 0.13 / 0.20 | 0.87 |  |  |  |
+| 25° to 26° | 0.03 / 0.05 | 0.97 |  |  |  |
 | 27° to 28° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 29° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
@@ -440,9 +440,9 @@ Station KEWR: so far high 53.1°F, low 48.0°F, now 48.0°F at 04:58 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 34° or below | 0.02 / 0.05 | 0.98 |  |  |  |
-| 35° to 36° | 0.27 / 0.37 | 0.73 |  |  |  |
-| 37° to 38° | 0.38 / 0.52 | 0.62 |  |  |  |
-| 39° to 40° | 0.10 / 0.19 | 0.90 |  |  |  |
+| 35° to 36° | 0.24 / 0.35 | 0.76 |  |  |  |
+| 37° to 38° | 0.39 / 0.53 | 0.61 |  |  |  |
+| 39° to 40° | 0.11 / 0.20 | 0.89 |  |  |  |
 | 41° to 42° | 0.01 / 0.05 | 0.99 |  |  |  |
 | 43° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
@@ -455,9 +455,9 @@ Station KHOU: so far high 39.9°F, low 39.0°F, now 39.0°F at 03:53 local std (
 | 30° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 31° to 32° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 33° to 34° | 0.02 / 0.03 | 0.98 |  |  |  |
-| 35° to 36° | 0.15 / 0.54 | 0.85 |  |  |  |
-| 37° to 38° | 0.30 / 0.75 | 0.70 |  |  |  |
-| 39° or above | 0.02 / 0.13 | 0.98 |  |  |  |
+| 35° to 36° | 0.10 / 0.54 | 0.90 |  |  |  |
+| 37° to 38° | 0.36 / 0.73 | 0.64 |  |  |  |
+| 39° or above | 0.02 / 0.14 | 0.98 |  |  |  |
 
 ### Los Angeles (LAX): low on Wed Dec 16
 
@@ -467,9 +467,9 @@ Station KLAX: so far high 57.0°F, low 55.0°F, now 57.0°F at 01:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 47° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 48° to 49° | 0.04 / 0.18 | 0.96 |  |  |  |
-| 50° to 51° | 0.21 / 0.56 | 0.79 |  |  |  |
-| 52° to 53° | 0.28 / 0.65 | 0.72 |  |  |  |
-| 54° to 55° | 0.02 / 0.06 | 0.98 |  |  |  |
+| 50° to 51° | 0.21 / 0.59 | 0.79 |  |  |  |
+| 52° to 53° | 0.26 / 0.64 | 0.74 |  |  |  |
+| 54° to 55° | 0.01 / 0.07 | 0.99 |  |  |  |
 | 56° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 55.0° |  |
 
 ### Las Vegas: low on Wed Dec 16
@@ -480,8 +480,8 @@ Station KLAS: so far high 41.0°F, low 41.0°F, now 41.0°F at 01:56 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 34° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 35° to 36° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 37° to 38° | 0.32 / 0.61 | 0.68 |  |  |  |
-| 39° to 40° | 0.39 / 0.57 | 0.61 |  |  |  |
+| 37° to 38° | 0.34 / 0.78 | 0.66 |  |  |  |
+| 39° to 40° | 0.38 / 0.55 | 0.62 |  |  |  |
 | 41° to 42° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 43° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 41.0° |  |
 
@@ -494,9 +494,9 @@ Station KMIA: so far high 66.9°F, low 66.0°F, now 66.0°F at 04:53 local std (
 | 51° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 52° to 53° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 54° to 55° | 0.00 / 0.04 | 1.00 |  |  |  |
-| 56° to 57° | 0.10 / 0.14 | 0.90 |  |  |  |
-| 58° to 59° | 0.29 / 0.34 | 0.71 |  |  |  |
-| 60° or above | 0.49 / 0.50 | 0.51 |  |  |  |
+| 56° to 57° | 0.07 / 0.13 | 0.93 |  |  |  |
+| 58° to 59° | 0.28 / 0.33 | 0.72 |  |  |  |
+| 60° or above | 0.51 / 0.57 | 0.49 |  |  |  |
 
 ### Minneapolis: low on Wed Dec 16
 
@@ -507,8 +507,8 @@ Station KMSP: so far high 16.0°F, low 14.0°F, now 14.0°F at 03:53 local std (
 | 5° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 6° to 7° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 8° to 9° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 10° to 11° | 0.04 / 0.13 | 0.96 |  |  |  |
-| 12° to 13° | 0.81 / 0.96 | 0.19 |  |  |  |
+| 10° to 11° | 0.04 / 0.12 | 0.96 |  |  |  |
+| 12° to 13° | 0.82 / 0.96 | 0.18 |  |  |  |
 | 14° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### New Orleans: low on Wed Dec 16
@@ -519,9 +519,9 @@ Station KMSY: so far high 39.9°F, low 37.9°F, now 37.9°F at 03:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 30° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 31° to 32° | 0.01 / 0.06 | 0.99 |  |  |  |
-| 33° to 34° | 0.06 / 0.19 | 0.94 |  |  |  |
-| 35° to 36° | 0.28 / 0.52 | 0.72 |  |  |  |
-| 37° to 38° | 0.16 / 0.53 | 0.84 |  |  |  |
+| 33° to 34° | 0.05 / 0.18 | 0.95 |  |  |  |
+| 35° to 36° | 0.35 / 0.55 | 0.65 |  |  |  |
+| 37° to 38° | 0.21 / 0.54 | 0.79 |  |  |  |
 | 39° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 37.9° |  |
 
 ### New York (Central Park): low on Wed Dec 16
@@ -531,9 +531,9 @@ Station KNYC: so far high 57.0°F, low 46.9°F, now 46.9°F at 05:01 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 34° or below | 0.02 / 0.05 | 0.98 |  |  |  |
-| 35° to 36° | 0.25 / 0.28 | 0.75 |  |  |  |
-| 37° to 38° | 0.51 / 0.52 | 0.49 |  |  |  |
-| 39° to 40° | 0.10 / 0.12 | 0.90 |  |  |  |
+| 35° to 36° | 0.26 / 0.28 | 0.74 |  |  |  |
+| 37° to 38° | 0.46 / 0.51 | 0.54 |  |  |  |
+| 39° to 40° | 0.09 / 0.11 | 0.91 |  |  |  |
 | 41° to 42° | 0.02 / 0.05 | 0.98 |  |  |  |
 | 43° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
@@ -559,8 +559,8 @@ Station KPHL: so far high 50.0°F, low 46.9°F, now 46.9°F at 04:54 local std (
 | 31° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 32° to 33° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 34° to 35° | 0.04 / 0.08 | 0.96 |  |  |  |
-| 36° to 37° | 0.35 / 0.52 | 0.65 |  |  |  |
-| 38° to 39° | 0.31 / 0.36 | 0.69 |  |  |  |
+| 36° to 37° | 0.37 / 0.52 | 0.63 |  |  |  |
+| 38° to 39° | 0.32 / 0.35 | 0.68 |  |  |  |
 | 40° or above | 0.07 / 0.08 | 0.93 |  |  |  |
 
 ### Phoenix: low on Wed Dec 16
@@ -573,8 +573,8 @@ Station KPHX: so far high 48.9°F, low 46.9°F, now 46.9°F at 02:51 local std (
 | 35° to 36° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 39° to 40° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 41° to 42° | 0.23 / 0.58 | 0.77 |  |  |  |
-| 43° or above | 0.62 / 0.66 | 0.38 |  |  |  |
+| 41° to 42° | 0.23 / 0.57 | 0.77 |  |  |  |
+| 43° or above | 0.62 / 0.64 | 0.38 |  |  |  |
 
 ### San Diego: low on Wed Dec 16
 
@@ -584,7 +584,7 @@ Station KSAN: so far high 53.1°F, low 51.1°F, now 51.1°F at 01:51 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 45° or below | 0.02 / 0.34 | 0.98 |  |  |  |
 | 46° to 47° | 0.09 / 0.59 | 0.91 |  |  |  |
-| 48° to 49° | 0.07 / 0.48 | 0.93 |  |  |  |
+| 48° to 49° | 0.05 / 0.49 | 0.95 |  |  |  |
 | 50° to 51° | 0.02 / 0.04 | 0.98 |  |  |  |
 | 52° to 53° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 54° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 51.1° |  |
@@ -597,14 +597,14 @@ Station KSAT: so far high 34.0°F, low 32.0°F, now 32.0°F at 03:51 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 26° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 27° to 28° | 0.01 / 0.05 | 0.99 |  |  |  |
-| 29° to 30° | 0.23 / 0.56 | 0.77 |  |  |  |
-| 31° to 32° | 0.11 / 0.68 | 0.89 |  |  |  |
+| 29° to 30° | 0.23 / 0.63 | 0.77 |  |  |  |
+| 31° to 32° | 0.13 / 0.70 | 0.87 |  |  |  |
 | 33° to 34° | 0.00 / 0.01 | 1.00 | DEAD | low already 32.0° |  |
 | 35° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 32.0° |  |
 
 ### Louisville: low on Wed Dec 16
 
-Station KSDF: so far high 30.9°F, low 30.0°F, now 30.9°F at 04:56 local std (10 readings). NWS hourly says the rest of the day bottoms near 25°F.
+Station KSDF: so far high 30.9°F, low 30.0°F, now 30.0°F at 05:34 local std (11 readings). NWS hourly says the rest of the day bottoms near 25°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -635,9 +635,9 @@ Station KSFO: so far high 46.9°F, low 45.0°F, now 45.0°F at 01:56 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 40° or below | 0.01 / 0.02 | 0.99 |  |  |  |
-| 41° to 42° | 0.28 / 0.39 | 0.72 |  |  |  |
+| 41° to 42° | 0.29 / 0.36 | 0.71 |  |  |  |
 | 43° to 44° | 0.43 / 0.45 | 0.57 |  |  |  |
-| 45° to 46° | 0.05 / 0.33 | 0.95 |  |  |  |
+| 45° to 46° | 0.03 / 0.32 | 0.97 |  |  |  |
 | 47° to 48° | 0.00 / 0.01 | 1.00 | DEAD | low already 45.0° |  |
 | 49° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 45.0° |  |
 
@@ -650,6 +650,6 @@ Station KTTN: so far high 51.1°F, low 46.9°F, now 46.9°F at 04:53 local std (
 | 29° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 30° to 31° | 0.02 / 0.03 | 0.98 |  |  |  |
 | 32° to 33° | 0.05 / 0.11 | 0.95 |  |  |  |
-| 34° to 35° | 0.30 / 0.42 | 0.70 |  |  |  |
+| 34° to 35° | 0.30 / 0.41 | 0.70 |  |  |  |
 | 36° to 37° | 0.28 / 0.42 | 0.72 |  |  |  |
 | 38° or above | 0.07 / 0.18 | 0.93 |  |  |  |
