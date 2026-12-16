@@ -24560,9 +24560,9 @@
  },
  "MSY|2026-12-15": {
   "high": 56,
-  "issued": "2026-12-15T22:50:00+00:00",
-  "low": 42,
-  "prelim": true,
+  "issued": "2026-12-16T08:50:00+00:00",
+  "low": 40,
+  "prelim": false,
   "src": "nws_cli"
  },
  "NYC|2026-01-01": {
@@ -42357,6 +42357,7 @@
  "prod:9014dcae-af37-4b53-96b5-c026631c47c9": 1,
  "prod:90c270b5-7c06-4803-9fe0-5f4b9f3a2175": 1,
  "prod:9102c624-b268-461e-bdc3-7e44b5c64b9c": 1,
+ "prod:9225313a-c2e1-406c-a5f4-4d95c01ad254": 1,
  "prod:935f38e9-8123-4a1e-9809-b9be3e869ee1": 1,
  "prod:93b3ddf3-83ca-45a1-bbce-a378db51fb9c": 1,
  "prod:94026cc4-c718-49bc-b727-6d0427aa0534": 1,
@@ -42366,6 +42367,7 @@
  "prod:95d393f6-8f65-456a-9dc0-e57cd74a684a": 1,
  "prod:96ff1441-3089-4a96-aa75-998bdede51d8": 1,
  "prod:97c2b15a-244f-4029-9945-14e17c8ce2f7": 1,
+ "prod:9a46e917-b1ec-4a04-8b90-cca6363c3491": 1,
  "prod:9bf038ef-d3bb-4550-a7c8-5f4d27e70847": 1,
  "prod:9cd56734-ec8d-4f05-8763-9f50a80012e5": 1,
  "prod:9dbf9513-6325-4bee-82bc-3dcd0acd0b9e": 1,
