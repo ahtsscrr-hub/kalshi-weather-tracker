@@ -28173,7 +28173,7 @@
  },
  "OKC|2026-12-16": {
   "high": 52,
-  "issued": "2026-12-16T22:13:00+00:00",
+  "issued": "2026-12-16T23:11:00+00:00",
   "low": 30,
   "prelim": true,
   "src": "nws_cli"
@@ -42417,6 +42417,7 @@
  "prod:534ca98f-7cfa-48e9-a49a-1837cde79196": 1,
  "prod:5435f5a3-1c86-4098-9eab-e8cd2dafc8fe": 1,
  "prod:554adcc8-644e-41c0-b53c-d52af94e203a": 1,
+ "prod:55f7b7c4-804d-49ee-9da1-9cd6fc2cdeef": 1,
  "prod:5640170e-9c9c-4c17-84ae-753d0a41fd14": 1,
  "prod:579ed8e0-34df-44ba-871e-77776bbb9df0": 1,
  "prod:580d6ebc-2c8a-4bc0-85a4-bd44668ece5a": 1,
