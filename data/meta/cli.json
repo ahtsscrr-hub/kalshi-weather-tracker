@@ -8773,9 +8773,9 @@
  },
  "DAL|2026-12-15": {
   "high": 58,
-  "issued": "2026-12-15T23:56:00+00:00",
+  "issued": "2026-12-16T07:06:00+00:00",
   "low": 31,
-  "prelim": true,
+  "prelim": false,
   "src": "nws_cli"
  },
  "DCA|2026-01-01": {
@@ -14028,9 +14028,9 @@
  },
  "EWR|2026-12-15": {
   "high": 65,
-  "issued": "2026-12-15T21:35:00+00:00",
-  "low": 62,
-  "prelim": true,
+  "issued": "2026-12-16T07:11:00+00:00",
+  "low": 53,
+  "prelim": false,
   "src": "nws_cli"
  },
  "HOU|2026-01-01": {
@@ -26317,9 +26317,9 @@
  },
  "NYC|2026-12-15": {
   "high": 65,
-  "issued": "2026-12-15T21:35:00+00:00",
-  "low": 61,
-  "prelim": true,
+  "issued": "2026-12-16T07:11:00+00:00",
+  "low": 53,
+  "prelim": false,
   "src": "nws_cli"
  },
  "OKC|2026-01-01": {
@@ -42147,6 +42147,7 @@
  "prod:0aa799d9-998b-4e6d-a939-1947dffccf66": 1,
  "prod:0bca2076-b4b8-45cd-bf5d-6759b1167b47": 1,
  "prod:0bfeb180-ceb0-4107-8265-b8137767da06": 1,
+ "prod:0d035927-0b43-4fe6-bafe-4b9fb9234b6d": 1,
  "prod:0d1037da-9f82-424d-932a-9fca8f2458f7": 1,
  "prod:0d1d0b21-edf1-44b3-8656-46f788cfd7ab": 1,
  "prod:0e3b2f61-ba3a-4062-8499-9b40cba58294": 1,
@@ -42306,6 +42307,7 @@
  "prod:6fddd87c-ccbd-41c9-96b0-e502d941a905": 1,
  "prod:6fe74d5c-db9a-4cab-8c04-d546bb142b69": 1,
  "prod:7098d6ae-91f4-4804-860b-e02e58ff4151": 1,
+ "prod:70a3b00e-e4b2-4f7d-9254-456673c44cd9": 1,
  "prod:70cbc2d6-08cd-4e5b-a08d-4d64a778b7b7": 1,
  "prod:71cb6901-dbe9-4b03-9f3f-c50eb60ab564": 1,
  "prod:7256362b-436f-4660-86f4-87a10ab00888": 1,
@@ -42391,6 +42393,7 @@
  "prod:aced1460-8ab1-4ba2-b88f-236c1f1b249c": 1,
  "prod:ad86ecab-522d-495d-8af8-450a38edd367": 1,
  "prod:b2417b29-7e97-4f40-9536-4833ee47ec9b": 1,
+ "prod:b275660e-41c8-4bed-8d01-5f284604fc4a": 1,
  "prod:b2f86421-efc1-4dfa-a1bd-87b133918f67": 1,
  "prod:b3ac69b2-b300-490d-93d1-71aa5bb435c4": 1,
  "prod:b41703b1-d9c0-4f21-a717-7a4716b835f4": 1,
