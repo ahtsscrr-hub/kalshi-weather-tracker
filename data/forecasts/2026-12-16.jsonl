@@ -579,3 +579,12 @@
 {"city":"SAT","kind":"low","n_hours":5,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-16T01:23:28Z","value":41.0}
 {"city":"EWR","kind":"high","n_hours":4,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-16T01:23:28Z","value":61.0}
 {"city":"TTN","kind":"high","n_hours":4,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-16T01:23:28Z","value":59.0}
+{"city":"MIA","kind":"high","n_hours":5,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-16T01:29:52Z","value":73.0}
+{"city":"DEN","kind":"high","n_hours":7,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-16T01:29:52Z","value":43.0}
+{"city":"LAX","kind":"high","n_hours":8,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-16T01:29:52Z","value":71.0}
+{"city":"HOU","kind":"high","n_hours":6,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-16T01:29:52Z","value":50.0}
+{"city":"DAL","kind":"high","n_hours":6,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-16T01:29:52Z","value":51.0}
+{"city":"SEA","kind":"high","n_hours":8,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-16T01:29:52Z","value":46.0}
+{"city":"SFO","kind":"high","n_hours":8,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-16T01:29:52Z","value":58.0}
+{"city":"LAS","kind":"high","n_hours":8,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-16T01:29:52Z","value":58.0}
+{"city":"MSP","kind":"high","n_hours":6,"source":"nws_hourly","target":"2026-12-15","ts":"2026-12-16T01:29:52Z","value":17.0}
