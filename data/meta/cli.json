@@ -12276,6 +12276,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "DEN|2026-12-16": {
+  "high": 36,
+  "issued": "2026-12-16T13:29:00+00:00",
+  "low": 26,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "EWR|2026-01-01": {
   "high": 35,
   "low": 20,
@@ -42217,6 +42224,7 @@
  "prod:2c7748ab-a40a-4087-922e-93d4fe97a4b4": 1,
  "prod:2c7963c7-0404-4bb2-9049-bcbee7baa181": 1,
  "prod:2cadb35b-cb51-477b-bc21-a1f9581ab503": 1,
+ "prod:2d4bada0-a0e9-4820-97e4-e700235f28ca": 1,
  "prod:2df57d0e-9552-4256-8d65-f89d849201a9": 1,
  "prod:2e22c72d-42dd-4ed3-b562-40f4e0ca1555": 1,
  "prod:2e871e91-350b-41a7-b112-6667dfd2c4b4": 1,
