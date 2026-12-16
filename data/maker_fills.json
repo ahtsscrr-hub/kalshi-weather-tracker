@@ -888,6 +888,11 @@
   "status": "filled",
   "ts": "2026-12-15T21:06:09Z"
  },
+ "blend_maker|KXHIGHTSDF-26DEC16|D0_morning|KXHIGHTSDF-26DEC16-B41.5": {
+  "ask_seen": 0.24,
+  "status": "filled",
+  "ts": "2026-12-16T12:10:49Z"
+ },
  "blend_maker|KXHIGHTSEA-26DEC12|D-1_evening|KXHIGHTSEA-26DEC12-B43.5": {
   "ask_seen": 0.28,
   "status": "filled",
