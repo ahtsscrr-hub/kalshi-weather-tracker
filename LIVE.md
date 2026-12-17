@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-17 08:15 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-17 08:25 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -15,18 +15,18 @@ Checked 48 complete ladders. Locked-in profit available on 0.
 | KXHIGHTBOS-26DEC17 | 6 | 1.00 | 0.81 | $-0.31 | - |
 | KXHIGHMIA-26DEC17 | 6 | 1.02 | 0.82 | $-0.58 | - |
 | KXHIGHAUS-26DEC17 | 6 | 1.08 | 0.92 | $-1.20 | - |
-| KXHIGHNY-26DEC17 | 6 | 1.08 | 0.94 | $-1.21 | - |
 | KXLOWTLAX-26DEC17 | 6 | 1.07 | 0.37 | $-1.23 | - |
 | KXHIGHTLV-26DEC17 | 6 | 1.09 | 0.92 | $-1.27 | - |
+| KXHIGHNY-26DEC17 | 6 | 1.10 | 0.90 | $-1.42 | - |
 | KXHIGHTMIN-26DEC17 | 6 | 1.12 | 0.83 | $-1.58 | - |
 | KXHIGHTSATX-26DEC17 | 6 | 1.12 | 0.92 | $-1.58 | - |
 | KXHIGHCHI-26DEC17 | 6 | 1.12 | 0.93 | $-1.62 | - |
 | KXHIGHTSFO-26DEC17 | 6 | 1.11 | 0.90 | $-1.63 | - |
 | KXLOWTDAL-26DEC17 | 6 | 1.11 | 0.93 | $-1.65 | - |
-| KXHIGHLAX-26DEC17 | 6 | 1.13 | 0.89 | $-1.72 | - |
+| KXHIGHLAX-26DEC17 | 6 | 1.13 | 0.88 | $-1.72 | - |
 | KXHIGHDEN-26DEC17 | 6 | 1.13 | 0.87 | $-1.85 | - |
 | KXHIGHTDC-26DEC17 | 6 | 1.15 | 0.79 | $-1.85 | - |
-| KXHIGHTHOU-26DEC17 | 6 | 1.14 | 0.88 | $-1.87 | - |
+| KXHIGHTDAL-26DEC17 | 6 | 1.16 | 0.91 | $-1.98 | - |
 
 ## Today's brackets vs observations
 
@@ -89,8 +89,8 @@ Station KNYC: so far high 37.9°F, low 37.9°F, now 37.9°F at 02:51 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 40° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 41° to 42° | 0.06 / 0.08 | 0.94 |  |  |  |
-| 43° to 44° | 0.59 / 0.65 | 0.41 |  |  |  |
+| 41° to 42° | 0.06 / 0.10 | 0.94 |  |  |  |
+| 43° to 44° | 0.55 / 0.65 | 0.45 |  |  |  |
 | 45° to 46° | 0.28 / 0.31 | 0.72 |  |  |  |
 | 47° to 48° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 49° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -181,7 +181,7 @@ Station KHOU: so far high 57.0°F, low 55.0°F, now 57.0°F at 01:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 58° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 59° to 60° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 61° to 62° | 0.08 / 0.11 | 0.92 |  |  |  |
+| 61° to 62° | 0.08 / 0.13 | 0.92 |  |  |  |
 | 63° to 64° | 0.45 / 0.55 | 0.55 |  |  |  |
 | 65° to 66° | 0.35 / 0.44 | 0.65 |  |  |  |
 | 67° or above | 0.00 / 0.02 | 1.00 |  |  |  |
@@ -364,7 +364,7 @@ Station KDEN: so far high 26.1°F, low 26.1°F, now 26.1°F at 00:53 local std (
 | 17° or below | 0.29 / 0.66 | 0.71 |  |  |  |
 | 18° to 19° | 0.02 / 0.42 | 0.98 |  |  |  |
 | 20° to 21° | 0.17 / 0.31 | 0.83 |  |  |  |
-| 22° to 23° | 0.02 / 0.16 | 0.98 |  |  |  |
+| 22° to 23° | 0.02 / 0.19 | 0.98 |  |  |  |
 | 24° to 25° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 26° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
