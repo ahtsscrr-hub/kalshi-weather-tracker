@@ -198,3 +198,10 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T08:53:00Z","raw":"METAR KDEN 170853Z 18006KT 10SM CLR M06/M14 A3011 RMK AO2 SLP210 T10561139 56013","station":"KDEN","temp_f":21.9,"ts":"2026-12-17T08:55:58Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T08:53:00Z","raw":"METAR KAUS 170853Z 30003KT 10SM CLR 09/M02 A3028 RMK AO2 SLP253 T00941017 53007","station":"KAUS","temp_f":48.9,"ts":"2026-12-17T08:55:58Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T08:53:00Z","raw":"METAR KDFW 170853Z 31012KT 10SM CLR 07/02 A3025 RMK AO2 SLP241 T00670017 53011","station":"KDFW","temp_f":44.1,"ts":"2026-12-17T08:55:58Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T08:54:00Z","raw":"METAR KBOS 170854Z 27014G23KT 10SM CLR 02/M07 A3006 RMK AO2 SLP177 T00171067 51054","station":"KBOS","temp_f":35.1,"ts":"2026-12-17T08:57:49Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T08:54:00Z","raw":"METAR KPHL 170854Z 26012KT 10SM CLR 02/M06 A3029 RMK AO2 SLP256 T00171061 51025","station":"KPHL","temp_f":35.1,"ts":"2026-12-17T08:57:49Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T08:53:00Z","raw":"METAR KTTN 170853Z AUTO 26005KT 10SM CLR 01/M04 A3024 RMK AO2 SLP236 T00061044 51025","station":"KTTN","temp_f":33.1,"ts":"2026-12-17T08:57:49Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T08:56:00Z","raw":"METAR KLAS 170856Z 25004KT 10SM FEW250 05/M04 A3025 RMK AO2 SLP243 T00501039 56001","station":"KLAS","temp_f":41.0,"ts":"2026-12-17T08:59:13Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T08:56:00Z","raw":"METAR KSFO 170856Z 30003KT 10SM CLR 09/08 A3023 RMK AO2 SLP237 T00940083 51005 $","station":"KSFO","temp_f":48.9,"ts":"2026-12-17T08:59:13Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T08:56:00Z","raw":"METAR KSDF 170856Z 13005KT 10SM FEW140 BKN170 01/M05 A3012 RMK AO2 SLP204 T00061050 56016","station":"KSDF","temp_f":33.1,"ts":"2026-12-17T08:59:13Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T09:00:00Z","raw":"SPECI KMIA 170900Z A3007 RMK AO2 RVRNO $","station":"KMIA","temp_f":null,"ts":"2026-12-17T09:03:12Z"}

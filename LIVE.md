@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-17 08:55 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-17 09:06 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -110,7 +110,7 @@ Station KNYC: so far high 37.9°F, low 37.0°F, now 37.0°F at 03:51 local std (
 
 ### Philadelphia: high on Thu Dec 17
 
-Station KPHL: so far high 37.0°F, low 35.1°F, now 35.1°F at 02:54 local std (3 readings). NWS hourly says the rest of the day peaks near 43°F.
+Station KPHL: so far high 37.0°F, low 35.1°F, now 35.1°F at 03:54 local std (4 readings). NWS hourly says the rest of the day peaks near 43°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -136,7 +136,7 @@ Station KATL: so far high 37.0°F, low 33.1°F, now 33.1°F at 03:52 local std (
 
 ### Boston: high on Thu Dec 17
 
-Station KBOS: so far high 35.1°F, low 35.1°F, now 35.1°F at 02:54 local std (3 readings). NWS hourly says the rest of the day peaks near 42°F.
+Station KBOS: so far high 35.1°F, low 35.1°F, now 35.1°F at 03:54 local std (4 readings). NWS hourly says the rest of the day peaks near 42°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -199,6 +199,19 @@ Station KHOU: so far high 57.0°F, low 54.0°F, now 54.0°F at 02:53 local std (
 | 65° to 66° | 0.35 / 0.44 | 0.65 |  |  |  |
 | 67° or above | 0.00 / 0.02 | 1.00 |  |  |  |
 
+### Las Vegas: high on Thu Dec 17
+
+Station KLAS: so far high 41.0°F, low 41.0°F, now 41.0°F at 00:56 local std (1 readings).
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 56° or below | 0.00 / 0.01 | 1.00 |  |  |  |
+| 57° to 58° | 0.23 / 0.28 | 0.77 |  |  |  |
+| 59° to 60° | 0.65 / 0.72 | 0.35 |  |  |  |
+| 61° to 62° | 0.04 / 0.06 | 0.96 |  |  |  |
+| 63° to 64° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 65° or above | 0.00 / 0.01 | 1.00 |  |  |  |
+
 ### Minneapolis: high on Thu Dec 17
 
 Station KMSP: so far high 30.0°F, low 30.0°F, now 30.0°F at 02:53 local std (5 readings). NWS hourly says the rest of the day peaks near 34°F.
@@ -240,7 +253,7 @@ Station KOKC: so far high 41.0°F, low 41.0°F, now 41.0°F at 02:52 local std (
 
 ### Phoenix: high on Thu Dec 17
 
-Station KPHX: so far high 51.1°F, low 48.9°F, now 48.9°F at 01:51 local std (2 readings).
+Station KPHX: so far high 51.1°F, low 48.9°F, now 48.9°F at 01:51 local std (2 readings). NWS hourly says the rest of the day peaks near 71°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -279,7 +292,7 @@ Station KSAT: so far high 48.9°F, low 43.0°F, now 43.0°F at 02:51 local std (
 
 ### Louisville: high on Thu Dec 17
 
-Station KSDF: so far high 32.0°F, low 32.0°F, now 32.0°F at 02:56 local std (3 readings). NWS hourly says the rest of the day peaks near 39°F.
+Station KSDF: so far high 33.1°F, low 32.0°F, now 33.1°F at 03:56 local std (4 readings). NWS hourly says the rest of the day peaks near 39°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -303,9 +316,22 @@ Station KSEA: so far high 45.0°F, low 45.0°F, now 45.0°F at 00:53 local std (
 | 53° to 54° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 55° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
+### San Francisco (SFO): high on Thu Dec 17
+
+Station KSFO: so far high 48.9°F, low 48.9°F, now 48.9°F at 00:56 local std (1 readings).
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 56° or below | 0.06 / 0.14 | 0.94 |  |  |  |
+| 57° to 58° | 0.39 / 0.43 | 0.61 |  |  |  |
+| 59° to 60° | 0.39 / 0.44 | 0.61 |  |  |  |
+| 61° to 62° | 0.06 / 0.08 | 0.94 |  |  |  |
+| 63° to 64° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 65° or above | 0.00 / 0.01 | 1.00 |  |  |  |
+
 ### Trenton: high on Thu Dec 17
 
-Station KTTN: so far high 35.1°F, low 34.0°F, now 34.0°F at 02:53 local std (3 readings). NWS hourly says the rest of the day peaks near 42°F.
+Station KTTN: so far high 35.1°F, low 33.1°F, now 33.1°F at 03:53 local std (4 readings). NWS hourly says the rest of the day peaks near 42°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -344,7 +370,7 @@ Station KAUS: so far high 52.0°F, low 48.9°F, now 48.9°F at 02:53 local std (
 
 ### Boston: low on Thu Dec 17
 
-Station KBOS: so far high 35.1°F, low 35.1°F, now 35.1°F at 02:54 local std (3 readings). NWS hourly says the rest of the day bottoms near 33°F.
+Station KBOS: so far high 35.1°F, low 35.1°F, now 35.1°F at 03:54 local std (4 readings). NWS hourly says the rest of the day bottoms near 33°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -446,6 +472,19 @@ Station KLAX: so far high 62.1°F, low 62.1°F, now 62.1°F at 00:53 local std (
 | 52° to 53° | 0.02 / 0.23 | 0.98 |  |  |  |
 | 54° or above | 0.01 / 0.02 | 0.99 |  |  |  |
 
+### Las Vegas: low on Thu Dec 17
+
+Station KLAS: so far high 41.0°F, low 41.0°F, now 41.0°F at 00:56 local std (1 readings).
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 33° or below | 0.00 / 0.02 | 1.00 |  |  |  |
+| 34° to 35° | 0.00 / 0.02 | 1.00 |  |  |  |
+| 36° to 37° | 0.02 / 0.27 | 0.98 |  |  |  |
+| 38° to 39° | 0.02 / 0.98 | 0.98 |  |  |  |
+| 40° to 41° | 0.12 / 0.14 | 0.88 |  |  |  |
+| 42° or above | 0.00 / 0.02 | 1.00 | DEAD | low already 41.0° |  |
+
 ### Miami: low on Thu Dec 17
 
 Station KMIA: so far high 73.9°F, low 72.0°F, now 73.9°F at 03:53 local std (4 readings). NWS hourly says the rest of the day bottoms near 71°F.
@@ -480,7 +519,7 @@ Station KMSY: so far high 53.1°F, low 51.1°F, now 53.1°F at 02:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 40° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 41° to 42° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 43° to 44° | 0.05 / 0.55 | 0.95 |  |  |  |
+| 43° to 44° | 0.02 / 0.55 | 0.98 |  |  |  |
 | 45° to 46° | 0.15 / 0.65 | 0.85 |  |  |  |
 | 47° to 48° | 0.25 / 0.65 | 0.75 |  |  |  |
 | 49° or above | 0.01 / 0.65 | 0.99 |  |  |  |
@@ -513,7 +552,7 @@ Station KOKC: so far high 41.0°F, low 41.0°F, now 41.0°F at 02:52 local std (
 
 ### Philadelphia: low on Thu Dec 17
 
-Station KPHL: so far high 37.0°F, low 35.1°F, now 35.1°F at 02:54 local std (3 readings). NWS hourly says the rest of the day bottoms near 30°F.
+Station KPHL: so far high 37.0°F, low 35.1°F, now 35.1°F at 03:54 local std (4 readings). NWS hourly says the rest of the day bottoms near 30°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -526,16 +565,16 @@ Station KPHL: so far high 37.0°F, low 35.1°F, now 35.1°F at 02:54 local std (
 
 ### Phoenix: low on Thu Dec 17
 
-Station KPHX: so far high 51.1°F, low 48.9°F, now 48.9°F at 01:51 local std (2 readings).
+Station KPHX: so far high 51.1°F, low 48.9°F, now 48.9°F at 01:51 local std (2 readings). NWS hourly says the rest of the day bottoms near 42°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 37° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 38° to 39° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 40° to 41° | 0.01 / 0.03 | 0.99 |  |  |  |
-| 42° to 43° | 0.10 / 0.45 | 0.90 |  |  |  |
-| 44° to 45° | 0.40 / 0.60 | 0.60 |  |  |  |
-| 46° or above | 0.15 / 0.76 | 0.85 |  |  |  |
+| 42° to 43° | 0.02 / 0.45 | 0.98 |  |  |  |
+| 44° to 45° | 0.02 / 0.60 | 0.98 |  |  |  |
+| 46° or above | 0.01 / 0.76 | 0.99 |  |  |  |
 
 ### San Diego: low on Thu Dec 17
 
@@ -565,7 +604,7 @@ Station KSAT: so far high 48.9°F, low 43.0°F, now 43.0°F at 02:51 local std (
 
 ### Louisville: low on Thu Dec 17
 
-Station KSDF: so far high 32.0°F, low 32.0°F, now 32.0°F at 02:56 local std (3 readings). NWS hourly says the rest of the day bottoms near 31°F.
+Station KSDF: so far high 33.1°F, low 32.0°F, now 33.1°F at 03:56 local std (4 readings). NWS hourly says the rest of the day bottoms near 31°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -589,9 +628,22 @@ Station KSEA: so far high 45.0°F, low 45.0°F, now 45.0°F at 00:53 local std (
 | 42° to 43° | 0.02 / 0.98 | 0.98 |  |  |  |
 | 44° or above | 0.25 / 0.30 | 0.75 |  |  |  |
 
+### San Francisco (SFO): low on Thu Dec 17
+
+Station KSFO: so far high 48.9°F, low 48.9°F, now 48.9°F at 00:56 local std (1 readings).
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 41° or below | 0.00 / 0.02 | 1.00 |  |  |  |
+| 42° to 43° | 0.01 / 0.11 | 0.99 |  |  |  |
+| 44° to 45° | 0.02 / 0.64 | 0.98 |  |  |  |
+| 46° to 47° | 0.31 / 0.73 | 0.69 |  |  |  |
+| 48° to 49° | 0.01 / 0.04 | 0.99 |  |  |  |
+| 50° or above | 0.00 / 0.02 | 1.00 | DEAD | low already 48.9° |  |
+
 ### Trenton: low on Thu Dec 17
 
-Station KTTN: so far high 35.1°F, low 34.0°F, now 34.0°F at 02:53 local std (3 readings). NWS hourly says the rest of the day bottoms near 27°F.
+Station KTTN: so far high 35.1°F, low 33.1°F, now 33.1°F at 03:53 local std (4 readings). NWS hourly says the rest of the day bottoms near 27°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
