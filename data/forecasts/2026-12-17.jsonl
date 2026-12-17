@@ -5670,3 +5670,7 @@
 {"city":"TTN","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-17T21:22:06Z","value":25.0}
 {"city":"TTN","kind":"high","n_hours":24,"source":"nws_hourly","target":"2026-12-20","ts":"2026-12-17T21:22:06Z","value":44.0}
 {"city":"TTN","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-20","ts":"2026-12-17T21:22:06Z","value":20.0}
+{"city":"PHL","kind":"low","n_hours":8,"source":"nws_hourly","target":"2026-12-17","ts":"2026-12-17T21:53:44Z","value":34.0}
+{"city":"PHL","kind":"high","n_hours":24,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-17T21:53:44Z","value":48.0}
+{"city":"PHL","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-17T21:53:44Z","value":29.0}
+{"city":"PHL","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-19","ts":"2026-12-17T21:53:44Z","value":30.0}
