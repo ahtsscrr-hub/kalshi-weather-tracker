@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-17 12:07 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-17 12:17 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `fade_blend_edge`**, $46.22 on $2,063.78 put in across 289 settled bets (+2.2% ± 4%), not yet distinguishable from breaking even. Take the opposite side of every blend_edge bet, at the ask.
 
@@ -90,7 +90,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_edge` | 589 | $1,793.30 | $71.91 | $138.45 (480 bets) | 32% | 23% | 62% | 11.7% |
 | `blend_obs_edge` | 580 | $1,774.50 | $71.31 | $136.65 (471 bets) | 32% | 23% | 60% | 11.7% |
 | `blend_safe_no` | 27 | $239.50 | $1.64 | $5.90 (14 bets) | 89% | 77% | 98% | 3.1% |
-| `blend_maker` | 275 | $868.70 | $10.38 | -$95.90 | 32% | 26% | 67% | -9.8% |
+| `blend_maker` | 278 | $880.20 | $10.50 | -$96.05 | 32% | 26% | 67% | -9.7% |
 | `calib_edge` | 447 | $1,145.50 | $49.14 | $83.35 | 27% | 21% | 39% | 11.6% |
 | `fade_nws_edge` | 415 | $2,895.60 | $52.72 | $128.35 | 71% | 70% | 30% | 6.3% |
 | `fade_blend_edge` | 433 | $3,094.80 | $52.67 | $129.00 | 73% | 73% | 38% | 5.9% |
@@ -98,7 +98,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `live_likely_yes` | 14 | $56.70 | $0.85 | $2.90 (11 bets) | 41% | 42% | - | 6.6% |
 | `ladder_arb` | 36 | $57.50 | $2.15 | $4.85 | 17% | 17% | - | 12.2% |
 
-Maker orders: 531 placed, 275 filled, 239 expired unfilled, 17 still resting (fill rate 54% of decided orders).
+Maker orders: 531 placed, 278 filled, 239 expired unfilled, 14 still resting (fill rate 54% of decided orders).
 
 ## Bias correction by station
 
@@ -307,7 +307,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 7 | 2026-12-17 | 23252 |
+| kalshi | 7 | 2026-12-17 | 23693 |
 | forecasts | 7 | 2026-12-17 | 3901 |
 | obs | 7 | 2026-12-17 | 283 |
 
