@@ -1662,6 +1662,11 @@
   "status": "filled",
   "ts": "2026-12-16T13:35:37Z"
  },
+ "blend_maker|KXLOWTMIA-26DEC17|D-1_evening|KXLOWTMIA-26DEC17-B69.5": {
+  "ask_seen": 0.42,
+  "status": "filled",
+  "ts": "2026-12-17T01:32:17Z"
+ },
  "blend_maker|KXLOWTMIN-26DEC12|D-1_evening|KXLOWTMIN-26DEC12-B25.5": {
   "ask_seen": 0.6,
   "status": "filled",
