@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-17 08:25 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-17 08:35 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -32,7 +32,7 @@ Checked 48 complete ladders. Locked-in profit available on 0.
 
 ### Austin (Bergstrom): high on Thu Dec 17
 
-Station KAUS: so far high 52.0°F, low 52.0°F, now 52.0°F at 01:53 local std (2 readings).
+Station KAUS: so far high 52.0°F, low 52.0°F, now 52.0°F at 01:53 local std (2 readings). NWS hourly says the rest of the day peaks near 60°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -58,7 +58,7 @@ Station KMDW: so far high 30.9°F, low 30.9°F, now 30.9°F at 01:53 local std (
 
 ### Denver: high on Thu Dec 17
 
-Station KDEN: so far high 26.1°F, low 26.1°F, now 26.1°F at 00:53 local std (1 readings).
+Station KDEN: so far high 26.1°F, low 26.1°F, now 26.1°F at 00:53 local std (1 readings). NWS hourly says the rest of the day peaks near 49°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -208,7 +208,7 @@ Station KMSY: so far high 51.1°F, low 51.1°F, now 51.1°F at 01:53 local std (
 | 58° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 59° to 60° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 61° to 62° | 0.02 / 0.03 | 0.98 |  |  |  |
-| 63° to 64° | 0.08 / 0.41 | 0.92 |  |  |  |
+| 63° to 64° | 0.08 / 0.45 | 0.92 |  |  |  |
 | 65° to 66° | 0.40 / 0.62 | 0.60 |  |  |  |
 | 67° or above | 0.06 / 0.19 | 0.94 |  |  |  |
 
@@ -257,9 +257,9 @@ Station KSDF: so far high 32.0°F, low 32.0°F, now 32.0°F at 02:56 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 40° or below | 0.04 / 0.62 | 0.96 |  |  |  |
+| 40° or below | 0.04 / 0.74 | 0.96 |  |  |  |
 | 41° to 42° | 0.36 / 0.59 | 0.64 |  |  |  |
-| 43° to 44° | 0.03 / 0.55 | 0.97 |  |  |  |
+| 43° to 44° | 0.02 / 0.73 | 0.98 |  |  |  |
 | 45° to 46° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 47° to 48° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 49° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -288,11 +288,11 @@ Station KATL: so far high 37.0°F, low 35.1°F, now 35.1°F at 02:52 local std (
 | 27° to 28° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 29° to 30° | 0.01 / 0.70 | 0.99 |  |  |  |
 | 31° to 32° | 0.02 / 0.72 | 0.98 |  |  |  |
-| 33° or above | 0.31 / 0.98 | 0.69 |  |  |  |
+| 33° or above | 0.07 / 0.98 | 0.93 |  |  |  |
 
 ### Austin (Bergstrom): low on Thu Dec 17
 
-Station KAUS: so far high 52.0°F, low 52.0°F, now 52.0°F at 01:53 local std (2 readings).
+Station KAUS: so far high 52.0°F, low 52.0°F, now 52.0°F at 01:53 local std (2 readings). NWS hourly says the rest of the day bottoms near 38°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -357,7 +357,7 @@ Station KDCA: so far high 35.1°F, low 33.1°F, now 33.1°F at 02:52 local std (
 
 ### Denver: low on Thu Dec 17
 
-Station KDEN: so far high 26.1°F, low 26.1°F, now 26.1°F at 00:53 local std (1 readings).
+Station KDEN: so far high 26.1°F, low 26.1°F, now 26.1°F at 00:53 local std (1 readings). NWS hourly says the rest of the day bottoms near 17°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
