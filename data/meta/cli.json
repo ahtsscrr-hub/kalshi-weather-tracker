@@ -1758,7 +1758,7 @@
  },
  "ATL|2026-12-16": {
   "high": 49,
-  "issued": "2026-12-16T21:39:00+00:00",
+  "issued": "2026-12-17T01:34:00+00:00",
   "low": 30,
   "prelim": true,
   "src": "nws_cli"
@@ -42465,6 +42465,7 @@
  "prod:5e860ba8-fc4c-4dad-88c1-fd2a33c29119": 1,
  "prod:5ec9d0a9-1838-4952-95a4-d7bbe592e1e3": 1,
  "prod:5ef27865-2eed-4053-ad95-ee914baca673": 1,
+ "prod:61d8f08d-0e8d-4018-8de0-98417c10d796": 1,
  "prod:62bb89f1-0007-4763-be53-f8d88b1f3e09": 1,
  "prod:62d2eff3-ef0b-4cdc-ab4d-3ebf800491c3": 1,
  "prod:6519bc7c-efb0-4e0e-9a06-80804038c193": 1,
