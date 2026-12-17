@@ -230,3 +230,4 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T09:56:00Z","raw":"METAR KLAS 170956Z 18005KT 10SM FEW250 05/M04 A3025 RMK AO2 SLP242 T00501039","station":"KLAS","temp_f":41.0,"ts":"2026-12-17T09:59:33Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T09:56:00Z","raw":"METAR KSDF 170956Z 13008KT 10SM BKN150 OVC170 02/M04 A3008 RMK AO2 SLP189 T00171039","station":"KSDF","temp_f":35.1,"ts":"2026-12-17T09:59:33Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T09:56:00Z","raw":"METAR KSFO 170956Z 33004KT 10SM CLR 09/08 A3024 RMK AO2 SLP241 T00890078 $","station":"KSFO","temp_f":48.0,"ts":"2026-12-17T09:59:33Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T10:43:00Z","raw":"SPECI KMSP 171043Z 33008KT 9SM SCT024 OVC047 00/M02 A2996 RMK AO2 T00001022 $","station":"KMSP","temp_f":32.0,"ts":"2026-12-17T10:46:42Z"}
