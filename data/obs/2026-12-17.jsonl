@@ -250,3 +250,8 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T10:53:00Z","raw":"METAR KLAX 171053Z 03007KT 10SM CLR 14/M03 A3009 RMK AO2 SLP186 T01441033 $","station":"KLAX","temp_f":57.9,"ts":"2026-12-17T10:56:42Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T10:53:00Z","raw":"METAR KMIA 171053Z 06005KT 5SM +RA OVC021 24/19 A3010 RMK AO2 SLP192 T02330189 PNO $","station":"KMIA","temp_f":73.9,"ts":"2026-12-17T10:56:42Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T10:53:00Z","raw":"METAR KAUS 171053Z 34009KT 10SM CLR 08/01 A3029 RMK AO2 SLP258 T00830006","station":"KAUS","temp_f":46.9,"ts":"2026-12-17T10:56:42Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T10:54:00Z","raw":"METAR KBOS 171054Z 26015G27KT 10SM CLR 02/M06 A3012 RMK AO2 PK WND 25029/1035 SLP198 T00171061","station":"KBOS","temp_f":35.1,"ts":"2026-12-17T10:58:33Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T10:54:00Z","raw":"METAR KPHL 171054Z 25007KT 10SM FEW250 01/M06 A3032 RMK AO2 SLP265 T00061056","station":"KPHL","temp_f":33.1,"ts":"2026-12-17T10:58:33Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T10:56:00Z","raw":"METAR KLAS 171056Z 24003KT 10SM FEW250 05/M04 A3025 RMK AO2 SLP241 T00501044","station":"KLAS","temp_f":41.0,"ts":"2026-12-17T10:59:56Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T10:56:00Z","raw":"METAR KSDF 171056Z 13007KT 10SM BKN140 01/M03 A3005 RMK AO2 SLP181 T00111033","station":"KSDF","temp_f":34.0,"ts":"2026-12-17T10:59:56Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-17T10:56:00Z","raw":"METAR KSFO 171056Z 00000KT 10SM CLR 09/08 A3025 RMK AO2 SLP244 T00890083 $","station":"KSFO","temp_f":48.0,"ts":"2026-12-17T10:59:56Z"}
