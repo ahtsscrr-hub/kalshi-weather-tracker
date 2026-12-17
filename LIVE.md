@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-17 05:17 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-17 05:27 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -13,20 +13,20 @@ Checked 78 complete ladders. Locked-in profit available on 0.
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | KXHIGHTLV-26DEC17 | 6 | 0.99 | 0.93 | $-0.26 | - |
-| KXHIGHTMIN-26DEC17 | 6 | 1.01 | 0.93 | $-0.52 | - |
 | KXHIGHTSATX-26DEC17 | 6 | 1.02 | 0.95 | $-0.53 | - |
-| KXHIGHTATL-26DEC17 | 6 | 1.00 | 0.94 | $-0.57 | - |
 | KXHIGHTTTN-26DEC17 | 6 | 1.02 | 0.96 | $-0.57 | - |
 | KXHIGHCHI-26DEC16 | 6 | 1.05 | 0.99 | $-0.60 | - |
 | KXHIGHLAX-26DEC17 | 6 | 1.02 | 0.95 | $-0.60 | - |
+| KXHIGHTMIN-26DEC17 | 6 | 1.02 | 0.92 | $-0.62 | - |
 | KXHIGHAUS-26DEC17 | 6 | 1.03 | 0.97 | $-0.66 | - |
-| KXLOWTLAX-26DEC17 | 6 | 1.02 | 0.87 | $-0.73 | - |
 | KXLOWTAUS-26DEC17 | 6 | 1.02 | 0.83 | $-0.76 | $-2.19 |
-| KXHIGHMIA-26DEC17 | 6 | 1.03 | 0.95 | $-0.77 | - |
-| KXLOWTDC-26DEC17 | 6 | 1.05 | 0.64 | $-0.87 | - |
-| KXHIGHTSEA-26DEC17 | 6 | 1.05 | 0.96 | $-0.89 | - |
+| KXHIGHTATL-26DEC17 | 6 | 1.02 | 0.94 | $-0.77 | - |
+| KXHIGHTSEA-26DEC17 | 6 | 1.04 | 0.96 | $-0.79 | - |
+| KXHIGHTDC-26DEC17 | 6 | 1.05 | 0.94 | $-0.84 | - |
+| KXHIGHTPHX-26DEC17 | 6 | 1.04 | 0.96 | $-0.84 | - |
+| KXLOWTSFO-26DEC17 | 6 | 1.04 | 0.86 | $-0.89 | - |
 | KXHIGHTSFO-26DEC17 | 6 | 1.04 | 0.93 | $-0.91 | - |
-| KXHIGHCHI-26DEC17 | 6 | 1.05 | 0.97 | $-0.93 | - |
+| KXHIGHNY-26DEC17 | 6 | 1.05 | 0.99 | $-0.92 | - |
 
 ## Today's brackets vs observations
 
@@ -128,8 +128,8 @@ Station KMSP: so far high 30.0°F, low 14.0°F, now 28.9°F at 22:53 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 28° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 30.0° |  |
-| 29° to 30° | 0.66 / 0.93 | 0.34 |  |  |  |
-| 31° to 32° | 0.08 / 0.28 | 0.92 |  |  |  |
+| 29° to 30° | 0.67 / 0.95 | 0.33 |  |  |  |
+| 31° to 32° | 0.07 / 0.26 | 0.93 |  |  |  |
 | 33° to 34° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 35° to 36° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -208,7 +208,7 @@ Station KSEA: so far high 44.1°F, low 37.9°F, now 44.1°F at 20:53 local std (
 | 41° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 44.1° |  |
 | 42° to 43° | 0.00 / 0.01 | 1.00 | DEAD | high already 44.1° |  |
 | 44° to 45° | 0.91 / 0.97 | 0.09 |  |  |  |
-| 46° to 47° | 0.02 / 0.09 | 0.98 |  |  |  |
+| 46° to 47° | 0.02 / 0.07 | 0.98 |  |  |  |
 | 48° to 49° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 50° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
@@ -218,10 +218,10 @@ Station KSFO: so far high 55.9°F, low 43.0°F, now 54.0°F at 20:56 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 56° or below | 0.02 / 0.03 | 0.98 |  |  |  |
-| 57° to 58° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 59° to 60° | 0.86 / 0.88 | 0.14 |  |  |  |
-| 61° to 62° | 0.09 / 0.14 | 0.91 |  |  |  |
+| 56° or below | 0.03 / 0.04 | 0.97 |  |  |  |
+| 57° to 58° | 0.03 / 0.06 | 0.97 |  |  |  |
+| 59° to 60° | 0.75 / 0.85 | 0.25 |  |  |  |
+| 61° to 62° | 0.11 / 0.17 | 0.89 |  |  |  |
 | 63° to 64° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 65° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
