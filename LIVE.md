@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-17 05:37 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-17 05:47 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -12,21 +12,21 @@ Checked 78 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| KXHIGHTMIN-26DEC17 | 6 | 0.98 | 0.91 | $-0.21 | - |
+| KXHIGHTTTN-26DEC17 | 6 | 0.98 | 0.92 | $-0.16 | - |
+| KXHIGHTMIN-26DEC17 | 6 | 0.99 | 0.91 | $-0.31 | - |
 | KXHIGHTSATX-26DEC17 | 6 | 1.00 | 0.93 | $-0.32 | - |
 | KXHIGHTLV-26DEC17 | 6 | 1.00 | 0.94 | $-0.36 | - |
-| KXHIGHTTTN-26DEC17 | 6 | 1.00 | 0.91 | $-0.37 | - |
 | KXHIGHTBOS-26DEC17 | 6 | 1.01 | 0.95 | $-0.42 | - |
-| KXHIGHLAX-26DEC17 | 6 | 1.01 | 0.95 | $-0.49 | - |
-| KXHIGHTDC-26DEC17 | 6 | 1.03 | 0.91 | $-0.64 | - |
-| KXHIGHTSFO-26DEC16 | 6 | 1.03 | 0.89 | $-0.64 | - |
+| KXHIGHCHI-26DEC16 | 6 | 1.05 | 0.98 | $-0.57 | - |
+| KXHIGHLAX-26DEC17 | 6 | 1.02 | 0.95 | $-0.60 | - |
 | KXHIGHAUS-26DEC17 | 6 | 1.03 | 0.97 | $-0.66 | - |
-| KXHIGHCHI-26DEC16 | 6 | 1.06 | 1.00 | $-0.71 | - |
-| KXHIGHCHI-26DEC17 | 6 | 1.03 | 0.96 | $-0.72 | - |
+| KXHIGHCHI-26DEC17 | 6 | 1.03 | 0.95 | $-0.72 | - |
 | KXHIGHTPHX-26DEC17 | 6 | 1.03 | 0.96 | $-0.74 | - |
-| KXHIGHMIA-26DEC17 | 6 | 1.03 | 0.96 | $-0.77 | - |
 | KXHIGHTSEA-26DEC17 | 6 | 1.04 | 0.96 | $-0.79 | - |
 | KXHIGHNY-26DEC17 | 6 | 1.04 | 0.98 | $-0.81 | - |
+| KXHIGHTSEA-26DEC16 | 6 | 1.07 | 0.93 | $-0.81 | - |
+| KXHIGHTMIN-26DEC16 | 6 | 1.07 | 0.94 | $-0.82 | - |
+| KXHIGHMIA-26DEC17 | 6 | 1.04 | 0.98 | $-0.87 | - |
 
 ## Today's brackets vs observations
 
@@ -50,8 +50,8 @@ Station KMDW: so far high 30.9°F, low 18.0°F, now 30.0°F at 22:53 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 30° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 31° to 32° | 0.96 / 0.97 | 0.04 |  |  |  |
-| 33° to 34° | 0.04 / 0.05 | 0.96 |  |  |  |
+| 31° to 32° | 0.97 / 0.99 | 0.03 |  |  |  |
+| 33° to 34° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 35° to 36° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 39° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -128,8 +128,8 @@ Station KMSP: so far high 30.0°F, low 14.0°F, now 28.9°F at 22:53 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 28° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 30.0° |  |
-| 29° to 30° | 0.70 / 0.91 | 0.30 |  |  |  |
-| 31° to 32° | 0.08 / 0.18 | 0.92 |  |  |  |
+| 29° to 30° | 0.89 / 0.96 | 0.11 |  |  |  |
+| 31° to 32° | 0.05 / 0.07 | 0.95 |  |  |  |
 | 33° to 34° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 35° to 36° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -149,7 +149,7 @@ Station KMSY: so far high 57.9°F, low 36.0°F, now 51.1°F at 22:53 local std (
 
 ### Oklahoma City: high on Wed Dec 16
 
-Station KOKC: so far high 51.1°F, low 30.9°F, now 43.0°F at 22:52 local std (21 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 42°F.
+Station KOKC: so far high 51.1°F, low 30.9°F, now 43.0°F at 23:38 local std (22 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day peaks near 42°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -208,7 +208,7 @@ Station KSEA: so far high 44.1°F, low 37.9°F, now 44.1°F at 20:53 local std (
 | 41° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 44.1° |  |
 | 42° to 43° | 0.00 / 0.01 | 1.00 | DEAD | high already 44.1° |  |
 | 44° to 45° | 0.92 / 0.97 | 0.08 |  |  |  |
-| 46° to 47° | 0.02 / 0.06 | 0.98 |  |  |  |
+| 46° to 47° | 0.01 / 0.06 | 0.99 |  |  |  |
 | 48° to 49° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 50° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
@@ -218,10 +218,10 @@ Station KSFO: so far high 55.9°F, low 43.0°F, now 54.0°F at 20:56 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 56° or below | 0.04 / 0.06 | 0.96 |  |  |  |
-| 57° to 58° | 0.12 / 0.20 | 0.88 |  |  |  |
-| 59° to 60° | 0.72 / 0.73 | 0.28 |  |  |  |
-| 61° to 62° | 0.01 / 0.02 | 0.99 |  |  |  |
+| 56° or below | 0.04 / 0.07 | 0.96 |  |  |  |
+| 57° to 58° | 0.08 / 0.13 | 0.92 |  |  |  |
+| 59° to 60° | 0.73 / 0.79 | 0.27 |  |  |  |
+| 61° to 62° | 0.03 / 0.09 | 0.97 |  |  |  |
 | 63° to 64° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 65° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
@@ -344,7 +344,7 @@ Station KMSY: so far high 57.9°F, low 36.0°F, now 51.1°F at 22:53 local std (
 
 ### Oklahoma City: low on Wed Dec 16
 
-Station KOKC: so far high 51.1°F, low 30.9°F, now 43.0°F at 22:52 local std (21 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day bottoms near 42°F.
+Station KOKC: so far high 51.1°F, low 30.9°F, now 43.0°F at 23:38 local std (22 readings, day not fully covered yet so no LIKELY flags). NWS hourly says the rest of the day bottoms near 42°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
