@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-17 09:26 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-17 09:36 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -71,7 +71,7 @@ Station KDEN: so far high 26.1°F, low 21.9°F, now 21.9°F at 01:53 local std (
 
 ### Los Angeles (LAX): high on Thu Dec 17
 
-Station KLAX: so far high 62.1°F, low 62.1°F, now 62.1°F at 00:53 local std (1 readings).
+Station KLAX: so far high 62.1°F, low 62.1°F, now 62.1°F at 00:53 local std (1 readings). NWS hourly says the rest of the day peaks near 75°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -318,7 +318,7 @@ Station KSEA: so far high 45.0°F, low 45.0°F, now 45.0°F at 00:53 local std (
 
 ### San Francisco (SFO): high on Thu Dec 17
 
-Station KSFO: so far high 48.9°F, low 48.9°F, now 48.9°F at 00:56 local std (1 readings).
+Station KSFO: so far high 48.9°F, low 48.9°F, now 48.9°F at 00:56 local std (1 readings). NWS hourly says the rest of the day peaks near 58°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -461,7 +461,7 @@ Station KHOU: so far high 57.0°F, low 54.0°F, now 54.0°F at 02:53 local std (
 
 ### Los Angeles (LAX): low on Thu Dec 17
 
-Station KLAX: so far high 62.1°F, low 62.1°F, now 62.1°F at 00:53 local std (1 readings).
+Station KLAX: so far high 62.1°F, low 62.1°F, now 62.1°F at 00:53 local std (1 readings). NWS hourly says the rest of the day bottoms near 52°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -630,7 +630,7 @@ Station KSEA: so far high 45.0°F, low 45.0°F, now 45.0°F at 00:53 local std (
 
 ### San Francisco (SFO): low on Thu Dec 17
 
-Station KSFO: so far high 48.9°F, low 48.9°F, now 48.9°F at 00:56 local std (1 readings).
+Station KSFO: so far high 48.9°F, low 48.9°F, now 48.9°F at 00:56 local std (1 readings). NWS hourly says the rest of the day bottoms near 46°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
