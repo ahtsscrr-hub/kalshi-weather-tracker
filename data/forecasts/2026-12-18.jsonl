@@ -4260,3 +4260,5 @@
 {"city":"LAS","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-20","ts":"2026-12-18T09:35:46Z","value":40.0}
 {"city":"LAS","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-21","ts":"2026-12-18T09:35:46Z","value":43.0}
 {"city":"SAT","kind":"low","n_hours":21,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-18T09:35:46Z","value":38.0}
+{"city":"AUS","kind":"low","n_hours":22,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-18T09:46:29Z","value":32.0}
+{"city":"LAS","kind":"low","source":"nws_grid","target":"2026-12-20","ts":"2026-12-18T09:46:29Z","value":40.0}
