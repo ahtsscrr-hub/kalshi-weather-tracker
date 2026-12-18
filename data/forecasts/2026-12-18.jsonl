@@ -4650,3 +4650,4 @@
 {"city":"TTN","kind":"high","source":"om_gem","target":"2026-12-18","ts":"2026-12-18T10:47:00Z","value":45.2}
 {"city":"TTN","kind":"low","source":"om_gem","target":"2026-12-18","ts":"2026-12-18T10:47:00Z","value":23.7}
 {"city":"TTN","kind":"low","source":"om_gem","target":"2026-12-19","ts":"2026-12-18T10:47:00Z","value":23.5}
+{"city":"OKC","kind":"low","source":"nws_grid","target":"2026-12-18","ts":"2026-12-18T11:17:19Z","value":30.0}
