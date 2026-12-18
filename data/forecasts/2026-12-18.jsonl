@@ -5142,3 +5142,4 @@
 {"city":"PHX","kind":"high","source":"om_nbm","target":"2026-12-19","ts":"2026-12-18T12:17:53Z","value":71.7}
 {"city":"SFO","kind":"high","source":"om_nbm","target":"2026-12-19","ts":"2026-12-18T12:17:53Z","value":61.3}
 {"city":"LAS","kind":"high","source":"om_nbm","target":"2026-12-19","ts":"2026-12-18T12:17:53Z","value":64.4}
+{"city":"SAT","kind":"low","n_hours":18,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-18T12:48:16Z","value":38.0}
