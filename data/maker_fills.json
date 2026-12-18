@@ -1748,6 +1748,10 @@
   "status": "filled",
   "ts": "2026-12-18T12:27:26Z"
  },
+ "blend_maker|KXLOWTBOS-26DEC19|D-1_evening|KXLOWTBOS-26DEC19-B29.5": {
+  "status": "expired",
+  "ts": "2026-12-18T21:41:39Z"
+ },
  "blend_maker|KXLOWTCHI-26DEC12|D-1_evening|KXLOWTCHI-26DEC12-B38.5": {
   "ask_seen": 0.44,
   "status": "filled",
