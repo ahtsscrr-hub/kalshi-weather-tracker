@@ -32,7 +32,7 @@ jobs:
           # Push helper: our commit wins any conflict (only one watcher writes at a time,
           # so a conflict means a hand-off overlap of a minute or two).
           push() {
-            git add -A data REPORT.md LIVE.md
+            git add -A data REPORT.md LIVE.md LAG.md
             git diff --cached --quiet && return 0
             git commit -qm "data: $(date -u +%Y-%m-%dT%H:%MZ)"
             for k in 1 2 3; do

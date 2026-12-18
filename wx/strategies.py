@@ -246,6 +246,13 @@ def run_strategies(ctx):
             for b in [make_bet(m, "no", None)] if b]
     out["market_safe_no_97"] = (None, None, {}, bets, "buy NO on every bucket priced 97-99c")
 
+    # 2c. Long-shot fade: long shots tend to be overpriced in betting markets, so sell YES
+    #     (buy NO) on every bracket whose YES midpoint is under 10c
+    bets = [b for m in mk if m.get("yes_bid") is not None and m.get("yes_ask") is not None
+            and (m["yes_bid"] + m["yes_ask"]) / 2 < 0.10 and m.get("no_ask") and m["no_ask"] <= 0.99
+            for b in [make_bet(m, "no", None)] if b]
+    out["longshot_no"] = (None, None, {}, bets, "buy NO on every bracket whose YES midpoint is under 10c")
+
     # 3. NWS only
     nws = sources.get("nws_grid", sources.get("nws_text"))
     if nws is not None:

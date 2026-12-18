@@ -77,6 +77,9 @@ OPEN_METEO_MODELS = {
     "om_ecmwf": "ecmwf_ifs025",
     "om_icon": "icon_seamless",
     "om_gem": "gem_seamless",
+    # gfs_seamless blends HRRR into its first hours over the US, so it tracks om_hrrr closely;
+    # pure GFS is added separately
+    "om_gfs_global": "gfs_global",
 }
 
 # Paper trading

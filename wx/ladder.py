@@ -13,7 +13,8 @@ from collections import defaultdict
 
 from .config import CONTRACTS_PER_BET
 from .strategies import bucket_bounds, make_bet
-from .util import iso, kalshi_fee, now_utc
+from .config import KALSHI_API
+from .util import get_json, iso, kalshi_fee, now_utc
 
 C = CONTRACTS_PER_BET
 
@@ -77,13 +78,46 @@ def paper_bets(rows, done):
             bets = [b for m in r["markets"] for b in [make_bet(m, side, None)] if b]
             if len(bets) != r["n"]:
                 continue
+            depth = check_depth(bets)
+            if depth is False:
+                continue  # the quoted asks don't have 10 contracts behind them
             done.add(("ladder_arb", dk))
             series = r["event"].split("-")[0]
             new.append(dict(ts=iso(now_utc()), strategy="ladder_arb", window="ladder", key=dk, event=r["event"],
                             city=series, kind="ladder", target=r["event"].split("-")[1] if "-" in r["event"] else "",
                             mu=None, sigma=None, sources={}, note=f"buy {side.upper()} on all {r['n']} brackets, "
-                            f"locked profit ${r[key]:.2f} per {C} sets", bets=bets))
+                            f"locked profit ${r[key]:.2f} per {C} sets", depth_checked=depth, bets=bets))
     return new
+
+
+def _levels(book, side):
+    """[(price_dollars, qty)] of resting bids on one side, from either payload format."""
+    for k in (side + "_dollars", side):
+        lv = book.get(k)
+        if lv:
+            out = []
+            for p, q in lv:
+                p = float(p)
+                out.append((p / 100 if k == side and p > 1 else p, float(q)))
+            return out
+    return []
+
+
+def check_depth(bets):
+    """True if every leg has at least C contracts at its quoted ask (public order book),
+    False if any leg doesn't, None if the book couldn't be read."""
+    for b in bets:
+        try:
+            js = get_json(f"{KALSHI_API}/markets/{b['ticker']}/orderbook")
+        except Exception:
+            return None
+        book = js.get("orderbook_fp") or js.get("orderbook") or {}
+        # buying YES at a = selling into NO bids at 1-a, and vice versa
+        opp = _levels(book, "no" if b["side"] == "yes" else "yes")
+        need = 1 - b["price"] - 1e-9
+        if sum(q for p, q in opp if p >= need) < b["contracts"]:
+            return False
+    return True
 
 
 def table(rows, top=15):

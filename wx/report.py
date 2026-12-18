@@ -9,7 +9,7 @@ from .maker import order_key
 from .strategies import BLEND_SOURCES, MODEL_SOURCES, actual_for, get_bias, learn
 from .util import ROOT, now_utc, read_json, read_jsonl, write_json
 
-ORDER = ["market_favorite", "market_safe_no", "market_safe_no_97", "nws_edge", "blend_edge", "blend_obs_edge", "blend_safe_no",
+ORDER = ["market_favorite", "market_safe_no", "market_safe_no_97", "longshot_no", "nws_edge", "blend_edge", "blend_obs_edge", "blend_safe_no",
          "blend_maker", "calib_edge", "fade_nws_edge", "fade_blend_edge", "live_dead_no", "live_likely_yes", "ladder_arb"]
 DESCR = {
     "market_favorite": "Buy YES on the bucket the market likes most (baseline: trust the crowd).",
@@ -20,6 +20,7 @@ DESCR = {
     "blend_safe_no": "Buy NO at 97c or less only where the blend+obs model says YES has a 3% chance or less.",
     "blend_maker": "Same model as blend_obs_edge, but a resting buy at the bid (3c edge needed). Counts only if a later price snapshot trades through it within 6 hours; unfilled orders cost nothing.",
     "market_safe_no_97": "Stricter safe NO: buy NO only on buckets priced 97-99c (no model).",
+    "longshot_no": "Long-shot fade: buy NO on every bracket whose YES midpoint is under 10c (no model), at up to 99c.",
     "calib_edge": "Blend+obs model odds averaged 50/50 with the market's midpoint (the raw model has been overconfident); bet only where a 3c edge remains after fees.",
     "fade_nws_edge": "Take the opposite side of every nws_edge bet, at the ask.",
     "fade_blend_edge": "Take the opposite side of every blend_edge bet, at the ask.",

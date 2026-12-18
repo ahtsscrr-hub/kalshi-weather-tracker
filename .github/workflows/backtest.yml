@@ -1,0 +1,32 @@
+name: backtest
+# Price-accuracy backtest on settled Kalshi markets (weather and non-weather).
+# Each run uses a fixed API budget and works through a queue of series.
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backtest
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    if: ${{ !github.event.repository.private || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - name: Collect and analyse
+        run: python3 run.py backtest
+      - name: Commit
+        run: |
+          git config user.name "weather-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/backtest BACKTEST.md
+          git diff --cached --quiet && exit 0
+          git commit -qm "backtest: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; git rebase --abort 2>/dev/null; sleep 10; done

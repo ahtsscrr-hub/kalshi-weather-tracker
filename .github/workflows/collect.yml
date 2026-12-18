@@ -26,7 +26,7 @@ jobs:
         run: |
           git config user.name "weather-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data REPORT.md LIVE.md
+          git add -A data REPORT.md LIVE.md LAG.md
           git diff --cached --quiet && exit 0
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
