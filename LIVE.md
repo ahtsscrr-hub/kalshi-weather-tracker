@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-18 23:30 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-18 23:40 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -8,25 +8,25 @@ _Updated 2026-12-18 23:30 UTC. DEAD = can no longer win. LOCKED = already won. L
 Exactly one bracket in each city/day pays $1. If buying YES on all of them costs under $1 a set after fees (or NO on all of them costs under $N-1), the profit is locked in. Prices are the current asks; the public feed doesn't show how many contracts are available at them.
 
 
-Checked 96 complete ladders. Locked-in profit available on 0.
+Checked 94 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| KXLOWTMIA-26DEC19 | 6 | 0.99 | 0.84 | $-0.40 | - |
+| KXLOWTMIA-26DEC19 | 6 | 0.96 | 0.83 | $-0.08 | - |
+| KXHIGHTATL-26DEC19 | 6 | 1.00 | 0.94 | $-0.43 | - |
 | KXHIGHTSAN-26DEC19 | 6 | 1.00 | 0.89 | $-0.45 | - |
 | KXHIGHTPHX-26DEC18 | 6 | 1.04 | 0.98 | $-0.46 | - |
-| KXHIGHTATL-26DEC19 | 6 | 1.01 | 0.94 | $-0.53 | - |
-| KXLOWTDAL-26DEC18 | 6 | 1.05 | 0.99 | $-0.57 | - |
+| KXHIGHMIA-26DEC19 | 6 | 1.01 | 0.93 | $-0.53 | - |
+| KXLOWTDAL-26DEC18 | 6 | 1.05 | 0.98 | $-0.57 | - |
 | KXLOWTSDF-26DEC18 | 6 | 1.05 | 0.98 | $-0.57 | - |
-| KXLOWTLAX-26DEC19 | 6 | 1.01 | 0.85 | $-0.60 | - |
-| KXHIGHTTTN-26DEC19 | 6 | 1.02 | 0.93 | $-0.63 | - |
+| KXLOWTMIN-26DEC19 | 6 | 1.02 | 0.90 | $-0.59 | - |
+| KXHIGHDEN-26DEC19 | 6 | 1.02 | 0.93 | $-0.67 | - |
 | KXLOWTMIA-26DEC18 | 6 | 1.06 | 0.97 | $-0.68 | - |
-| KXLOWTMIN-26DEC19 | 6 | 1.03 | 0.89 | $-0.70 | - |
 | KXHIGHTBOS-26DEC19 | 6 | 1.03 | 0.96 | $-0.71 | - |
-| KXHIGHTEWR-26DEC19 | 6 | 1.04 | 0.88 | $-0.78 | - |
 | KXLOWTDC-26DEC18 | 6 | 1.07 | 0.99 | $-0.78 | - |
+| KXHIGHLAX-26DEC19 | 6 | 1.03 | 0.96 | $-0.80 | - |
 | KXHIGHNY-26DEC19 | 6 | 1.04 | 0.98 | $-0.80 | - |
-| KXHIGHTSFO-26DEC19 | 6 | 1.03 | 0.93 | $-0.82 | - |
+| KXHIGHTTTN-26DEC19 | 6 | 1.04 | 0.94 | $-0.81 | - |
 
 ## Today's brackets vs observations
 
@@ -65,8 +65,8 @@ Station KDEN: so far high 50.0°F, low 15.1°F, now 46.9°F at 15:53 local std (
 | 45° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 50.0° |  |
 | 46° to 47° | 0.00 / 0.01 | 1.00 | DEAD | high already 50.0° |  |
 | 48° to 49° | 0.00 / 0.01 | 1.00 | DEAD | high already 50.0° |  |
-| 50° to 51° | 0.95 / 1.00 | 0.05 |  |  |  |
-| 52° to 53° | 0.00 / 0.05 | 1.00 |  |  |  |
+| 50° to 51° | 0.99 / 1.00 | 0.01 |  |  |  |
+| 52° to 53° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 54° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### Los Angeles (LAX): high on Fri Dec 18
@@ -88,7 +88,7 @@ Station KMIA: so far high 73.9°F, low 71.1°F, now 71.1°F at 17:53 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 74° or below | 0.98 / 1.00 | 0.02 |  |  |  |
+| 74° or below | 0.99 / 1.00 | 0.01 |  |  |  |
 | 75° to 76° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 77° to 78° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 79° to 80° | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -206,8 +206,8 @@ Station KLAS: so far high 62.1°F, low 39.9°F, now 62.1°F at 14:56 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 60° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 62.1° |  |
-| 61° to 62° | 0.06 / 0.13 | 0.94 |  |  |  |
-| 63° to 64° | 0.85 / 0.92 | 0.15 |  |  |  |
+| 61° to 62° | 0.06 / 0.11 | 0.94 |  |  |  |
+| 63° to 64° | 0.87 / 0.95 | 0.13 |  |  |  |
 | 65° to 66° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 67° to 68° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 69° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -322,9 +322,9 @@ Station KSFO: so far high 55.9°F, low 45.0°F, now 55.9°F at 14:56 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 58° or below | 0.50 / 0.59 | 0.50 |  |  |  |
-| 59° to 60° | 0.35 / 0.39 | 0.65 |  |  |  |
-| 61° to 62° | 0.03 / 0.04 | 0.97 |  |  |  |
+| 58° or below | 0.42 / 0.53 | 0.58 |  |  |  |
+| 59° to 60° | 0.42 / 0.54 | 0.58 |  |  |  |
+| 61° to 62° | 0.03 / 0.06 | 0.97 |  |  |  |
 | 63° to 64° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 65° to 66° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 67° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -403,7 +403,7 @@ Station KDFW: so far high 60.1°F, low 35.1°F, now 57.0°F at 16:53 local std (
 | 28° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 29° to 30° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 31° to 32° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 33° to 34° | 0.01 / 0.02 | 0.99 |  |  |  |
+| 33° to 34° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 35° to 36° | 0.98 / 0.99 | 0.02 | LEANING | low 35.1° but within 1° of the next bracket down |  |
 | 37° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 35.1° |  |
 
@@ -419,19 +419,6 @@ Station KDCA: so far high 52.0°F, low 34.0°F, now 46.9°F at 17:52 local std (
 | 30° to 31° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 32° to 33° | 0.02 / 0.04 | 0.98 |  |  |  |
 | 34° or above | 0.97 / 0.99 | 0.03 | LEANING | low 34.0° but within 1° of the next bracket down |  |
-
-### Denver: low on Fri Dec 18
-
-Station KDEN: so far high 50.0°F, low 15.1°F, now 46.9°F at 15:53 local std (16 readings). NWS hourly says the rest of the day bottoms near 40°F.
-
-| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
-| :--- | ---: | ---: | :--- | :--- | :--- |
-| 16° or below | 0.99 / 1.00 | 0.01 | LOCKED | low already 15.1° |  |
-| 17° to 18° | 0.00 / 0.01 | 1.00 | DEAD | low already 15.1° |  |
-| 19° to 20° | 0.00 / 0.01 | 1.00 | DEAD | low already 15.1° |  |
-| 21° to 22° | 0.00 / 0.01 | 1.00 | DEAD | low already 15.1° |  |
-| 23° to 24° | 0.00 / 0.01 | 1.00 | DEAD | low already 15.1° |  |
-| 25° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 15.1° |  |
 
 ### Newark: low on Fri Dec 18
 
@@ -545,8 +532,8 @@ Station KOKC: so far high 50.0°F, low 30.0°F, now 46.9°F at 16:52 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 25° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 26° to 27° | 0.01 / 0.03 | 0.99 |  |  |  |
-| 28° to 29° | 0.28 / 0.33 | 0.72 |  |  |  |
-| 30° to 31° | 0.68 / 0.71 | 0.32 | LEANING | low 30.0° but within 1° of the next bracket down |  |
+| 28° to 29° | 0.28 / 0.30 | 0.72 |  |  |  |
+| 30° to 31° | 0.68 / 0.72 | 0.32 | LEANING | low 30.0° but within 1° of the next bracket down |  |
 | 32° to 33° | 0.00 / 0.01 | 1.00 | DEAD | low already 30.0° |  |
 | 34° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 30.0° |  |
 
@@ -624,8 +611,8 @@ Station KSEA: so far high 48.9°F, low 45.0°F, now 46.0°F at 14:53 local std (
 | 38° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 39° to 40° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 41° to 42° | 0.28 / 0.34 | 0.72 |  |  |  |
-| 43° to 44° | 0.60 / 0.67 | 0.40 |  |  |  |
-| 45° to 46° | 0.03 / 0.07 | 0.97 |  |  |  |
+| 43° to 44° | 0.61 / 0.67 | 0.39 |  |  |  |
+| 45° to 46° | 0.02 / 0.07 | 0.98 |  |  |  |
 | 47° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 45.0° |  |
 
 ### San Francisco (SFO): low on Fri Dec 18
