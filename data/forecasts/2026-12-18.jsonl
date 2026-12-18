@@ -5984,3 +5984,4 @@
 {"city":"TTN","kind":"low","source":"om_nbm","target":"2026-12-19","ts":"2026-12-18T15:19:55Z","value":27.0}
 {"city":"TTN","kind":"high","source":"om_nbm","target":"2026-12-20","ts":"2026-12-18T15:19:55Z","value":40.9}
 {"city":"TTN","kind":"low","source":"om_nbm","target":"2026-12-20","ts":"2026-12-18T15:19:55Z","value":20.8}
+{"city":"MSP","kind":"high","source":"nws_grid","target":"2026-12-18","ts":"2026-12-18T15:32:54Z","value":27.0}
