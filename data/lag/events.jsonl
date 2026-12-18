@@ -3556,3 +3556,4 @@
 {"city":"LAS","delta":-1.1,"event":"KXLOWTLV-26DEC18","kind":"low","kind_of_news":"new_low","moves":{"-60":0.16,"15":-0.01,"180":0.82,"60":1.02},"source":"metar","target":"2026-12-18","ts":"2026-12-18T11:59:59Z"}
 {"city":"CHI","delta":1.0,"event":"KXLOWTCHI-26DEC18","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.01,"15":0.01,"180":-0.35,"60":0.03},"source":"nws_grid","target":"2026-12-18","ts":"2026-12-18T12:17:53Z"}
 {"city":"AUS","delta":1.0,"event":"KXLOWTAUS-26DEC18","kind":"low","kind_of_news":"forecast","moves":{"-60":1.53,"15":0.0,"180":0.0,"60":0.0},"source":"nws_grid","target":"2026-12-18","ts":"2026-12-18T12:17:53Z"}
+{"city":"EWR","delta":-2.2,"event":"KXLOWTEWR-26DEC18","kind":"low","kind_of_news":"new_low","moves":{"-60":-1.19,"15":-0.0,"180":-0.02,"60":-0.0},"source":"metar","target":"2026-12-18","ts":"2026-12-18T12:53:49Z"}
