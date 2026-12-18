@@ -559,6 +559,11 @@
   "status": "expired",
   "ts": "2026-12-18T03:00:49Z"
  },
+ "blend_maker|KXHIGHTBOS-26DEC18|D0_morning|KXHIGHTBOS-26DEC18-B44.5": {
+  "ask_seen": 0.28,
+  "status": "filled",
+  "ts": "2026-12-18T15:05:06Z"
+ },
  "blend_maker|KXHIGHTDAL-26DEC12|D-1_evening|KXHIGHTDAL-26DEC12-B76.5": {
   "ask_seen": 0.53,
   "status": "filled",
@@ -2702,6 +2707,11 @@
   "ask_seen": 0.33,
   "status": "filled",
   "ts": "2026-12-17T22:10:34Z"
+ },
+ "blend_maker|KXLOWTSDF-26DEC18|D0_morning|KXLOWTSDF-26DEC18-B31.5": {
+  "ask_seen": 0.12,
+  "status": "filled",
+  "ts": "2026-12-18T15:03:05Z"
  },
  "blend_maker|KXLOWTSEA-26DEC12|D-1_evening|KXLOWTSEA-26DEC12-B34.5": {
   "ask_seen": 0.54,
