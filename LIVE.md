@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-18 05:40 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-18 05:50 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -12,21 +12,21 @@ Checked 78 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| KXHIGHTDC-26DEC18 | 6 | 0.99 | 0.91 | $-0.31 | - |
+| KXHIGHTDC-26DEC18 | 6 | 0.99 | 0.90 | $-0.31 | - |
 | KXHIGHTEWR-26DEC18 | 6 | 1.00 | 0.92 | $-0.35 | - |
-| KXHIGHCHI-26DEC18 | 6 | 1.01 | 0.92 | $-0.45 | - |
-| KXHIGHAUS-26DEC18 | 6 | 1.00 | 0.93 | $-0.47 | $-1.13 |
-| KXLOWTLAX-26DEC18 | 6 | 1.00 | 0.85 | $-0.50 | - |
-| KXHIGHTSFO-26DEC18 | 6 | 1.00 | 0.93 | $-0.51 | - |
+| KXHIGHAUS-26DEC18 | 6 | 0.99 | 0.92 | $-0.36 | $-1.23 |
+| KXHIGHTHOU-26DEC18 | 6 | 1.00 | 0.91 | $-0.49 | $-1.35 |
+| KXLOWTLAX-26DEC18 | 6 | 1.00 | 0.81 | $-0.50 | - |
 | KXLOWTHOU-26DEC17 | 6 | 1.05 | 0.99 | $-0.57 | - |
-| KXHIGHTHOU-26DEC18 | 6 | 1.02 | 0.94 | $-0.69 | $-1.05 |
+| KXHIGHTBOS-26DEC18 | 6 | 1.03 | 0.97 | $-0.67 | - |
+| KXHIGHTSFO-26DEC18 | 6 | 1.02 | 0.91 | $-0.71 | - |
 | KXHIGHTDAL-26DEC18 | 6 | 1.03 | 0.96 | $-0.73 | - |
-| KXLOWTOKC-26DEC17 | 6 | 1.06 | 0.93 | $-0.73 | - |
-| KXHIGHNY-26DEC18 | 6 | 1.04 | 0.98 | $-0.74 | - |
+| KXHIGHCHI-26DEC18 | 6 | 1.04 | 0.92 | $-0.74 | - |
+| KXHIGHNY-26DEC18 | 6 | 1.04 | 0.96 | $-0.74 | - |
 | KXHIGHTOKC-26DEC18 | 6 | 1.04 | 0.96 | $-0.76 | - |
-| KXHIGHTBOS-26DEC18 | 6 | 1.04 | 0.98 | $-0.77 | - |
-| KXHIGHTLV-26DEC18 | 6 | 1.04 | 0.96 | $-0.78 | - |
-| KXHIGHMIA-26DEC18 | 6 | 1.04 | 0.96 | $-0.89 | - |
+| KXHIGHTLV-26DEC18 | 6 | 1.04 | 0.94 | $-0.78 | - |
+| KXLOWTMIA-26DEC18 | 6 | 1.04 | 0.83 | $-0.78 | - |
+| KXHIGHTMIN-26DEC18 | 6 | 1.05 | 0.94 | $-0.97 | - |
 
 ## Today's brackets vs observations
 
@@ -201,13 +201,13 @@ Station KSAT: so far high 64.9°F, low 39.9°F, now 43.0°F at 22:51 local std (
 
 ### Seattle: high on Thu Dec 17
 
-Station KSEA: so far high 48.0°F, low 43.0°F, now 46.9°F at 20:53 local std (24 readings). NWS hourly says the rest of the day peaks near 50°F.
+Station KSEA: so far high 48.0°F, low 43.0°F, now 48.0°F at 21:46 local std (25 readings). NWS hourly says the rest of the day peaks near 50°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 46° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 48.0° |  |
-| 47° to 48° | 0.04 / 0.13 | 0.96 |  |  |  |
-| 49° to 50° | 0.83 / 0.92 | 0.17 |  |  |  |
+| 47° to 48° | 0.04 / 0.12 | 0.96 |  |  |  |
+| 49° to 50° | 0.82 / 0.93 | 0.18 |  |  |  |
 | 51° to 52° | 0.03 / 0.05 | 0.97 |  |  |  |
 | 53° to 54° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 55° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -231,8 +231,8 @@ Station KAUS: so far high 62.1°F, low 36.0°F, now 36.0°F at 22:53 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 32° or below | 0.05 / 0.11 | 0.95 |  |  |  |
-| 33° to 34° | 0.87 / 0.95 | 0.13 |  |  |  |
+| 32° or below | 0.00 / 0.10 | 1.00 |  |  |  |
+| 33° to 34° | 0.88 / 0.98 | 0.12 |  |  |  |
 | 35° to 36° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.00 / 0.01 | 1.00 | DEAD | low already 36.0° |  |
 | 39° to 40° | 0.00 / 0.01 | 1.00 | DEAD | low already 36.0° |  |
@@ -248,7 +248,7 @@ Station KMDW: so far high 34.0°F, low 30.9°F, now 34.0°F at 23:22 local std (
 | 23° to 24° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 25° to 26° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 27° to 28° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 29° to 30° | 0.00 / 0.02 | 1.00 |  |  |  |
+| 29° to 30° | 0.00 / 0.06 | 1.00 |  |  |  |
 | 31° or above | 0.98 / 1.00 | 0.02 | LEANING | low 30.9° but within 1° of the next bracket down |  |
 
 ### Dallas (DFW): low on Thu Dec 17
@@ -260,7 +260,7 @@ Station KDFW: so far high 57.0°F, low 39.0°F, now 45.0°F at 22:53 local std (
 | 33° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 34° to 35° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 36° to 37° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 38° to 39° | 0.98 / 1.00 | 0.02 |  |  |  |
+| 38° to 39° | 0.96 / 1.00 | 0.04 |  |  |  |
 | 40° to 41° | 0.00 / 0.02 | 1.00 | DEAD | low already 39.0° |  |
 | 42° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 39.0° |  |
 
@@ -324,8 +324,8 @@ Station KMSP: so far high 35.1°F, low 21.9°F, now 21.9°F at 22:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 16° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 17° to 18° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 19° to 20° | 0.16 / 0.52 | 0.84 |  |  |  |
-| 21° to 22° | 0.48 / 0.81 | 0.52 |  |  |  |
+| 19° to 20° | 0.35 / 0.50 | 0.65 |  |  |  |
+| 21° to 22° | 0.48 / 0.74 | 0.52 |  |  |  |
 | 23° to 24° | 0.00 / 0.01 | 1.00 | DEAD | low already 21.9° |  |
 | 25° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 21.9° |  |
 
@@ -336,9 +336,9 @@ Station KMSY: so far high 64.0°F, low 45.0°F, now 45.0°F at 22:53 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 40° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 41° to 42° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 43° to 44° | 0.31 / 0.47 | 0.69 |  |  |  |
-| 45° to 46° | 0.51 / 0.69 | 0.49 |  |  |  |
+| 41° to 42° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 43° to 44° | 0.24 / 0.28 | 0.76 |  |  |  |
+| 45° to 46° | 0.66 / 0.75 | 0.34 |  |  |  |
 | 47° to 48° | 0.00 / 0.01 | 1.00 | DEAD | low already 45.0° |  |
 | 49° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 45.0° |  |
 
@@ -351,7 +351,7 @@ Station KOKC: so far high 52.0°F, low 32.0°F, now 33.1°F at 22:52 local std (
 | 25° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 26° to 27° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 28° to 29° | 0.00 / 0.06 | 1.00 |  |  |  |
-| 30° to 31° | 0.93 / 0.95 | 0.07 |  |  |  |
+| 30° to 31° | 0.92 / 0.99 | 0.08 |  |  |  |
 | 32° to 33° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 34° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 32.0° |  |
 
@@ -374,7 +374,7 @@ Station KSAN: so far high 73.0°F, low 45.0°F, now 55.9°F at 20:51 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 43° or below | 0.00 / 0.05 | 1.00 |  |  |  |
+| 43° or below | 0.00 / 0.03 | 1.00 |  |  |  |
 | 44° to 45° | 0.97 / 1.00 | 0.03 | LIKELY | past low, low 45.0° |  |
 | 46° to 47° | 0.00 / 0.01 | 1.00 | DEAD | low already 45.0° |  |
 | 48° to 49° | 0.00 / 0.01 | 1.00 | DEAD | low already 45.0° |  |
@@ -396,7 +396,7 @@ Station KSAT: so far high 64.9°F, low 39.9°F, now 43.0°F at 22:51 local std (
 
 ### Seattle: low on Thu Dec 17
 
-Station KSEA: so far high 48.0°F, low 43.0°F, now 46.9°F at 20:53 local std (24 readings). NWS hourly says the rest of the day bottoms near 49°F.
+Station KSEA: so far high 48.0°F, low 43.0°F, now 48.0°F at 21:46 local std (25 readings). NWS hourly says the rest of the day bottoms near 49°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
