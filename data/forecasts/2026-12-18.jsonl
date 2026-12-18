@@ -5404,3 +5404,8 @@
 {"city":"TTN","kind":"high","source":"om_ecmwf","target":"2026-12-19","ts":"2026-12-18T13:18:36Z","value":37.8}
 {"city":"TTN","kind":"low","source":"om_ecmwf","target":"2026-12-19","ts":"2026-12-18T13:18:36Z","value":27.7}
 {"city":"TTN","kind":"low","source":"om_ecmwf","target":"2026-12-20","ts":"2026-12-18T13:18:36Z","value":25.1}
+{"city":"NYC","kind":"low","n_hours":16,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-18T13:48:55Z","value":35.0}
+{"city":"AUS","kind":"low","n_hours":17,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-18T13:48:55Z","value":34.0}
+{"city":"PHL","kind":"low","n_hours":16,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-18T13:48:55Z","value":31.0}
+{"city":"DCA","kind":"low","n_hours":16,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-18T13:48:55Z","value":33.0}
+{"city":"EWR","kind":"low","n_hours":16,"source":"nws_hourly","target":"2026-12-18","ts":"2026-12-18T13:48:55Z","value":33.0}
