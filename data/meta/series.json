@@ -493,6 +493,19 @@
   ],
   "title": "Las Vegas Max Daily Temperature"
  },
+ "KXHIGHTMEM": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Highest temperature in Memphis"
+ },
  "KXHIGHTMIN": {
   "fee_multiplier": 1,
   "fee_type": "quadratic",
@@ -1329,6 +1342,19 @@
   ],
   "title": "Las Vegas Daily Low Temperature"
  },
+ "KXLOWTMEM": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest temperature in Memphis"
+ },
  "KXLOWTMIA": {
   "fee_multiplier": 1,
   "fee_type": "quadratic",
@@ -1671,5 +1697,5 @@
   ],
   "title": "Daily low temp Shanghai"
  },
- "_refreshed": "2026-12-17"
+ "_refreshed": "2026-12-18"
 }
