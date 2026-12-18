@@ -22985,7 +22985,7 @@
  },
  "MSP|2026-12-17": {
   "high": 35,
-  "issued": "2026-12-17T22:57:00+00:00",
+  "issued": "2026-12-18T02:36:00+00:00",
   "low": 29,
   "prelim": true,
   "src": "nws_cli"
@@ -42608,6 +42608,7 @@
  "prod:3ced6007-ff79-4c62-8cb8-774fe15644a6": 1,
  "prod:3d0ed4b0-5410-4f04-a114-0716a717b3d4": 1,
  "prod:3d43c7a2-e8fb-4749-9779-f912b3f4a364": 1,
+ "prod:3dce0af3-ab47-4942-8f2a-03c8c47e4a6a": 1,
  "prod:3dd80fe1-ee22-42be-b9fd-3d30a4db2ab8": 1,
  "prod:3e0b1099-b86c-4b10-b32c-4cef4c45438c": 1,
  "prod:3e660a5f-49e0-41b0-8703-254dec7555ac": 1,
