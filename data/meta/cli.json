@@ -17675,6 +17675,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "LAS|2026-12-17": {
+  "high": 59,
+  "issued": "2026-12-18T00:50:00+00:00",
+  "low": 38,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "LAX|2026-01-01": {
   "high": 64,
   "low": 57,
@@ -42652,6 +42659,7 @@
  "prod:61d8f08d-0e8d-4018-8de0-98417c10d796": 1,
  "prod:62bb89f1-0007-4763-be53-f8d88b1f3e09": 1,
  "prod:62d2eff3-ef0b-4cdc-ab4d-3ebf800491c3": 1,
+ "prod:640266b4-6010-4544-a8ef-ac876e996d14": 1,
  "prod:64688135-d553-44c4-8348-1804e0a41079": 1,
  "prod:6519bc7c-efb0-4e0e-9a06-80804038c193": 1,
  "prod:665fc067-fdaa-47f0-ab63-a323ac738d61": 1,
