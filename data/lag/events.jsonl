@@ -4057,3 +4057,5 @@
 {"city":"DEN","delta":4.0,"event":"KXLOWTDEN-26DEC19","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.21,"15":-0.01,"180":-0.16,"60":-0.13},"source":"om_gfs","target":"2026-12-19","ts":"2026-12-19T05:36:58Z"}
 {"city":"DEN","delta":4.0,"event":"KXLOWTDEN-26DEC19","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.21,"15":-0.01,"180":-0.16,"60":-0.13},"source":"om_hrrr","target":"2026-12-19","ts":"2026-12-19T05:36:58Z"}
 {"city":"DCA","delta":2.1,"event":"KXLOWTDC-26DEC19","kind":"low","kind_of_news":"forecast","moves":{"-60":0.03,"15":-0.01,"180":0.13,"60":0.17},"source":"om_hrrr","target":"2026-12-19","ts":"2026-12-19T05:36:58Z"}
+{"city":"NYC","delta":-1.0,"event":"KXHIGHNY-26DEC19","kind":"high","kind_of_news":"forecast","moves":{"-60":-0.06,"15":0.03,"180":0.17,"60":0.17},"source":"nws_hourly","target":"2026-12-19","ts":"2026-12-19T06:07:18Z"}
+{"city":"DCA","delta":2.1,"event":"KXLOWTDC-26DEC19","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.08,"15":0.1,"180":0.03,"60":0.12},"source":"om_gfs","target":"2026-12-19","ts":"2026-12-19T06:07:18Z"}
