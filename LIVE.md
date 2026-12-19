@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-19 03:13 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-19 03:23 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -13,20 +13,20 @@ Checked 96 complete ladders. Locked-in profit available on 0.
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | KXHIGHDEN-26DEC19 | 6 | 0.98 | 0.92 | $-0.25 | - |
-| KXLOWTMIN-26DEC19 | 6 | 0.99 | 0.85 | $-0.34 | - |
-| KXHIGHTATL-26DEC19 | 6 | 1.00 | 0.92 | $-0.43 | - |
-| KXHIGHMIA-26DEC19 | 6 | 1.00 | 0.93 | $-0.44 | - |
-| KXLOWTSEA-26DEC19 | 6 | 1.01 | 0.78 | $-0.51 | - |
-| KXHIGHTSEA-26DEC19 | 6 | 1.02 | 0.94 | $-0.56 | - |
+| KXLOWTCHI-26DEC19 | 6 | 0.99 | 0.82 | $-0.40 | - |
+| KXHIGHTATL-26DEC19 | 6 | 1.00 | 0.91 | $-0.43 | - |
+| KXLOWTSEA-26DEC19 | 6 | 1.01 | 0.78 | $-0.52 | - |
+| KXHIGHCHI-26DEC19 | 6 | 1.01 | 0.93 | $-0.54 | - |
 | KXLOWTSDF-26DEC18 | 6 | 1.05 | 0.98 | $-0.57 | - |
-| KXLOWTLAX-26DEC19 | 6 | 1.01 | 0.87 | $-0.61 | - |
-| KXHIGHLAX-26DEC19 | 6 | 1.02 | 0.96 | $-0.67 | - |
-| KXHIGHTOKC-26DEC19 | 6 | 1.03 | 0.93 | $-0.70 | - |
+| KXHIGHTOKC-26DEC19 | 6 | 1.02 | 0.94 | $-0.60 | - |
+| KXHIGHMIA-26DEC19 | 6 | 1.02 | 0.93 | $-0.65 | - |
+| KXHIGHLAX-26DEC19 | 6 | 1.02 | 0.95 | $-0.66 | - |
+| KXHIGHTSEA-26DEC19 | 6 | 1.03 | 0.95 | $-0.67 | - |
+| KXHIGHTSFO-26DEC19 | 6 | 1.02 | 0.91 | $-0.70 | - |
+| KXLOWTLAX-26DEC19 | 6 | 1.02 | 0.91 | $-0.70 | - |
 | KXLOWTNYC-26DEC18 | 6 | 1.06 | 0.98 | $-0.71 | - |
 | KXHIGHTSDF-26DEC19 | 6 | 1.03 | 0.88 | $-0.73 | - |
-| KXHIGHCHI-26DEC19 | 6 | 1.03 | 0.94 | $-0.74 | - |
 | KXHIGHTLV-26DEC19 | 6 | 1.04 | 0.98 | $-0.76 | - |
-| KXLOWTMIA-26DEC19 | 6 | 1.03 | 0.85 | $-0.79 | - |
 
 ## Today's brackets vs observations
 
@@ -391,7 +391,7 @@ Station KMDW: so far high 34.0°F, low 26.1°F, now 26.1°F at 20:53 local std (
 | 16° to 17° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 18° to 19° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 20° to 21° | 0.00 / 0.03 | 1.00 |  |  |  |
-| 22° to 23° | 0.22 / 0.31 | 0.78 |  |  |  |
+| 22° to 23° | 0.21 / 0.28 | 0.79 |  |  |  |
 | 24° or above | 0.71 / 0.78 | 0.29 |  |  |  |
 
 ### Dallas (DFW): low on Fri Dec 18
@@ -545,8 +545,8 @@ Station KOKC: so far high 50.0°F, low 30.0°F, now 34.0°F at 20:52 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 25° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 26° to 27° | 0.00 / 0.05 | 1.00 |  |  |  |
-| 28° to 29° | 0.51 / 0.60 | 0.49 |  |  |  |
-| 30° to 31° | 0.31 / 0.41 | 0.69 | LEANING | low 30.0° but within 1° of the next bracket down |  |
+| 28° to 29° | 0.50 / 0.60 | 0.50 |  |  |  |
+| 30° to 31° | 0.34 / 0.40 | 0.66 | LEANING | low 30.0° but within 1° of the next bracket down |  |
 | 32° to 33° | 0.00 / 0.01 | 1.00 | DEAD | low already 30.0° |  |
 | 34° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 30.0° |  |
 
@@ -623,8 +623,8 @@ Station KSEA: so far high 50.0°F, low 44.1°F, now 44.1°F at 18:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 38° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 39° to 40° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 41° to 42° | 0.13 / 0.18 | 0.87 |  |  |  |
-| 43° to 44° | 0.83 / 0.90 | 0.17 |  |  |  |
+| 41° to 42° | 0.13 / 0.17 | 0.87 |  |  |  |
+| 43° to 44° | 0.85 / 0.90 | 0.15 |  |  |  |
 | 45° to 46° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 47° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 44.1° |  |
 
