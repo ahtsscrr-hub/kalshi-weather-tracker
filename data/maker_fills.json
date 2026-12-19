@@ -2252,6 +2252,10 @@
   "status": "expired",
   "ts": "2026-12-18T23:40:35Z"
  },
+ "blend_maker|KXLOWTDEN-26DEC19|D0_morning|KXLOWTDEN-26DEC19-T36": {
+  "status": "expired",
+  "ts": "2026-12-19T20:01:30Z"
+ },
  "blend_maker|KXLOWTEWR-26DEC12|D-1_evening|KXLOWTEWR-26DEC12-B36.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
