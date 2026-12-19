@@ -4231,3 +4231,4 @@
 {"city":"DAL","delta":-2.9,"event":"KXLOWTDAL-26DEC19","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.73,"15":1.13,"180":1.07,"60":1.13},"source":"metar","target":"2026-12-19","ts":"2026-12-19T11:57:40Z"}
 {"city":"LAX","delta":-2.0,"event":"KXLOWTLAX-26DEC19","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.11,"15":0.04,"180":0.44,"60":0.58},"source":"metar","target":"2026-12-19","ts":"2026-12-19T11:57:40Z"}
 {"city":"TTN","delta":-3.1,"event":"KXLOWTTTN-26DEC19","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.01,"15":-0.01,"180":-0.48,"60":-0.04},"source":"metar","target":"2026-12-19","ts":"2026-12-19T11:57:40Z"}
+{"city":"SDF","delta":-2.0,"event":"KXLOWTSDF-26DEC19","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.12,"15":-0.32,"180":0.59,"60":0.86},"source":"metar","target":"2026-12-19","ts":"2026-12-19T11:59:41Z"}
