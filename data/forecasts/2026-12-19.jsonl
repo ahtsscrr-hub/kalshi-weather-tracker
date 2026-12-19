@@ -4358,3 +4358,6 @@
 {"city":"TTN","kind":"low","source":"om_ecmwf","target":"2026-12-20","ts":"2026-12-19T13:24:21Z","value":25.3}
 {"city":"TTN","kind":"high","source":"om_ecmwf","target":"2026-12-21","ts":"2026-12-19T13:24:21Z","value":46.9}
 {"city":"TTN","kind":"low","source":"om_ecmwf","target":"2026-12-21","ts":"2026-12-19T13:24:21Z","value":33.2}
+{"city":"BOS","kind":"low","n_hours":16,"source":"nws_hourly","target":"2026-12-19","ts":"2026-12-19T13:54:31Z","value":33.0}
+{"city":"OKC","kind":"low","n_hours":17,"source":"nws_hourly","target":"2026-12-19","ts":"2026-12-19T13:54:31Z","value":31.0}
+{"city":"SDF","kind":"low","n_hours":16,"source":"nws_hourly","target":"2026-12-19","ts":"2026-12-19T13:54:31Z","value":32.0}

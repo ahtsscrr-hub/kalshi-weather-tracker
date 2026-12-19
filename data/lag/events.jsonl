@@ -4199,3 +4199,4 @@
 {"city":"AUS","delta":-6.1,"event":"KXLOWTAUS-26DEC19","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.25,"15":0.66,"180":2.03,"60":1.09},"source":"metar","target":"2026-12-19","ts":"2026-12-19T09:57:34Z"}
 {"city":"LAX","delta":-3.1,"event":"KXLOWTLAX-26DEC19","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.0,"15":-0.03,"180":0.65,"60":-0.04},"source":"metar","target":"2026-12-19","ts":"2026-12-19T09:57:34Z"}
 {"city":"SFO","delta":-6.0,"event":"KXLOWTSFO-26DEC19","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.03,"15":0.4,"180":-0.17,"60":-0.38},"source":"metar","target":"2026-12-19","ts":"2026-12-19T09:59:42Z"}
+{"city":"CHI","delta":1.0,"event":"KXLOWTCHI-26DEC19","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.23,"15":0.03,"180":0.05,"60":0.01},"source":"nws_hourly","target":"2026-12-19","ts":"2026-12-19T10:22:27Z"}
