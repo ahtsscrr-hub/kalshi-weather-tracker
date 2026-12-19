@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-19 05:35 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-19 05:45 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -13,26 +13,26 @@ Checked 78 complete ladders. Locked-in profit available on 0.
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | KXHIGHTHOU-26DEC19 | 6 | 0.99 | 0.92 | $-0.33 | - |
-| KXHIGHDEN-26DEC19 | 6 | 1.00 | 0.91 | $-0.45 | - |
 | KXHIGHTLV-26DEC19 | 6 | 1.02 | 0.96 | $-0.55 | - |
-| KXLOWTCHI-26DEC18 | 6 | 1.05 | 0.98 | $-0.57 | - |
-| KXHIGHTATL-26DEC19 | 6 | 1.02 | 0.92 | $-0.65 | - |
+| KXHIGHDEN-26DEC19 | 6 | 1.01 | 0.91 | $-0.56 | - |
+| KXLOWTOKC-26DEC19 | 6 | 1.00 | 0.61 | $-0.57 | - |
+| KXHIGHCHI-26DEC19 | 6 | 1.02 | 0.91 | $-0.65 | - |
 | KXHIGHNY-26DEC19 | 6 | 1.03 | 0.96 | $-0.66 | - |
+| KXHIGHLAX-26DEC19 | 6 | 1.02 | 0.96 | $-0.68 | - |
+| KXHIGHTMIN-26DEC19 | 6 | 1.02 | 0.90 | $-0.70 | - |
+| KXHIGHTSEA-26DEC19 | 6 | 1.04 | 0.93 | $-0.74 | - |
+| KXHIGHTATL-26DEC19 | 6 | 1.03 | 0.92 | $-0.75 | - |
 | KXHIGHTSDF-26DEC19 | 6 | 1.04 | 0.89 | $-0.79 | - |
-| KXHIGHTMIN-26DEC19 | 6 | 1.03 | 0.94 | $-0.81 | - |
-| KXHIGHCHI-26DEC19 | 6 | 1.04 | 0.95 | $-0.86 | - |
+| KXLOWTCHI-26DEC18 | 6 | 1.07 | 0.94 | $-0.80 | - |
+| KXLOWTLAX-26DEC19 | 6 | 1.03 | 0.83 | $-0.82 | - |
 | KXLOWTSEA-26DEC18 | 6 | 1.07 | 0.95 | $-0.86 | - |
-| KXHIGHTOKC-26DEC19 | 6 | 1.05 | 0.96 | $-0.89 | - |
-| KXLOWTSEA-26DEC19 | 6 | 1.05 | 0.87 | $-0.95 | - |
-| KXHIGHTSEA-26DEC19 | 6 | 1.06 | 0.96 | $-0.96 | - |
-| KXHIGHTBOS-26DEC19 | 6 | 1.06 | 0.98 | $-0.97 | - |
-| KXHIGHMIA-26DEC19 | 6 | 1.06 | 0.91 | $-1.05 | - |
+| KXHIGHTBOS-26DEC19 | 6 | 1.05 | 0.97 | $-0.87 | - |
 
 ## Today's brackets vs observations
 
 ### Austin (Bergstrom): high on Fri Dec 18
 
-Station KAUS: so far high 70.0°F, low 28.9°F, now 50.0°F at 22:53 local std (23 readings). NWS hourly says the rest of the day peaks near 47°F.
+Station KAUS: so far high 70.0°F, low 28.9°F, now 50.0°F at 22:53 local std (23 readings). NWS hourly says the rest of the day peaks near 45°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -123,7 +123,7 @@ Station KLAS: so far high 62.1°F, low 39.9°F, now 51.1°F at 20:56 local std (
 
 ### Minneapolis: high on Fri Dec 18
 
-Station KMSP: so far high 28.0°F, low 14.0°F, now 23.0°F at 22:53 local std (23 readings). NWS hourly says the rest of the day peaks near 21°F.
+Station KMSP: so far high 28.0°F, low 14.0°F, now 23.0°F at 22:53 local std (23 readings). NWS hourly says the rest of the day peaks near 20°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -136,7 +136,7 @@ Station KMSP: so far high 28.0°F, low 14.0°F, now 23.0°F at 22:53 local std (
 
 ### New Orleans: high on Fri Dec 18
 
-Station KMSY: so far high 63.0°F, low 43.0°F, now 48.0°F at 22:53 local std (23 readings). NWS hourly says the rest of the day peaks near 50°F.
+Station KMSY: so far high 63.0°F, low 43.0°F, now 48.0°F at 22:53 local std (23 readings). NWS hourly says the rest of the day peaks near 49°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -149,7 +149,7 @@ Station KMSY: so far high 63.0°F, low 43.0°F, now 48.0°F at 22:53 local std (
 
 ### Oklahoma City: high on Fri Dec 18
 
-Station KOKC: so far high 50.0°F, low 30.0°F, now 32.0°F at 22:52 local std (23 readings). NWS hourly says the rest of the day peaks near 37°F.
+Station KOKC: so far high 50.0°F, low 30.0°F, now 32.0°F at 22:52 local std (23 readings). NWS hourly says the rest of the day peaks near 35°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -247,8 +247,8 @@ Station KMDW: so far high 34.0°F, low 25.0°F, now 26.1°F at 22:53 local std (
 | 15° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 16° to 17° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 18° to 19° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 20° to 21° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 22° to 23° | 0.98 / 0.99 | 0.02 |  |  |  |
+| 20° to 21° | 0.00 / 0.05 | 1.00 |  |  |  |
+| 22° to 23° | 0.94 / 0.98 | 0.06 |  |  |  |
 | 24° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### Dallas (DFW): low on Fri Dec 18
