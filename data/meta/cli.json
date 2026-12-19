@@ -12432,8 +12432,8 @@
  },
  "DEN|2026-12-19": {
   "high": 52,
-  "issued": "2026-12-19T13:31:00+00:00",
-  "low": 43,
+  "issued": "2026-12-19T14:30:00+00:00",
+  "low": 41,
   "prelim": true,
   "src": "nws_cli"
  },
@@ -43178,6 +43178,7 @@
  "prod:e99e74e2-9720-4e8e-b6b9-8175fab992ba": 1,
  "prod:eab55fad-8e5c-43ec-9589-1006a0708606": 1,
  "prod:eb755c0d-14dc-494e-a680-380ec17cd2f5": 1,
+ "prod:eb92d03b-7d0f-4a3f-86ea-55fd5b8273cc": 1,
  "prod:eba1f563-0736-4df7-a1fa-8cbd38fe4802": 1,
  "prod:ebb9d6f2-f54e-49ce-84f2-52a20f830907": 1,
  "prod:ec673f97-6994-47f1-a90a-16c5062a782e": 1,
