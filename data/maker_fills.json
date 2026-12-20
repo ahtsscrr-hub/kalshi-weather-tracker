@@ -1620,6 +1620,11 @@
   "status": "expired",
   "ts": "2026-12-19T18:01:05Z"
  },
+ "blend_maker|KXHIGHTSDF-26DEC20|D-1_evening|KXHIGHTSDF-26DEC20-B56.5": {
+  "ask_seen": 0.41,
+  "status": "filled",
+  "ts": "2026-12-20T02:04:12Z"
+ },
  "blend_maker|KXHIGHTSEA-26DEC12|D-1_evening|KXHIGHTSEA-26DEC12-B43.5": {
   "ask_seen": 0.28,
   "status": "filled",
