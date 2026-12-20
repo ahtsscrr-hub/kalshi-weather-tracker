@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-20 05:20 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-20 05:30 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -8,25 +8,25 @@ _Updated 2026-12-20 05:20 UTC. DEAD = can no longer win. LOCKED = already won. L
 Exactly one bracket in each city/day pays $1. If buying YES on all of them costs under $1 a set after fees (or NO on all of them costs under $N-1), the profit is locked in. Prices are the current asks; the public feed doesn't show how many contracts are available at them.
 
 
-Checked 78 complete ladders. Locked-in profit available on 0.
+Checked 76 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| KXHIGHAUS-26DEC20 | 6 | 1.11 | 1.04 | $-1.71 | $-0.18 |
-| KXHIGHTHOU-26DEC20 | 6 | 0.98 | 0.91 | $-0.26 | - |
-| KXHIGHTNOLA-26DEC20 | 6 | 1.00 | 0.88 | $-0.48 | - |
+| KXHIGHTNOLA-26DEC20 | 6 | 0.98 | 0.88 | $-0.27 | - |
+| KXHIGHLAX-26DEC20 | 6 | 1.01 | 0.95 | $-0.53 | - |
 | KXHIGHMIA-26DEC20 | 6 | 1.01 | 0.93 | $-0.55 | - |
-| KXHIGHTLV-26DEC20 | 6 | 1.01 | 0.91 | $-0.55 | - |
-| KXLOWTDAL-26DEC20 | 6 | 1.01 | 0.83 | $-0.57 | - |
-| KXHIGHLAX-26DEC20 | 6 | 1.02 | 0.96 | $-0.63 | - |
-| KXLOWTHOU-26DEC20 | 6 | 1.04 | 0.84 | $-0.63 | - |
+| KXHIGHAUS-26DEC20 | 6 | 1.07 | 1.00 | $-1.29 | $-0.56 |
+| KXHIGHTHOU-26DEC20 | 6 | 1.01 | 0.91 | $-0.57 | - |
+| KXHIGHCHI-26DEC20 | 6 | 1.02 | 0.95 | $-0.67 | - |
+| KXLOWTDAL-26DEC20 | 6 | 1.02 | 0.84 | $-0.68 | - |
+| KXLOWTHOU-26DEC20 | 6 | 1.05 | 0.87 | $-0.73 | - |
+| KXHIGHNY-26DEC20 | 6 | 1.04 | 0.98 | $-0.74 | - |
 | KXHIGHTDAL-26DEC20 | 6 | 1.03 | 0.96 | $-0.74 | - |
-| KXHIGHTSATX-26DEC20 | 6 | 1.02 | 0.90 | $-0.75 | - |
-| KXHIGHCHI-26DEC20 | 6 | 1.03 | 0.96 | $-0.77 | - |
-| KXHIGHTMIN-26DEC20 | 6 | 1.03 | 0.95 | $-0.79 | - |
-| KXLOWTNOLA-26DEC19 | 6 | 1.04 | 0.73 | $-0.81 | - |
-| KXLOWTSATX-26DEC20 | 6 | 1.03 | 0.82 | $-0.83 | - |
-| KXHIGHTEWR-26DEC20 | 6 | 1.05 | 0.93 | $-0.87 | - |
+| KXHIGHTMIN-26DEC20 | 6 | 1.03 | 0.93 | $-0.79 | - |
+| KXHIGHTSATX-26DEC20 | 6 | 1.03 | 0.87 | $-0.85 | - |
+| KXHIGHTPHX-26DEC20 | 6 | 1.05 | 0.99 | $-0.88 | - |
+| KXLOWTLAX-26DEC20 | 6 | 1.04 | 0.89 | $-0.91 | - |
+| KXHIGHPHIL-26DEC20 | 6 | 1.05 | 0.96 | $-0.93 | - |
 
 ## Today's brackets vs observations
 
@@ -107,19 +107,6 @@ Station KHOU: so far high 63.0°F, low 45.0°F, now 52.0°F at 22:53 local std (
 | 64° to 65° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 66° to 67° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 68° or above | 0.00 / 0.01 | 1.00 |  |  |  |
-
-### Las Vegas: high on Sat Dec 19
-
-Station KLAS: so far high 64.0°F, low 43.0°F, now 51.1°F at 20:56 local std (21 readings). NWS hourly says the rest of the day peaks near 53°F.
-
-| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
-| :--- | ---: | ---: | :--- | :--- | :--- |
-| 61° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 64.0° |  |
-| 62° to 63° | 0.00 / 0.01 | 1.00 | DEAD | high already 64.0° |  |
-| 64° to 65° | 0.99 / 1.00 | 0.01 | LIKELY | past peak, high 64.0° |  |
-| 66° to 67° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 68° to 69° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 70° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### Minneapolis: high on Sat Dec 19
 
@@ -337,9 +324,9 @@ Station KMSY: so far high 55.0°F, low 44.1°F, now 44.1°F at 22:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 36° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 37° to 38° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 39° to 40° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 41° to 42° | 0.37 / 0.57 | 0.63 |  |  |  |
-| 43° to 44° | 0.36 / 0.41 | 0.64 |  |  |  |
+| 39° to 40° | 0.00 / 0.03 | 1.00 |  |  |  |
+| 41° to 42° | 0.47 / 0.78 | 0.53 |  |  |  |
+| 43° to 44° | 0.22 / 0.42 | 0.78 |  |  |  |
 | 45° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### Oklahoma City: low on Sat Dec 19
