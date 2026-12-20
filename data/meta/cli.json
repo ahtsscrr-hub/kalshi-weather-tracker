@@ -3563,9 +3563,9 @@
  },
  "AUS|2026-12-19": {
   "high": 66,
-  "issued": "2026-12-19T23:27:00+00:00",
+  "issued": "2026-12-20T07:37:00+00:00",
   "low": 28,
-  "prelim": true,
+  "prelim": false,
   "src": "nws_cli"
  },
  "BOS|2026-01-01": {
@@ -42838,6 +42838,7 @@
  "prod:0ad1ccc7-c516-4cfe-8d80-c619d5dfdbc1": 1,
  "prod:0bca2076-b4b8-45cd-bf5d-6759b1167b47": 1,
  "prod:0bfeb180-ceb0-4107-8265-b8137767da06": 1,
+ "prod:0c2eab8b-b53a-443e-a143-6bc9459ac1c8": 1,
  "prod:0d035927-0b43-4fe6-bafe-4b9fb9234b6d": 1,
  "prod:0d1037da-9f82-424d-932a-9fca8f2458f7": 1,
  "prod:0d1d0b21-edf1-44b3-8656-46f788cfd7ab": 1,
