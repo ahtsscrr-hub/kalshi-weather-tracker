@@ -32088,9 +32088,9 @@
  },
  "PHX|2026-12-19": {
   "high": 74,
-  "issued": "2026-12-20T00:11:00+00:00",
+  "issued": "2026-12-20T08:15:00+00:00",
   "low": 46,
-  "prelim": true,
+  "prelim": false,
   "src": "nws_cli"
  },
  "SAN|2026-01-01": {
@@ -42797,6 +42797,7 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "prod:0078cba4-75bb-404f-90c7-48492c4aae6e": 1,
  "prod:01661224-41c1-4948-87d4-0ad0a603a81b": 1,
  "prod:023e1aa3-7020-4475-a6fc-b9cd95af5ff9": 1,
  "prod:02407d37-394a-4bcc-b54c-b81596f00a35": 1,
