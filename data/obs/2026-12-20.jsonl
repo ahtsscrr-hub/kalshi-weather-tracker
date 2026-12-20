@@ -27,3 +27,11 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-20T00:56:00Z","raw":"METAR KSFO 200056Z 17003KT 10SM BKN200 15/08 RMK AO2 SLPNO T01500078 $","station":"KSFO","temp_f":59.0,"ts":"2026-12-20T00:59:41Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-20T00:56:00Z","raw":"METAR KSDF 200056Z 18007KT 10SM BKN250 05/M04 A3007 RMK AO2 SLP186 T00501039","station":"KSDF","temp_f":41.0,"ts":"2026-12-20T00:59:41Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-20T00:56:00Z","raw":"METAR KLAS 200056Z 00000KT 10SM FEW250 16/M04 A3003 RMK AO2 SLP165 T01561039 $","station":"KLAS","temp_f":60.1,"ts":"2026-12-20T00:59:41Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-20T01:51:00Z","raw":"METAR KSAT 200151Z 12004KT 10SM BKN150 BKN240 13/01 A3009 RMK AO2 SLP182 T01330006 $","station":"KSAT","temp_f":55.9,"ts":"2026-12-20T01:53:57Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-20T01:51:00Z","raw":"METAR KSAN 200151Z VRB03KT 10SM CLR 19/17 A2997 RMK AO2 SLP150 T01940167 $","station":"KSAN","temp_f":66.9,"ts":"2026-12-20T01:53:57Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-20T01:51:00Z","raw":"METAR KNYC 200151Z AUTO VRB03KT 10SM OVC050 02/M09 A3003 RMK AO2 SLP162 T00171089","station":"KNYC","temp_f":35.1,"ts":"2026-12-20T01:53:57Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-20T01:51:00Z","raw":"METAR KEWR 200151Z 34011KT 10SM FEW050 SCT250 02/M09 A3002 RMK AO2 SLP164 T00171094 $","station":"KEWR","temp_f":35.1,"ts":"2026-12-20T01:53:57Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-20T01:51:00Z","raw":"METAR KPHX 200151Z 00000KT 10SM CLR 18/02 A2995 RMK AO2 SLP137 T01830017","station":"KPHX","temp_f":64.9,"ts":"2026-12-20T01:53:57Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-20T01:52:00Z","raw":"METAR KOKC 200152Z 17008KT 10SM FEW250 06/M02 A2999 RMK AO2 SLP163 T00611017","station":"KOKC","temp_f":43.0,"ts":"2026-12-20T01:54:56Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-20T01:52:00Z","raw":"METAR KDCA 200152Z 35009G20KT 10SM SCT050 BKN250 02/M07 A3007 RMK AO2 SLP181 T00221067 $","station":"KDCA","temp_f":36.0,"ts":"2026-12-20T01:54:56Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-20T01:52:00Z","raw":"METAR KATL 200152Z 00000KT 10SM CLR 03/M04 A3010 RMK AO2 SLP200 T00281039 $","station":"KATL","temp_f":37.0,"ts":"2026-12-20T01:54:56Z"}
