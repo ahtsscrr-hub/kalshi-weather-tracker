@@ -3568,6 +3568,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "AUS|2026-12-20": {
+  "high": 51,
+  "issued": "2026-12-20T13:39:00+00:00",
+  "low": 46,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "BOS|2026-01-01": {
   "high": 33,
   "low": 17,
@@ -43067,6 +43074,7 @@
  "prod:59c4117c-4ebb-4cd1-a6f2-2367456b84b1": 1,
  "prod:5a3b0d5e-537a-48e3-bea5-db5c03fa087c": 1,
  "prod:5acc4a19-bdd1-4bb7-919b-9bcaf5132628": 1,
+ "prod:5b705497-1443-4803-a71e-20a20f381dea": 1,
  "prod:5c2135ae-4dcb-47d6-9699-bed1c8176356": 1,
  "prod:5c26de9b-3403-4a20-bd40-915fdfc6147e": 1,
  "prod:5ca75b2c-a08a-4605-bf14-73846fc9ceef": 1,
