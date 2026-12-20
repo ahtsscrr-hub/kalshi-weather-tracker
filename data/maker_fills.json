@@ -2390,6 +2390,10 @@
   "status": "filled",
   "ts": "2026-12-20T13:11:07Z"
  },
+ "blend_maker|KXLOWTCHI-26DEC21|D-1_evening|KXLOWTCHI-26DEC21-B29.5": {
+  "status": "expired",
+  "ts": "2026-12-20T23:40:48Z"
+ },
  "blend_maker|KXLOWTDAL-26DEC12|D-1_evening|KXLOWTDAL-26DEC12-B49.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
