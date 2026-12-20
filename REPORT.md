@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-20 10:04 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-20 10:15 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `longshot_no`**, $4.96 on $635.04 put in across 65 settled bets (+0.8% ± 2%), not yet distinguishable from breaking even. Long-shot fade: buy NO on every bracket whose YES midpoint is under 10c (no model), at up to 99c.
 
@@ -313,7 +313,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 10 | 2026-12-20 | 24157 |
+| kalshi | 10 | 2026-12-20 | 24398 |
 | forecasts | 10 | 2026-12-20 | 3616 |
 | obs | 10 | 2026-12-20 | 258 |
 
