@@ -2080,6 +2080,11 @@
   "status": "filled",
   "ts": "2026-12-19T22:59:22Z"
  },
+ "blend_maker|KXLOWTAUS-26DEC20|D0_morning|KXLOWTAUS-26DEC20-T44": {
+  "ask_seen": 0.03,
+  "status": "filled",
+  "ts": "2026-12-20T13:37:24Z"
+ },
  "blend_maker|KXLOWTBOS-26DEC12|D-1_evening|KXLOWTBOS-26DEC12-B34.5": {
   "ask_seen": 0.48,
   "status": "filled",
