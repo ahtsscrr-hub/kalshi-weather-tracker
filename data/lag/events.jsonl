@@ -5618,3 +5618,6 @@
 {"city":"MSY","delta":2.0,"event":"KXHIGHTNOLA-26DEC21","kind":"high","kind_of_news":"new_high","moves":{"-60":0.13,"15":0.04,"180":0.95,"60":0.13},"source":"metar","target":"2026-12-21","ts":"2026-12-21T14:57:31Z"}
 {"city":"PHL","delta":4.8,"event":"KXHIGHPHIL-26DEC21","kind":"high","kind_of_news":"new_high","moves":{"-60":0.19,"15":0.09,"180":1.27,"60":1.2},"source":"metar","target":"2026-12-21","ts":"2026-12-21T14:57:31Z"}
 {"city":"BOS","delta":4.0,"event":"KXHIGHTBOS-26DEC21","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.06,"15":-0.13,"180":-0.37,"60":0.22},"source":"metar","target":"2026-12-21","ts":"2026-12-21T14:57:31Z"}
+{"city":"SAN","delta":-3.0,"event":"KXLOWTSAN-26DEC21","kind":"low","kind_of_news":"new_low","moves":{"-60":0.34,"15":0.12,"180":-0.04,"60":0.12},"source":"metar","target":"2026-12-21","ts":"2026-12-21T15:53:09Z"}
+{"city":"NYC","delta":2.0,"event":"KXHIGHNY-26DEC21","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.05,"15":-0.04,"180":0.47,"60":-0.11},"source":"metar","target":"2026-12-21","ts":"2026-12-21T15:53:09Z"}
+{"city":"EWR","delta":3.1,"event":"KXHIGHTEWR-26DEC21","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.2,"15":-0.06,"180":0.3,"60":0.07},"source":"metar","target":"2026-12-21","ts":"2026-12-21T15:53:09Z"}
