@@ -21466,9 +21466,9 @@
  },
  "MIA|2026-12-20": {
   "high": 70,
-  "issued": "2026-12-20T21:23:00+00:00",
+  "issued": "2026-12-21T09:21:00+00:00",
   "low": 57,
-  "prelim": true,
+  "prelim": false,
   "src": "nws_cli"
  },
  "MSP|2026-01-01": {
@@ -39376,9 +39376,9 @@
  },
  "SEA|2026-12-20": {
   "high": 39,
-  "issued": "2026-12-21T02:22:00+00:00",
-  "low": 33,
-  "prelim": true,
+  "issued": "2026-12-21T09:27:00+00:00",
+  "low": 32,
+  "prelim": false,
   "src": "nws_cli"
  },
  "SFO|2026-01-01": {
@@ -43326,6 +43326,7 @@
  "prod:7e5af841-490b-47ec-9995-cf08111a32a2": 1,
  "prod:7ea4dc92-886a-4f77-a758-f3c73e530c14": 1,
  "prod:7ed44bcd-e0df-47d2-88d1-5d98138a8b5d": 1,
+ "prod:7fd04cc0-64f4-41bb-9f57-282da33f52a1": 1,
  "prod:806808dc-5bc6-4155-a2aa-e617ab77ab09": 1,
  "prod:814ce30e-175a-48b6-969b-bcf58e5cd262": 1,
  "prod:81ba822a-2fc7-4353-ac8d-aca0b7d415da": 1,
@@ -43541,6 +43542,7 @@
  "prod:d2e93aad-7287-465a-aebc-4eba29bdb6c8": 1,
  "prod:d2f84214-9664-4e5e-8f3d-786ef7a5aef0": 1,
  "prod:d37d6d5e-616d-4e2f-9bb9-c6dc20bb8893": 1,
+ "prod:d3fd75d2-9318-43d4-ba1f-1bd5467e3148": 1,
  "prod:d3fecda8-46e5-4869-aa80-9eaaa95e57fb": 1,
  "prod:d40a7352-de78-4a10-a315-a72222500e63": 1,
  "prod:d46b36ba-4312-4f1e-8cca-623e2ef515f0": 1,
