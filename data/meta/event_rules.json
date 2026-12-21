@@ -413,6 +413,7 @@
  "KXLOWCLTFM-26DEC19": "If the minimum temperature recorded at Istanbul (LTFM) for Dec 19, 2026 is less than 1\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCLTFM-26DEC20": "If the minimum temperature recorded at Istanbul (LTFM) for Dec 20, 2026 is less than 7\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCLTFM-26DEC21": "If the minimum temperature recorded at Istanbul (LTFM) for Dec 21, 2026 is less than 7\u00b0C according to The Weather Company, then the market resolves to Yes.",
+ "KXLOWCLTFM-26DEC22": "If the minimum temperature recorded at Istanbul (LTFM) for Dec 22, 2026 is less than 6\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCRJTT-26DEC17": "If the minimum temperature recorded at Tokyo (RJTT) for Dec 17, 2026 is less than 4\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCRJTT-26DEC18": "If the minimum temperature recorded at Tokyo (RJTT) for Dec 18, 2026 is less than 3\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCRJTT-26DEC19": "If the minimum temperature recorded at Tokyo (RJTT) for Dec 19, 2026 is less than 6\u00b0C according to The Weather Company, then the market resolves to Yes.",
