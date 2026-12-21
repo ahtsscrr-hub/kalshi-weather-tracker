@@ -290,6 +290,11 @@
   "status": "filled",
   "ts": "2026-12-21T15:13:56Z"
  },
+ "blend_maker|KXHIGHDEN-26DEC22|D-1_evening|KXHIGHDEN-26DEC22-T32": {
+  "ask_seen": 0.67,
+  "status": "filled",
+  "ts": "2026-12-21T23:36:42Z"
+ },
  "blend_maker|KXHIGHLAX-26DEC12|D-1_evening|KXHIGHLAX-26DEC12-B69.5": {
   "ask_seen": 0.44,
   "status": "filled",
