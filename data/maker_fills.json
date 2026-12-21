@@ -1806,6 +1806,10 @@
   "status": "expired",
   "ts": "2026-12-20T22:35:04Z"
  },
+ "blend_maker|KXHIGHTSATX-26DEC21|D0_morning|KXHIGHTSATX-26DEC21-T70": {
+  "status": "expired",
+  "ts": "2026-12-21T13:38:22Z"
+ },
  "blend_maker|KXHIGHTSDF-26DEC12|D-1_evening|KXHIGHTSDF-26DEC12-B58.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
