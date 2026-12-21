@@ -1785,8 +1785,8 @@
   "src": "nws_cli"
  },
  "ATL|2026-12-20": {
-  "high": 57,
-  "issued": "2026-12-20T21:33:00+00:00",
+  "high": 58,
+  "issued": "2026-12-21T01:38:00+00:00",
   "low": 30,
   "prelim": true,
   "src": "nws_cli"
@@ -43295,6 +43295,7 @@
  "prod:7c4ef7ed-6f4d-4444-9eec-7e50b7774315": 1,
  "prod:7c668989-11ae-432f-91a8-094e861bd843": 1,
  "prod:7c84260a-e630-4498-9d5d-b084655e6fe6": 1,
+ "prod:7cd3cef9-bd5c-4162-98d5-72307fbccd93": 1,
  "prod:7ced16bd-6a99-4d37-b63b-df57f2b94579": 1,
  "prod:7d2f6af0-8f03-48f8-95dd-74b56fa9f0c0": 1,
  "prod:7df4d1e1-b741-4eb8-a033-75253c04c4e7": 1,
