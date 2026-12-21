@@ -107,3 +107,5 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-21T03:54:00Z","raw":"METAR KPHL 210354Z 19005KT 10SM SCT220 OVC280 04/M02 A2989 RMK AO2 SLP122 T00391022 $","station":"KPHL","temp_f":39.0,"ts":"2026-12-21T04:00:12Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-21T04:07:00Z","raw":"SPECI KSAT 210407Z 00000KT 3SM -RA BR OVC004 15/14 A3004 RMK AO2 P0000 T01500144 $","station":"KSAT","temp_f":59.0,"ts":"2026-12-21T04:10:03Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-21T04:12:00Z","raw":"SPECI KSAN 210412Z 23006KT 10SM BKN032 18/13 A2998 RMK AO2 T01830128 $","station":"KSAN","temp_f":64.9,"ts":"2026-12-21T04:15:59Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-21T04:17:00Z","raw":"SPECI KAUS 210417Z 15006KT 4SM -RA BR OVC004 16/15 A3004 RMK AO2 RAB0356 P0001 T01610150","station":"KAUS","temp_f":61.0,"ts":"2026-12-21T04:20:53Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-21T04:21:00Z","raw":"SPECI KLAX 210421Z 24008KT 10SM BKN028 BKN036 18/12 A2993 RMK AO2 T01780122 $","station":"KLAX","temp_f":64.0,"ts":"2026-12-21T04:24:59Z"}
