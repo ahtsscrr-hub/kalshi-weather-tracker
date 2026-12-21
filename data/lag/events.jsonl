@@ -5710,3 +5710,4 @@
 {"city":"MIA","delta":1.1,"event":"KXHIGHMIA-26DEC21","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.27,"15":-0.03,"180":-0.12,"60":-0.05},"source":"metar","target":"2026-12-21","ts":"2026-12-21T17:56:30Z"}
 {"city":"MSY","delta":3.9,"event":"KXHIGHTNOLA-26DEC21","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.09,"15":0.33,"180":0.85,"60":0.72},"source":"metar","target":"2026-12-21","ts":"2026-12-21T17:56:30Z"}
 {"city":"SDF","delta":3.0,"event":"KXHIGHTSDF-26DEC21","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.21,"15":0.19,"180":0.07,"60":0.16},"source":"metar","target":"2026-12-21","ts":"2026-12-21T17:59:30Z"}
+{"city":"SAT","delta":2.0,"event":"KXHIGHTSATX-26DEC21","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.73,"15":0.79,"180":0.16,"60":0.34},"source":"metar","target":"2026-12-21","ts":"2026-12-21T18:07:28Z"}
