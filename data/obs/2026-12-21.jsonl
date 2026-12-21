@@ -221,3 +221,5 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-21T07:56:00Z","raw":"METAR KLAS 210756Z VRB05KT 10SM CLR 16/M07 A2975 RMK AO2 SLP063 T01561067 401720056 $","station":"KLAS","temp_f":60.1,"ts":"2026-12-21T07:59:10Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-21T08:00:00Z","raw":"SPECI KSEA 210800Z 27005KT 10SM SCT017 BKN040 OVC050 02/00 A2938 RMK AO2 T00170000 $","station":"KSEA","temp_f":35.1,"ts":"2026-12-21T08:03:11Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-21T08:10:00Z","raw":"SPECI KSAT 210810Z 13003KT 1SM R13R/P6000FT BR VV002 16/16 A3001 RMK AO2 T01560156 $ ","station":"KSAT","temp_f":60.1,"ts":"2026-12-21T08:11:11Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-21T07:56:00Z","raw":"METAR KSDF 210756Z 24007KT 10SM CLR 08/01 A2996 RMK SLP147 T00830006","station":"KSDF","temp_f":46.9,"ts":"2026-12-21T08:15:10Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-21T08:14:00Z","raw":"SPECI KHOU 210814Z 04003KT 2 1/2SM BR OVC004 14/14 A3001 RMK AO1 T01440139","station":"KHOU","temp_f":57.9,"ts":"2026-12-21T08:17:13Z"}
