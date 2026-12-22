@@ -24,3 +24,4 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-22T00:51:00Z","raw":"METAR KEWR 220051Z 26006KT 10SM FEW250 08/M13 A2997 RMK AO2 SLP146 T00831128 $","station":"KEWR","temp_f":46.9,"ts":"2026-12-22T00:58:55Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-22T00:51:00Z","raw":"METAR KSAT 220051Z 13006KT 10SM BKN026 17/15 A2986 RMK AO2 SLP099 T01720150 $","station":"KSAT","temp_f":63.0,"ts":"2026-12-22T00:58:55Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-22T01:02:00Z","raw":"SPECI KSAT 220102Z 13006KT 10SM SCT026 17/15 A2987 RMK AO2 T01670150 $ ","station":"KSAT","temp_f":62.1,"ts":"2026-12-22T01:03:51Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-22T01:29:00Z","raw":"SPECI KHOU 220129Z 11010KT 10SM SCT008 BKN025 OVC044 17/16 A2993 RMK AO1 T01720161","station":"KHOU","temp_f":63.0,"ts":"2026-12-22T01:32:39Z"}
