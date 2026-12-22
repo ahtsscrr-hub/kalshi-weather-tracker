@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-22 12:24 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-22 12:34 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `ladder_arb`**, $0.44 on $129.56 put in across 54 settled bets (+0.3% ± 19%), not yet distinguishable from breaking even. Buy YES on every bracket (or NO on every bracket) of a city/day when the whole set costs less than it's guaranteed to pay, after fees.
 
@@ -17,7 +17,7 @@ _ROI ± is one standard error. Anything within about two standard errors of 0% c
 | `blend_edge` | 889 | 214 | 24% | $2,822.71 | $2,140.00 | -$682.71 | -24.2% ± 11% | 155 ($545.78) |
 | `blend_obs_edge` | 872 | 214 | 25% | $2,781.30 | $2,140.00 | -$641.30 | -23.1% ± 12% | 154 ($540.89) |
 | `blend_safe_no` | 30 | 23 | 77% | $266.81 | $230.00 | -$36.81 | -13.8% ± 15% | 11 ($90.88) |
-| `blend_maker` | 471 | 121 | 26% | $1,469.52 | $1,210.00 | -$259.52 | -17.7% ± 7% | 71 ($243.56) |
+| `blend_maker` | 471 | 121 | 26% | $1,469.52 | $1,210.00 | -$259.52 | -17.7% ± 7% | 69 ($240.61) |
 | `calib_edge` | 712 | 150 | 21% | $1,934.63 | $1,500.00 | -$434.63 | -22.5% ± 14% | 136 ($421.39) |
 | `fade_nws_edge` | 699 | 482 | 69% | $4,936.24 | $4,820.00 | -$116.24 | -2.4% ± 3% | 147 ($1,014.18) |
 | `fade_blend_edge` | 705 | 512 | 73% | $5,122.68 | $5,120.00 | -$2.68 | -0.1% ± 3% | 145 ($1,028.19) |
@@ -36,7 +36,7 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 | `blend_edge / D-1_evening` | 425 | 126 | 30% | $1,625.23 | $1,260.00 | -$365.23 | -22.5% ± 7% | 90 ($358.83) |
 | `blend_edge / D0_morning` | 464 | 88 | 19% | $1,197.48 | $880.00 | -$317.48 | -26.5% ± 21% | 65 ($186.95) |
 | `blend_maker / D-1_evening` | 165 | 61 | 37% | $687.52 | $610.00 | -$77.52 | -11.3% ± 10% | 28 ($132.42) |
-| `blend_maker / D0_morning` | 306 | 60 | 20% | $782.00 | $600.00 | -$182.00 | -23.3% ± 10% | 43 ($111.14) |
+| `blend_maker / D0_morning` | 306 | 60 | 20% | $782.00 | $600.00 | -$182.00 | -23.3% ± 10% | 41 ($108.19) |
 | `blend_obs_edge / D-1_evening` | 425 | 126 | 30% | $1,625.23 | $1,260.00 | -$365.23 | -22.5% ± 7% | 90 ($358.83) |
 | `blend_obs_edge / D0_morning` | 447 | 88 | 20% | $1,156.07 | $880.00 | -$276.07 | -23.9% ± 21% | 64 ($182.06) |
 | `blend_safe_no / D-1_evening` | 17 | 12 | 71% | $155.70 | $120.00 | -$35.70 | -22.9% ± 12% | 7 ($58.10) |
@@ -103,7 +103,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `live_likely_yes` | 26 | $90.10 | $1.40 | $5.55 (23 bets) | 35% | 35% | - | 7.7% |
 | `ladder_arb` | 54 | $126.30 | $3.26 | $10.90 | 24% | 24% | - | 11.2% |
 
-Maker orders: 1003 placed, 527 filled, 461 expired unfilled, 15 still resting (fill rate 53% of decided orders).
+Maker orders: 1003 placed, 527 filled, 463 expired unfilled, 13 still resting (fill rate 53% of decided orders).
 
 ## Bias correction by station
 
@@ -313,9 +313,9 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 12 | 2026-12-22 | 28390 |
+| kalshi | 12 | 2026-12-22 | 28597 |
 | forecasts | 12 | 2026-12-22 | 4506 |
-| obs | 12 | 2026-12-22 | 326 |
+| obs | 12 | 2026-12-22 | 328 |
 
 Kalshi temperature series seen: 130. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMEM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTORL, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMEM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTORL, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTVABB, KXLOWTVHHH, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.
 
