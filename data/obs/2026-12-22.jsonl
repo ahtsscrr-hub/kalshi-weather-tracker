@@ -411,3 +411,5 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-22T15:02:00Z","raw":"SPECI KHOU 221502Z 16005KT 1/4SM FG VV003 19/19 A2978 RMK AO1 T01890189","station":"KHOU","temp_f":66.0,"ts":"2026-12-22T15:04:36Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-22T15:20:00Z","raw":"SPECI KHOU 221520Z 19005KT 1 1/2SM BR OVC002 19/19 A2978 RMK AO1 T01940189","station":"KHOU","temp_f":66.9,"ts":"2026-12-22T15:22:38Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-22T15:28:00Z","raw":"SPECI KHOU 221528Z 19005KT 3SM BR OVC002 19/19 A2978 RMK AO1 T01940194","station":"KHOU","temp_f":66.9,"ts":"2026-12-22T15:30:48Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-22T15:45:00Z","raw":"SPECI KSEA 221545Z VRB04KT 1/4SM R16L/P6000FT FG VV002 01/00 A3015 RMK AO2 SFC VIS 3/4 T00060000","station":"KSEA","temp_f":33.1,"ts":"2026-12-22T15:48:02Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-22T15:49:00Z","raw":"SPECI KDFW 221549Z 18020G31KT 10SM SCT016 19/14 A2967 RMK AO2 PK WND 17033/1536","station":"KDFW","temp_f":66.2,"ts":"2026-12-22T15:52:00Z"}
