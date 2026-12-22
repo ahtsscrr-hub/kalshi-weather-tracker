@@ -447,6 +447,7 @@
  "KXLOWCLSGG-26DEC20": "If the minimum temperature recorded at Geneva (LSGG) for Dec 20, 2026 is less than 0\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCLSGG-26DEC21": "If the minimum temperature recorded at Geneva (LSGG) for Dec 21, 2026 is less than 0\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCLSGG-26DEC22": "If the minimum temperature recorded at Geneva (LSGG) for Dec 22, 2026 is less than -1\u00b0C according to The Weather Company, then the market resolves to Yes.",
+ "KXLOWCLSGG-26DEC23": "If the minimum temperature recorded at Geneva (LSGG) for Dec 23, 2026 is less than -2\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCLTFM-26DEC17": "If the minimum temperature recorded at Istanbul (LTFM) for Dec 17, 2026 is less than -3\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCLTFM-26DEC18": "If the minimum temperature recorded at Istanbul (LTFM) for Dec 18, 2026 is less than -2\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCLTFM-26DEC19": "If the minimum temperature recorded at Istanbul (LTFM) for Dec 19, 2026 is less than 1\u00b0C according to The Weather Company, then the market resolves to Yes.",
