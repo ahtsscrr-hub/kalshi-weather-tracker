@@ -30565,6 +30565,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "PHL|2026-12-22": {
+  "high": 51,
+  "issued": "2026-12-22T21:25:00+00:00",
+  "low": 33,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "PHX|2026-01-01": {
   "high": 66,
   "low": 58,
@@ -43254,6 +43261,7 @@
  "prod:1c55af00-f8e8-45e0-a4e8-46a51413d0af": 1,
  "prod:1c822507-3a65-417c-aa2c-acb99ee9421d": 1,
  "prod:1cdc1b05-f267-46be-bfda-27bcb402744f": 1,
+ "prod:1cf5c872-ab10-4297-80dc-9414ebf61604": 1,
  "prod:1d14b580-b8cd-42f7-bc01-64033446e776": 1,
  "prod:1d9cf434-2ed7-4d64-afff-0e3cd852e127": 1,
  "prod:1e0a1c94-aab5-4b07-802b-17fc650d65bf": 1,
