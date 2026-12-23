@@ -36043,8 +36043,8 @@
   "src": "nws_cli"
  },
  "SAT|2026-12-22": {
-  "high": 70,
-  "issued": "2026-12-22T22:39:00+00:00",
+  "high": 71,
+  "issued": "2026-12-22T23:35:00+00:00",
   "low": 59,
   "prelim": true,
   "src": "nws_cli"
@@ -43816,6 +43816,7 @@
  "prod:ae76a4e5-85cc-445f-aa26-652694ad86cb": 1,
  "prod:aef982c2-2bad-4425-baa0-7f724c0c2581": 1,
  "prod:af0651ba-eed2-4dd7-8e9c-84fa5ad95eec": 1,
+ "prod:af702ca7-bd9d-47d5-933e-d7f98299d189": 1,
  "prod:af8b1b46-eb37-4227-97c4-86605f890a8b": 1,
  "prod:b061135f-d5b5-4fb3-ba4a-ee3c55362579": 1,
  "prod:b0801fe1-4e5b-419c-8f39-c2830bded85d": 1,
