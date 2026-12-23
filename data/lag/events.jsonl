@@ -6704,3 +6704,4 @@
 {"city":"OKC","delta":-1.5,"event":"KXLOWTOKC-26DEC22","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.25,"15":0.24,"180":1.63,"60":0.52},"source":"om_hrrr","target":"2026-12-22","ts":"2026-12-22T23:35:06Z"}
 {"city":"OKC","delta":-2.2,"event":"KXHIGHTOKC-26DEC23","kind":"high","kind_of_news":"forecast","moves":{"-60":-0.43,"15":-0.02,"180":0.16,"60":0.06},"source":"om_hrrr","target":"2026-12-23","ts":"2026-12-22T23:35:06Z"}
 {"city":"SAT","delta":1.9,"event":"KXHIGHTSATX-26DEC22","kind":"high","kind_of_news":"forecast","moves":{"-60":0.07,"15":0.0,"180":0.0,"60":0.0},"source":"om_hrrr","target":"2026-12-22","ts":"2026-12-22T23:35:06Z"}
+{"city":"MSP","delta":-1.0,"event":"KXHIGHTMIN-26DEC23","kind":"high","kind_of_news":"forecast","moves":{"-60":0.02,"15":0.01,"180":-0.2,"60":0.07},"source":"nws_hourly","target":"2026-12-23","ts":"2026-12-23T00:06:29Z"}
