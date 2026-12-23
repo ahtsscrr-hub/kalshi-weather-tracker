@@ -2403,6 +2403,11 @@
   "status": "expired",
   "ts": "2026-12-23T03:52:37Z"
  },
+ "blend_maker|KXHIGHTSEA-26DEC23|D0_morning|KXHIGHTSEA-26DEC23-B44.5": {
+  "ask_seen": 0.46,
+  "status": "filled",
+  "ts": "2026-12-23T15:27:11Z"
+ },
  "blend_maker|KXHIGHTSFO-26DEC12|D-1_evening|KXHIGHTSFO-26DEC12-B57.5": {
   "ask_seen": 0.25,
   "status": "filled",
