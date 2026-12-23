@@ -2658,6 +2658,10 @@
   "status": "expired",
   "ts": "2026-12-23T12:35:05Z"
  },
+ "blend_maker|KXHIGHTTTN-26DEC24|D-1_evening|KXHIGHTTTN-26DEC24-B64.5": {
+  "status": "expired",
+  "ts": "2026-12-23T21:32:40Z"
+ },
  "blend_maker|KXLOWTATL-26DEC12|D-1_evening|KXLOWTATL-26DEC12-B35.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
