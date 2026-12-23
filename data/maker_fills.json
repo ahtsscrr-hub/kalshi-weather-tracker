@@ -4551,6 +4551,11 @@
   "status": "expired",
   "ts": "2026-12-23T04:40:46Z"
  },
+ "blend_maker|KXLOWTSAN-26DEC23|D0_morning|KXLOWTSAN-26DEC23-B39.5": {
+  "ask_seen": 0.05,
+  "status": "filled",
+  "ts": "2026-12-23T16:53:30Z"
+ },
  "blend_maker|KXLOWTSATX-26DEC12|D-1_evening|KXLOWTSATX-26DEC12-T54": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
