@@ -2908,6 +2908,10 @@
   "status": "expired",
   "ts": "2026-12-23T14:12:12Z"
  },
+ "blend_maker|KXLOWTAUS-26DEC24|D-1_evening|KXLOWTAUS-26DEC24-B29.5": {
+  "status": "expired",
+  "ts": "2026-12-23T23:25:02Z"
+ },
  "blend_maker|KXLOWTBOS-26DEC12|D-1_evening|KXLOWTBOS-26DEC12-B34.5": {
   "ask_seen": 0.48,
   "status": "filled",
