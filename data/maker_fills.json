@@ -4788,5 +4788,10 @@
   "ask_seen": 0.01,
   "status": "filled",
   "ts": "2026-12-22T13:46:16Z"
+ },
+ "blend_maker|KXLOWTTTN-26DEC23|D-1_evening|KXLOWTTTN-26DEC23-B33.5": {
+  "ask_seen": 0.55,
+  "status": "filled",
+  "ts": "2026-12-23T00:18:05Z"
  }
 }
