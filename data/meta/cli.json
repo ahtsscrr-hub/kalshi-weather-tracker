@@ -3619,8 +3619,8 @@
  },
  "AUS|2026-12-23": {
   "high": 66,
-  "issued": "2026-12-23T22:35:00+00:00",
-  "low": 49,
+  "issued": "2026-12-23T23:36:00+00:00",
+  "low": 48,
   "prelim": true,
   "src": "nws_cli"
  },
@@ -12662,8 +12662,8 @@
   "src": "nws_cli"
  },
  "DEN|2026-12-23": {
-  "high": 16,
-  "issued": "2026-12-23T14:33:00+00:00",
+  "high": 24,
+  "issued": "2026-12-23T23:32:00+00:00",
   "low": 11,
   "prelim": true,
   "src": "nws_cli"
@@ -28957,7 +28957,7 @@
  },
  "OKC|2026-12-23": {
   "high": 44,
-  "issued": "2026-12-23T22:11:00+00:00",
+  "issued": "2026-12-23T23:11:00+00:00",
   "low": 33,
   "prelim": true,
   "src": "nws_cli"
@@ -36184,7 +36184,7 @@
  },
  "SAT|2026-12-23": {
   "high": 64,
-  "issued": "2026-12-23T22:35:00+00:00",
+  "issued": "2026-12-23T23:36:00+00:00",
   "low": 50,
   "prelim": true,
   "src": "nws_cli"
@@ -43840,6 +43840,7 @@
  "prod:746629a9-c817-4a6d-bc7e-03edc74f0732": 1,
  "prod:74c3fa1e-08ec-47a2-afd9-aef594676c82": 1,
  "prod:74d3864c-47f9-49d6-9792-68a6d8e7cfe3": 1,
+ "prod:74f38622-6edf-458b-a5cd-c981278305b0": 1,
  "prod:75092b03-6eca-4f5b-af40-eada1baf8fa8": 1,
  "prod:755d5683-27d7-453a-8f8f-9e437738fcfd": 1,
  "prod:75be72a6-b474-45f7-8843-3d77df19ade7": 1,
@@ -43943,6 +43944,7 @@
  "prod:92a036ca-55da-4ea1-a783-ea2b5ed5bb43": 1,
  "prod:92c1adf3-20a8-43ac-9a7a-633c7ae176fd": 1,
  "prod:92f4b05c-5d39-4c61-9511-4d3aba4b0dd6": 1,
+ "prod:93165b53-5ddc-496d-93b2-59eb8ca3c230": 1,
  "prod:935f38e9-8123-4a1e-9809-b9be3e869ee1": 1,
  "prod:93b3ddf3-83ca-45a1-bbce-a378db51fb9c": 1,
  "prod:94026cc4-c718-49bc-b727-6d0427aa0534": 1,
@@ -44008,6 +44010,7 @@
  "prod:a7cb2a64-0625-435b-a53b-8fe66b1c42e8": 1,
  "prod:a8ad3a57-7fc7-4458-9e7d-fb5b014fcb08": 1,
  "prod:a92b2002-dad5-4dc8-9407-73f7e55bd411": 1,
+ "prod:a9610244-6853-48d3-82f7-05ee8a45f38c": 1,
  "prod:a988e792-d9cc-49dd-97bc-ee4f544a0f62": 1,
  "prod:a99d1590-4fa0-4afa-b72e-28ddfe29c39f": 1,
  "prod:a9b168fe-2c47-421e-bac9-ec1bcea2b54f": 1,
@@ -44127,6 +44130,7 @@
  "prod:d0580a6f-8f9a-4030-8476-4f6f03ec937e": 1,
  "prod:d059a100-218b-413a-8997-e0e6bbcb168a": 1,
  "prod:d09ef1fe-dae1-4629-88e1-abd7eb2d823f": 1,
+ "prod:d0c73075-8d94-4047-a0ac-82ce5247ec01": 1,
  "prod:d0cfaafe-2311-433e-8074-75875588edae": 1,
  "prod:d20d5349-2244-487b-9e15-ac2fe63fe25a": 1,
  "prod:d2611997-f25e-48d9-baaa-147967f918ac": 1,
