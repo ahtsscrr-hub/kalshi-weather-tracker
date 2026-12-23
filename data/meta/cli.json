@@ -39682,6 +39682,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "SEA|2026-12-22": {
+  "high": 37,
+  "issued": "2026-12-23T02:16:00+00:00",
+  "low": 30,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "SFO|2026-01-01": {
   "high": 60,
   "low": 51,
@@ -43639,6 +43646,7 @@
  "prod:648e5fa6-1eb0-4b69-ac41-16f4594b3cdc": 1,
  "prod:6519bc7c-efb0-4e0e-9a06-80804038c193": 1,
  "prod:6556340d-b176-46d0-94bb-5b5e44d077c2": 1,
+ "prod:65edbe77-d29c-4729-b071-91661bdd3393": 1,
  "prod:65f1b888-e64a-428c-b335-f8d05bcffad8": 1,
  "prod:665fc067-fdaa-47f0-ab63-a323ac738d61": 1,
  "prod:66898b2d-d247-49de-a0e6-5f7560875da5": 1,
