@@ -1,17 +1,17 @@
 # Do weather prices lag the news?
-_Updated 2026-12-23 10:09 UTC from 6867 news events._
+_Updated 2026-12-23 10:41 UTC from 6916 news events._
 
 Each row is a kind of news: a forecast changing by 1°F or more, or a station reading setting a new high/low for the day. Numbers are how far the market's implied temperature moved in the news's direction, in °F, measured from 5 minutes before the tracker saw the news. "Before" is the move in the hour before (the market already knew). If "+15 min" is close to "+3 h", the market reacts fast. If the move keeps growing after 15 minutes, there's a lag a bot could trade.
 
 | News | Source | Events | Avg size | Before (−60 to −5 min) | +15 min | +1 h | +3 h | Share of 3h move in first 15 min |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| forecast | om_gfs | 1546 | 1.7° | +0.02° | +0.01° | +0.03° | +0.04° | - |
-| forecast | om_hrrr | 1546 | 1.7° | +0.02° | +0.01° | +0.03° | +0.04° | - |
-| new high | metar | 941 | 2.6° | +0.05° | +0.04° | +0.07° | +0.07° | 60% |
-| forecast | nws_grid | 714 | 1.5° | +0.01° | +0.01° | +0.02° | +0.03° | - |
+| forecast | om_gfs | 1558 | 1.7° | +0.01° | +0.01° | +0.03° | +0.04° | - |
+| forecast | om_hrrr | 1558 | 1.7° | +0.02° | +0.01° | +0.03° | +0.04° | - |
+| new high | metar | 945 | 2.6° | +0.05° | +0.04° | +0.07° | +0.07° | 59% |
+| forecast | nws_grid | 726 | 1.5° | +0.00° | +0.00° | +0.01° | +0.03° | - |
 | forecast | om_ecmwf | 650 | 1.7° | +0.02° | +0.01° | +0.02° | +0.05° | - |
-| forecast | nws_hourly | 616 | 1.4° | +0.00° | -0.00° | -0.00° | +0.02° | - |
-| new low | metar | 589 | 1.8° | +0.11° | +0.15° | +0.24° | +0.30° | 51% |
+| forecast | nws_hourly | 621 | 1.4° | +0.00° | -0.00° | -0.00° | +0.02° | - |
+| new low | metar | 593 | 1.8° | +0.12° | +0.15° | +0.24° | +0.30° | 51% |
 | forecast | om_nbm | 265 | 1.6° | -0.01° | -0.00° | -0.02° | -0.02° | - |
 
 Caveat: forecasts are checked every 30 minutes, so "when the tracker saw it" can be up to 30 minutes after the model actually published. That's still the right clock for a bot running on this setup.
