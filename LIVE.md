@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-24 09:25 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-24 09:35 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -8,7 +8,7 @@ _Updated 2026-12-24 09:25 UTC. DEAD = can no longer win. LOCKED = already won. L
 Exactly one bracket in each city/day pays $1. If buying YES on all of them costs under $1 a set after fees (or NO on all of them costs under $N-1), the profit is locked in. Prices are the current asks; the public feed doesn't show how many contracts are available at them.
 
 
-Checked 48 complete ladders. Locked-in profit available on 0.
+Checked 47 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -162,7 +162,7 @@ Station KDFW: so far high 32.0°F, low 30.9°F, now 32.0°F at 02:53 local std (
 
 ### Washington (DCA): high on Thu Dec 24
 
-Station KDCA: so far high 64.0°F, low 62.1°F, now 62.1°F at 03:52 local std (10 readings). NWS hourly says the rest of the day peaks near 68°F.
+Station KDCA: so far high 64.0°F, low 62.1°F, now 63.0°F at 04:26 local std (11 readings). NWS hourly says the rest of the day peaks near 68°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -237,19 +237,6 @@ Station KMSY: so far high 46.9°F, low 45.0°F, now 45.0°F at 02:53 local std (
 | 50° to 51° | 0.63 / 0.80 | 0.37 |  |  |  |
 | 52° to 53° | 0.06 / 0.22 | 0.94 |  |  |  |
 | 54° or above | 0.00 / 0.01 | 1.00 |  |  |  |
-
-### Oklahoma City: high on Thu Dec 24
-
-Station KOKC: so far high 27.0°F, low 25.0°F, now 25.0°F at 02:52 local std (3 readings). NWS hourly says the rest of the day peaks near 42°F.
-
-| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
-| :--- | ---: | ---: | :--- | :--- | :--- |
-| 41° or below | 0.10 / 0.52 | 0.90 |  |  |  |
-| 42° to 43° | 0.31 / 0.67 | 0.69 |  |  |  |
-| 44° to 45° | 0.04 / 0.10 | 0.96 |  |  |  |
-| 46° to 47° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 48° to 49° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 50° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### Phoenix: high on Thu Dec 24
 
@@ -409,7 +396,7 @@ Station KDFW: so far high 32.0°F, low 30.9°F, now 32.0°F at 02:53 local std (
 
 ### Washington (DCA): low on Thu Dec 24
 
-Station KDCA: so far high 64.0°F, low 62.1°F, now 62.1°F at 03:52 local std (10 readings). NWS hourly says the rest of the day bottoms near 42°F.
+Station KDCA: so far high 64.0°F, low 62.1°F, now 63.0°F at 04:26 local std (11 readings). NWS hourly says the rest of the day bottoms near 42°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
