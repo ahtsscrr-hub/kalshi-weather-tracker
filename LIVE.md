@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-24 09:35 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-24 09:46 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -12,7 +12,7 @@ Checked 47 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| KXHIGHCHI-26DEC24 | 6 | 1.06 | 0.95 | $-0.69 | - |
+| KXHIGHCHI-26DEC24 | 6 | 1.06 | 0.93 | $-0.69 | - |
 | KXHIGHTPHX-26DEC24 | 6 | 1.09 | 0.91 | $-1.27 | - |
 | KXHIGHAUS-26DEC24 | 6 | 1.08 | 0.83 | $-1.31 | - |
 | KXHIGHLAX-26DEC24 | 6 | 1.11 | 0.86 | $-1.55 | - |
@@ -49,7 +49,7 @@ Station KMDW: so far high 26.1°F, low 25.0°F, now 25.0°F at 02:53 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 29° or below | 0.94 / 0.98 | 0.06 |  |  |  |
+| 29° or below | 0.92 / 0.98 | 0.08 |  |  |  |
 | 30° to 31° | 0.01 / 0.04 | 0.99 |  |  |  |
 | 32° to 33° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 34° to 35° | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -123,7 +123,7 @@ Station KPHL: so far high 64.9°F, low 62.1°F, now 64.0°F at 04:12 local std (
 
 ### Atlanta: high on Thu Dec 24
 
-Station KATL: so far high 64.0°F, low 53.1°F, now 53.1°F at 03:52 local std (5 readings). NWS hourly says the rest of the day peaks near 51°F.
+Station KATL: so far high 64.0°F, low 52.0°F, now 52.0°F at 04:42 local std (6 readings). NWS hourly says the rest of the day peaks near 51°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -214,7 +214,7 @@ Station KLAS: so far high 33.1°F, low 33.1°F, now 33.1°F at 00:56 local std (
 
 ### Minneapolis: high on Thu Dec 24
 
-Station KMSP: so far high 15.1°F, low 15.1°F, now 15.1°F at 02:53 local std (7 readings). NWS hourly says the rest of the day peaks near 17°F.
+Station KMSP: so far high 15.1°F, low 14.0°F, now 14.0°F at 03:44 local std (9 readings). NWS hourly says the rest of the day peaks near 17°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -331,7 +331,7 @@ Station KTTN: so far high 62.1°F, low 62.1°F, now 62.1°F at 03:53 local std (
 
 ### Atlanta: low on Thu Dec 24
 
-Station KATL: so far high 64.0°F, low 53.1°F, now 53.1°F at 03:52 local std (5 readings). NWS hourly says the rest of the day bottoms near 33°F.
+Station KATL: so far high 64.0°F, low 52.0°F, now 52.0°F at 04:42 local std (6 readings). NWS hourly says the rest of the day bottoms near 33°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -487,7 +487,7 @@ Station KMIA: so far high 77.0°F, low 77.0°F, now 77.0°F at 03:53 local std (
 
 ### Minneapolis: low on Thu Dec 24
 
-Station KMSP: so far high 15.1°F, low 15.1°F, now 15.1°F at 02:53 local std (7 readings). NWS hourly says the rest of the day bottoms near 13°F.
+Station KMSP: so far high 15.1°F, low 14.0°F, now 14.0°F at 03:44 local std (9 readings). NWS hourly says the rest of the day bottoms near 13°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -496,7 +496,7 @@ Station KMSP: so far high 15.1°F, low 15.1°F, now 15.1°F at 02:53 local std (
 | 9° to 10° | 0.05 / 0.31 | 0.95 |  |  |  |
 | 11° to 12° | 0.05 / 0.72 | 0.95 |  |  |  |
 | 13° to 14° | 0.05 / 0.76 | 0.95 |  |  |  |
-| 15° or above | 0.01 / 0.06 | 0.99 |  |  |  |
+| 15° or above | 0.01 / 0.06 | 0.99 | DEAD | low already 14.0° |  |
 
 ### New Orleans: low on Thu Dec 24
 
