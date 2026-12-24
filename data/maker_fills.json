@@ -4210,6 +4210,10 @@
   "status": "expired",
   "ts": "2026-12-24T01:43:32Z"
  },
+ "blend_maker|KXLOWTMIN-26DEC24|D0_morning|KXLOWTMIN-26DEC24-B13.5": {
+  "status": "expired",
+  "ts": "2026-12-24T13:42:56Z"
+ },
  "blend_maker|KXLOWTNOLA-26DEC12|D-1_evening|KXLOWTNOLA-26DEC12-B42.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
