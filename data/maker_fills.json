@@ -815,6 +815,10 @@
   "status": "filled",
   "ts": "2026-12-23T17:05:31Z"
  },
+ "blend_maker|KXHIGHPHIL-26DEC24|D-1_evening|KXHIGHPHIL-26DEC24-B67.5": {
+  "status": "expired",
+  "ts": "2026-12-24T01:30:36Z"
+ },
  "blend_maker|KXHIGHTATL-26DEC12|D-1_evening|KXHIGHTATL-26DEC12-B55.5": {
   "ask_seen": 0.38,
   "status": "filled",
@@ -924,6 +928,10 @@
   "ask_seen": 0.51,
   "status": "filled",
   "ts": "2026-12-23T12:26:02Z"
+ },
+ "blend_maker|KXHIGHTATL-26DEC24|D-1_evening|KXHIGHTATL-26DEC24-T63": {
+  "status": "expired",
+  "ts": "2026-12-24T01:30:36Z"
  },
  "blend_maker|KXHIGHTBOS-26DEC12|D-1_evening|KXHIGHTBOS-26DEC12-B48.5": {
   "ask_seen": 0.23,
@@ -1037,6 +1045,10 @@
   "ask_seen": 0.07,
   "status": "filled",
   "ts": "2026-12-23T14:02:49Z"
+ },
+ "blend_maker|KXHIGHTBOS-26DEC24|D-1_evening|KXHIGHTBOS-26DEC24-B64.5": {
+  "status": "expired",
+  "ts": "2026-12-24T01:30:36Z"
  },
  "blend_maker|KXHIGHTDAL-26DEC12|D-1_evening|KXHIGHTDAL-26DEC12-B76.5": {
   "ask_seen": 0.53,
@@ -3046,6 +3058,10 @@
   "status": "filled",
   "ts": "2026-12-23T12:20:04Z"
  },
+ "blend_maker|KXLOWTBOS-26DEC24|D-1_evening|KXLOWTBOS-26DEC24-T54": {
+  "status": "expired",
+  "ts": "2026-12-24T01:30:36Z"
+ },
  "blend_maker|KXLOWTCHI-26DEC12|D-1_evening|KXLOWTCHI-26DEC12-B38.5": {
   "ask_seen": 0.44,
   "status": "filled",
@@ -4393,6 +4409,10 @@
   "status": "expired",
   "ts": "2026-12-23T16:38:55Z"
  },
+ "blend_maker|KXLOWTOKC-26DEC24|D-1_evening|KXLOWTOKC-26DEC24-B17.5": {
+  "status": "expired",
+  "ts": "2026-12-24T01:30:36Z"
+ },
  "blend_maker|KXLOWTPHIL-26DEC12|D-1_evening|KXLOWTPHIL-26DEC12-B35.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
@@ -4496,6 +4516,11 @@
  "blend_maker|KXLOWTPHIL-26DEC23|D0_morning|KXLOWTPHIL-26DEC23-B38.5": {
   "status": "expired",
   "ts": "2026-12-23T12:32:09Z"
+ },
+ "blend_maker|KXLOWTPHIL-26DEC24|D-1_evening|KXLOWTPHIL-26DEC24-T52": {
+  "ask_seen": 0.02,
+  "status": "filled",
+  "ts": "2026-12-24T01:32:08Z"
  },
  "blend_maker|KXLOWTPHX-26DEC12|D-1_evening|KXLOWTPHX-26DEC12-B45.5": {
   "status": "expired",
