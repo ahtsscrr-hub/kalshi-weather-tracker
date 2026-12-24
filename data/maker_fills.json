@@ -4218,6 +4218,10 @@
   "status": "filled",
   "ts": "2026-12-24T12:06:01Z"
  },
+ "blend_maker|KXLOWTMIA-26DEC25|D-1_evening|KXLOWTMIA-26DEC25-B55.5": {
+  "status": "expired",
+  "ts": "2026-12-24T22:23:15Z"
+ },
  "blend_maker|KXLOWTMIN-26DEC12|D-1_evening|KXLOWTMIN-26DEC12-B25.5": {
   "ask_seen": 0.6,
   "status": "filled",
