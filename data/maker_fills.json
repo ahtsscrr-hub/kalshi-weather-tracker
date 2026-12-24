@@ -2500,6 +2500,11 @@
   "status": "filled",
   "ts": "2026-12-23T15:27:11Z"
  },
+ "blend_maker|KXHIGHTSEA-26DEC24|D-1_evening|KXHIGHTSEA-26DEC24-B46.5": {
+  "ask_seen": 0.5,
+  "status": "filled",
+  "ts": "2026-12-24T00:19:54Z"
+ },
  "blend_maker|KXHIGHTSFO-26DEC12|D-1_evening|KXHIGHTSFO-26DEC12-B57.5": {
   "ask_seen": 0.25,
   "status": "filled",
