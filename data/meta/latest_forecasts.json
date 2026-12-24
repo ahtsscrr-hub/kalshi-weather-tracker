@@ -16,22 +16,22 @@
  },
  "ATL|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "ATL|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "ATL|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 52.0
  },
  "ATL|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "ATL|nws_grid|low|2026-12-21": {
@@ -51,22 +51,22 @@
  },
  "ATL|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "ATL|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 27.0
  },
  "ATL|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 27.0
  },
  "ATL|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "ATL|nws_hourly|high|2026-12-21": {
@@ -85,23 +85,23 @@
   "value": 65.0
  },
  "ATL|nws_hourly|high|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
-  "value": 47.0
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
+  "value": 43.0
  },
  "ATL|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 44.0
  },
  "ATL|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 52.0
  },
  "ATL|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "ATL|nws_hourly|low|2026-12-21": {
@@ -120,23 +120,23 @@
   "value": 65.0
  },
  "ATL|nws_hourly|low|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "ATL|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 27.0
  },
  "ATL|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 27.0
  },
  "ATL|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "ATL|nws_text|high|2026-12-21": {
@@ -156,22 +156,22 @@
  },
  "ATL|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "ATL|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "ATL|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 52.0
  },
  "ATL|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "ATL|nws_text|low|2026-12-21": {
@@ -196,17 +196,17 @@
  },
  "ATL|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 27.0
  },
  "ATL|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 27.0
  },
  "ATL|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "ATL|om_best|high|2026-12-21": {
@@ -696,22 +696,22 @@
  },
  "AUS|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "AUS|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "AUS|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 73.0
  },
  "AUS|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 64.0
  },
  "AUS|nws_grid|low|2026-12-21": {
@@ -731,22 +731,22 @@
  },
  "AUS|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 25.0
  },
  "AUS|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 23.0
  },
  "AUS|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 39.0
  },
  "AUS|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "AUS|nws_hourly|high|2026-12-21": {
@@ -765,23 +765,23 @@
   "value": 39.0
  },
  "AUS|nws_hourly|high|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "AUS|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "AUS|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 73.0
  },
  "AUS|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 64.0
  },
  "AUS|nws_hourly|low|2026-12-21": {
@@ -800,23 +800,23 @@
   "value": 39.0
  },
  "AUS|nws_hourly|low|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 26.0
  },
  "AUS|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 26.0
  },
  "AUS|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 44.0
  },
  "AUS|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "AUS|nws_text|high|2026-12-21": {
@@ -836,22 +836,22 @@
  },
  "AUS|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "AUS|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "AUS|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 73.0
  },
  "AUS|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 64.0
  },
  "AUS|nws_text|low|2026-12-21": {
@@ -876,17 +876,17 @@
  },
  "AUS|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 23.0
  },
  "AUS|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 39.0
  },
  "AUS|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "AUS|om_best|high|2026-12-21": {
@@ -1376,22 +1376,22 @@
  },
  "BOS|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 64.0
  },
  "BOS|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 51.0
  },
  "BOS|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "BOS|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "BOS|nws_grid|low|2026-12-21": {
@@ -1411,22 +1411,22 @@
  },
  "BOS|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "BOS|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "BOS|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "BOS|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "BOS|nws_hourly|high|2026-12-21": {
@@ -1445,23 +1445,23 @@
   "value": 49.0
  },
  "BOS|nws_hourly|high|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 63.0
  },
  "BOS|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "BOS|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "BOS|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "BOS|nws_hourly|low|2026-12-21": {
@@ -1480,23 +1480,23 @@
   "value": 49.0
  },
  "BOS|nws_hourly|low|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
-  "value": 53.0
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
+  "value": 54.0
  },
  "BOS|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "BOS|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "BOS|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "BOS|nws_text|high|2026-12-21": {
@@ -1516,22 +1516,22 @@
  },
  "BOS|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 64.0
  },
  "BOS|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 51.0
  },
  "BOS|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "BOS|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "BOS|nws_text|low|2026-12-21": {
@@ -1556,17 +1556,17 @@
  },
  "BOS|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "BOS|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "BOS|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "BOS|om_best|high|2026-12-21": {
@@ -2056,22 +2056,22 @@
  },
  "CHI|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 26.0
  },
  "CHI|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "CHI|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "CHI|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "CHI|nws_grid|low|2026-12-21": {
@@ -2091,22 +2091,22 @@
  },
  "CHI|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 24.0
  },
  "CHI|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 22.0
  },
  "CHI|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "CHI|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "CHI|nws_hourly|high|2026-12-21": {
@@ -2125,23 +2125,23 @@
   "value": 31.0
  },
  "CHI|nws_hourly|high|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 26.0
  },
  "CHI|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "CHI|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "CHI|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "CHI|nws_hourly|low|2026-12-21": {
@@ -2160,23 +2160,23 @@
   "value": 31.0
  },
  "CHI|nws_hourly|low|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 24.0
  },
  "CHI|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 22.0
  },
  "CHI|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 35.0
  },
  "CHI|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "CHI|nws_text|high|2026-12-21": {
@@ -2196,22 +2196,22 @@
  },
  "CHI|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 26.0
  },
  "CHI|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "CHI|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "CHI|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "CHI|nws_text|low|2026-12-21": {
@@ -2236,17 +2236,17 @@
  },
  "CHI|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 22.0
  },
  "CHI|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "CHI|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "CHI|om_best|high|2026-12-21": {
@@ -2736,22 +2736,22 @@
  },
  "DAL|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "DAL|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 60.0
  },
  "DAL|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 66.0
  },
  "DAL|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 59.0
  },
  "DAL|nws_grid|low|2026-12-21": {
@@ -2771,22 +2771,22 @@
  },
  "DAL|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 28.0
  },
  "DAL|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "DAL|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "DAL|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 38.0
  },
  "DAL|nws_hourly|high|2026-12-21": {
@@ -2805,23 +2805,23 @@
   "value": 35.0
  },
  "DAL|nws_hourly|high|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "DAL|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 60.0
  },
  "DAL|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 66.0
  },
  "DAL|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 59.0
  },
  "DAL|nws_hourly|low|2026-12-21": {
@@ -2840,23 +2840,23 @@
   "value": 35.0
  },
  "DAL|nws_hourly|low|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 28.0
  },
  "DAL|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 32.0
  },
  "DAL|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "DAL|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 38.0
  },
  "DAL|nws_text|high|2026-12-21": {
@@ -2876,22 +2876,22 @@
  },
  "DAL|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "DAL|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 60.0
  },
  "DAL|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 66.0
  },
  "DAL|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 59.0
  },
  "DAL|nws_text|low|2026-12-21": {
@@ -2916,17 +2916,17 @@
  },
  "DAL|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "DAL|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "DAL|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 38.0
  },
  "DAL|om_best|high|2026-12-21": {
@@ -3416,22 +3416,22 @@
  },
  "DCA|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "DCA|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "DCA|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "DCA|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "DCA|nws_grid|low|2026-12-21": {
@@ -3451,22 +3451,22 @@
  },
  "DCA|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 61.0
  },
  "DCA|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 32.0
  },
  "DCA|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 29.0
  },
  "DCA|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "DCA|nws_hourly|high|2026-12-21": {
@@ -3485,23 +3485,23 @@
   "value": 62.0
  },
  "DCA|nws_hourly|high|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "DCA|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "DCA|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "DCA|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "DCA|nws_hourly|low|2026-12-21": {
@@ -3520,23 +3520,23 @@
   "value": 62.0
  },
  "DCA|nws_hourly|low|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "DCA|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 32.0
  },
  "DCA|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 29.0
  },
  "DCA|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "DCA|nws_text|high|2026-12-21": {
@@ -3556,22 +3556,22 @@
  },
  "DCA|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "DCA|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "DCA|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "DCA|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "DCA|nws_text|low|2026-12-21": {
@@ -3596,17 +3596,17 @@
  },
  "DCA|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 32.0
  },
  "DCA|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 29.0
  },
  "DCA|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "DCA|om_best|high|2026-12-21": {
@@ -4096,22 +4096,22 @@
  },
  "DEN|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "DEN|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 52.0
  },
  "DEN|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "DEN|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "DEN|nws_grid|low|2026-12-21": {
@@ -4131,22 +4131,22 @@
  },
  "DEN|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 9.0
  },
  "DEN|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 25.0
  },
  "DEN|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 26.0
  },
  "DEN|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 24.0
  },
  "DEN|nws_hourly|high|2026-12-21": {
@@ -4165,23 +4165,23 @@
   "value": 16.0
  },
  "DEN|nws_hourly|high|2026-12-24": {
-  "n_hours": 20,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 19,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "DEN|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 52.0
  },
  "DEN|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "DEN|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "DEN|nws_hourly|low|2026-12-21": {
@@ -4200,23 +4200,23 @@
   "value": 16.0
  },
  "DEN|nws_hourly|low|2026-12-24": {
-  "n_hours": 20,
-  "ts": "2026-12-24T11:43:56Z",
-  "value": 11.0
+  "n_hours": 19,
+  "ts": "2026-12-24T12:15:34Z",
+  "value": 14.0
  },
  "DEN|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 28.0
  },
  "DEN|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 28.0
  },
  "DEN|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 29.0
  },
  "DEN|nws_text|high|2026-12-21": {
@@ -4236,22 +4236,22 @@
  },
  "DEN|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "DEN|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 52.0
  },
  "DEN|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "DEN|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "DEN|nws_text|low|2026-12-21": {
@@ -4271,22 +4271,22 @@
  },
  "DEN|nws_text|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 9.0
  },
  "DEN|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 25.0
  },
  "DEN|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 26.0
  },
  "DEN|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 24.0
  },
  "DEN|om_best|high|2026-12-21": {
@@ -4776,22 +4776,22 @@
  },
  "EWR|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 66.0
  },
  "EWR|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "EWR|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "EWR|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "EWR|nws_grid|low|2026-12-21": {
@@ -4811,22 +4811,22 @@
  },
  "EWR|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 58.0
  },
  "EWR|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 38.0
  },
  "EWR|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "EWR|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "EWR|nws_hourly|high|2026-12-21": {
@@ -4845,23 +4845,23 @@
   "value": 59.0
  },
  "EWR|nws_hourly|high|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 66.0
  },
  "EWR|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 53.0
  },
  "EWR|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "EWR|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "EWR|nws_hourly|low|2026-12-21": {
@@ -4880,23 +4880,23 @@
   "value": 59.0
  },
  "EWR|nws_hourly|low|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "EWR|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 35.0
  },
  "EWR|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "EWR|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 35.0
  },
  "EWR|nws_text|high|2026-12-21": {
@@ -4916,22 +4916,22 @@
  },
  "EWR|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 66.0
  },
  "EWR|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "EWR|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "EWR|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "EWR|nws_text|low|2026-12-21": {
@@ -4956,17 +4956,17 @@
  },
  "EWR|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 38.0
  },
  "EWR|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "EWR|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "EWR|om_best|high|2026-12-21": {
@@ -5456,22 +5456,22 @@
  },
  "HOU|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 52.0
  },
  "HOU|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 61.0
  },
  "HOU|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 71.0
  },
  "HOU|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "HOU|nws_grid|low|2026-12-21": {
@@ -5491,22 +5491,22 @@
  },
  "HOU|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 35.0
  },
  "HOU|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 32.0
  },
  "HOU|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "HOU|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "HOU|nws_hourly|high|2026-12-21": {
@@ -5525,23 +5525,23 @@
   "value": 40.0
  },
  "HOU|nws_hourly|high|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 52.0
  },
  "HOU|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 61.0
  },
  "HOU|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 70.0
  },
  "HOU|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "HOU|nws_hourly|low|2026-12-21": {
@@ -5560,23 +5560,23 @@
   "value": 40.0
  },
  "HOU|nws_hourly|low|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "HOU|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "HOU|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "HOU|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "HOU|nws_text|high|2026-12-21": {
@@ -5596,22 +5596,22 @@
  },
  "HOU|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 52.0
  },
  "HOU|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 61.0
  },
  "HOU|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 71.0
  },
  "HOU|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "HOU|nws_text|low|2026-12-21": {
@@ -5636,17 +5636,17 @@
  },
  "HOU|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 32.0
  },
  "HOU|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "HOU|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "HOU|om_best|high|2026-12-21": {
@@ -6131,27 +6131,27 @@
  },
  "LAS|nws_grid|high|2026-12-23": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "LAS|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "LAS|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 53.0
  },
  "LAS|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "LAS|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 60.0
  },
  "LAS|nws_grid|low|2026-12-21": {
@@ -6171,22 +6171,22 @@
  },
  "LAS|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "LAS|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "LAS|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "LAS|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 38.0
  },
  "LAS|nws_hourly|high|2026-12-21": {
@@ -6205,23 +6205,23 @@
   "value": 36.0
  },
  "LAS|nws_hourly|high|2026-12-24": {
-  "n_hours": 21,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 20,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "LAS|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 53.0
  },
  "LAS|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "LAS|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 60.0
  },
  "LAS|nws_hourly|low|2026-12-21": {
@@ -6240,23 +6240,23 @@
   "value": 36.0
  },
  "LAS|nws_hourly|low|2026-12-24": {
-  "n_hours": 21,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 20,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 32.0
  },
  "LAS|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "LAS|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "LAS|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 38.0
  },
  "LAS|nws_text|high|2026-12-21": {
@@ -6276,22 +6276,22 @@
  },
  "LAS|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "LAS|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 53.0
  },
  "LAS|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "LAS|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 60.0
  },
  "LAS|nws_text|low|2026-12-21": {
@@ -6311,22 +6311,22 @@
  },
  "LAS|nws_text|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "LAS|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "LAS|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "LAS|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 38.0
  },
  "LAS|om_best|high|2026-12-21": {
@@ -6816,22 +6816,22 @@
  },
  "LAX|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 65.0
  },
  "LAX|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "LAX|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "LAX|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 73.0
  },
  "LAX|nws_grid|low|2026-12-21": {
@@ -6851,22 +6851,22 @@
  },
  "LAX|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "LAX|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "LAX|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "LAX|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "LAX|nws_hourly|high|2026-12-21": {
@@ -6885,23 +6885,23 @@
   "value": 50.0
  },
  "LAX|nws_hourly|high|2026-12-24": {
-  "n_hours": 21,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 20,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 65.0
  },
  "LAX|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "LAX|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "LAX|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 73.0
  },
  "LAX|nws_hourly|low|2026-12-21": {
@@ -6920,23 +6920,23 @@
   "value": 50.0
  },
  "LAX|nws_hourly|low|2026-12-24": {
-  "n_hours": 21,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 20,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "LAX|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "LAX|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "LAX|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "LAX|nws_text|high|2026-12-21": {
@@ -6956,22 +6956,22 @@
  },
  "LAX|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 65.0
  },
  "LAX|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "LAX|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "LAX|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 73.0
  },
  "LAX|nws_text|low|2026-12-21": {
@@ -6991,22 +6991,22 @@
  },
  "LAX|nws_text|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "LAX|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "LAX|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "LAX|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "LAX|om_best|high|2026-12-21": {
@@ -7496,22 +7496,22 @@
  },
  "MIA|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 86.0
  },
  "MIA|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "MIA|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 75.0
  },
  "MIA|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 80.0
  },
  "MIA|nws_grid|low|2026-12-21": {
@@ -7531,22 +7531,22 @@
  },
  "MIA|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 76.0
  },
  "MIA|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "MIA|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 57.0
  },
  "MIA|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 69.0
  },
  "MIA|nws_hourly|high|2026-12-21": {
@@ -7565,23 +7565,23 @@
   "value": 78.0
  },
  "MIA|nws_hourly|high|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 86.0
  },
  "MIA|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "MIA|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 75.0
  },
  "MIA|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 78.0
  },
  "MIA|nws_hourly|low|2026-12-21": {
@@ -7600,23 +7600,23 @@
   "value": 78.0
  },
  "MIA|nws_hourly|low|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 73.0
  },
  "MIA|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "MIA|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 59.0
  },
  "MIA|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 69.0
  },
  "MIA|nws_text|high|2026-12-21": {
@@ -7636,22 +7636,22 @@
  },
  "MIA|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 86.0
  },
  "MIA|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "MIA|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 75.0
  },
  "MIA|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 80.0
  },
  "MIA|nws_text|low|2026-12-21": {
@@ -7676,17 +7676,17 @@
  },
  "MIA|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "MIA|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 57.0
  },
  "MIA|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 69.0
  },
  "MIA|om_best|high|2026-12-21": {
@@ -8176,22 +8176,22 @@
  },
  "MSP|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 17.0
  },
  "MSP|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "MSP|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "MSP|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 30.0
  },
  "MSP|nws_grid|low|2026-12-21": {
@@ -8211,22 +8211,22 @@
  },
  "MSP|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 13.0
  },
  "MSP|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 9.0
  },
  "MSP|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 20.0
  },
  "MSP|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 16.0
  },
  "MSP|nws_hourly|high|2026-12-21": {
@@ -8245,23 +8245,23 @@
   "value": 15.0
  },
  "MSP|nws_hourly|high|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 17.0
  },
  "MSP|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "MSP|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "MSP|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 30.0
  },
  "MSP|nws_hourly|low|2026-12-21": {
@@ -8280,23 +8280,23 @@
   "value": 15.0
  },
  "MSP|nws_hourly|low|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 13.0
  },
  "MSP|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 9.0
  },
  "MSP|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 19.0
  },
  "MSP|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 16.0
  },
  "MSP|nws_text|high|2026-12-21": {
@@ -8316,22 +8316,22 @@
  },
  "MSP|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 17.0
  },
  "MSP|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "MSP|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "MSP|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 30.0
  },
  "MSP|nws_text|low|2026-12-21": {
@@ -8356,17 +8356,17 @@
  },
  "MSP|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 9.0
  },
  "MSP|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 20.0
  },
  "MSP|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 16.0
  },
  "MSP|om_best|high|2026-12-21": {
@@ -8856,22 +8856,22 @@
  },
  "MSY|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "MSY|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 53.0
  },
  "MSY|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "MSY|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 60.0
  },
  "MSY|nws_grid|low|2026-12-21": {
@@ -8891,22 +8891,22 @@
  },
  "MSY|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
-  "value": 35.0
+  "ts": "2026-12-24T12:15:34Z",
+  "value": 43.0
  },
  "MSY|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "MSY|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "MSY|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "MSY|nws_hourly|high|2026-12-21": {
@@ -8925,23 +8925,23 @@
   "value": 49.0
  },
  "MSY|nws_hourly|high|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "MSY|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 53.0
  },
  "MSY|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "MSY|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 60.0
  },
  "MSY|nws_hourly|low|2026-12-21": {
@@ -8960,23 +8960,23 @@
   "value": 49.0
  },
  "MSY|nws_hourly|low|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
-  "value": 36.0
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
+  "value": 38.0
  },
  "MSY|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "MSY|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "MSY|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "MSY|nws_text|high|2026-12-21": {
@@ -8996,22 +8996,22 @@
  },
  "MSY|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "MSY|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 53.0
  },
  "MSY|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "MSY|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 60.0
  },
  "MSY|nws_text|low|2026-12-21": {
@@ -9036,17 +9036,17 @@
  },
  "MSY|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "MSY|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "MSY|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "MSY|om_best|high|2026-12-21": {
@@ -9536,22 +9536,22 @@
  },
  "NYC|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 64.0
  },
  "NYC|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "NYC|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "NYC|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "NYC|nws_grid|low|2026-12-21": {
@@ -9571,22 +9571,22 @@
  },
  "NYC|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 59.0
  },
  "NYC|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "NYC|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 35.0
  },
  "NYC|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "NYC|nws_hourly|high|2026-12-21": {
@@ -9605,23 +9605,23 @@
   "value": 59.0
  },
  "NYC|nws_hourly|high|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 64.0
  },
  "NYC|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 54.0
  },
  "NYC|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "NYC|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "NYC|nws_hourly|low|2026-12-21": {
@@ -9640,23 +9640,23 @@
   "value": 59.0
  },
  "NYC|nws_hourly|low|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "NYC|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "NYC|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 35.0
  },
  "NYC|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "NYC|nws_text|high|2026-12-21": {
@@ -9676,22 +9676,22 @@
  },
  "NYC|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 64.0
  },
  "NYC|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "NYC|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "NYC|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "NYC|nws_text|low|2026-12-21": {
@@ -9716,17 +9716,17 @@
  },
  "NYC|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "NYC|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 35.0
  },
  "NYC|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "NYC|om_best|high|2026-12-21": {
@@ -10211,27 +10211,27 @@
  },
  "OKC|nws_grid|high|2026-12-23": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 38.0
  },
  "OKC|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "OKC|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 55.0
  },
  "OKC|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 53.0
  },
  "OKC|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "OKC|nws_grid|low|2026-12-21": {
@@ -10251,22 +10251,22 @@
  },
  "OKC|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 21.0
  },
  "OKC|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 25.0
  },
  "OKC|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 39.0
  },
  "OKC|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 30.0
  },
  "OKC|nws_hourly|high|2026-12-21": {
@@ -10285,23 +10285,23 @@
   "value": 26.0
  },
  "OKC|nws_hourly|high|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "OKC|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 55.0
  },
  "OKC|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 53.0
  },
  "OKC|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "OKC|nws_hourly|low|2026-12-21": {
@@ -10320,23 +10320,23 @@
   "value": 26.0
  },
  "OKC|nws_hourly|low|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 22.0
  },
  "OKC|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 27.0
  },
  "OKC|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 39.0
  },
  "OKC|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "OKC|nws_text|high|2026-12-21": {
@@ -10356,22 +10356,22 @@
  },
  "OKC|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "OKC|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 55.0
  },
  "OKC|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 53.0
  },
  "OKC|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "OKC|nws_text|low|2026-12-21": {
@@ -10396,17 +10396,17 @@
  },
  "OKC|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 25.0
  },
  "OKC|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 39.0
  },
  "OKC|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 30.0
  },
  "OKC|om_best|high|2026-12-21": {
@@ -10896,22 +10896,22 @@
  },
  "PHL|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 67.0
  },
  "PHL|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 39.0
  },
  "PHL|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "PHL|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "PHL|nws_grid|low|2026-12-21": {
@@ -10931,22 +10931,22 @@
  },
  "PHL|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 59.0
  },
  "PHL|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "PHL|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 29.0
  },
  "PHL|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "PHL|nws_hourly|high|2026-12-21": {
@@ -10965,23 +10965,23 @@
   "value": 60.0
  },
  "PHL|nws_hourly|high|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 67.0
  },
  "PHL|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "PHL|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "PHL|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "PHL|nws_hourly|low|2026-12-21": {
@@ -11000,23 +11000,23 @@
   "value": 60.0
  },
  "PHL|nws_hourly|low|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "PHL|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "PHL|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 30.0
  },
  "PHL|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 32.0
  },
  "PHL|nws_text|high|2026-12-21": {
@@ -11036,22 +11036,22 @@
  },
  "PHL|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 67.0
  },
  "PHL|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 39.0
  },
  "PHL|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "PHL|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "PHL|nws_text|low|2026-12-21": {
@@ -11076,17 +11076,17 @@
  },
  "PHL|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 36.0
  },
  "PHL|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 29.0
  },
  "PHL|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "PHL|om_best|high|2026-12-21": {
@@ -11571,27 +11571,27 @@
  },
  "PHX|nws_grid|high|2026-12-23": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 53.0
  },
  "PHX|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 57.0
  },
  "PHX|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 64.0
  },
  "PHX|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "PHX|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 71.0
  },
  "PHX|nws_grid|low|2026-12-21": {
@@ -11611,22 +11611,22 @@
  },
  "PHX|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "PHX|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "PHX|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "PHX|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "PHX|nws_hourly|high|2026-12-21": {
@@ -11645,23 +11645,23 @@
   "value": 40.0
  },
  "PHX|nws_hourly|high|2026-12-24": {
-  "n_hours": 20,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 19,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 57.0
  },
  "PHX|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 64.0
  },
  "PHX|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "PHX|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 71.0
  },
  "PHX|nws_hourly|low|2026-12-21": {
@@ -11680,23 +11680,23 @@
   "value": 40.0
  },
  "PHX|nws_hourly|low|2026-12-24": {
-  "n_hours": 20,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 19,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "PHX|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "PHX|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "PHX|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "PHX|nws_text|high|2026-12-21": {
@@ -11716,22 +11716,22 @@
  },
  "PHX|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 57.0
  },
  "PHX|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 64.0
  },
  "PHX|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 68.0
  },
  "PHX|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 71.0
  },
  "PHX|nws_text|low|2026-12-21": {
@@ -11751,22 +11751,22 @@
  },
  "PHX|nws_text|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "PHX|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "PHX|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "PHX|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "PHX|om_best|high|2026-12-21": {
@@ -12251,27 +12251,27 @@
  },
  "SAN|nws_grid|high|2026-12-23": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 62.0
  },
  "SAN|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 66.0
  },
  "SAN|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 67.0
  },
  "SAN|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 70.0
  },
  "SAN|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 75.0
  },
  "SAN|nws_grid|low|2026-12-21": {
@@ -12291,22 +12291,22 @@
  },
  "SAN|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SAN|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "SAN|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "SAN|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "SAN|nws_hourly|high|2026-12-21": {
@@ -12325,23 +12325,23 @@
   "value": 47.0
  },
  "SAN|nws_hourly|high|2026-12-24": {
-  "n_hours": 21,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 20,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 66.0
  },
  "SAN|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 66.0
  },
  "SAN|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 70.0
  },
  "SAN|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 74.0
  },
  "SAN|nws_hourly|low|2026-12-21": {
@@ -12360,23 +12360,23 @@
   "value": 47.0
  },
  "SAN|nws_hourly|low|2026-12-24": {
-  "n_hours": 21,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 20,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "SAN|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "SAN|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "SAN|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "SAN|nws_text|high|2026-12-21": {
@@ -12396,22 +12396,22 @@
  },
  "SAN|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 66.0
  },
  "SAN|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 67.0
  },
  "SAN|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 70.0
  },
  "SAN|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 75.0
  },
  "SAN|nws_text|low|2026-12-21": {
@@ -12431,22 +12431,22 @@
  },
  "SAN|nws_text|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SAN|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "SAN|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "SAN|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "SAN|om_best|high|2026-12-21": {
@@ -12936,22 +12936,22 @@
  },
  "SAT|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "SAT|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 61.0
  },
  "SAT|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 71.0
  },
  "SAT|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 65.0
  },
  "SAT|nws_grid|low|2026-12-21": {
@@ -12971,22 +12971,22 @@
  },
  "SAT|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 29.0
  },
  "SAT|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 28.0
  },
  "SAT|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SAT|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "SAT|nws_hourly|high|2026-12-21": {
@@ -13005,23 +13005,23 @@
   "value": 40.0
  },
  "SAT|nws_hourly|high|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "SAT|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 61.0
  },
  "SAT|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 71.0
  },
  "SAT|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 65.0
  },
  "SAT|nws_hourly|low|2026-12-21": {
@@ -13040,23 +13040,23 @@
   "value": 40.0
  },
  "SAT|nws_hourly|low|2026-12-24": {
-  "n_hours": 19,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 18,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 29.0
  },
  "SAT|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 29.0
  },
  "SAT|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "SAT|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "SAT|nws_text|high|2026-12-21": {
@@ -13076,22 +13076,22 @@
  },
  "SAT|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 56.0
  },
  "SAT|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 61.0
  },
  "SAT|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 71.0
  },
  "SAT|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 65.0
  },
  "SAT|nws_text|low|2026-12-21": {
@@ -13116,17 +13116,17 @@
  },
  "SAT|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 28.0
  },
  "SAT|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SAT|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 43.0
  },
  "SAT|om_best|high|2026-12-21": {
@@ -13616,22 +13616,22 @@
  },
  "SDF|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 35.0
  },
  "SDF|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SDF|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 51.0
  },
  "SDF|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "SDF|nws_grid|low|2026-12-21": {
@@ -13651,22 +13651,22 @@
  },
  "SDF|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 29.0
  },
  "SDF|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 26.0
  },
  "SDF|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "SDF|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 38.0
  },
  "SDF|nws_hourly|high|2026-12-21": {
@@ -13685,23 +13685,23 @@
   "value": 52.0
  },
  "SDF|nws_hourly|high|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 35.0
  },
  "SDF|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SDF|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 51.0
  },
  "SDF|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "SDF|nws_hourly|low|2026-12-21": {
@@ -13720,23 +13720,23 @@
   "value": 52.0
  },
  "SDF|nws_hourly|low|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 29.0
  },
  "SDF|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 26.0
  },
  "SDF|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "SDF|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "SDF|nws_text|high|2026-12-21": {
@@ -13756,22 +13756,22 @@
  },
  "SDF|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 35.0
  },
  "SDF|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SDF|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 51.0
  },
  "SDF|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "SDF|nws_text|low|2026-12-21": {
@@ -13796,17 +13796,17 @@
  },
  "SDF|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 26.0
  },
  "SDF|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 33.0
  },
  "SDF|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 38.0
  },
  "SDF|om_best|high|2026-12-21": {
@@ -14296,22 +14296,22 @@
  },
  "SEA|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "SEA|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "SEA|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "SEA|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "SEA|nws_grid|low|2026-12-21": {
@@ -14331,22 +14331,22 @@
  },
  "SEA|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SEA|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SEA|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 39.0
  },
  "SEA|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "SEA|nws_hourly|high|2026-12-21": {
@@ -14365,23 +14365,23 @@
   "value": 42.0
  },
  "SEA|nws_hourly|high|2026-12-24": {
-  "n_hours": 21,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 20,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "SEA|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "SEA|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 44.0
  },
  "SEA|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "SEA|nws_hourly|low|2026-12-21": {
@@ -14400,23 +14400,23 @@
   "value": 42.0
  },
  "SEA|nws_hourly|low|2026-12-24": {
-  "n_hours": 21,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 20,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "SEA|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SEA|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SEA|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "SEA|nws_text|high|2026-12-21": {
@@ -14436,22 +14436,22 @@
  },
  "SEA|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "SEA|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "SEA|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "SEA|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "SEA|nws_text|low|2026-12-21": {
@@ -14471,22 +14471,22 @@
  },
  "SEA|nws_text|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SEA|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 40.0
  },
  "SEA|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 39.0
  },
  "SEA|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "SEA|om_best|high|2026-12-21": {
@@ -14971,27 +14971,27 @@
  },
  "SFO|nws_grid|high|2026-12-23": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 53.0
  },
  "SFO|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 59.0
  },
  "SFO|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 59.0
  },
  "SFO|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 60.0
  },
  "SFO|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 58.0
  },
  "SFO|nws_grid|low|2026-12-21": {
@@ -15011,22 +15011,22 @@
  },
  "SFO|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "SFO|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "SFO|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "SFO|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "SFO|nws_hourly|high|2026-12-21": {
@@ -15045,23 +15045,23 @@
   "value": 42.0
  },
  "SFO|nws_hourly|high|2026-12-24": {
-  "n_hours": 21,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 20,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 58.0
  },
  "SFO|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 58.0
  },
  "SFO|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 58.0
  },
  "SFO|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 57.0
  },
  "SFO|nws_hourly|low|2026-12-21": {
@@ -15080,23 +15080,23 @@
   "value": 42.0
  },
  "SFO|nws_hourly|low|2026-12-24": {
-  "n_hours": 21,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 20,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 42.0
  },
  "SFO|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "SFO|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "SFO|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "SFO|nws_text|high|2026-12-21": {
@@ -15116,22 +15116,22 @@
  },
  "SFO|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 59.0
  },
  "SFO|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 59.0
  },
  "SFO|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 60.0
  },
  "SFO|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 58.0
  },
  "SFO|nws_text|low|2026-12-21": {
@@ -15151,22 +15151,22 @@
  },
  "SFO|nws_text|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 41.0
  },
  "SFO|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "SFO|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 50.0
  },
  "SFO|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 45.0
  },
  "SFO|om_best|high|2026-12-21": {
@@ -15656,22 +15656,22 @@
  },
  "TTN|nws_grid|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 67.0
  },
  "TTN|nws_grid|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "TTN|nws_grid|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "TTN|nws_grid|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "TTN|nws_grid|low|2026-12-21": {
@@ -15691,22 +15691,22 @@
  },
  "TTN|nws_grid|low|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 57.0
  },
  "TTN|nws_grid|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "TTN|nws_grid|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 27.0
  },
  "TTN|nws_grid|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 30.0
  },
  "TTN|nws_hourly|high|2026-12-21": {
@@ -15725,23 +15725,23 @@
   "value": 59.0
  },
  "TTN|nws_hourly|high|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 67.0
  },
  "TTN|nws_hourly|high|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 47.0
  },
  "TTN|nws_hourly|high|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "TTN|nws_hourly|high|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "TTN|nws_hourly|low|2026-12-21": {
@@ -15760,23 +15760,23 @@
   "value": 59.0
  },
  "TTN|nws_hourly|low|2026-12-24": {
-  "n_hours": 18,
-  "ts": "2026-12-24T11:43:56Z",
+  "n_hours": 17,
+  "ts": "2026-12-24T12:15:34Z",
   "value": 49.0
  },
  "TTN|nws_hourly|low|2026-12-25": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 31.0
  },
  "TTN|nws_hourly|low|2026-12-26": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 27.0
  },
  "TTN|nws_hourly|low|2026-12-27": {
   "n_hours": 24,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 30.0
  },
  "TTN|nws_text|high|2026-12-21": {
@@ -15796,22 +15796,22 @@
  },
  "TTN|nws_text|high|2026-12-24": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 67.0
  },
  "TTN|nws_text|high|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 37.0
  },
  "TTN|nws_text|high|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 46.0
  },
  "TTN|nws_text|high|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 48.0
  },
  "TTN|nws_text|low|2026-12-21": {
@@ -15836,17 +15836,17 @@
  },
  "TTN|nws_text|low|2026-12-25": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 34.0
  },
  "TTN|nws_text|low|2026-12-26": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 27.0
  },
  "TTN|nws_text|low|2026-12-27": {
   "n_hours": null,
-  "ts": "2026-12-24T11:43:56Z",
+  "ts": "2026-12-24T12:15:34Z",
   "value": 30.0
  },
  "TTN|om_best|high|2026-12-21": {
