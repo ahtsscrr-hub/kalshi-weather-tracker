@@ -1,5 +1,5 @@
 # Kalshi price-accuracy backtest
-_Updated 2026-12-24 19:29 UTC from 61622 settled markets (last 90 days, at least 100 contracts traded), using Kalshi's hourly bid/ask history._
+_Updated 2026-12-24 22:14 UTC from 61622 settled markets (last 90 days, at least 100 contracts traded), using Kalshi's hourly bid/ask history._
 
 How to read it: each row groups moments when a market's midpoint was in that price range. "Won" is how often those markets actually resolved YES. If the market were perfectly calibrated, Won would equal Price. The last columns are the profit per contract from buying at the ask (YES) or selling at the bid (buying NO), after Kalshi's taker fee. A bold flag means that edge is more than two standard errors above zero with at least 30 samples. Prices from the same market at different hours aren't independent, so treat the ± as optimistic.
 
