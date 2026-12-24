@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-24 09:46 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-24 09:56 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -32,7 +32,7 @@ Checked 47 complete ladders. Locked-in profit available on 0.
 
 ### Austin (Bergstrom): high on Thu Dec 24
 
-Station KAUS: so far high 39.9°F, low 35.1°F, now 35.1°F at 02:53 local std (3 readings). NWS hourly says the rest of the day peaks near 56°F.
+Station KAUS: so far high 39.9°F, low 28.0°F, now 28.0°F at 03:53 local std (4 readings). NWS hourly says the rest of the day peaks near 56°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -45,7 +45,7 @@ Station KAUS: so far high 39.9°F, low 35.1°F, now 35.1°F at 02:53 local std (
 
 ### Chicago (Midway): high on Thu Dec 24
 
-Station KMDW: so far high 26.1°F, low 25.0°F, now 25.0°F at 02:53 local std (3 readings). NWS hourly says the rest of the day peaks near 26°F.
+Station KMDW: so far high 26.1°F, low 24.1°F, now 24.1°F at 03:53 local std (4 readings). NWS hourly says the rest of the day peaks near 26°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -58,7 +58,7 @@ Station KMDW: so far high 26.1°F, low 25.0°F, now 25.0°F at 02:53 local std (
 
 ### Denver: high on Thu Dec 24
 
-Station KDEN: so far high 12.9°F, low 12.0°F, now 12.0°F at 01:53 local std (2 readings). NWS hourly says the rest of the day peaks near 42°F.
+Station KDEN: so far high 12.9°F, low 10.0°F, now 10.0°F at 02:53 local std (3 readings). NWS hourly says the rest of the day peaks near 42°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -71,7 +71,7 @@ Station KDEN: so far high 12.9°F, low 12.0°F, now 12.0°F at 01:53 local std (
 
 ### Los Angeles (LAX): high on Thu Dec 24
 
-Station KLAX: so far high 50.0°F, low 50.0°F, now 50.0°F at 00:53 local std (1 readings). NWS hourly says the rest of the day peaks near 65°F.
+Station KLAX: so far high 50.0°F, low 50.0°F, now 50.0°F at 01:53 local std (2 readings). NWS hourly says the rest of the day peaks near 65°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -84,7 +84,7 @@ Station KLAX: so far high 50.0°F, low 50.0°F, now 50.0°F at 00:53 local std (
 
 ### Miami: high on Thu Dec 24
 
-Station KMIA: so far high 77.0°F, low 77.0°F, now 77.0°F at 03:53 local std (5 readings). NWS hourly says the rest of the day peaks near 86°F.
+Station KMIA: so far high 77.0°F, low 77.0°F, now 77.0°F at 04:53 local std (6 readings). NWS hourly says the rest of the day peaks near 86°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -97,7 +97,7 @@ Station KMIA: so far high 77.0°F, low 77.0°F, now 77.0°F at 03:53 local std (
 
 ### New York (Central Park): high on Thu Dec 24
 
-Station KNYC: so far high 63.0°F, low 59.0°F, now 60.1°F at 03:51 local std (8 readings). NWS hourly says the rest of the day peaks near 64°F.
+Station KNYC: so far high 63.0°F, low 59.0°F, now 60.1°F at 04:51 local std (9 readings). NWS hourly says the rest of the day peaks near 64°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -110,7 +110,7 @@ Station KNYC: so far high 63.0°F, low 59.0°F, now 60.1°F at 03:51 local std (
 
 ### Philadelphia: high on Thu Dec 24
 
-Station KPHL: so far high 64.9°F, low 62.1°F, now 64.0°F at 04:12 local std (11 readings). NWS hourly says the rest of the day peaks near 66°F.
+Station KPHL: so far high 64.9°F, low 62.1°F, now 64.9°F at 04:54 local std (12 readings). NWS hourly says the rest of the day peaks near 66°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -123,7 +123,7 @@ Station KPHL: so far high 64.9°F, low 62.1°F, now 64.0°F at 04:12 local std (
 
 ### Atlanta: high on Thu Dec 24
 
-Station KATL: so far high 64.0°F, low 52.0°F, now 52.0°F at 04:42 local std (6 readings). NWS hourly says the rest of the day peaks near 51°F.
+Station KATL: so far high 64.0°F, low 52.0°F, now 52.0°F at 04:52 local std (7 readings). NWS hourly says the rest of the day peaks near 51°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -136,7 +136,7 @@ Station KATL: so far high 64.0°F, low 52.0°F, now 52.0°F at 04:42 local std (
 
 ### Boston: high on Thu Dec 24
 
-Station KBOS: so far high 53.1°F, low 52.0°F, now 53.1°F at 03:54 local std (4 readings). NWS hourly says the rest of the day peaks near 63°F.
+Station KBOS: so far high 53.1°F, low 52.0°F, now 53.1°F at 04:54 local std (5 readings). NWS hourly says the rest of the day peaks near 63°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -149,7 +149,7 @@ Station KBOS: so far high 53.1°F, low 52.0°F, now 53.1°F at 03:54 local std (
 
 ### Dallas (DFW): high on Thu Dec 24
 
-Station KDFW: so far high 32.0°F, low 30.9°F, now 32.0°F at 02:53 local std (2 readings). NWS hourly says the rest of the day peaks near 47°F.
+Station KDFW: so far high 32.0°F, low 30.9°F, now 30.9°F at 03:53 local std (3 readings). NWS hourly says the rest of the day peaks near 47°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -162,7 +162,7 @@ Station KDFW: so far high 32.0°F, low 30.9°F, now 32.0°F at 02:53 local std (
 
 ### Washington (DCA): high on Thu Dec 24
 
-Station KDCA: so far high 64.0°F, low 62.1°F, now 63.0°F at 04:26 local std (11 readings). NWS hourly says the rest of the day peaks near 68°F.
+Station KDCA: so far high 64.0°F, low 62.1°F, now 62.1°F at 04:52 local std (12 readings). NWS hourly says the rest of the day peaks near 68°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -175,7 +175,7 @@ Station KDCA: so far high 64.0°F, low 62.1°F, now 63.0°F at 04:26 local std (
 
 ### Newark: high on Thu Dec 24
 
-Station KEWR: so far high 61.0°F, low 59.0°F, now 59.0°F at 03:51 local std (6 readings). NWS hourly says the rest of the day peaks near 66°F.
+Station KEWR: so far high 61.0°F, low 59.0°F, now 59.0°F at 04:51 local std (7 readings). NWS hourly says the rest of the day peaks near 66°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -188,7 +188,7 @@ Station KEWR: so far high 61.0°F, low 59.0°F, now 59.0°F at 03:51 local std (
 
 ### Houston (Hobby): high on Thu Dec 24
 
-Station KHOU: so far high 43.0°F, low 43.0°F, now 43.0°F at 02:53 local std (3 readings). NWS hourly says the rest of the day peaks near 52°F.
+Station KHOU: so far high 43.0°F, low 42.1°F, now 42.1°F at 03:53 local std (4 readings). NWS hourly says the rest of the day peaks near 52°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -214,7 +214,7 @@ Station KLAS: so far high 33.1°F, low 33.1°F, now 33.1°F at 00:56 local std (
 
 ### Minneapolis: high on Thu Dec 24
 
-Station KMSP: so far high 15.1°F, low 14.0°F, now 14.0°F at 03:44 local std (9 readings). NWS hourly says the rest of the day peaks near 17°F.
+Station KMSP: so far high 15.1°F, low 14.0°F, now 14.0°F at 03:53 local std (10 readings). NWS hourly says the rest of the day peaks near 17°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -227,7 +227,7 @@ Station KMSP: so far high 15.1°F, low 14.0°F, now 14.0°F at 03:44 local std (
 
 ### New Orleans: high on Thu Dec 24
 
-Station KMSY: so far high 46.9°F, low 45.0°F, now 45.0°F at 02:53 local std (3 readings). NWS hourly says the rest of the day peaks near 48°F.
+Station KMSY: so far high 46.9°F, low 45.0°F, now 45.0°F at 03:53 local std (4 readings). NWS hourly says the rest of the day peaks near 48°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -240,7 +240,7 @@ Station KMSY: so far high 46.9°F, low 45.0°F, now 45.0°F at 02:53 local std (
 
 ### Phoenix: high on Thu Dec 24
 
-Station KPHX: so far high 41.0°F, low 39.9°F, now 41.0°F at 01:51 local std (2 readings). NWS hourly says the rest of the day peaks near 57°F.
+Station KPHX: so far high 41.0°F, low 39.0°F, now 39.0°F at 02:51 local std (3 readings). NWS hourly says the rest of the day peaks near 57°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -253,7 +253,7 @@ Station KPHX: so far high 41.0°F, low 39.9°F, now 41.0°F at 01:51 local std (
 
 ### San Diego: high on Thu Dec 24
 
-Station KSAN: so far high 44.1°F, low 44.1°F, now 44.1°F at 00:51 local std (1 readings). NWS hourly says the rest of the day peaks near 66°F.
+Station KSAN: so far high 44.1°F, low 43.0°F, now 43.0°F at 01:51 local std (2 readings). NWS hourly says the rest of the day peaks near 66°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -266,7 +266,7 @@ Station KSAN: so far high 44.1°F, low 44.1°F, now 44.1°F at 00:51 local std (
 
 ### San Antonio: high on Thu Dec 24
 
-Station KSAT: so far high 39.9°F, low 33.1°F, now 33.1°F at 02:51 local std (3 readings). NWS hourly says the rest of the day peaks near 56°F.
+Station KSAT: so far high 39.9°F, low 32.0°F, now 32.0°F at 03:51 local std (4 readings). NWS hourly says the rest of the day peaks near 56°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -292,11 +292,11 @@ Station KSDF: so far high 39.9°F, low 34.0°F, now 34.0°F at 03:56 local std (
 
 ### Seattle: high on Thu Dec 24
 
-Station KSEA: so far high 43.0°F, low 43.0°F, now 43.0°F at 00:53 local std (1 readings). NWS hourly says the rest of the day peaks near 45°F.
+Station KSEA: so far high 45.0°F, low 43.0°F, now 45.0°F at 01:53 local std (2 readings). NWS hourly says the rest of the day peaks near 45°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 43° or below | 0.00 / 0.02 | 1.00 |  |  |  |
+| 43° or below | 0.00 / 0.02 | 1.00 | DEAD | high already 45.0° |  |
 | 44° to 45° | 0.06 / 0.19 | 0.94 |  |  |  |
 | 46° to 47° | 0.40 / 0.60 | 0.60 |  |  |  |
 | 48° to 49° | 0.15 / 0.26 | 0.85 |  |  |  |
@@ -318,7 +318,7 @@ Station KSFO: so far high 46.9°F, low 46.9°F, now 46.9°F at 00:56 local std (
 
 ### Trenton: high on Thu Dec 24
 
-Station KTTN: so far high 62.1°F, low 62.1°F, now 62.1°F at 03:53 local std (7 readings). NWS hourly says the rest of the day peaks near 65°F.
+Station KTTN: so far high 63.0°F, low 62.1°F, now 63.0°F at 04:53 local std (8 readings). NWS hourly says the rest of the day peaks near 65°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -331,7 +331,7 @@ Station KTTN: so far high 62.1°F, low 62.1°F, now 62.1°F at 03:53 local std (
 
 ### Atlanta: low on Thu Dec 24
 
-Station KATL: so far high 64.0°F, low 52.0°F, now 52.0°F at 04:42 local std (6 readings). NWS hourly says the rest of the day bottoms near 33°F.
+Station KATL: so far high 64.0°F, low 52.0°F, now 52.0°F at 04:52 local std (7 readings). NWS hourly says the rest of the day bottoms near 33°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -344,7 +344,7 @@ Station KATL: so far high 64.0°F, low 52.0°F, now 52.0°F at 04:42 local std (
 
 ### Austin (Bergstrom): low on Thu Dec 24
 
-Station KAUS: so far high 39.9°F, low 35.1°F, now 35.1°F at 02:53 local std (3 readings). NWS hourly says the rest of the day bottoms near 26°F.
+Station KAUS: so far high 39.9°F, low 28.0°F, now 28.0°F at 03:53 local std (4 readings). NWS hourly says the rest of the day bottoms near 26°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -352,12 +352,12 @@ Station KAUS: so far high 39.9°F, low 35.1°F, now 35.1°F at 02:53 local std (
 | 23° to 24° | 0.16 / 0.31 | 0.84 |  |  |  |
 | 25° to 26° | 0.05 / 0.50 | 0.95 |  |  |  |
 | 27° to 28° | 0.16 / 0.64 | 0.84 |  |  |  |
-| 29° to 30° | 0.01 / 0.14 | 0.99 |  |  |  |
-| 31° or above | 0.03 / 0.19 | 0.97 |  |  |  |
+| 29° to 30° | 0.01 / 0.14 | 0.99 | DEAD | low already 28.0° |  |
+| 31° or above | 0.03 / 0.19 | 0.97 | DEAD | low already 28.0° | **NO at 0.97** |
 
 ### Boston: low on Thu Dec 24
 
-Station KBOS: so far high 53.1°F, low 52.0°F, now 53.1°F at 03:54 local std (4 readings). NWS hourly says the rest of the day bottoms near 52°F.
+Station KBOS: so far high 53.1°F, low 52.0°F, now 53.1°F at 04:54 local std (5 readings). NWS hourly says the rest of the day bottoms near 52°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -370,7 +370,7 @@ Station KBOS: so far high 53.1°F, low 52.0°F, now 53.1°F at 03:54 local std (
 
 ### Chicago (Midway): low on Thu Dec 24
 
-Station KMDW: so far high 26.1°F, low 25.0°F, now 25.0°F at 02:53 local std (3 readings). NWS hourly says the rest of the day bottoms near 24°F.
+Station KMDW: so far high 26.1°F, low 24.1°F, now 24.1°F at 03:53 local std (4 readings). NWS hourly says the rest of the day bottoms near 24°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -379,11 +379,11 @@ Station KMDW: so far high 26.1°F, low 25.0°F, now 25.0°F at 02:53 local std (
 | 20° to 21° | 0.05 / 0.73 | 0.95 |  |  |  |
 | 22° to 23° | 0.05 / 0.71 | 0.95 |  |  |  |
 | 24° to 25° | 0.01 / 0.14 | 0.99 |  |  |  |
-| 26° or above | 0.00 / 0.02 | 1.00 | DEAD | low already 25.0° |  |
+| 26° or above | 0.00 / 0.02 | 1.00 | DEAD | low already 24.1° |  |
 
 ### Dallas (DFW): low on Thu Dec 24
 
-Station KDFW: so far high 32.0°F, low 30.9°F, now 32.0°F at 02:53 local std (2 readings). NWS hourly says the rest of the day bottoms near 28°F.
+Station KDFW: so far high 32.0°F, low 30.9°F, now 30.9°F at 03:53 local std (3 readings). NWS hourly says the rest of the day bottoms near 28°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -396,7 +396,7 @@ Station KDFW: so far high 32.0°F, low 30.9°F, now 32.0°F at 02:53 local std (
 
 ### Washington (DCA): low on Thu Dec 24
 
-Station KDCA: so far high 64.0°F, low 62.1°F, now 63.0°F at 04:26 local std (11 readings). NWS hourly says the rest of the day bottoms near 42°F.
+Station KDCA: so far high 64.0°F, low 62.1°F, now 62.1°F at 04:52 local std (12 readings). NWS hourly says the rest of the day bottoms near 42°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -409,7 +409,7 @@ Station KDCA: so far high 64.0°F, low 62.1°F, now 63.0°F at 04:26 local std (
 
 ### Denver: low on Thu Dec 24
 
-Station KDEN: so far high 12.9°F, low 12.0°F, now 12.0°F at 01:53 local std (2 readings). NWS hourly says the rest of the day bottoms near 11°F.
+Station KDEN: so far high 12.9°F, low 10.0°F, now 10.0°F at 02:53 local std (3 readings). NWS hourly says the rest of the day bottoms near 11°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -417,12 +417,12 @@ Station KDEN: so far high 12.9°F, low 12.0°F, now 12.0°F at 01:53 local std (
 | 5° to 6° | 0.05 / 0.21 | 0.95 |  |  |  |
 | 7° to 8° | 0.05 / 0.66 | 0.95 |  |  |  |
 | 9° to 10° | 0.05 / 0.69 | 0.95 |  |  |  |
-| 11° to 12° | 0.04 / 0.10 | 0.96 |  |  |  |
-| 13° or above | 0.01 / 0.05 | 0.99 | DEAD | low already 12.0° |  |
+| 11° to 12° | 0.04 / 0.10 | 0.96 | DEAD | low already 10.0° | **NO at 0.96** |
+| 13° or above | 0.01 / 0.05 | 0.99 | DEAD | low already 10.0° |  |
 
 ### Newark: low on Thu Dec 24
 
-Station KEWR: so far high 61.0°F, low 59.0°F, now 59.0°F at 03:51 local std (6 readings). NWS hourly says the rest of the day bottoms near 56°F.
+Station KEWR: so far high 61.0°F, low 59.0°F, now 59.0°F at 04:51 local std (7 readings). NWS hourly says the rest of the day bottoms near 56°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -435,7 +435,7 @@ Station KEWR: so far high 61.0°F, low 59.0°F, now 59.0°F at 03:51 local std (
 
 ### Houston (Hobby): low on Thu Dec 24
 
-Station KHOU: so far high 43.0°F, low 43.0°F, now 43.0°F at 02:53 local std (3 readings). NWS hourly says the rest of the day bottoms near 36°F.
+Station KHOU: so far high 43.0°F, low 42.1°F, now 42.1°F at 03:53 local std (4 readings). NWS hourly says the rest of the day bottoms near 36°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -448,7 +448,7 @@ Station KHOU: so far high 43.0°F, low 43.0°F, now 43.0°F at 02:53 local std (
 
 ### Los Angeles (LAX): low on Thu Dec 24
 
-Station KLAX: so far high 50.0°F, low 50.0°F, now 50.0°F at 00:53 local std (1 readings). NWS hourly says the rest of the day bottoms near 43°F.
+Station KLAX: so far high 50.0°F, low 50.0°F, now 50.0°F at 01:53 local std (2 readings). NWS hourly says the rest of the day bottoms near 43°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -474,7 +474,7 @@ Station KLAS: so far high 33.1°F, low 33.1°F, now 33.1°F at 00:56 local std (
 
 ### Miami: low on Thu Dec 24
 
-Station KMIA: so far high 77.0°F, low 77.0°F, now 77.0°F at 03:53 local std (5 readings). NWS hourly says the rest of the day bottoms near 73°F.
+Station KMIA: so far high 77.0°F, low 77.0°F, now 77.0°F at 04:53 local std (6 readings). NWS hourly says the rest of the day bottoms near 73°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -487,7 +487,7 @@ Station KMIA: so far high 77.0°F, low 77.0°F, now 77.0°F at 03:53 local std (
 
 ### Minneapolis: low on Thu Dec 24
 
-Station KMSP: so far high 15.1°F, low 14.0°F, now 14.0°F at 03:44 local std (9 readings). NWS hourly says the rest of the day bottoms near 13°F.
+Station KMSP: so far high 15.1°F, low 14.0°F, now 14.0°F at 03:53 local std (10 readings). NWS hourly says the rest of the day bottoms near 13°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -500,7 +500,7 @@ Station KMSP: so far high 15.1°F, low 14.0°F, now 14.0°F at 03:44 local std (
 
 ### New Orleans: low on Thu Dec 24
 
-Station KMSY: so far high 46.9°F, low 45.0°F, now 45.0°F at 02:53 local std (3 readings). NWS hourly says the rest of the day bottoms near 36°F.
+Station KMSY: so far high 46.9°F, low 45.0°F, now 45.0°F at 03:53 local std (4 readings). NWS hourly says the rest of the day bottoms near 36°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -513,7 +513,7 @@ Station KMSY: so far high 46.9°F, low 45.0°F, now 45.0°F at 02:53 local std (
 
 ### New York (Central Park): low on Thu Dec 24
 
-Station KNYC: so far high 63.0°F, low 59.0°F, now 60.1°F at 03:51 local std (8 readings). NWS hourly says the rest of the day bottoms near 56°F.
+Station KNYC: so far high 63.0°F, low 59.0°F, now 60.1°F at 04:51 local std (9 readings). NWS hourly says the rest of the day bottoms near 56°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -526,7 +526,7 @@ Station KNYC: so far high 63.0°F, low 59.0°F, now 60.1°F at 03:51 local std (
 
 ### Oklahoma City: low on Thu Dec 24
 
-Station KOKC: so far high 27.0°F, low 25.0°F, now 25.0°F at 02:52 local std (3 readings). NWS hourly says the rest of the day bottoms near 22°F.
+Station KOKC: so far high 27.0°F, low 21.9°F, now 21.9°F at 03:52 local std (4 readings). NWS hourly says the rest of the day bottoms near 22°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -534,12 +534,12 @@ Station KOKC: so far high 27.0°F, low 25.0°F, now 25.0°F at 02:52 local std (
 | 17° to 18° | 0.05 / 0.50 | 0.95 |  |  |  |
 | 19° to 20° | 0.11 / 0.61 | 0.89 |  |  |  |
 | 21° to 22° | 0.05 / 0.61 | 0.95 |  |  |  |
-| 23° to 24° | 0.05 / 0.61 | 0.95 |  |  |  |
-| 25° or above | 0.00 / 0.01 | 1.00 |  |  |  |
+| 23° to 24° | 0.05 / 0.61 | 0.95 | DEAD | low already 21.9° | **NO at 0.95** |
+| 25° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 21.9° |  |
 
 ### Philadelphia: low on Thu Dec 24
 
-Station KPHL: so far high 64.9°F, low 62.1°F, now 64.0°F at 04:12 local std (11 readings). NWS hourly says the rest of the day bottoms near 50°F.
+Station KPHL: so far high 64.9°F, low 62.1°F, now 64.9°F at 04:54 local std (12 readings). NWS hourly says the rest of the day bottoms near 50°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -552,7 +552,7 @@ Station KPHL: so far high 64.9°F, low 62.1°F, now 64.0°F at 04:12 local std (
 
 ### Phoenix: low on Thu Dec 24
 
-Station KPHX: so far high 41.0°F, low 39.9°F, now 41.0°F at 01:51 local std (2 readings). NWS hourly says the rest of the day bottoms near 34°F.
+Station KPHX: so far high 41.0°F, low 39.0°F, now 39.0°F at 02:51 local std (3 readings). NWS hourly says the rest of the day bottoms near 34°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -565,7 +565,7 @@ Station KPHX: so far high 41.0°F, low 39.9°F, now 41.0°F at 01:51 local std (
 
 ### San Diego: low on Thu Dec 24
 
-Station KSAN: so far high 44.1°F, low 44.1°F, now 44.1°F at 00:51 local std (1 readings). NWS hourly says the rest of the day bottoms near 41°F.
+Station KSAN: so far high 44.1°F, low 43.0°F, now 43.0°F at 01:51 local std (2 readings). NWS hourly says the rest of the day bottoms near 41°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -578,7 +578,7 @@ Station KSAN: so far high 44.1°F, low 44.1°F, now 44.1°F at 00:51 local std (
 
 ### San Antonio: low on Thu Dec 24
 
-Station KSAT: so far high 39.9°F, low 33.1°F, now 33.1°F at 02:51 local std (3 readings). NWS hourly says the rest of the day bottoms near 29°F.
+Station KSAT: so far high 39.9°F, low 32.0°F, now 32.0°F at 03:51 local std (4 readings). NWS hourly says the rest of the day bottoms near 29°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -604,7 +604,7 @@ Station KSDF: so far high 39.9°F, low 34.0°F, now 34.0°F at 03:56 local std (
 
 ### Seattle: low on Thu Dec 24
 
-Station KSEA: so far high 43.0°F, low 43.0°F, now 43.0°F at 00:53 local std (1 readings). NWS hourly says the rest of the day bottoms near 41°F.
+Station KSEA: so far high 45.0°F, low 43.0°F, now 45.0°F at 01:53 local std (2 readings). NWS hourly says the rest of the day bottoms near 41°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -630,7 +630,7 @@ Station KSFO: so far high 46.9°F, low 46.9°F, now 46.9°F at 00:56 local std (
 
 ### Trenton: low on Thu Dec 24
 
-Station KTTN: so far high 62.1°F, low 62.1°F, now 62.1°F at 03:53 local std (7 readings). NWS hourly says the rest of the day bottoms near 51°F.
+Station KTTN: so far high 63.0°F, low 62.1°F, now 63.0°F at 04:53 local std (8 readings). NWS hourly says the rest of the day bottoms near 51°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
