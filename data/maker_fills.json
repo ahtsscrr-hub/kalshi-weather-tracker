@@ -5056,6 +5056,10 @@
   "status": "expired",
   "ts": "2026-12-24T04:00:29Z"
  },
+ "blend_maker|KXLOWTSATX-26DEC24|D0_morning|KXLOWTSATX-26DEC24-B26.5": {
+  "status": "expired",
+  "ts": "2026-12-24T18:48:08Z"
+ },
  "blend_maker|KXLOWTSDF-26DEC12|D-1_evening|KXLOWTSDF-26DEC12-B36.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
