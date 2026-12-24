@@ -1,5 +1,5 @@
 # Do weather prices lag the news?
-_Updated 2026-12-24 19:19 UTC from 7773 news events._
+_Updated 2026-12-24 19:51 UTC from 7773 news events._
 
 Each row is a kind of news: a forecast changing by 1°F or more, or a station reading setting a new high/low for the day. Numbers are how far the market's implied temperature moved in the news's direction, in °F, measured from 5 minutes before the tracker saw the news. "Before" is the move in the hour before (the market already knew). If "+15 min" is close to "+3 h", the market reacts fast. If the move keeps growing after 15 minutes, there's a lag a bot could trade.
 
