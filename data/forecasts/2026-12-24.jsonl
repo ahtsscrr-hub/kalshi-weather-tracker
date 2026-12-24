@@ -4582,3 +4582,5 @@
 {"city":"TTN","kind":"low","source":"om_hrrr","target":"2026-12-24","ts":"2026-12-24T14:01:28Z","value":49.1}
 {"city":"TTN","kind":"high","source":"om_hrrr","target":"2026-12-25","ts":"2026-12-24T14:01:28Z","value":47.7}
 {"city":"TTN","kind":"low","source":"om_hrrr","target":"2026-12-25","ts":"2026-12-24T14:01:28Z","value":31.7}
+{"city":"DEN","kind":"low","n_hours":17,"source":"nws_hourly","target":"2026-12-24","ts":"2026-12-24T14:33:02Z","value":16.0}
+{"city":"HOU","kind":"low","n_hours":16,"source":"nws_hourly","target":"2026-12-24","ts":"2026-12-24T14:33:02Z","value":38.0}
