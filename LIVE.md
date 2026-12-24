@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-24 09:15 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-24 09:25 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -17,7 +17,7 @@ Checked 48 complete ladders. Locked-in profit available on 0.
 | KXHIGHAUS-26DEC24 | 6 | 1.08 | 0.83 | $-1.31 | - |
 | KXHIGHLAX-26DEC24 | 6 | 1.11 | 0.86 | $-1.55 | - |
 | KXHIGHTHOU-26DEC24 | 6 | 1.12 | 0.81 | $-1.57 | - |
-| KXHIGHTSEA-26DEC24 | 6 | 1.13 | 0.76 | $-1.79 | - |
+| KXHIGHTSEA-26DEC24 | 6 | 1.13 | 0.62 | $-1.79 | - |
 | KXHIGHTEWR-26DEC24 | 6 | 1.15 | 0.67 | $-1.85 | - |
 | KXHIGHMIA-26DEC24 | 6 | 1.16 | 0.90 | $-1.96 | - |
 | KXHIGHTDAL-26DEC24 | 6 | 1.17 | 0.96 | $-2.04 | - |
@@ -110,7 +110,7 @@ Station KNYC: so far high 63.0°F, low 59.0°F, now 60.1°F at 03:51 local std (
 
 ### Philadelphia: high on Thu Dec 24
 
-Station KPHL: so far high 64.9°F, low 62.1°F, now 64.9°F at 03:54 local std (10 readings). NWS hourly says the rest of the day peaks near 66°F.
+Station KPHL: so far high 64.9°F, low 62.1°F, now 64.0°F at 04:12 local std (11 readings). NWS hourly says the rest of the day peaks near 66°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -311,7 +311,7 @@ Station KSEA: so far high 43.0°F, low 43.0°F, now 43.0°F at 00:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 43° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 44° to 45° | 0.06 / 0.19 | 0.94 |  |  |  |
-| 46° to 47° | 0.54 / 0.60 | 0.46 |  |  |  |
+| 46° to 47° | 0.40 / 0.60 | 0.60 |  |  |  |
 | 48° to 49° | 0.15 / 0.26 | 0.85 |  |  |  |
 | 50° to 51° | 0.01 / 0.05 | 0.99 |  |  |  |
 | 52° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -552,7 +552,7 @@ Station KOKC: so far high 27.0°F, low 25.0°F, now 25.0°F at 02:52 local std (
 
 ### Philadelphia: low on Thu Dec 24
 
-Station KPHL: so far high 64.9°F, low 62.1°F, now 64.9°F at 03:54 local std (10 readings). NWS hourly says the rest of the day bottoms near 50°F.
+Station KPHL: so far high 64.9°F, low 62.1°F, now 64.0°F at 04:12 local std (11 readings). NWS hourly says the rest of the day bottoms near 50°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
