@@ -21802,9 +21802,9 @@
  },
  "MIA|2026-12-24": {
   "high": 87,
-  "issued": "2026-12-24T21:25:00+00:00",
-  "low": 77,
-  "prelim": true,
+  "issued": "2026-12-25T09:22:00+00:00",
+  "low": 64,
+  "prelim": false,
   "src": "nws_cli"
  },
  "MSP|2026-01-01": {
@@ -44447,6 +44447,7 @@
  "prod:db68e616-fe62-4517-aa8d-dd031411d806": 1,
  "prod:dbb277af-d85f-451b-bf1e-288cd722ecd1": 1,
  "prod:dbfdaa10-3b35-4a1b-9aec-3240c636db1c": 1,
+ "prod:dc341e5d-4ca4-49ac-86f7-abf3db328e64": 1,
  "prod:dc438ef2-72fa-4c6b-8a89-3b04f7d16825": 1,
  "prod:dcbb0cd5-66e9-435e-9236-6bc474768063": 1,
  "prod:dcfa7c69-b5b0-43e0-85ab-efd4909b85f3": 1,
