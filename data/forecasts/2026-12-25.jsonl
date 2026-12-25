@@ -4825,3 +4825,4 @@
 {"city":"TTN","kind":"low","source":"om_ecmwf","target":"2026-12-26","ts":"2026-12-25T13:24:46Z","value":29.9}
 {"city":"TTN","kind":"high","source":"om_ecmwf","target":"2026-12-27","ts":"2026-12-25T13:24:46Z","value":45.2}
 {"city":"TTN","kind":"low","source":"om_ecmwf","target":"2026-12-27","ts":"2026-12-25T13:24:46Z","value":31.2}
+{"city":"DAL","kind":"low","n_hours":17,"source":"nws_hourly","target":"2026-12-25","ts":"2026-12-25T13:56:07Z","value":33.0}
