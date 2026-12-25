@@ -1723,6 +1723,10 @@
   "status": "expired",
   "ts": "2026-12-24T15:48:23Z"
  },
+ "blend_maker|KXHIGHTLV-26DEC25|D-1_evening|KXHIGHTLV-26DEC25-B52.5": {
+  "status": "expired",
+  "ts": "2026-12-25T01:34:48Z"
+ },
  "blend_maker|KXHIGHTMIN-26DEC12|D-1_evening|KXHIGHTMIN-26DEC12-B41.5": {
   "ask_seen": 0.46,
   "status": "filled",
