@@ -6467,3 +6467,4 @@
 {"city":"EWR","kind":"low","source":"om_hrrr","target":"2026-12-25","ts":"2026-12-25T18:47:24Z","value":32.0}
 {"city":"SDF","kind":"high","source":"om_hrrr","target":"2026-12-25","ts":"2026-12-25T18:47:24Z","value":40.3}
 {"city":"TTN","kind":"low","source":"om_hrrr","target":"2026-12-26","ts":"2026-12-25T18:47:24Z","value":31.7}
+{"city":"MSP","kind":"low","n_hours":11,"source":"nws_hourly","target":"2026-12-25","ts":"2026-12-25T19:18:52Z","value":24.0}
