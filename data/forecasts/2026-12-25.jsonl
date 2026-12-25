@@ -1789,3 +1789,11 @@
 {"city":"TTN","kind":"high","source":"om_nbm","target":"2026-12-26","ts":"2026-12-25T03:04:59Z","value":44.5}
 {"city":"TTN","kind":"high","source":"om_nbm","target":"2026-12-27","ts":"2026-12-25T03:04:59Z","value":46.1}
 {"city":"TTN","kind":"low","source":"om_nbm","target":"2026-12-27","ts":"2026-12-25T03:04:59Z","value":27.1}
+{"city":"AUS","kind":"high","source":"nws_text","target":"2026-12-25","ts":"2026-12-25T03:36:16Z","value":61.0}
+{"city":"SAT","kind":"high","source":"nws_grid","target":"2026-12-25","ts":"2026-12-25T03:36:16Z","value":60.0}
+{"city":"SAT","kind":"low","source":"nws_grid","target":"2026-12-25","ts":"2026-12-25T03:36:16Z","value":26.0}
+{"city":"SAT","kind":"low","source":"nws_text","target":"2026-12-25","ts":"2026-12-25T03:36:16Z","value":26.0}
+{"city":"SAT","kind":"high","source":"nws_text","target":"2026-12-25","ts":"2026-12-25T03:36:16Z","value":60.0}
+{"city":"SAT","kind":"high","n_hours":3,"source":"nws_hourly","target":"2026-12-24","ts":"2026-12-25T03:36:16Z","value":40.0}
+{"city":"SAT","kind":"low","n_hours":3,"source":"nws_hourly","target":"2026-12-24","ts":"2026-12-25T03:36:16Z","value":36.0}
+{"city":"SAT","kind":"low","n_hours":24,"source":"nws_hourly","target":"2026-12-25","ts":"2026-12-25T03:36:16Z","value":27.0}
