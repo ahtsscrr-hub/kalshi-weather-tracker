@@ -25524,6 +25524,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "MSY|2026-12-25": {
+  "high": 53,
+  "issued": "2026-12-25T22:50:00+00:00",
+  "low": 31,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "NYC|2026-01-01": {
   "high": 36,
   "low": 22,
@@ -44169,6 +44176,7 @@
  "prod:648e5fa6-1eb0-4b69-ac41-16f4594b3cdc": 1,
  "prod:6519bc7c-efb0-4e0e-9a06-80804038c193": 1,
  "prod:6556340d-b176-46d0-94bb-5b5e44d077c2": 1,
+ "prod:656a7c56-db9b-4c27-b7a3-2b2f462a00ff": 1,
  "prod:65d27ec7-dd71-4d06-9669-f75e79f76154": 1,
  "prod:65edbe77-d29c-4729-b071-91661bdd3393": 1,
  "prod:65f1b888-e64a-428c-b335-f8d05bcffad8": 1,
