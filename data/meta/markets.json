@@ -614,7 +614,7 @@
   "strike_type": "between",
   "sub": "61\u00b0 to 62\u00b0",
   "ticker": "KXHIGHAUS-26DEC25-B61.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 4003.98,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -634,8 +634,8 @@
   "strike_type": "between",
   "sub": "63\u00b0 to 64\u00b0",
   "ticker": "KXHIGHAUS-26DEC25-B63.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 5721.6,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 5721.61,
   "yes_ask": 1.0,
   "yes_bid": 0.99
  },
@@ -654,7 +654,7 @@
   "strike_type": "between",
   "sub": "65\u00b0 to 66\u00b0",
   "ticker": "KXHIGHAUS-26DEC25-B65.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 4356.56,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -674,7 +674,7 @@
   "strike_type": "between",
   "sub": "67\u00b0 to 68\u00b0",
   "ticker": "KXHIGHAUS-26DEC25-B67.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1210.01,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -694,7 +694,7 @@
   "strike_type": "less",
   "sub": "60\u00b0 or below",
   "ticker": "KXHIGHAUS-26DEC25-T61",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 836.03,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -714,7 +714,7 @@
   "strike_type": "greater",
   "sub": "69\u00b0 or above",
   "ticker": "KXHIGHAUS-26DEC25-T68",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 94.01,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -734,7 +734,7 @@
   "strike_type": "between",
   "sub": "71\u00b0 to 72\u00b0",
   "ticker": "KXHIGHAUS-26DEC26-B71.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1046.51,
   "yes_ask": 0.05,
   "yes_bid": 0.04
@@ -754,7 +754,7 @@
   "strike_type": "between",
   "sub": "73\u00b0 to 74\u00b0",
   "ticker": "KXHIGHAUS-26DEC26-B73.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 664.29,
   "yes_ask": 0.25,
   "yes_bid": 0.22
@@ -774,7 +774,7 @@
   "strike_type": "between",
   "sub": "75\u00b0 to 76\u00b0",
   "ticker": "KXHIGHAUS-26DEC26-B75.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1217.27,
   "yes_ask": 0.65,
   "yes_bid": 0.64
@@ -794,7 +794,7 @@
   "strike_type": "between",
   "sub": "77\u00b0 to 78\u00b0",
   "ticker": "KXHIGHAUS-26DEC26-B77.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2322.5,
   "yes_ask": 0.12,
   "yes_bid": 0.11
@@ -814,7 +814,7 @@
   "strike_type": "less",
   "sub": "70\u00b0 or below",
   "ticker": "KXHIGHAUS-26DEC26-T71",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1319.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -834,7 +834,7 @@
   "strike_type": "greater",
   "sub": "79\u00b0 or above",
   "ticker": "KXHIGHAUS-26DEC26-T78",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 0.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -1445,8 +1445,8 @@
   "event": "KXHIGHCEBBR-26DEC26",
   "floor": 10.0,
   "last": 0.0,
-  "no_ask": 0.32,
-  "no_bid": 0.12,
+  "no_ask": 0.31,
+  "no_bid": 0.11,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHCEBBR",
@@ -1454,10 +1454,10 @@
   "strike_type": "between",
   "sub": "10\u00b0 to 11.9\u00b0",
   "ticker": "KXHIGHCEBBR-26DEC26-B10.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.88,
-  "yes_bid": 0.68
+  "yes_ask": 0.89,
+  "yes_bid": 0.69
  },
  "KXHIGHCEBBR-26DEC26-B12.95": {
   "cap": 13.9,
@@ -1474,7 +1474,7 @@
   "strike_type": "between",
   "sub": "12\u00b0 to 13.9\u00b0",
   "ticker": "KXHIGHCEBBR-26DEC26-B12.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.31,
   "yes_bid": 0.11
@@ -1494,7 +1494,7 @@
   "strike_type": "between",
   "sub": "14\u00b0 to 15.9\u00b0",
   "ticker": "KXHIGHCEBBR-26DEC26-B14.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.1,
   "yes_bid": 0.01
@@ -1514,7 +1514,7 @@
   "strike_type": "between",
   "sub": "8\u00b0 to 9.9\u00b0",
   "ticker": "KXHIGHCEBBR-26DEC26-B8.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -1534,7 +1534,7 @@
   "strike_type": "greater",
   "sub": "16\u00b0 or above",
   "ticker": "KXHIGHCEBBR-26DEC26-T15.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 15.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -1554,7 +1554,7 @@
   "strike_type": "less",
   "sub": "7.9\u00b0 or below",
   "ticker": "KXHIGHCEBBR-26DEC26-T8",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -2165,8 +2165,8 @@
   "event": "KXHIGHCEDDB-26DEC26",
   "floor": 10.0,
   "last": 0.0,
-  "no_ask": 0.34,
-  "no_bid": 0.14,
+  "no_ask": 0.37,
+  "no_bid": 0.17,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHCEDDB",
@@ -2174,10 +2174,10 @@
   "strike_type": "between",
   "sub": "10\u00b0 to 11.9\u00b0",
   "ticker": "KXHIGHCEDDB-26DEC26-B10.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.86,
-  "yes_bid": 0.66
+  "yes_ask": 0.83,
+  "yes_bid": 0.63
  },
  "KXHIGHCEDDB-26DEC26-B12.95": {
   "cap": 13.9,
@@ -2186,7 +2186,7 @@
   "floor": 12.0,
   "last": 0.0,
   "no_ask": 0.91,
-  "no_bid": 0.79,
+  "no_bid": 0.76,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHCEDDB",
@@ -2194,9 +2194,9 @@
   "strike_type": "between",
   "sub": "12\u00b0 to 13.9\u00b0",
   "ticker": "KXHIGHCEDDB-26DEC26-B12.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.21,
+  "yes_ask": 0.24,
   "yes_bid": 0.09
  },
  "KXHIGHCEDDB-26DEC26-B6.95": {
@@ -2214,7 +2214,7 @@
   "strike_type": "between",
   "sub": "6\u00b0 to 7.9\u00b0",
   "ticker": "KXHIGHCEDDB-26DEC26-B6.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 38.24,
   "yes_ask": 0.1,
   "yes_bid": 0.0
@@ -2234,7 +2234,7 @@
   "strike_type": "between",
   "sub": "8\u00b0 to 9.9\u00b0",
   "ticker": "KXHIGHCEDDB-26DEC26-B8.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.22,
   "yes_bid": 0.05
@@ -2254,7 +2254,7 @@
   "strike_type": "greater",
   "sub": "14\u00b0 or above",
   "ticker": "KXHIGHCEDDB-26DEC26-T13.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 15.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -2274,7 +2274,7 @@
   "strike_type": "less",
   "sub": "5.9\u00b0 or below",
   "ticker": "KXHIGHCEDDB-26DEC26-T6",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -2894,7 +2894,7 @@
   "strike_type": "between",
   "sub": "11\u00b0 to 12.9\u00b0",
   "ticker": "KXHIGHCEGLL-26DEC26-B11.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.92,
   "yes_bid": 0.02
@@ -2914,7 +2914,7 @@
   "strike_type": "between",
   "sub": "13\u00b0 to 14.9\u00b0",
   "ticker": "KXHIGHCEGLL-26DEC26-B13.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.65,
   "yes_bid": 0.07
@@ -2926,7 +2926,7 @@
   "floor": 15.0,
   "last": 0.0,
   "no_ask": 0.98,
-  "no_bid": 0.1,
+  "no_bid": 0.08,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHCEGLL",
@@ -2934,9 +2934,9 @@
   "strike_type": "between",
   "sub": "15\u00b0 to 16.9\u00b0",
   "ticker": "KXHIGHCEGLL-26DEC26-B15.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.9,
+  "yes_ask": 0.92,
   "yes_bid": 0.02
  },
  "KXHIGHCEGLL-26DEC26-B9.95": {
@@ -2954,7 +2954,7 @@
   "strike_type": "between",
   "sub": "9\u00b0 to 10.9\u00b0",
   "ticker": "KXHIGHCEGLL-26DEC26-B9.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -2974,7 +2974,7 @@
   "strike_type": "greater",
   "sub": "17\u00b0 or above",
   "ticker": "KXHIGHCEGLL-26DEC26-T16.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 13.0,
   "yes_ask": 0.02,
   "yes_bid": 0.01
@@ -2994,7 +2994,7 @@
   "strike_type": "less",
   "sub": "8.9\u00b0 or below",
   "ticker": "KXHIGHCEGLL-26DEC26-T9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 15.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -3606,7 +3606,7 @@
   "floor": 10.0,
   "last": 0.0,
   "no_ask": 0.98,
-  "no_bid": 0.4,
+  "no_bid": 0.38,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHCEHAM",
@@ -3614,9 +3614,9 @@
   "strike_type": "between",
   "sub": "10\u00b0 to 11.9\u00b0",
   "ticker": "KXHIGHCEHAM-26DEC26-B10.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.6,
+  "yes_ask": 0.62,
   "yes_bid": 0.02
  },
  "KXHIGHCEHAM-26DEC26-B12.95": {
@@ -3625,7 +3625,7 @@
   "event": "KXHIGHCEHAM-26DEC26",
   "floor": 12.0,
   "last": 0.6,
-  "no_ask": 0.59,
+  "no_ask": 0.6,
   "no_bid": 0.04,
   "oi": 68.0,
   "result": null,
@@ -3634,10 +3634,10 @@
   "strike_type": "between",
   "sub": "12\u00b0 to 13.9\u00b0",
   "ticker": "KXHIGHCEHAM-26DEC26-B12.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 71.0,
   "yes_ask": 0.96,
-  "yes_bid": 0.41
+  "yes_bid": 0.4
  },
  "KXHIGHCEHAM-26DEC26-B14.95": {
   "cap": 15.9,
@@ -3646,7 +3646,7 @@
   "floor": 14.0,
   "last": 0.0,
   "no_ask": 0.98,
-  "no_bid": 0.4,
+  "no_bid": 0.38,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHCEHAM",
@@ -3654,9 +3654,9 @@
   "strike_type": "between",
   "sub": "14\u00b0 to 15.9\u00b0",
   "ticker": "KXHIGHCEHAM-26DEC26-B14.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.6,
+  "yes_ask": 0.62,
   "yes_bid": 0.02
  },
  "KXHIGHCEHAM-26DEC26-B8.95": {
@@ -3674,7 +3674,7 @@
   "strike_type": "between",
   "sub": "8\u00b0 to 9.9\u00b0",
   "ticker": "KXHIGHCEHAM-26DEC26-B8.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 14.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -3694,7 +3694,7 @@
   "strike_type": "greater",
   "sub": "16\u00b0 or above",
   "ticker": "KXHIGHCEHAM-26DEC26-T15.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 14.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -3714,7 +3714,7 @@
   "strike_type": "less",
   "sub": "7.9\u00b0 or below",
   "ticker": "KXHIGHCEHAM-26DEC26-T8",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 14.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -4324,40 +4324,40 @@
   "close_time": "2026-12-26T05:59:00Z",
   "event": "KXHIGHCHI-26DEC25",
   "floor": 35.0,
-  "last": 0.94,
-  "no_ask": 0.06,
-  "no_bid": 0.05,
-  "oi": 7970.78,
+  "last": 0.86,
+  "no_ask": 0.16,
+  "no_bid": 0.09,
+  "oi": 7829.63,
   "result": null,
   "series": "KXHIGHCHI",
   "status": "active",
   "strike_type": "between",
   "sub": "35\u00b0 to 36\u00b0",
   "ticker": "KXHIGHCHI-26DEC25-B35.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 21125.38,
-  "yes_ask": 0.95,
-  "yes_bid": 0.94
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 21332.19,
+  "yes_ask": 0.91,
+  "yes_bid": 0.84
  },
  "KXHIGHCHI-26DEC25-B37.5": {
   "cap": 38.0,
   "close_time": "2026-12-26T05:59:00Z",
   "event": "KXHIGHCHI-26DEC25",
   "floor": 37.0,
-  "last": 0.09,
-  "no_ask": 0.95,
-  "no_bid": 0.91,
-  "oi": 6623.91,
+  "last": 0.15,
+  "no_ask": 0.9,
+  "no_bid": 0.84,
+  "oi": 6617.47,
   "result": null,
   "series": "KXHIGHCHI",
   "status": "active",
   "strike_type": "between",
   "sub": "37\u00b0 to 38\u00b0",
   "ticker": "KXHIGHCHI-26DEC25-B37.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 18173.15,
-  "yes_ask": 0.09,
-  "yes_bid": 0.05
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 18325.25,
+  "yes_ask": 0.16,
+  "yes_bid": 0.1
  },
  "KXHIGHCHI-26DEC25-B39.5": {
   "cap": 40.0,
@@ -4374,7 +4374,7 @@
   "strike_type": "between",
   "sub": "39\u00b0 to 40\u00b0",
   "ticker": "KXHIGHCHI-26DEC25-B39.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 9135.65,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -4394,7 +4394,7 @@
   "strike_type": "between",
   "sub": "41\u00b0 to 42\u00b0",
   "ticker": "KXHIGHCHI-26DEC25-B41.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3750.1,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -4414,7 +4414,7 @@
   "strike_type": "less",
   "sub": "34\u00b0 or below",
   "ticker": "KXHIGHCHI-26DEC25-T35",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 7300.77,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -4434,7 +4434,7 @@
   "strike_type": "greater",
   "sub": "43\u00b0 or above",
   "ticker": "KXHIGHCHI-26DEC25-T42",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 285.72,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -4454,7 +4454,7 @@
   "strike_type": "between",
   "sub": "41\u00b0 to 42\u00b0",
   "ticker": "KXHIGHCHI-26DEC26-B41.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1541.69,
   "yes_ask": 0.08,
   "yes_bid": 0.07
@@ -4474,7 +4474,7 @@
   "strike_type": "between",
   "sub": "43\u00b0 to 44\u00b0",
   "ticker": "KXHIGHCHI-26DEC26-B43.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 418.96,
   "yes_ask": 0.28,
   "yes_bid": 0.27
@@ -4485,7 +4485,7 @@
   "event": "KXHIGHCHI-26DEC26",
   "floor": 45.0,
   "last": 0.44,
-  "no_ask": 0.56,
+  "no_ask": 0.57,
   "no_bid": 0.55,
   "oi": 514.69,
   "result": null,
@@ -4494,10 +4494,10 @@
   "strike_type": "between",
   "sub": "45\u00b0 to 46\u00b0",
   "ticker": "KXHIGHCHI-26DEC26-B45.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 526.71,
   "yes_ask": 0.45,
-  "yes_bid": 0.44
+  "yes_bid": 0.43
  },
  "KXHIGHCHI-26DEC26-B47.5": {
   "cap": 48.0,
@@ -4514,7 +4514,7 @@
   "strike_type": "between",
   "sub": "47\u00b0 to 48\u00b0",
   "ticker": "KXHIGHCHI-26DEC26-B47.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2297.93,
   "yes_ask": 0.2,
   "yes_bid": 0.18
@@ -4534,7 +4534,7 @@
   "strike_type": "less",
   "sub": "40\u00b0 or below",
   "ticker": "KXHIGHCHI-26DEC26-T41",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 308.1,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -4554,7 +4554,7 @@
   "strike_type": "greater",
   "sub": "49\u00b0 or above",
   "ticker": "KXHIGHCHI-26DEC26-T48",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 112.5,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -5174,7 +5174,7 @@
   "strike_type": "between",
   "sub": "10\u00b0 to 11.9\u00b0",
   "ticker": "KXHIGHCLSGG-26DEC26-B10.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.88,
   "yes_bid": 0.02
@@ -5194,7 +5194,7 @@
   "strike_type": "between",
   "sub": "4\u00b0 to 5.9\u00b0",
   "ticker": "KXHIGHCLSGG-26DEC26-B4.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 14.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -5206,7 +5206,7 @@
   "floor": 6.0,
   "last": 0.0,
   "no_ask": 0.98,
-  "no_bid": 0.1,
+  "no_bid": 0.04,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHCLSGG",
@@ -5214,9 +5214,9 @@
   "strike_type": "between",
   "sub": "6\u00b0 to 7.9\u00b0",
   "ticker": "KXHIGHCLSGG-26DEC26-B6.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.9,
+  "yes_ask": 0.96,
   "yes_bid": 0.02
  },
  "KXHIGHCLSGG-26DEC26-B8.95": {
@@ -5226,7 +5226,7 @@
   "floor": 8.0,
   "last": 0.0,
   "no_ask": 0.98,
-  "no_bid": 0.07,
+  "no_bid": 0.05,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHCLSGG",
@@ -5234,9 +5234,9 @@
   "strike_type": "between",
   "sub": "8\u00b0 to 9.9\u00b0",
   "ticker": "KXHIGHCLSGG-26DEC26-B8.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.93,
+  "yes_ask": 0.95,
   "yes_bid": 0.02
  },
  "KXHIGHCLSGG-26DEC26-T11.9": {
@@ -5254,7 +5254,7 @@
   "strike_type": "greater",
   "sub": "12\u00b0 or above",
   "ticker": "KXHIGHCLSGG-26DEC26-T11.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 15.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -5274,7 +5274,7 @@
   "strike_type": "less",
   "sub": "3.9\u00b0 or below",
   "ticker": "KXHIGHCLSGG-26DEC26-T4",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 14.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -5894,7 +5894,7 @@
   "strike_type": "between",
   "sub": "10\u00b0 to 11.9\u00b0",
   "ticker": "KXHIGHCLTFM-26DEC26-B10.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.89,
   "yes_bid": 0.02
@@ -5914,7 +5914,7 @@
   "strike_type": "between",
   "sub": "4\u00b0 to 5.9\u00b0",
   "ticker": "KXHIGHCLTFM-26DEC26-B4.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 14.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -5934,7 +5934,7 @@
   "strike_type": "between",
   "sub": "6\u00b0 to 7.9\u00b0",
   "ticker": "KXHIGHCLTFM-26DEC26-B6.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 14.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -5954,7 +5954,7 @@
   "strike_type": "between",
   "sub": "8\u00b0 to 9.9\u00b0",
   "ticker": "KXHIGHCLTFM-26DEC26-B8.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 26.0,
   "yes_ask": 0.98,
   "yes_bid": 0.09
@@ -5974,7 +5974,7 @@
   "strike_type": "greater",
   "sub": "12\u00b0 or above",
   "ticker": "KXHIGHCLTFM-26DEC26-T11.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 65.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -5994,7 +5994,7 @@
   "strike_type": "less",
   "sub": "3.9\u00b0 or below",
   "ticker": "KXHIGHCLTFM-26DEC26-T4",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 15.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -6614,7 +6614,7 @@
   "strike_type": "between",
   "sub": "10\u00b0 to 11.9\u00b0",
   "ticker": "KXHIGHCRJTT-26DEC26-B10.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 14.0,
   "yes_ask": 0.1,
   "yes_bid": 0.0
@@ -6634,7 +6634,7 @@
   "strike_type": "between",
   "sub": "4\u00b0 to 5.9\u00b0",
   "ticker": "KXHIGHCRJTT-26DEC26-B4.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -6654,7 +6654,7 @@
   "strike_type": "between",
   "sub": "6\u00b0 to 7.9\u00b0",
   "ticker": "KXHIGHCRJTT-26DEC26-B6.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 11.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -6674,7 +6674,7 @@
   "strike_type": "between",
   "sub": "8\u00b0 to 9.9\u00b0",
   "ticker": "KXHIGHCRJTT-26DEC26-B8.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 41.0,
   "yes_ask": 1.0,
   "yes_bid": 0.89
@@ -6694,7 +6694,7 @@
   "strike_type": "greater",
   "sub": "12\u00b0 or above",
   "ticker": "KXHIGHCRJTT-26DEC26-T11.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 15.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -6714,7 +6714,7 @@
   "strike_type": "less",
   "sub": "3.9\u00b0 or below",
   "ticker": "KXHIGHCRJTT-26DEC26-T4",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 11.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -7326,7 +7326,7 @@
   "floor": -3.0,
   "last": 0.01,
   "no_ask": 1.0,
-  "no_bid": 0.9,
+  "no_bid": 0.09,
   "oi": 7.0,
   "result": null,
   "series": "KXHIGHCRKSI",
@@ -7334,9 +7334,9 @@
   "strike_type": "between",
   "sub": "-3\u00b0 to -1.1\u00b0",
   "ticker": "KXHIGHCRKSI-26DEC26-B-2.05",
-  "ts": "2026-12-26T03:33:56Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 7.0,
-  "yes_ask": 0.1,
+  "yes_ask": 0.91,
   "yes_bid": 0.0
  },
  "KXHIGHCRKSI-26DEC26-B-4.05": {
@@ -7345,8 +7345,8 @@
   "event": "KXHIGHCRKSI-26DEC26",
   "floor": -5.0,
   "last": 0.22,
-  "no_ask": 0.8,
-  "no_bid": 0.6,
+  "no_ask": 0.98,
+  "no_bid": 0.24,
   "oi": 7.0,
   "result": null,
   "series": "KXHIGHCRKSI",
@@ -7354,10 +7354,10 @@
   "strike_type": "between",
   "sub": "-5\u00b0 to -3.1\u00b0",
   "ticker": "KXHIGHCRKSI-26DEC26-B-4.05",
-  "ts": "2026-12-26T03:33:56Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 7.0,
-  "yes_ask": 0.4,
-  "yes_bid": 0.2
+  "yes_ask": 0.76,
+  "yes_bid": 0.02
  },
  "KXHIGHCRKSI-26DEC26-B-6.05": {
   "cap": -5.1,
@@ -7365,8 +7365,8 @@
   "event": "KXHIGHCRKSI-26DEC26",
   "floor": -7.0,
   "last": 0.79,
-  "no_ask": 0.81,
-  "no_bid": 0.17,
+  "no_ask": 0.73,
+  "no_bid": 0.08,
   "oi": 222.0,
   "result": null,
   "series": "KXHIGHCRKSI",
@@ -7374,10 +7374,10 @@
   "strike_type": "between",
   "sub": "-7\u00b0 to -5.1\u00b0",
   "ticker": "KXHIGHCRKSI-26DEC26-B-6.05",
-  "ts": "2026-12-26T03:33:56Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 326.02,
-  "yes_ask": 0.83,
-  "yes_bid": 0.19
+  "yes_ask": 0.92,
+  "yes_bid": 0.27
  },
  "KXHIGHCRKSI-26DEC26-B-8.05": {
   "cap": -7.1,
@@ -7386,7 +7386,7 @@
   "floor": -9.0,
   "last": 0.01,
   "no_ask": 1.0,
-  "no_bid": 0.9,
+  "no_bid": 0.99,
   "oi": 7.0,
   "result": null,
   "series": "KXHIGHCRKSI",
@@ -7394,9 +7394,9 @@
   "strike_type": "between",
   "sub": "-9\u00b0 to -7.1\u00b0",
   "ticker": "KXHIGHCRKSI-26DEC26-B-8.05",
-  "ts": "2026-12-26T03:33:56Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 7.0,
-  "yes_ask": 0.1,
+  "yes_ask": 0.01,
   "yes_bid": 0.0
  },
  "KXHIGHCRKSI-26DEC26-T-1.1": {
@@ -7414,7 +7414,7 @@
   "strike_type": "greater",
   "sub": "-1\u00b0 or above",
   "ticker": "KXHIGHCRKSI-26DEC26-T-1.1",
-  "ts": "2026-12-26T03:33:56Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -7434,7 +7434,7 @@
   "strike_type": "less",
   "sub": "-9.1\u00b0 or below",
   "ticker": "KXHIGHCRKSI-26DEC26-T-9",
-  "ts": "2026-12-26T03:33:56Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -8774,7 +8774,7 @@
   "strike_type": "between",
   "sub": "11\u00b0 to 12.9\u00b0",
   "ticker": "KXHIGHCVHHH-26DEC26-B11.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 14.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -8794,7 +8794,7 @@
   "strike_type": "between",
   "sub": "13\u00b0 to 14.9\u00b0",
   "ticker": "KXHIGHCVHHH-26DEC26-B13.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.89,
   "yes_bid": 0.02
@@ -8814,7 +8814,7 @@
   "strike_type": "between",
   "sub": "15\u00b0 to 16.9\u00b0",
   "ticker": "KXHIGHCVHHH-26DEC26-B15.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.89,
   "yes_bid": 0.02
@@ -8834,7 +8834,7 @@
   "strike_type": "between",
   "sub": "17\u00b0 to 18.9\u00b0",
   "ticker": "KXHIGHCVHHH-26DEC26-B17.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 14.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -8854,7 +8854,7 @@
   "strike_type": "less",
   "sub": "10.9\u00b0 or below",
   "ticker": "KXHIGHCVHHH-26DEC26-T11",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 12.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -8874,7 +8874,7 @@
   "strike_type": "greater",
   "sub": "19\u00b0 or above",
   "ticker": "KXHIGHCVHHH-26DEC26-T18.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 12.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -9494,7 +9494,7 @@
   "strike_type": "between",
   "sub": "50\u00b0 to 51\u00b0",
   "ticker": "KXHIGHDEN-26DEC25-B50.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2736.58,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -9514,7 +9514,7 @@
   "strike_type": "between",
   "sub": "52\u00b0 to 53\u00b0",
   "ticker": "KXHIGHDEN-26DEC25-B52.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 7337.1,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -9534,7 +9534,7 @@
   "strike_type": "between",
   "sub": "54\u00b0 to 55\u00b0",
   "ticker": "KXHIGHDEN-26DEC25-B54.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 5504.51,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -9554,7 +9554,7 @@
   "strike_type": "between",
   "sub": "56\u00b0 to 57\u00b0",
   "ticker": "KXHIGHDEN-26DEC25-B56.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2105.81,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -9574,7 +9574,7 @@
   "strike_type": "less",
   "sub": "49\u00b0 or below",
   "ticker": "KXHIGHDEN-26DEC25-T50",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1951.12,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -9594,7 +9594,7 @@
   "strike_type": "greater",
   "sub": "58\u00b0 or above",
   "ticker": "KXHIGHDEN-26DEC25-T57",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 364.14,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -9614,7 +9614,7 @@
   "strike_type": "between",
   "sub": "44\u00b0 to 45\u00b0",
   "ticker": "KXHIGHDEN-26DEC26-B44.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 454.18,
   "yes_ask": 0.56,
   "yes_bid": 0.53
@@ -9626,7 +9626,7 @@
   "floor": 46.0,
   "last": 0.08,
   "no_ask": 0.94,
-  "no_bid": 0.92,
+  "no_bid": 0.93,
   "oi": 1078.53,
   "result": null,
   "series": "KXHIGHDEN",
@@ -9634,9 +9634,9 @@
   "strike_type": "between",
   "sub": "46\u00b0 to 47\u00b0",
   "ticker": "KXHIGHDEN-26DEC26-B46.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1205.51,
-  "yes_ask": 0.08,
+  "yes_ask": 0.07,
   "yes_bid": 0.06
  },
  "KXHIGHDEN-26DEC26-B48.5": {
@@ -9654,7 +9654,7 @@
   "strike_type": "between",
   "sub": "48\u00b0 to 49\u00b0",
   "ticker": "KXHIGHDEN-26DEC26-B48.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 196.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -9674,7 +9674,7 @@
   "strike_type": "between",
   "sub": "50\u00b0 to 51\u00b0",
   "ticker": "KXHIGHDEN-26DEC26-B50.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 7.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -9684,20 +9684,20 @@
   "close_time": "2026-12-27T06:59:00Z",
   "event": "KXHIGHDEN-26DEC26",
   "floor": null,
-  "last": 0.42,
-  "no_ask": 0.59,
-  "no_bid": 0.58,
-  "oi": 939.51,
+  "last": 0.41,
+  "no_ask": 0.6,
+  "no_bid": 0.59,
+  "oi": 1066.51,
   "result": null,
   "series": "KXHIGHDEN",
   "status": "active",
   "strike_type": "less",
   "sub": "43\u00b0 or below",
   "ticker": "KXHIGHDEN-26DEC26-T44",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 1303.97,
-  "yes_ask": 0.42,
-  "yes_bid": 0.41
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 1501.97,
+  "yes_ask": 0.41,
+  "yes_bid": 0.4
  },
  "KXHIGHDEN-26DEC26-T51": {
   "cap": null,
@@ -9714,7 +9714,7 @@
   "strike_type": "greater",
   "sub": "52\u00b0 or above",
   "ticker": "KXHIGHDEN-26DEC26-T51",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -10334,7 +10334,7 @@
   "strike_type": "between",
   "sub": "67\u00b0 to 68\u00b0",
   "ticker": "KXHIGHLAX-26DEC25-B67.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 11330.18,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -10354,7 +10354,7 @@
   "strike_type": "between",
   "sub": "69\u00b0 to 70\u00b0",
   "ticker": "KXHIGHLAX-26DEC25-B69.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3782.49,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -10374,7 +10374,7 @@
   "strike_type": "between",
   "sub": "71\u00b0 to 72\u00b0",
   "ticker": "KXHIGHLAX-26DEC25-B71.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1163.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -10394,7 +10394,7 @@
   "strike_type": "between",
   "sub": "73\u00b0 to 74\u00b0",
   "ticker": "KXHIGHLAX-26DEC25-B73.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 409.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -10414,7 +10414,7 @@
   "strike_type": "less",
   "sub": "66\u00b0 or below",
   "ticker": "KXHIGHLAX-26DEC25-T67",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 10778.24,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -10434,7 +10434,7 @@
   "strike_type": "greater",
   "sub": "75\u00b0 or above",
   "ticker": "KXHIGHLAX-26DEC25-T74",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 954.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -10454,7 +10454,7 @@
   "strike_type": "between",
   "sub": "67\u00b0 to 68\u00b0",
   "ticker": "KXHIGHLAX-26DEC26-B67.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 990.27,
   "yes_ask": 0.05,
   "yes_bid": 0.04
@@ -10474,7 +10474,7 @@
   "strike_type": "between",
   "sub": "69\u00b0 to 70\u00b0",
   "ticker": "KXHIGHLAX-26DEC26-B69.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2194.11,
   "yes_ask": 0.4,
   "yes_bid": 0.39
@@ -10494,7 +10494,7 @@
   "strike_type": "between",
   "sub": "71\u00b0 to 72\u00b0",
   "ticker": "KXHIGHLAX-26DEC26-B71.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3518.37,
   "yes_ask": 0.52,
   "yes_bid": 0.51
@@ -10506,17 +10506,17 @@
   "floor": 73.0,
   "last": 0.07,
   "no_ask": 0.95,
-  "no_bid": 0.94,
-  "oi": 3705.21,
+  "no_bid": 0.93,
+  "oi": 3913.21,
   "result": null,
   "series": "KXHIGHLAX",
   "status": "active",
   "strike_type": "between",
   "sub": "73\u00b0 to 74\u00b0",
   "ticker": "KXHIGHLAX-26DEC26-B73.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 3893.43,
-  "yes_ask": 0.06,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 4103.43,
+  "yes_ask": 0.07,
   "yes_bid": 0.05
  },
  "KXHIGHLAX-26DEC26-T67": {
@@ -10534,7 +10534,7 @@
   "strike_type": "less",
   "sub": "66\u00b0 or below",
   "ticker": "KXHIGHLAX-26DEC26-T67",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 486.86,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -10554,7 +10554,7 @@
   "strike_type": "greater",
   "sub": "75\u00b0 or above",
   "ticker": "KXHIGHLAX-26DEC26-T74",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 521.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -11164,18 +11164,18 @@
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXHIGHMIA-26DEC26",
   "floor": 73.0,
-  "last": 0.1,
+  "last": 0.08,
   "no_ask": 0.92,
   "no_bid": 0.91,
-  "oi": 741.18,
+  "oi": 748.18,
   "result": null,
   "series": "KXHIGHMIA",
   "status": "active",
   "strike_type": "between",
   "sub": "73\u00b0 to 74\u00b0",
   "ticker": "KXHIGHMIA-26DEC26-B73.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 954.46,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 966.9,
   "yes_ask": 0.09,
   "yes_bid": 0.08
  },
@@ -11184,18 +11184,18 @@
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXHIGHMIA-26DEC26",
   "floor": 75.0,
-  "last": 0.68,
+  "last": 0.69,
   "no_ask": 0.32,
   "no_bid": 0.31,
-  "oi": 1352.87,
+  "oi": 1361.28,
   "result": null,
   "series": "KXHIGHMIA",
   "status": "active",
   "strike_type": "between",
   "sub": "75\u00b0 to 76\u00b0",
   "ticker": "KXHIGHMIA-26DEC26-B75.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 1618.56,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 1626.97,
   "yes_ask": 0.69,
   "yes_bid": 0.68
  },
@@ -11214,7 +11214,7 @@
   "strike_type": "between",
   "sub": "77\u00b0 to 78\u00b0",
   "ticker": "KXHIGHMIA-26DEC26-B77.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2425.71,
   "yes_ask": 0.22,
   "yes_bid": 0.21
@@ -11234,7 +11234,7 @@
   "strike_type": "between",
   "sub": "79\u00b0 to 80\u00b0",
   "ticker": "KXHIGHMIA-26DEC26-B79.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 941.7,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -11254,7 +11254,7 @@
   "strike_type": "less",
   "sub": "72\u00b0 or below",
   "ticker": "KXHIGHMIA-26DEC26-T73",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 665.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -11274,7 +11274,7 @@
   "strike_type": "greater",
   "sub": "81\u00b0 or above",
   "ticker": "KXHIGHMIA-26DEC26-T80",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 60.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -11884,60 +11884,60 @@
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXHIGHNY-26DEC26",
   "floor": 44.0,
-  "last": 0.1,
-  "no_ask": 0.9,
-  "no_bid": 0.89,
-  "oi": 1904.78,
+  "last": 0.09,
+  "no_ask": 0.91,
+  "no_bid": 0.9,
+  "oi": 2028.61,
   "result": null,
   "series": "KXHIGHNY",
   "status": "active",
   "strike_type": "between",
   "sub": "44\u00b0 to 45\u00b0",
   "ticker": "KXHIGHNY-26DEC26-B44.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 1943.78,
-  "yes_ask": 0.11,
-  "yes_bid": 0.1
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 2071.61,
+  "yes_ask": 0.1,
+  "yes_bid": 0.09
  },
  "KXHIGHNY-26DEC26-B46.5": {
   "cap": 47.0,
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXHIGHNY-26DEC26",
   "floor": 46.0,
-  "last": 0.64,
-  "no_ask": 0.37,
-  "no_bid": 0.36,
-  "oi": 3534.23,
+  "last": 0.65,
+  "no_ask": 0.36,
+  "no_bid": 0.35,
+  "oi": 3566.34,
   "result": null,
   "series": "KXHIGHNY",
   "status": "active",
   "strike_type": "between",
   "sub": "46\u00b0 to 47\u00b0",
   "ticker": "KXHIGHNY-26DEC26-B46.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 4157.68,
-  "yes_ask": 0.64,
-  "yes_bid": 0.63
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 4189.79,
+  "yes_ask": 0.65,
+  "yes_bid": 0.64
  },
  "KXHIGHNY-26DEC26-B48.5": {
   "cap": 49.0,
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXHIGHNY-26DEC26",
   "floor": 48.0,
-  "last": 0.25,
-  "no_ask": 0.76,
+  "last": 0.24,
+  "no_ask": 0.77,
   "no_bid": 0.75,
-  "oi": 2303.31,
+  "oi": 2316.31,
   "result": null,
   "series": "KXHIGHNY",
   "status": "active",
   "strike_type": "between",
   "sub": "48\u00b0 to 49\u00b0",
   "ticker": "KXHIGHNY-26DEC26-B48.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 2892.92,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 2906.92,
   "yes_ask": 0.25,
-  "yes_bid": 0.24
+  "yes_bid": 0.23
  },
  "KXHIGHNY-26DEC26-B50.5": {
   "cap": 51.0,
@@ -11954,7 +11954,7 @@
   "strike_type": "between",
   "sub": "50\u00b0 to 51\u00b0",
   "ticker": "KXHIGHNY-26DEC26-B50.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 894.0,
   "yes_ask": 0.02,
   "yes_bid": 0.01
@@ -11974,7 +11974,7 @@
   "strike_type": "less",
   "sub": "43\u00b0 or below",
   "ticker": "KXHIGHNY-26DEC26-T44",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1175.36,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -11994,7 +11994,7 @@
   "strike_type": "greater",
   "sub": "52\u00b0 or above",
   "ticker": "KXHIGHNY-26DEC26-T51",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 754.03,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -12614,7 +12614,7 @@
   "strike_type": "between",
   "sub": "44\u00b0 to 45\u00b0",
   "ticker": "KXHIGHPHIL-26DEC26-B44.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 243.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -12634,7 +12634,7 @@
   "strike_type": "between",
   "sub": "46\u00b0 to 47\u00b0",
   "ticker": "KXHIGHPHIL-26DEC26-B46.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 495.19,
   "yes_ask": 0.04,
   "yes_bid": 0.03
@@ -12644,20 +12644,20 @@
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXHIGHPHIL-26DEC26",
   "floor": 48.0,
-  "last": 0.4,
-  "no_ask": 0.6,
+  "last": 0.36,
+  "no_ask": 0.61,
   "no_bid": 0.58,
-  "oi": 472.34,
+  "oi": 522.34,
   "result": null,
   "series": "KXHIGHPHIL",
   "status": "active",
   "strike_type": "between",
   "sub": "48\u00b0 to 49\u00b0",
   "ticker": "KXHIGHPHIL-26DEC26-B48.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 486.57,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 536.65,
   "yes_ask": 0.42,
-  "yes_bid": 0.4
+  "yes_bid": 0.39
  },
  "KXHIGHPHIL-26DEC26-B50.5": {
   "cap": 51.0,
@@ -12666,17 +12666,17 @@
   "floor": 50.0,
   "last": 0.55,
   "no_ask": 0.46,
-  "no_bid": 0.44,
-  "oi": 2945.03,
+  "no_bid": 0.43,
+  "oi": 2970.03,
   "result": null,
   "series": "KXHIGHPHIL",
   "status": "active",
   "strike_type": "between",
   "sub": "50\u00b0 to 51\u00b0",
   "ticker": "KXHIGHPHIL-26DEC26-B50.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 3402.62,
-  "yes_ask": 0.56,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 3440.62,
+  "yes_ask": 0.57,
   "yes_bid": 0.54
  },
  "KXHIGHPHIL-26DEC26-T44": {
@@ -12694,7 +12694,7 @@
   "strike_type": "less",
   "sub": "43\u00b0 or below",
   "ticker": "KXHIGHPHIL-26DEC26-T44",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 12.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -12714,7 +12714,7 @@
   "strike_type": "greater",
   "sub": "52\u00b0 or above",
   "ticker": "KXHIGHPHIL-26DEC26-T51",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 142.27,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -13334,7 +13334,7 @@
   "strike_type": "between",
   "sub": "49\u00b0 to 50\u00b0",
   "ticker": "KXHIGHTATL-26DEC26-B49.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 467.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -13344,18 +13344,18 @@
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXHIGHTATL-26DEC26",
   "floor": 51.0,
-  "last": 0.06,
+  "last": 0.04,
   "no_ask": 0.97,
   "no_bid": 0.96,
-  "oi": 485.69,
+  "oi": 509.11,
   "result": null,
   "series": "KXHIGHTATL",
   "status": "active",
   "strike_type": "between",
   "sub": "51\u00b0 to 52\u00b0",
   "ticker": "KXHIGHTATL-26DEC26-B51.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 504.69,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 528.11,
   "yes_ask": 0.04,
   "yes_bid": 0.03
  },
@@ -13364,18 +13364,18 @@
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXHIGHTATL-26DEC26",
   "floor": 53.0,
-  "last": 0.63,
+  "last": 0.64,
   "no_ask": 0.37,
   "no_bid": 0.36,
-  "oi": 1084.63,
+  "oi": 1086.15,
   "result": null,
   "series": "KXHIGHTATL",
   "status": "active",
   "strike_type": "between",
   "sub": "53\u00b0 to 54\u00b0",
   "ticker": "KXHIGHTATL-26DEC26-B53.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 1182.9,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 1184.42,
   "yes_ask": 0.64,
   "yes_bid": 0.63
  },
@@ -13394,7 +13394,7 @@
   "strike_type": "between",
   "sub": "55\u00b0 to 56\u00b0",
   "ticker": "KXHIGHTATL-26DEC26-B55.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1614.3,
   "yes_ask": 0.34,
   "yes_bid": 0.32
@@ -13414,7 +13414,7 @@
   "strike_type": "less",
   "sub": "48\u00b0 or below",
   "ticker": "KXHIGHTATL-26DEC26-T49",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 94.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -13434,7 +13434,7 @@
   "strike_type": "greater",
   "sub": "57\u00b0 or above",
   "ticker": "KXHIGHTATL-26DEC26-T56",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 500.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -14054,7 +14054,7 @@
   "strike_type": "between",
   "sub": "41\u00b0 to 42\u00b0",
   "ticker": "KXHIGHTBOS-26DEC26-B41.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 74.9,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -14074,7 +14074,7 @@
   "strike_type": "between",
   "sub": "43\u00b0 to 44\u00b0",
   "ticker": "KXHIGHTBOS-26DEC26-B43.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 584.47,
   "yes_ask": 0.02,
   "yes_bid": 0.01
@@ -14085,7 +14085,7 @@
   "event": "KXHIGHTBOS-26DEC26",
   "floor": 45.0,
   "last": 0.45,
-  "no_ask": 0.53,
+  "no_ask": 0.54,
   "no_bid": 0.52,
   "oi": 641.69,
   "result": null,
@@ -14094,10 +14094,10 @@
   "strike_type": "between",
   "sub": "45\u00b0 to 46\u00b0",
   "ticker": "KXHIGHTBOS-26DEC26-B45.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 652.31,
   "yes_ask": 0.48,
-  "yes_bid": 0.47
+  "yes_bid": 0.46
  },
  "KXHIGHTBOS-26DEC26-B47.5": {
   "cap": 48.0,
@@ -14114,7 +14114,7 @@
   "strike_type": "between",
   "sub": "47\u00b0 to 48\u00b0",
   "ticker": "KXHIGHTBOS-26DEC26-B47.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 740.87,
   "yes_ask": 0.52,
   "yes_bid": 0.51
@@ -14134,7 +14134,7 @@
   "strike_type": "less",
   "sub": "40\u00b0 or below",
   "ticker": "KXHIGHTBOS-26DEC26-T41",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 111.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -14154,7 +14154,7 @@
   "strike_type": "greater",
   "sub": "49\u00b0 or above",
   "ticker": "KXHIGHTBOS-26DEC26-T48",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 68.39,
   "yes_ask": 0.03,
   "yes_bid": 0.02
@@ -14774,7 +14774,7 @@
   "strike_type": "between",
   "sub": "59\u00b0 to 60\u00b0",
   "ticker": "KXHIGHTDAL-26DEC25-B59.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 6018.61,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -14794,7 +14794,7 @@
   "strike_type": "between",
   "sub": "61\u00b0 to 62\u00b0",
   "ticker": "KXHIGHTDAL-26DEC25-B61.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 4478.25,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -14814,7 +14814,7 @@
   "strike_type": "between",
   "sub": "63\u00b0 to 64\u00b0",
   "ticker": "KXHIGHTDAL-26DEC25-B63.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3542.81,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -14834,7 +14834,7 @@
   "strike_type": "between",
   "sub": "65\u00b0 to 66\u00b0",
   "ticker": "KXHIGHTDAL-26DEC25-B65.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 715.12,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -14854,7 +14854,7 @@
   "strike_type": "less",
   "sub": "58\u00b0 or below",
   "ticker": "KXHIGHTDAL-26DEC25-T59",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 8179.03,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -14874,7 +14874,7 @@
   "strike_type": "greater",
   "sub": "67\u00b0 or above",
   "ticker": "KXHIGHTDAL-26DEC25-T66",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1840.05,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -14894,7 +14894,7 @@
   "strike_type": "between",
   "sub": "63\u00b0 to 64\u00b0",
   "ticker": "KXHIGHTDAL-26DEC26-B63.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1291.85,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -14914,7 +14914,7 @@
   "strike_type": "between",
   "sub": "65\u00b0 to 66\u00b0",
   "ticker": "KXHIGHTDAL-26DEC26-B65.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 116.0,
   "yes_ask": 0.02,
   "yes_bid": 0.01
@@ -14926,7 +14926,7 @@
   "floor": 67.0,
   "last": 0.22,
   "no_ask": 0.83,
-  "no_bid": 0.8,
+  "no_bid": 0.79,
   "oi": 591.71,
   "result": null,
   "series": "KXHIGHTDAL",
@@ -14934,9 +14934,9 @@
   "strike_type": "between",
   "sub": "67\u00b0 to 68\u00b0",
   "ticker": "KXHIGHTDAL-26DEC26-B67.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 717.75,
-  "yes_ask": 0.2,
+  "yes_ask": 0.21,
   "yes_bid": 0.17
  },
  "KXHIGHTDAL-26DEC26-B69.5": {
@@ -14944,18 +14944,18 @@
   "close_time": "2026-12-27T05:59:00Z",
   "event": "KXHIGHTDAL-26DEC26",
   "floor": 69.0,
-  "last": 0.65,
+  "last": 0.66,
   "no_ask": 0.35,
   "no_bid": 0.34,
-  "oi": 1612.44,
+  "oi": 1623.44,
   "result": null,
   "series": "KXHIGHTDAL",
   "status": "active",
   "strike_type": "between",
   "sub": "69\u00b0 to 70\u00b0",
   "ticker": "KXHIGHTDAL-26DEC26-B69.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 1887.99,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 1898.99,
   "yes_ask": 0.66,
   "yes_bid": 0.65
  },
@@ -14974,7 +14974,7 @@
   "strike_type": "less",
   "sub": "62\u00b0 or below",
   "ticker": "KXHIGHTDAL-26DEC26-T63",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 13.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -14994,7 +14994,7 @@
   "strike_type": "greater",
   "sub": "71\u00b0 or above",
   "ticker": "KXHIGHTDAL-26DEC26-T70",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2319.28,
   "yes_ask": 0.15,
   "yes_bid": 0.14
@@ -15614,7 +15614,7 @@
   "strike_type": "between",
   "sub": "46\u00b0 to 47\u00b0",
   "ticker": "KXHIGHTDC-26DEC26-B46.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 452.35,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -15625,7 +15625,7 @@
   "event": "KXHIGHTDC-26DEC26",
   "floor": 48.0,
   "last": 0.06,
-  "no_ask": 0.96,
+  "no_ask": 0.95,
   "no_bid": 0.94,
   "oi": 187.63,
   "result": null,
@@ -15634,10 +15634,10 @@
   "strike_type": "between",
   "sub": "48\u00b0 to 49\u00b0",
   "ticker": "KXHIGHTDC-26DEC26-B48.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 211.13,
   "yes_ask": 0.06,
-  "yes_bid": 0.04
+  "yes_bid": 0.05
  },
  "KXHIGHTDC-26DEC26-B50.5": {
   "cap": 51.0,
@@ -15645,8 +15645,8 @@
   "event": "KXHIGHTDC-26DEC26",
   "floor": 50.0,
   "last": 0.54,
-  "no_ask": 0.47,
-  "no_bid": 0.4,
+  "no_ask": 0.46,
+  "no_bid": 0.39,
   "oi": 564.13,
   "result": null,
   "series": "KXHIGHTDC",
@@ -15654,10 +15654,10 @@
   "strike_type": "between",
   "sub": "50\u00b0 to 51\u00b0",
   "ticker": "KXHIGHTDC-26DEC26-B50.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 668.88,
-  "yes_ask": 0.6,
-  "yes_bid": 0.53
+  "yes_ask": 0.61,
+  "yes_bid": 0.54
  },
  "KXHIGHTDC-26DEC26-B52.5": {
   "cap": 53.0,
@@ -15666,17 +15666,17 @@
   "floor": 52.0,
   "last": 0.36,
   "no_ask": 0.64,
-  "no_bid": 0.63,
-  "oi": 547.0,
+  "no_bid": 0.6,
+  "oi": 558.0,
   "result": null,
   "series": "KXHIGHTDC",
   "status": "active",
   "strike_type": "between",
   "sub": "52\u00b0 to 53\u00b0",
   "ticker": "KXHIGHTDC-26DEC26-B52.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 557.54,
-  "yes_ask": 0.37,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 568.54,
+  "yes_ask": 0.4,
   "yes_bid": 0.36
  },
  "KXHIGHTDC-26DEC26-T46": {
@@ -15694,7 +15694,7 @@
   "strike_type": "less",
   "sub": "45\u00b0 or below",
   "ticker": "KXHIGHTDC-26DEC26-T46",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 74.36,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -15714,7 +15714,7 @@
   "strike_type": "greater",
   "sub": "54\u00b0 or above",
   "ticker": "KXHIGHTDC-26DEC26-T53",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 102.76,
   "yes_ask": 0.02,
   "yes_bid": 0.01
@@ -16324,20 +16324,20 @@
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXHIGHTEWR-26DEC26",
   "floor": 44.0,
-  "last": 0.07,
-  "no_ask": 0.98,
-  "no_bid": 0.97,
-  "oi": 5.0,
+  "last": 0.01,
+  "no_ask": 0.99,
+  "no_bid": 0.98,
+  "oi": 10.0,
   "result": null,
   "series": "KXHIGHTEWR",
   "status": "active",
   "strike_type": "between",
   "sub": "44\u00b0 to 45\u00b0",
   "ticker": "KXHIGHTEWR-26DEC26-B44.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 5.0,
-  "yes_ask": 0.03,
-  "yes_bid": 0.02
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 10.0,
+  "yes_ask": 0.02,
+  "yes_bid": 0.01
  },
  "KXHIGHTEWR-26DEC26-B46.5": {
   "cap": 47.0,
@@ -16354,7 +16354,7 @@
   "strike_type": "between",
   "sub": "46\u00b0 to 47\u00b0",
   "ticker": "KXHIGHTEWR-26DEC26-B46.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 122.53,
   "yes_ask": 0.28,
   "yes_bid": 0.27
@@ -16366,7 +16366,7 @@
   "floor": 48.0,
   "last": 0.7,
   "no_ask": 0.3,
-  "no_bid": 0.27,
+  "no_bid": 0.28,
   "oi": 565.0,
   "result": null,
   "series": "KXHIGHTEWR",
@@ -16374,9 +16374,9 @@
   "strike_type": "between",
   "sub": "48\u00b0 to 49\u00b0",
   "ticker": "KXHIGHTEWR-26DEC26-B48.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 575.0,
-  "yes_ask": 0.73,
+  "yes_ask": 0.72,
   "yes_bid": 0.7
  },
  "KXHIGHTEWR-26DEC26-B50.5": {
@@ -16385,8 +16385,8 @@
   "event": "KXHIGHTEWR-26DEC26",
   "floor": 50.0,
   "last": 0.21,
-  "no_ask": 0.97,
-  "no_bid": 0.96,
+  "no_ask": 0.98,
+  "no_bid": 0.97,
   "oi": 70.0,
   "result": null,
   "series": "KXHIGHTEWR",
@@ -16394,10 +16394,10 @@
   "strike_type": "between",
   "sub": "50\u00b0 to 51\u00b0",
   "ticker": "KXHIGHTEWR-26DEC26-B50.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 70.0,
-  "yes_ask": 0.04,
-  "yes_bid": 0.03
+  "yes_ask": 0.03,
+  "yes_bid": 0.02
  },
  "KXHIGHTEWR-26DEC26-T44": {
   "cap": 44.0,
@@ -16414,7 +16414,7 @@
   "strike_type": "less",
   "sub": "43\u00b0 or below",
   "ticker": "KXHIGHTEWR-26DEC26-T44",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 65.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -16434,7 +16434,7 @@
   "strike_type": "greater",
   "sub": "52\u00b0 or above",
   "ticker": "KXHIGHTEWR-26DEC26-T51",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 0.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -17054,7 +17054,7 @@
   "strike_type": "between",
   "sub": "59\u00b0 to 60\u00b0",
   "ticker": "KXHIGHTHOU-26DEC25-B59.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 5190.78,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -17074,7 +17074,7 @@
   "strike_type": "between",
   "sub": "61\u00b0 to 62\u00b0",
   "ticker": "KXHIGHTHOU-26DEC25-B61.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 5003.85,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -17094,7 +17094,7 @@
   "strike_type": "between",
   "sub": "63\u00b0 to 64\u00b0",
   "ticker": "KXHIGHTHOU-26DEC25-B63.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2356.54,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -17114,7 +17114,7 @@
   "strike_type": "between",
   "sub": "65\u00b0 to 66\u00b0",
   "ticker": "KXHIGHTHOU-26DEC25-B65.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 757.88,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -17134,7 +17134,7 @@
   "strike_type": "less",
   "sub": "58\u00b0 or below",
   "ticker": "KXHIGHTHOU-26DEC25-T59",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1606.77,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -17154,7 +17154,7 @@
   "strike_type": "greater",
   "sub": "67\u00b0 or above",
   "ticker": "KXHIGHTHOU-26DEC25-T66",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 425.75,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -17174,7 +17174,7 @@
   "strike_type": "between",
   "sub": "70\u00b0 to 71\u00b0",
   "ticker": "KXHIGHTHOU-26DEC26-B70.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 426.55,
   "yes_ask": 0.44,
   "yes_bid": 0.4
@@ -17185,7 +17185,7 @@
   "event": "KXHIGHTHOU-26DEC26",
   "floor": 72.0,
   "last": 0.41,
-  "no_ask": 0.62,
+  "no_ask": 0.61,
   "no_bid": 0.55,
   "oi": 378.97,
   "result": null,
@@ -17194,10 +17194,10 @@
   "strike_type": "between",
   "sub": "72\u00b0 to 73\u00b0",
   "ticker": "KXHIGHTHOU-26DEC26-B72.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 380.97,
   "yes_ask": 0.45,
-  "yes_bid": 0.38
+  "yes_bid": 0.39
  },
  "KXHIGHTHOU-26DEC26-B74.5": {
   "cap": 75.0,
@@ -17214,7 +17214,7 @@
   "strike_type": "between",
   "sub": "74\u00b0 to 75\u00b0",
   "ticker": "KXHIGHTHOU-26DEC26-B74.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 341.0,
   "yes_ask": 0.09,
   "yes_bid": 0.06
@@ -17234,7 +17234,7 @@
   "strike_type": "between",
   "sub": "76\u00b0 to 77\u00b0",
   "ticker": "KXHIGHTHOU-26DEC26-B76.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 132.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -17254,7 +17254,7 @@
   "strike_type": "less",
   "sub": "69\u00b0 or below",
   "ticker": "KXHIGHTHOU-26DEC26-T70",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 381.61,
   "yes_ask": 0.12,
   "yes_bid": 0.1
@@ -17274,7 +17274,7 @@
   "strike_type": "greater",
   "sub": "78\u00b0 or above",
   "ticker": "KXHIGHTHOU-26DEC26-T77",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -17894,7 +17894,7 @@
   "strike_type": "between",
   "sub": "50\u00b0 to 51\u00b0",
   "ticker": "KXHIGHTLV-26DEC25-B50.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 6510.37,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -17914,7 +17914,7 @@
   "strike_type": "between",
   "sub": "52\u00b0 to 53\u00b0",
   "ticker": "KXHIGHTLV-26DEC25-B52.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 13869.18,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -17934,7 +17934,7 @@
   "strike_type": "between",
   "sub": "54\u00b0 to 55\u00b0",
   "ticker": "KXHIGHTLV-26DEC25-B54.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 5917.64,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -17954,7 +17954,7 @@
   "strike_type": "between",
   "sub": "56\u00b0 to 57\u00b0",
   "ticker": "KXHIGHTLV-26DEC25-B56.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 897.91,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -17967,15 +17967,15 @@
   "last": 0.01,
   "no_ask": 1.0,
   "no_bid": 0.99,
-  "oi": 4408.01,
+  "oi": 5062.64,
   "result": null,
   "series": "KXHIGHTLV",
   "status": "active",
   "strike_type": "less",
   "sub": "49\u00b0 or below",
   "ticker": "KXHIGHTLV-26DEC25-T50",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 5125.18,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 5779.81,
   "yes_ask": 0.01,
   "yes_bid": 0.0
  },
@@ -17994,7 +17994,7 @@
   "strike_type": "greater",
   "sub": "58\u00b0 or above",
   "ticker": "KXHIGHTLV-26DEC25-T57",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1266.03,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -18005,7 +18005,7 @@
   "event": "KXHIGHTLV-26DEC26",
   "floor": 52.0,
   "last": 0.37,
-  "no_ask": 0.64,
+  "no_ask": 0.65,
   "no_bid": 0.6,
   "oi": 1222.2,
   "result": null,
@@ -18014,10 +18014,10 @@
   "strike_type": "between",
   "sub": "52\u00b0 to 53\u00b0",
   "ticker": "KXHIGHTLV-26DEC26-B52.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1753.79,
   "yes_ask": 0.4,
-  "yes_bid": 0.36
+  "yes_bid": 0.35
  },
  "KXHIGHTLV-26DEC26-B54.5": {
   "cap": 55.0,
@@ -18025,8 +18025,8 @@
   "event": "KXHIGHTLV-26DEC26",
   "floor": 54.0,
   "last": 0.61,
-  "no_ask": 0.46,
-  "no_bid": 0.39,
+  "no_ask": 0.44,
+  "no_bid": 0.38,
   "oi": 1271.28,
   "result": null,
   "series": "KXHIGHTLV",
@@ -18034,10 +18034,10 @@
   "strike_type": "between",
   "sub": "54\u00b0 to 55\u00b0",
   "ticker": "KXHIGHTLV-26DEC26-B54.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1644.36,
-  "yes_ask": 0.61,
-  "yes_bid": 0.54
+  "yes_ask": 0.62,
+  "yes_bid": 0.56
  },
  "KXHIGHTLV-26DEC26-B56.5": {
   "cap": 57.0,
@@ -18054,7 +18054,7 @@
   "strike_type": "between",
   "sub": "56\u00b0 to 57\u00b0",
   "ticker": "KXHIGHTLV-26DEC26-B56.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 97.69,
   "yes_ask": 0.04,
   "yes_bid": 0.03
@@ -18074,7 +18074,7 @@
   "strike_type": "between",
   "sub": "58\u00b0 to 59\u00b0",
   "ticker": "KXHIGHTLV-26DEC26-B58.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 62.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -18094,7 +18094,7 @@
   "strike_type": "less",
   "sub": "51\u00b0 or below",
   "ticker": "KXHIGHTLV-26DEC26-T52",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 18.13,
   "yes_ask": 0.02,
   "yes_bid": 0.01
@@ -18114,7 +18114,7 @@
   "strike_type": "greater",
   "sub": "60\u00b0 or above",
   "ticker": "KXHIGHTLV-26DEC26-T59",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 0.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -18727,15 +18727,15 @@
   "last": 0.01,
   "no_ask": 1.0,
   "no_bid": 0.99,
-  "oi": 4993.55,
+  "oi": 5040.3,
   "result": null,
   "series": "KXHIGHTMIN",
   "status": "active",
   "strike_type": "between",
   "sub": "31\u00b0 to 32\u00b0",
   "ticker": "KXHIGHTMIN-26DEC25-B31.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 5659.16,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 5705.91,
   "yes_ask": 0.01,
   "yes_bid": 0.0
  },
@@ -18744,60 +18744,60 @@
   "close_time": "2026-12-26T05:59:00Z",
   "event": "KXHIGHTMIN-26DEC25",
   "floor": 33.0,
-  "last": 0.46,
-  "no_ask": 0.56,
-  "no_bid": 0.32,
-  "oi": 1728.27,
+  "last": 0.75,
+  "no_ask": 0.48,
+  "no_bid": 0.26,
+  "oi": 1765.7,
   "result": null,
   "series": "KXHIGHTMIN",
   "status": "active",
   "strike_type": "between",
   "sub": "33\u00b0 to 34\u00b0",
   "ticker": "KXHIGHTMIN-26DEC25-B33.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 3438.34,
-  "yes_ask": 0.68,
-  "yes_bid": 0.44
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 3574.77,
+  "yes_ask": 0.74,
+  "yes_bid": 0.52
  },
  "KXHIGHTMIN-26DEC25-B35.5": {
   "cap": 36.0,
   "close_time": "2026-12-26T05:59:00Z",
   "event": "KXHIGHTMIN-26DEC25",
   "floor": 35.0,
-  "last": 0.17,
-  "no_ask": 0.78,
-  "no_bid": 0.53,
-  "oi": 2918.4,
+  "last": 0.18,
+  "no_ask": 0.84,
+  "no_bid": 0.55,
+  "oi": 2884.19,
   "result": null,
   "series": "KXHIGHTMIN",
   "status": "active",
   "strike_type": "between",
   "sub": "35\u00b0 to 36\u00b0",
   "ticker": "KXHIGHTMIN-26DEC25-B35.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 4985.59,
-  "yes_ask": 0.47,
-  "yes_bid": 0.22
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 5288.85,
+  "yes_ask": 0.45,
+  "yes_bid": 0.16
  },
  "KXHIGHTMIN-26DEC25-B37.5": {
   "cap": 38.0,
   "close_time": "2026-12-26T05:59:00Z",
   "event": "KXHIGHTMIN-26DEC25",
   "floor": 37.0,
-  "last": 0.01,
-  "no_ask": 0.97,
-  "no_bid": 0.93,
-  "oi": 3712.33,
+  "last": 0.04,
+  "no_ask": 0.99,
+  "no_bid": 0.91,
+  "oi": 3674.69,
   "result": null,
   "series": "KXHIGHTMIN",
   "status": "active",
   "strike_type": "between",
   "sub": "37\u00b0 to 38\u00b0",
   "ticker": "KXHIGHTMIN-26DEC25-B37.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 4902.3,
-  "yes_ask": 0.07,
-  "yes_bid": 0.03
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 5093.66,
+  "yes_ask": 0.09,
+  "yes_bid": 0.01
  },
  "KXHIGHTMIN-26DEC25-T31": {
   "cap": 31.0,
@@ -18814,7 +18814,7 @@
   "strike_type": "less",
   "sub": "30\u00b0 or below",
   "ticker": "KXHIGHTMIN-26DEC25-T31",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 6174.19,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -18834,7 +18834,7 @@
   "strike_type": "greater",
   "sub": "39\u00b0 or above",
   "ticker": "KXHIGHTMIN-26DEC25-T38",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3548.61,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -18847,15 +18847,15 @@
   "last": 0.01,
   "no_ask": 1.0,
   "no_bid": 0.99,
-  "oi": 470.12,
+  "oi": 479.47,
   "result": null,
   "series": "KXHIGHTMIN",
   "status": "active",
   "strike_type": "between",
   "sub": "29\u00b0 to 30\u00b0",
   "ticker": "KXHIGHTMIN-26DEC26-B29.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 470.12,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 479.47,
   "yes_ask": 0.01,
   "yes_bid": 0.0
  },
@@ -18864,9 +18864,9 @@
   "close_time": "2026-12-27T05:59:00Z",
   "event": "KXHIGHTMIN-26DEC26",
   "floor": 31.0,
-  "last": 0.06,
-  "no_ask": 0.94,
-  "no_bid": 0.93,
+  "last": 0.05,
+  "no_ask": 0.96,
+  "no_bid": 0.95,
   "oi": 1676.25,
   "result": null,
   "series": "KXHIGHTMIN",
@@ -18874,10 +18874,10 @@
   "strike_type": "between",
   "sub": "31\u00b0 to 32\u00b0",
   "ticker": "KXHIGHTMIN-26DEC26-B31.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 1805.25,
-  "yes_ask": 0.07,
-  "yes_bid": 0.06
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 1933.25,
+  "yes_ask": 0.05,
+  "yes_bid": 0.04
  },
  "KXHIGHTMIN-26DEC26-B33.5": {
   "cap": 34.0,
@@ -18886,7 +18886,7 @@
   "floor": 33.0,
   "last": 0.05,
   "no_ask": 0.96,
-  "no_bid": 0.93,
+  "no_bid": 0.92,
   "oi": 339.04,
   "result": null,
   "series": "KXHIGHTMIN",
@@ -18894,9 +18894,9 @@
   "strike_type": "between",
   "sub": "33\u00b0 to 34\u00b0",
   "ticker": "KXHIGHTMIN-26DEC26-B33.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 421.12,
-  "yes_ask": 0.07,
+  "yes_ask": 0.08,
   "yes_bid": 0.04
  },
  "KXHIGHTMIN-26DEC26-B35.5": {
@@ -18905,8 +18905,8 @@
   "event": "KXHIGHTMIN-26DEC26",
   "floor": 35.0,
   "last": 0.3,
-  "no_ask": 0.7,
-  "no_bid": 0.61,
+  "no_ask": 0.66,
+  "no_bid": 0.65,
   "oi": 847.48,
   "result": null,
   "series": "KXHIGHTMIN",
@@ -18914,10 +18914,10 @@
   "strike_type": "between",
   "sub": "35\u00b0 to 36\u00b0",
   "ticker": "KXHIGHTMIN-26DEC26-B35.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1054.48,
-  "yes_ask": 0.39,
-  "yes_bid": 0.3
+  "yes_ask": 0.35,
+  "yes_bid": 0.34
  },
  "KXHIGHTMIN-26DEC26-T29": {
   "cap": 29.0,
@@ -18927,15 +18927,15 @@
   "last": 0.01,
   "no_ask": 1.0,
   "no_bid": 0.99,
-  "oi": 328.0,
+  "oi": 337.35,
   "result": null,
   "series": "KXHIGHTMIN",
   "status": "active",
   "strike_type": "less",
   "sub": "28\u00b0 or below",
   "ticker": "KXHIGHTMIN-26DEC26-T29",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 328.0,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 337.35,
   "yes_ask": 0.01,
   "yes_bid": 0.0
  },
@@ -18945,7 +18945,7 @@
   "event": "KXHIGHTMIN-26DEC26",
   "floor": 36.0,
   "last": 0.5,
-  "no_ask": 0.52,
+  "no_ask": 0.53,
   "no_bid": 0.42,
   "oi": 2329.36,
   "result": null,
@@ -18954,10 +18954,10 @@
   "strike_type": "greater",
   "sub": "37\u00b0 or above",
   "ticker": "KXHIGHTMIN-26DEC26-T36",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2903.33,
   "yes_ask": 0.58,
-  "yes_bid": 0.48
+  "yes_bid": 0.47
  },
  "KXHIGHTNOLA-26DEC20-B58.5": {
   "cap": 59.0,
@@ -19574,7 +19574,7 @@
   "strike_type": "between",
   "sub": "51\u00b0 to 52\u00b0",
   "ticker": "KXHIGHTNOLA-26DEC25-B51.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 4206.48,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -19594,7 +19594,7 @@
   "strike_type": "between",
   "sub": "53\u00b0 to 54\u00b0",
   "ticker": "KXHIGHTNOLA-26DEC25-B53.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3396.07,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -19614,7 +19614,7 @@
   "strike_type": "between",
   "sub": "55\u00b0 to 56\u00b0",
   "ticker": "KXHIGHTNOLA-26DEC25-B55.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1566.78,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -19634,7 +19634,7 @@
   "strike_type": "between",
   "sub": "57\u00b0 to 58\u00b0",
   "ticker": "KXHIGHTNOLA-26DEC25-B57.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 560.86,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -19654,7 +19654,7 @@
   "strike_type": "less",
   "sub": "50\u00b0 or below",
   "ticker": "KXHIGHTNOLA-26DEC25-T51",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1463.6,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -19674,7 +19674,7 @@
   "strike_type": "greater",
   "sub": "59\u00b0 or above",
   "ticker": "KXHIGHTNOLA-26DEC25-T58",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 77.86,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -19694,7 +19694,7 @@
   "strike_type": "between",
   "sub": "61\u00b0 to 62\u00b0",
   "ticker": "KXHIGHTNOLA-26DEC26-B61.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 13.29,
   "yes_ask": 0.38,
   "yes_bid": 0.35
@@ -19705,7 +19705,7 @@
   "event": "KXHIGHTNOLA-26DEC26",
   "floor": 63.0,
   "last": 0.24,
-  "no_ask": 0.87,
+  "no_ask": 0.86,
   "no_bid": 0.81,
   "oi": 31.09,
   "result": null,
@@ -19714,10 +19714,10 @@
   "strike_type": "between",
   "sub": "63\u00b0 to 64\u00b0",
   "ticker": "KXHIGHTNOLA-26DEC26-B63.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 41.09,
   "yes_ask": 0.19,
-  "yes_bid": 0.13
+  "yes_bid": 0.14
  },
  "KXHIGHTNOLA-26DEC26-B65.5": {
   "cap": 66.0,
@@ -19734,7 +19734,7 @@
   "strike_type": "between",
   "sub": "65\u00b0 to 66\u00b0",
   "ticker": "KXHIGHTNOLA-26DEC26-B65.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 5.0,
   "yes_ask": 0.02,
   "yes_bid": 0.01
@@ -19754,7 +19754,7 @@
   "strike_type": "between",
   "sub": "67\u00b0 to 68\u00b0",
   "ticker": "KXHIGHTNOLA-26DEC26-B67.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 63.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -19765,8 +19765,8 @@
   "event": "KXHIGHTNOLA-26DEC26",
   "floor": null,
   "last": 0.5,
-  "no_ask": 0.55,
-  "no_bid": 0.5,
+  "no_ask": 0.54,
+  "no_bid": 0.47,
   "oi": 470.58,
   "result": null,
   "series": "KXHIGHTNOLA",
@@ -19774,10 +19774,10 @@
   "strike_type": "less",
   "sub": "60\u00b0 or below",
   "ticker": "KXHIGHTNOLA-26DEC26-T61",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 493.87,
-  "yes_ask": 0.5,
-  "yes_bid": 0.45
+  "yes_ask": 0.53,
+  "yes_bid": 0.46
  },
  "KXHIGHTNOLA-26DEC26-T68": {
   "cap": null,
@@ -19794,7 +19794,7 @@
   "strike_type": "greater",
   "sub": "69\u00b0 or above",
   "ticker": "KXHIGHTNOLA-26DEC26-T68",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -20414,7 +20414,7 @@
   "strike_type": "between",
   "sub": "53\u00b0 to 54\u00b0",
   "ticker": "KXHIGHTOKC-26DEC25-B53.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:16:14Z",
   "volume": 1285.84,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -20434,7 +20434,7 @@
   "strike_type": "between",
   "sub": "55\u00b0 to 56\u00b0",
   "ticker": "KXHIGHTOKC-26DEC25-B55.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:16:14Z",
   "volume": 1954.42,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -20454,7 +20454,7 @@
   "strike_type": "between",
   "sub": "57\u00b0 to 58\u00b0",
   "ticker": "KXHIGHTOKC-26DEC25-B57.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:16:14Z",
   "volume": 3361.41,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -20474,7 +20474,7 @@
   "strike_type": "between",
   "sub": "59\u00b0 to 60\u00b0",
   "ticker": "KXHIGHTOKC-26DEC25-B59.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:16:14Z",
   "volume": 1157.97,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -20494,7 +20494,7 @@
   "strike_type": "less",
   "sub": "52\u00b0 or below",
   "ticker": "KXHIGHTOKC-26DEC25-T53",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:16:14Z",
   "volume": 1337.85,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -20514,7 +20514,7 @@
   "strike_type": "greater",
   "sub": "61\u00b0 or above",
   "ticker": "KXHIGHTOKC-26DEC25-T60",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:16:14Z",
   "volume": 207.31,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -20524,9 +20524,9 @@
   "close_time": "2026-12-27T05:59:00Z",
   "event": "KXHIGHTOKC-26DEC26",
   "floor": 52.0,
-  "last": 0.27,
+  "last": 0.26,
   "no_ask": 0.78,
-  "no_bid": 0.74,
+  "no_bid": 0.75,
   "oi": 515.0,
   "result": null,
   "series": "KXHIGHTOKC",
@@ -20534,9 +20534,9 @@
   "strike_type": "between",
   "sub": "52\u00b0 to 53\u00b0",
   "ticker": "KXHIGHTOKC-26DEC26-B52.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 797.0,
-  "yes_ask": 0.26,
+  "ts": "2026-12-26T05:16:14Z",
+  "volume": 811.0,
+  "yes_ask": 0.25,
   "yes_bid": 0.22
  },
  "KXHIGHTOKC-26DEC26-B54.5": {
@@ -20554,7 +20554,7 @@
   "strike_type": "between",
   "sub": "54\u00b0 to 55\u00b0",
   "ticker": "KXHIGHTOKC-26DEC26-B54.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:16:14Z",
   "volume": 285.86,
   "yes_ask": 0.54,
   "yes_bid": 0.51
@@ -20565,7 +20565,7 @@
   "event": "KXHIGHTOKC-26DEC26",
   "floor": 56.0,
   "last": 0.17,
-  "no_ask": 0.84,
+  "no_ask": 0.83,
   "no_bid": 0.82,
   "oi": 616.0,
   "result": null,
@@ -20574,10 +20574,10 @@
   "strike_type": "between",
   "sub": "56\u00b0 to 57\u00b0",
   "ticker": "KXHIGHTOKC-26DEC26-B56.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:16:14Z",
   "volume": 949.5,
   "yes_ask": 0.18,
-  "yes_bid": 0.16
+  "yes_bid": 0.17
  },
  "KXHIGHTOKC-26DEC26-B58.5": {
   "cap": 59.0,
@@ -20594,7 +20594,7 @@
   "strike_type": "between",
   "sub": "58\u00b0 to 59\u00b0",
   "ticker": "KXHIGHTOKC-26DEC26-B58.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:16:14Z",
   "volume": 65.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -20614,7 +20614,7 @@
   "strike_type": "less",
   "sub": "51\u00b0 or below",
   "ticker": "KXHIGHTOKC-26DEC26-T52",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:16:14Z",
   "volume": 78.0,
   "yes_ask": 0.02,
   "yes_bid": 0.01
@@ -20634,7 +20634,7 @@
   "strike_type": "greater",
   "sub": "60\u00b0 or above",
   "ticker": "KXHIGHTOKC-26DEC26-T59",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:16:14Z",
   "volume": 80.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -21245,8 +21245,8 @@
   "event": "KXHIGHTORL-26DEC26",
   "floor": 66.0,
   "last": 0.0,
-  "no_ask": 0.88,
-  "no_bid": 0.68,
+  "no_ask": 0.87,
+  "no_bid": 0.67,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHTORL",
@@ -21254,10 +21254,10 @@
   "strike_type": "between",
   "sub": "66\u00b0 to 67\u00b0",
   "ticker": "KXHIGHTORL-26DEC26-B66.5",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.32,
-  "yes_bid": 0.12
+  "yes_ask": 0.33,
+  "yes_bid": 0.13
  },
  "KXHIGHTORL-26DEC26-B68.5": {
   "cap": 69.0,
@@ -21265,8 +21265,8 @@
   "event": "KXHIGHTORL-26DEC26",
   "floor": 68.0,
   "last": 0.0,
-  "no_ask": 0.71,
-  "no_bid": 0.51,
+  "no_ask": 0.75,
+  "no_bid": 0.55,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHTORL",
@@ -21274,10 +21274,10 @@
   "strike_type": "between",
   "sub": "68\u00b0 to 69\u00b0",
   "ticker": "KXHIGHTORL-26DEC26-B68.5",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.49,
-  "yes_bid": 0.29
+  "yes_ask": 0.45,
+  "yes_bid": 0.25
  },
  "KXHIGHTORL-26DEC26-B70.5": {
   "cap": 71.0,
@@ -21285,8 +21285,8 @@
   "event": "KXHIGHTORL-26DEC26",
   "floor": 70.0,
   "last": 0.0,
-  "no_ask": 0.84,
-  "no_bid": 0.64,
+  "no_ask": 0.85,
+  "no_bid": 0.65,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHTORL",
@@ -21294,10 +21294,10 @@
   "strike_type": "between",
   "sub": "70\u00b0 to 71\u00b0",
   "ticker": "KXHIGHTORL-26DEC26-B70.5",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.36,
-  "yes_bid": 0.16
+  "yes_ask": 0.35,
+  "yes_bid": 0.15
  },
  "KXHIGHTORL-26DEC26-B72.5": {
   "cap": 73.0,
@@ -21305,8 +21305,8 @@
   "event": "KXHIGHTORL-26DEC26",
   "floor": 72.0,
   "last": 0.0,
-  "no_ask": 0.94,
-  "no_bid": 0.84,
+  "no_ask": 0.97,
+  "no_bid": 0.83,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHTORL",
@@ -21314,10 +21314,10 @@
   "strike_type": "between",
   "sub": "72\u00b0 to 73\u00b0",
   "ticker": "KXHIGHTORL-26DEC26-B72.5",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.16,
-  "yes_bid": 0.06
+  "yes_ask": 0.17,
+  "yes_bid": 0.03
  },
  "KXHIGHTORL-26DEC26-T66": {
   "cap": 66.0,
@@ -21326,7 +21326,7 @@
   "floor": null,
   "last": 0.0,
   "no_ask": 0.97,
-  "no_bid": 0.86,
+  "no_bid": 0.85,
   "oi": 0.0,
   "result": null,
   "series": "KXHIGHTORL",
@@ -21334,9 +21334,9 @@
   "strike_type": "less",
   "sub": "65\u00b0 or below",
   "ticker": "KXHIGHTORL-26DEC26-T66",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.14,
+  "yes_ask": 0.15,
   "yes_bid": 0.03
  },
  "KXHIGHTORL-26DEC26-T73": {
@@ -21354,7 +21354,7 @@
   "strike_type": "greater",
   "sub": "74\u00b0 or above",
   "ticker": "KXHIGHTORL-26DEC26-T73",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.08,
   "yes_bid": 0.01
@@ -21974,7 +21974,7 @@
   "strike_type": "between",
   "sub": "62\u00b0 to 63\u00b0",
   "ticker": "KXHIGHTPHX-26DEC25-B62.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 9426.37,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -21994,7 +21994,7 @@
   "strike_type": "between",
   "sub": "64\u00b0 to 65\u00b0",
   "ticker": "KXHIGHTPHX-26DEC25-B64.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 5888.49,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -22014,7 +22014,7 @@
   "strike_type": "between",
   "sub": "66\u00b0 to 67\u00b0",
   "ticker": "KXHIGHTPHX-26DEC25-B66.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1848.77,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -22034,7 +22034,7 @@
   "strike_type": "between",
   "sub": "68\u00b0 to 69\u00b0",
   "ticker": "KXHIGHTPHX-26DEC25-B68.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 408.62,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -22054,7 +22054,7 @@
   "strike_type": "less",
   "sub": "61\u00b0 or below",
   "ticker": "KXHIGHTPHX-26DEC25-T62",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1301.59,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -22074,7 +22074,7 @@
   "strike_type": "greater",
   "sub": "70\u00b0 or above",
   "ticker": "KXHIGHTPHX-26DEC25-T69",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 218.6,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -22086,7 +22086,7 @@
   "floor": 66.0,
   "last": 0.07,
   "no_ask": 0.93,
-  "no_bid": 0.91,
+  "no_bid": 0.92,
   "oi": 417.6,
   "result": null,
   "series": "KXHIGHTPHX",
@@ -22094,9 +22094,9 @@
   "strike_type": "between",
   "sub": "66\u00b0 to 67\u00b0",
   "ticker": "KXHIGHTPHX-26DEC26-B66.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 509.6,
-  "yes_ask": 0.09,
+  "yes_ask": 0.08,
   "yes_bid": 0.07
  },
  "KXHIGHTPHX-26DEC26-B68.5": {
@@ -22106,7 +22106,7 @@
   "floor": 68.0,
   "last": 0.43,
   "no_ask": 0.59,
-  "no_bid": 0.57,
+  "no_bid": 0.55,
   "oi": 1436.58,
   "result": null,
   "series": "KXHIGHTPHX",
@@ -22114,9 +22114,9 @@
   "strike_type": "between",
   "sub": "68\u00b0 to 69\u00b0",
   "ticker": "KXHIGHTPHX-26DEC26-B68.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2355.28,
-  "yes_ask": 0.43,
+  "yes_ask": 0.45,
   "yes_bid": 0.41
  },
  "KXHIGHTPHX-26DEC26-B70.5": {
@@ -22126,7 +22126,7 @@
   "floor": 70.0,
   "last": 0.51,
   "no_ask": 0.53,
-  "no_bid": 0.47,
+  "no_bid": 0.46,
   "oi": 2986.78,
   "result": null,
   "series": "KXHIGHTPHX",
@@ -22134,9 +22134,9 @@
   "strike_type": "between",
   "sub": "70\u00b0 to 71\u00b0",
   "ticker": "KXHIGHTPHX-26DEC26-B70.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 4367.0,
-  "yes_ask": 0.53,
+  "yes_ask": 0.54,
   "yes_bid": 0.47
  },
  "KXHIGHTPHX-26DEC26-B72.5": {
@@ -22154,7 +22154,7 @@
   "strike_type": "between",
   "sub": "72\u00b0 to 73\u00b0",
   "ticker": "KXHIGHTPHX-26DEC26-B72.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1062.99,
   "yes_ask": 0.02,
   "yes_bid": 0.01
@@ -22174,7 +22174,7 @@
   "strike_type": "less",
   "sub": "65\u00b0 or below",
   "ticker": "KXHIGHTPHX-26DEC26-T66",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 186.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -22194,7 +22194,7 @@
   "strike_type": "greater",
   "sub": "74\u00b0 or above",
   "ticker": "KXHIGHTPHX-26DEC26-T73",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -22814,7 +22814,7 @@
   "strike_type": "between",
   "sub": "64\u00b0 to 65\u00b0",
   "ticker": "KXHIGHTSAN-26DEC25-B64.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3979.32,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -22834,7 +22834,7 @@
   "strike_type": "between",
   "sub": "66\u00b0 to 67\u00b0",
   "ticker": "KXHIGHTSAN-26DEC25-B66.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1309.09,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -22854,7 +22854,7 @@
   "strike_type": "between",
   "sub": "68\u00b0 to 69\u00b0",
   "ticker": "KXHIGHTSAN-26DEC25-B68.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 28.15,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -22874,7 +22874,7 @@
   "strike_type": "between",
   "sub": "70\u00b0 to 71\u00b0",
   "ticker": "KXHIGHTSAN-26DEC25-B70.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 76.01,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -22894,7 +22894,7 @@
   "strike_type": "less",
   "sub": "63\u00b0 or below",
   "ticker": "KXHIGHTSAN-26DEC25-T64",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 168.07,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -22914,7 +22914,7 @@
   "strike_type": "greater",
   "sub": "72\u00b0 or above",
   "ticker": "KXHIGHTSAN-26DEC25-T71",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 9.01,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -22934,7 +22934,7 @@
   "strike_type": "between",
   "sub": "68\u00b0 to 69\u00b0",
   "ticker": "KXHIGHTSAN-26DEC26-B68.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 22.0,
   "yes_ask": 0.2,
   "yes_bid": 0.18
@@ -22945,8 +22945,8 @@
   "event": "KXHIGHTSAN-26DEC26",
   "floor": 70.0,
   "last": 0.51,
-  "no_ask": 0.57,
-  "no_bid": 0.46,
+  "no_ask": 0.48,
+  "no_bid": 0.44,
   "oi": 224.83,
   "result": null,
   "series": "KXHIGHTSAN",
@@ -22954,10 +22954,10 @@
   "strike_type": "between",
   "sub": "70\u00b0 to 71\u00b0",
   "ticker": "KXHIGHTSAN-26DEC26-B70.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 228.83,
-  "yes_ask": 0.54,
-  "yes_bid": 0.43
+  "yes_ask": 0.56,
+  "yes_bid": 0.52
  },
  "KXHIGHTSAN-26DEC26-B72.5": {
   "cap": 73.0,
@@ -22965,8 +22965,8 @@
   "event": "KXHIGHTSAN-26DEC26",
   "floor": 72.0,
   "last": 0.4,
-  "no_ask": 0.7,
-  "no_bid": 0.58,
+  "no_ask": 0.74,
+  "no_bid": 0.64,
   "oi": 2068.0,
   "result": null,
   "series": "KXHIGHTSAN",
@@ -22974,10 +22974,10 @@
   "strike_type": "between",
   "sub": "72\u00b0 to 73\u00b0",
   "ticker": "KXHIGHTSAN-26DEC26-B72.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2342.0,
-  "yes_ask": 0.42,
-  "yes_bid": 0.3
+  "yes_ask": 0.36,
+  "yes_bid": 0.26
  },
  "KXHIGHTSAN-26DEC26-B74.5": {
   "cap": 75.0,
@@ -22994,7 +22994,7 @@
   "strike_type": "between",
   "sub": "74\u00b0 to 75\u00b0",
   "ticker": "KXHIGHTSAN-26DEC26-B74.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1026.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -23014,7 +23014,7 @@
   "strike_type": "less",
   "sub": "67\u00b0 or below",
   "ticker": "KXHIGHTSAN-26DEC26-T68",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 32.0,
   "yes_ask": 0.02,
   "yes_bid": 0.01
@@ -23034,7 +23034,7 @@
   "strike_type": "greater",
   "sub": "76\u00b0 or above",
   "ticker": "KXHIGHTSAN-26DEC26-T75",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 640.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -23654,7 +23654,7 @@
   "strike_type": "between",
   "sub": "59\u00b0 to 60\u00b0",
   "ticker": "KXHIGHTSATX-26DEC25-B59.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2543.03,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -23674,7 +23674,7 @@
   "strike_type": "between",
   "sub": "61\u00b0 to 62\u00b0",
   "ticker": "KXHIGHTSATX-26DEC25-B61.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 5968.32,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -23694,7 +23694,7 @@
   "strike_type": "between",
   "sub": "63\u00b0 to 64\u00b0",
   "ticker": "KXHIGHTSATX-26DEC25-B63.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 6432.01,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -23714,7 +23714,7 @@
   "strike_type": "between",
   "sub": "65\u00b0 to 66\u00b0",
   "ticker": "KXHIGHTSATX-26DEC25-B65.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2575.14,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -23734,7 +23734,7 @@
   "strike_type": "less",
   "sub": "58\u00b0 or below",
   "ticker": "KXHIGHTSATX-26DEC25-T59",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 716.02,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -23754,7 +23754,7 @@
   "strike_type": "greater",
   "sub": "67\u00b0 or above",
   "ticker": "KXHIGHTSATX-26DEC25-T66",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 270.1,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -23774,7 +23774,7 @@
   "strike_type": "between",
   "sub": "69\u00b0 to 70\u00b0",
   "ticker": "KXHIGHTSATX-26DEC26-B69.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 274.69,
   "yes_ask": 0.05,
   "yes_bid": 0.04
@@ -23785,8 +23785,8 @@
   "event": "KXHIGHTSATX-26DEC26",
   "floor": 71.0,
   "last": 0.34,
-  "no_ask": 0.76,
-  "no_bid": 0.7,
+  "no_ask": 0.75,
+  "no_bid": 0.71,
   "oi": 569.0,
   "result": null,
   "series": "KXHIGHTSATX",
@@ -23794,30 +23794,30 @@
   "strike_type": "between",
   "sub": "71\u00b0 to 72\u00b0",
   "ticker": "KXHIGHTSATX-26DEC26-B71.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 702.95,
-  "yes_ask": 0.3,
-  "yes_bid": 0.24
+  "yes_ask": 0.29,
+  "yes_bid": 0.25
  },
  "KXHIGHTSATX-26DEC26-B73.5": {
   "cap": 74.0,
   "close_time": "2026-12-27T05:59:00Z",
   "event": "KXHIGHTSATX-26DEC26",
   "floor": 73.0,
-  "last": 0.57,
-  "no_ask": 0.44,
+  "last": 0.58,
+  "no_ask": 0.43,
   "no_bid": 0.42,
-  "oi": 593.14,
+  "oi": 596.14,
   "result": null,
   "series": "KXHIGHTSATX",
   "status": "active",
   "strike_type": "between",
   "sub": "73\u00b0 to 74\u00b0",
   "ticker": "KXHIGHTSATX-26DEC26-B73.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 620.23,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 623.23,
   "yes_ask": 0.58,
-  "yes_bid": 0.56
+  "yes_bid": 0.57
  },
  "KXHIGHTSATX-26DEC26-B75.5": {
   "cap": 76.0,
@@ -23826,7 +23826,7 @@
   "floor": 75.0,
   "last": 0.14,
   "no_ask": 0.86,
-  "no_bid": 0.81,
+  "no_bid": 0.83,
   "oi": 1688.96,
   "result": null,
   "series": "KXHIGHTSATX",
@@ -23834,9 +23834,9 @@
   "strike_type": "between",
   "sub": "75\u00b0 to 76\u00b0",
   "ticker": "KXHIGHTSATX-26DEC26-B75.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2351.6,
-  "yes_ask": 0.19,
+  "yes_ask": 0.17,
   "yes_bid": 0.14
  },
  "KXHIGHTSATX-26DEC26-T69": {
@@ -23854,7 +23854,7 @@
   "strike_type": "less",
   "sub": "68\u00b0 or below",
   "ticker": "KXHIGHTSATX-26DEC26-T69",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 480.79,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -23874,7 +23874,7 @@
   "strike_type": "greater",
   "sub": "77\u00b0 or above",
   "ticker": "KXHIGHTSATX-26DEC26-T76",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 58.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -24494,7 +24494,7 @@
   "strike_type": "between",
   "sub": "48\u00b0 to 49\u00b0",
   "ticker": "KXHIGHTSDF-26DEC26-B48.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 73.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -24514,7 +24514,7 @@
   "strike_type": "between",
   "sub": "50\u00b0 to 51\u00b0",
   "ticker": "KXHIGHTSDF-26DEC26-B50.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 126.0,
   "yes_ask": 0.09,
   "yes_bid": 0.08
@@ -24534,7 +24534,7 @@
   "strike_type": "between",
   "sub": "52\u00b0 to 53\u00b0",
   "ticker": "KXHIGHTSDF-26DEC26-B52.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 934.0,
   "yes_ask": 0.49,
   "yes_bid": 0.43
@@ -24545,7 +24545,7 @@
   "event": "KXHIGHTSDF-26DEC26",
   "floor": 54.0,
   "last": 0.42,
-  "no_ask": 0.63,
+  "no_ask": 0.59,
   "no_bid": 0.48,
   "oi": 306.0,
   "result": null,
@@ -24554,10 +24554,10 @@
   "strike_type": "between",
   "sub": "54\u00b0 to 55\u00b0",
   "ticker": "KXHIGHTSDF-26DEC26-B54.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 315.0,
   "yes_ask": 0.52,
-  "yes_bid": 0.37
+  "yes_bid": 0.41
  },
  "KXHIGHTSDF-26DEC26-T48": {
   "cap": 48.0,
@@ -24574,7 +24574,7 @@
   "strike_type": "less",
   "sub": "47\u00b0 or below",
   "ticker": "KXHIGHTSDF-26DEC26-T48",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 59.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -24594,7 +24594,7 @@
   "strike_type": "greater",
   "sub": "56\u00b0 or above",
   "ticker": "KXHIGHTSDF-26DEC26-T55",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 60.66,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -25214,7 +25214,7 @@
   "strike_type": "between",
   "sub": "45\u00b0 to 46\u00b0",
   "ticker": "KXHIGHTSEA-26DEC25-B45.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 365.79,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -25227,15 +25227,15 @@
   "last": 0.01,
   "no_ask": 1.0,
   "no_bid": 0.99,
-  "oi": 3417.42,
+  "oi": 3750.42,
   "result": null,
   "series": "KXHIGHTSEA",
   "status": "active",
   "strike_type": "between",
   "sub": "47\u00b0 to 48\u00b0",
   "ticker": "KXHIGHTSEA-26DEC25-B47.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 5011.31,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 5344.31,
   "yes_ask": 0.01,
   "yes_bid": 0.0
  },
@@ -25254,7 +25254,7 @@
   "strike_type": "between",
   "sub": "49\u00b0 to 50\u00b0",
   "ticker": "KXHIGHTSEA-26DEC25-B49.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 4785.63,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -25274,7 +25274,7 @@
   "strike_type": "between",
   "sub": "51\u00b0 to 52\u00b0",
   "ticker": "KXHIGHTSEA-26DEC25-B51.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2798.45,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -25294,7 +25294,7 @@
   "strike_type": "less",
   "sub": "44\u00b0 or below",
   "ticker": "KXHIGHTSEA-26DEC25-T45",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 866.16,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -25314,7 +25314,7 @@
   "strike_type": "greater",
   "sub": "53\u00b0 or above",
   "ticker": "KXHIGHTSEA-26DEC25-T52",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 453.16,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -25334,7 +25334,7 @@
   "strike_type": "between",
   "sub": "44\u00b0 to 45\u00b0",
   "ticker": "KXHIGHTSEA-26DEC26-B44.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 126.95,
   "yes_ask": 0.02,
   "yes_bid": 0.01
@@ -25346,7 +25346,7 @@
   "floor": 46.0,
   "last": 0.16,
   "no_ask": 0.8,
-  "no_bid": 0.78,
+  "no_bid": 0.79,
   "oi": 215.5,
   "result": null,
   "series": "KXHIGHTSEA",
@@ -25354,9 +25354,9 @@
   "strike_type": "between",
   "sub": "46\u00b0 to 47\u00b0",
   "ticker": "KXHIGHTSEA-26DEC26-B46.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 275.43,
-  "yes_ask": 0.22,
+  "yes_ask": 0.21,
   "yes_bid": 0.2
  },
  "KXHIGHTSEA-26DEC26-B48.5": {
@@ -25366,7 +25366,7 @@
   "floor": 48.0,
   "last": 0.39,
   "no_ask": 0.64,
-  "no_bid": 0.61,
+  "no_bid": 0.6,
   "oi": 347.12,
   "result": null,
   "series": "KXHIGHTSEA",
@@ -25374,9 +25374,9 @@
   "strike_type": "between",
   "sub": "48\u00b0 to 49\u00b0",
   "ticker": "KXHIGHTSEA-26DEC26-B48.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 374.15,
-  "yes_ask": 0.39,
+  "yes_ask": 0.4,
   "yes_bid": 0.36
  },
  "KXHIGHTSEA-26DEC26-B50.5": {
@@ -25384,9 +25384,9 @@
   "close_time": "2026-12-27T07:59:00Z",
   "event": "KXHIGHTSEA-26DEC26",
   "floor": 50.0,
-  "last": 0.46,
-  "no_ask": 0.58,
-  "no_bid": 0.57,
+  "last": 0.4,
+  "no_ask": 0.66,
+  "no_bid": 0.6,
   "oi": 1725.33,
   "result": null,
   "series": "KXHIGHTSEA",
@@ -25394,10 +25394,10 @@
   "strike_type": "between",
   "sub": "50\u00b0 to 51\u00b0",
   "ticker": "KXHIGHTSEA-26DEC26-B50.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 2039.34,
-  "yes_ask": 0.43,
-  "yes_bid": 0.42
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 2048.34,
+  "yes_ask": 0.4,
+  "yes_bid": 0.34
  },
  "KXHIGHTSEA-26DEC26-T44": {
   "cap": 44.0,
@@ -25414,7 +25414,7 @@
   "strike_type": "less",
   "sub": "43\u00b0 or below",
   "ticker": "KXHIGHTSEA-26DEC26-T44",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 82.32,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -25434,7 +25434,7 @@
   "strike_type": "greater",
   "sub": "52\u00b0 or above",
   "ticker": "KXHIGHTSEA-26DEC26-T51",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1099.07,
   "yes_ask": 0.04,
   "yes_bid": 0.03
@@ -26054,7 +26054,7 @@
   "strike_type": "between",
   "sub": "57\u00b0 to 58\u00b0",
   "ticker": "KXHIGHTSFO-26DEC25-B57.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 6954.67,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -26074,7 +26074,7 @@
   "strike_type": "between",
   "sub": "59\u00b0 to 60\u00b0",
   "ticker": "KXHIGHTSFO-26DEC25-B59.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 4515.35,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -26094,7 +26094,7 @@
   "strike_type": "between",
   "sub": "61\u00b0 to 62\u00b0",
   "ticker": "KXHIGHTSFO-26DEC25-B61.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2580.33,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -26114,7 +26114,7 @@
   "strike_type": "between",
   "sub": "63\u00b0 to 64\u00b0",
   "ticker": "KXHIGHTSFO-26DEC25-B63.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1422.64,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -26134,7 +26134,7 @@
   "strike_type": "less",
   "sub": "56\u00b0 or below",
   "ticker": "KXHIGHTSFO-26DEC25-T57",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 5907.38,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -26154,7 +26154,7 @@
   "strike_type": "greater",
   "sub": "65\u00b0 or above",
   "ticker": "KXHIGHTSFO-26DEC25-T64",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 103.01,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -26164,18 +26164,18 @@
   "close_time": "2026-12-27T07:59:00Z",
   "event": "KXHIGHTSFO-26DEC26",
   "floor": 57.0,
-  "last": 0.05,
+  "last": 0.03,
   "no_ask": 0.98,
   "no_bid": 0.97,
-  "oi": 628.02,
+  "oi": 685.02,
   "result": null,
   "series": "KXHIGHTSFO",
   "status": "active",
   "strike_type": "between",
   "sub": "57\u00b0 to 58\u00b0",
   "ticker": "KXHIGHTSFO-26DEC26-B57.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 628.02,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 685.02,
   "yes_ask": 0.03,
   "yes_bid": 0.02
  },
@@ -26184,8 +26184,8 @@
   "close_time": "2026-12-27T07:59:00Z",
   "event": "KXHIGHTSFO-26DEC26",
   "floor": 59.0,
-  "last": 0.37,
-  "no_ask": 0.66,
+  "last": 0.35,
+  "no_ask": 0.65,
   "no_bid": 0.63,
   "oi": 195.15,
   "result": null,
@@ -26194,10 +26194,10 @@
   "strike_type": "between",
   "sub": "59\u00b0 to 60\u00b0",
   "ticker": "KXHIGHTSFO-26DEC26-B59.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 210.2,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 215.37,
   "yes_ask": 0.37,
-  "yes_bid": 0.34
+  "yes_bid": 0.35
  },
  "KXHIGHTSFO-26DEC26-B61.5": {
   "cap": 62.0,
@@ -26205,7 +26205,7 @@
   "event": "KXHIGHTSFO-26DEC26",
   "floor": 61.0,
   "last": 0.56,
-  "no_ask": 0.46,
+  "no_ask": 0.45,
   "no_bid": 0.42,
   "oi": 491.06,
   "result": null,
@@ -26214,10 +26214,10 @@
   "strike_type": "between",
   "sub": "61\u00b0 to 62\u00b0",
   "ticker": "KXHIGHTSFO-26DEC26-B61.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 528.11,
   "yes_ask": 0.58,
-  "yes_bid": 0.54
+  "yes_bid": 0.55
  },
  "KXHIGHTSFO-26DEC26-B63.5": {
   "cap": 64.0,
@@ -26234,7 +26234,7 @@
   "strike_type": "between",
   "sub": "63\u00b0 to 64\u00b0",
   "ticker": "KXHIGHTSFO-26DEC26-B63.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1890.57,
   "yes_ask": 0.03,
   "yes_bid": 0.02
@@ -26247,15 +26247,15 @@
   "last": 0.01,
   "no_ask": 1.0,
   "no_bid": 0.99,
-  "oi": 506.65,
+  "oi": 529.65,
   "result": null,
   "series": "KXHIGHTSFO",
   "status": "active",
   "strike_type": "less",
   "sub": "56\u00b0 or below",
   "ticker": "KXHIGHTSFO-26DEC26-T57",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 506.65,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 529.65,
   "yes_ask": 0.01,
   "yes_bid": 0.0
  },
@@ -26274,7 +26274,7 @@
   "strike_type": "greater",
   "sub": "65\u00b0 or above",
   "ticker": "KXHIGHTSFO-26DEC26-T64",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 76.3,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -26894,7 +26894,7 @@
   "strike_type": "between",
   "sub": "43\u00b0 to 44\u00b0",
   "ticker": "KXHIGHTTTN-26DEC26-B43.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 59.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -26906,7 +26906,7 @@
   "floor": 45.0,
   "last": 0.12,
   "no_ask": 0.95,
-  "no_bid": 0.87,
+  "no_bid": 0.88,
   "oi": 97.0,
   "result": null,
   "series": "KXHIGHTTTN",
@@ -26914,9 +26914,9 @@
   "strike_type": "between",
   "sub": "45\u00b0 to 46\u00b0",
   "ticker": "KXHIGHTTTN-26DEC26-B45.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 97.0,
-  "yes_ask": 0.13,
+  "yes_ask": 0.12,
   "yes_bid": 0.05
  },
  "KXHIGHTTTN-26DEC26-B47.5": {
@@ -26926,7 +26926,7 @@
   "floor": 47.0,
   "last": 0.66,
   "no_ask": 0.34,
-  "no_bid": 0.32,
+  "no_bid": 0.33,
   "oi": 612.0,
   "result": null,
   "series": "KXHIGHTTTN",
@@ -26934,9 +26934,9 @@
   "strike_type": "between",
   "sub": "47\u00b0 to 48\u00b0",
   "ticker": "KXHIGHTTTN-26DEC26-B47.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 612.0,
-  "yes_ask": 0.68,
+  "yes_ask": 0.67,
   "yes_bid": 0.66
  },
  "KXHIGHTTTN-26DEC26-B49.5": {
@@ -26954,7 +26954,7 @@
   "strike_type": "between",
   "sub": "49\u00b0 to 50\u00b0",
   "ticker": "KXHIGHTTTN-26DEC26-B49.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 147.0,
   "yes_ask": 0.25,
   "yes_bid": 0.21
@@ -26974,7 +26974,7 @@
   "strike_type": "less",
   "sub": "42\u00b0 or below",
   "ticker": "KXHIGHTTTN-26DEC26-T43",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 65.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -26994,7 +26994,7 @@
   "strike_type": "greater",
   "sub": "51\u00b0 or above",
   "ticker": "KXHIGHTTTN-26DEC26-T50",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 18.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -27614,7 +27614,7 @@
   "strike_type": "between",
   "sub": "11\u00b0 to 12.9\u00b0",
   "ticker": "KXLOWCEBBR-26DEC26-B11.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 7.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -27626,7 +27626,7 @@
   "floor": 5.0,
   "last": 0.0,
   "no_ask": 0.99,
-  "no_bid": 0.02,
+  "no_bid": 0.05,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCEBBR",
@@ -27634,9 +27634,9 @@
   "strike_type": "between",
   "sub": "5\u00b0 to 6.9\u00b0",
   "ticker": "KXLOWCEBBR-26DEC26-B5.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.98,
+  "yes_ask": 0.95,
   "yes_bid": 0.01
  },
  "KXLOWCEBBR-26DEC26-B7.95": {
@@ -27646,7 +27646,7 @@
   "floor": 7.0,
   "last": 0.0,
   "no_ask": 0.99,
-  "no_bid": 0.02,
+  "no_bid": 0.05,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCEBBR",
@@ -27654,9 +27654,9 @@
   "strike_type": "between",
   "sub": "7\u00b0 to 8.9\u00b0",
   "ticker": "KXLOWCEBBR-26DEC26-B7.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.98,
+  "yes_ask": 0.95,
   "yes_bid": 0.01
  },
  "KXLOWCEBBR-26DEC26-B9.95": {
@@ -27674,7 +27674,7 @@
   "strike_type": "between",
   "sub": "9\u00b0 to 10.9\u00b0",
   "ticker": "KXLOWCEBBR-26DEC26-B9.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -27694,7 +27694,7 @@
   "strike_type": "greater",
   "sub": "13\u00b0 or above",
   "ticker": "KXLOWCEBBR-26DEC26-T12.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -27706,7 +27706,7 @@
   "floor": null,
   "last": 0.0,
   "no_ask": 0.99,
-  "no_bid": 0.02,
+  "no_bid": 0.05,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCEBBR",
@@ -27714,9 +27714,9 @@
   "strike_type": "less",
   "sub": "4.9\u00b0 or below",
   "ticker": "KXLOWCEBBR-26DEC26-T5",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.98,
+  "yes_ask": 0.95,
   "yes_bid": 0.01
  },
  "KXLOWCEDDB-26DEC21-B-0.05": {
@@ -28325,8 +28325,8 @@
   "event": "KXLOWCEDDB-26DEC26",
   "floor": 3.0,
   "last": 0.0,
-  "no_ask": 0.99,
-  "no_bid": 0.09,
+  "no_ask": 0.98,
+  "no_bid": 0.88,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCEDDB",
@@ -28334,10 +28334,10 @@
   "strike_type": "between",
   "sub": "3\u00b0 to 4.9\u00b0",
   "ticker": "KXLOWCEDDB-26DEC26-B3.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.91,
-  "yes_bid": 0.01
+  "yes_ask": 0.12,
+  "yes_bid": 0.02
  },
  "KXLOWCEDDB-26DEC26-B5.95": {
   "cap": 6.9,
@@ -28345,8 +28345,8 @@
   "event": "KXLOWCEDDB-26DEC26",
   "floor": 5.0,
   "last": 0.64,
-  "no_ask": 0.94,
-  "no_bid": 0.09,
+  "no_ask": 0.12,
+  "no_bid": 0.06,
   "oi": 10.0,
   "result": null,
   "series": "KXLOWCEDDB",
@@ -28354,10 +28354,10 @@
   "strike_type": "between",
   "sub": "5\u00b0 to 6.9\u00b0",
   "ticker": "KXLOWCEDDB-26DEC26-B5.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 10.0,
-  "yes_ask": 0.91,
-  "yes_bid": 0.06
+  "yes_ask": 0.94,
+  "yes_bid": 0.88
  },
  "KXLOWCEDDB-26DEC26-B7.95": {
   "cap": 8.9,
@@ -28374,7 +28374,7 @@
   "strike_type": "between",
   "sub": "7\u00b0 to 8.9\u00b0",
   "ticker": "KXLOWCEDDB-26DEC26-B7.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 91.0,
   "yes_ask": 0.08,
   "yes_bid": 0.0
@@ -28394,7 +28394,7 @@
   "strike_type": "between",
   "sub": "9\u00b0 to 10.9\u00b0",
   "ticker": "KXLOWCEDDB-26DEC26-B9.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -28414,7 +28414,7 @@
   "strike_type": "greater",
   "sub": "11\u00b0 or above",
   "ticker": "KXLOWCEDDB-26DEC26-T10.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -28426,7 +28426,7 @@
   "floor": null,
   "last": 0.01,
   "no_ask": 1.0,
-  "no_bid": 0.09,
+  "no_bid": 0.9,
   "oi": 2.0,
   "result": null,
   "series": "KXLOWCEDDB",
@@ -28434,9 +28434,9 @@
   "strike_type": "less",
   "sub": "2.9\u00b0 or below",
   "ticker": "KXLOWCEDDB-26DEC26-T3",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.0,
-  "yes_ask": 0.91,
+  "yes_ask": 0.1,
   "yes_bid": 0.0
  },
  "KXLOWCEGLL-26DEC21-B0.95": {
@@ -29054,7 +29054,7 @@
   "strike_type": "between",
   "sub": "3\u00b0 to 4.9\u00b0",
   "ticker": "KXLOWCEGLL-26DEC26-B3.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.1,
   "yes_bid": 0.01
@@ -29066,7 +29066,7 @@
   "floor": 5.0,
   "last": 0.0,
   "no_ask": 0.78,
-  "no_bid": 0.65,
+  "no_bid": 0.62,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCEGLL",
@@ -29074,9 +29074,9 @@
   "strike_type": "between",
   "sub": "5\u00b0 to 6.9\u00b0",
   "ticker": "KXLOWCEGLL-26DEC26-B5.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.35,
+  "yes_ask": 0.38,
   "yes_bid": 0.22
  },
  "KXLOWCEGLL-26DEC26-B7.95": {
@@ -29094,7 +29094,7 @@
   "strike_type": "between",
   "sub": "7\u00b0 to 8.9\u00b0",
   "ticker": "KXLOWCEGLL-26DEC26-B7.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.67,
   "yes_bid": 0.55
@@ -29106,7 +29106,7 @@
   "floor": 9.0,
   "last": 0.0,
   "no_ask": 0.98,
-  "no_bid": 0.87,
+  "no_bid": 0.88,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCEGLL",
@@ -29114,9 +29114,9 @@
   "strike_type": "between",
   "sub": "9\u00b0 to 10.9\u00b0",
   "ticker": "KXLOWCEGLL-26DEC26-B9.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.13,
+  "yes_ask": 0.12,
   "yes_bid": 0.02
  },
  "KXLOWCEGLL-26DEC26-T10.9": {
@@ -29134,7 +29134,7 @@
   "strike_type": "greater",
   "sub": "11\u00b0 or above",
   "ticker": "KXLOWCEGLL-26DEC26-T10.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.1,
   "yes_bid": 0.01
@@ -29154,7 +29154,7 @@
   "strike_type": "less",
   "sub": "2.9\u00b0 or below",
   "ticker": "KXLOWCEGLL-26DEC26-T3",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.1,
   "yes_bid": 0.01
@@ -29774,7 +29774,7 @@
   "strike_type": "between",
   "sub": "11\u00b0 to 12.9\u00b0",
   "ticker": "KXLOWCEHAM-26DEC26-B11.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 15.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -29786,7 +29786,7 @@
   "floor": 5.0,
   "last": 0.0,
   "no_ask": 0.97,
-  "no_bid": 0.87,
+  "no_bid": 0.86,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCEHAM",
@@ -29794,9 +29794,9 @@
   "strike_type": "between",
   "sub": "5\u00b0 to 6.9\u00b0",
   "ticker": "KXLOWCEHAM-26DEC26-B5.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.13,
+  "yes_ask": 0.14,
   "yes_bid": 0.03
  },
  "KXLOWCEHAM-26DEC26-B7.95": {
@@ -29814,7 +29814,7 @@
   "strike_type": "between",
   "sub": "7\u00b0 to 8.9\u00b0",
   "ticker": "KXLOWCEHAM-26DEC26-B7.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.64,
   "yes_bid": 0.53
@@ -29826,7 +29826,7 @@
   "floor": 9.0,
   "last": 0.0,
   "no_ask": 0.76,
-  "no_bid": 0.66,
+  "no_bid": 0.59,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCEHAM",
@@ -29834,9 +29834,9 @@
   "strike_type": "between",
   "sub": "9\u00b0 to 10.9\u00b0",
   "ticker": "KXLOWCEHAM-26DEC26-B9.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.34,
+  "yes_ask": 0.41,
   "yes_bid": 0.24
  },
  "KXLOWCEHAM-26DEC26-T12.9": {
@@ -29854,7 +29854,7 @@
   "strike_type": "greater",
   "sub": "13\u00b0 or above",
   "ticker": "KXLOWCEHAM-26DEC26-T12.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -29874,7 +29874,7 @@
   "strike_type": "less",
   "sub": "4.9\u00b0 or below",
   "ticker": "KXLOWCEHAM-26DEC26-T5",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.1,
   "yes_bid": 0.01
@@ -30494,7 +30494,7 @@
   "strike_type": "between",
   "sub": "-1\u00b0 to 0.9\u00b0",
   "ticker": "KXLOWCLSGG-26DEC26-B-0.05",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -30514,7 +30514,7 @@
   "strike_type": "between",
   "sub": "1\u00b0 to 2.9\u00b0",
   "ticker": "KXLOWCLSGG-26DEC26-B1.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -30534,7 +30534,7 @@
   "strike_type": "between",
   "sub": "3\u00b0 to 4.9\u00b0",
   "ticker": "KXLOWCLSGG-26DEC26-B3.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -30554,7 +30554,7 @@
   "strike_type": "between",
   "sub": "5\u00b0 to 6.9\u00b0",
   "ticker": "KXLOWCLSGG-26DEC26-B5.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -30574,7 +30574,7 @@
   "strike_type": "less",
   "sub": "-1.1\u00b0 or below",
   "ticker": "KXLOWCLSGG-26DEC26-T-1",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -30594,7 +30594,7 @@
   "strike_type": "greater",
   "sub": "7\u00b0 or above",
   "ticker": "KXLOWCLSGG-26DEC26-T6.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -31214,7 +31214,7 @@
   "strike_type": "between",
   "sub": "3\u00b0 to 4.9\u00b0",
   "ticker": "KXLOWCLTFM-26DEC26-B3.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -31234,7 +31234,7 @@
   "strike_type": "between",
   "sub": "5\u00b0 to 6.9\u00b0",
   "ticker": "KXLOWCLTFM-26DEC26-B5.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -31254,7 +31254,7 @@
   "strike_type": "between",
   "sub": "7\u00b0 to 8.9\u00b0",
   "ticker": "KXLOWCLTFM-26DEC26-B7.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -31274,7 +31274,7 @@
   "strike_type": "between",
   "sub": "9\u00b0 to 10.9\u00b0",
   "ticker": "KXLOWCLTFM-26DEC26-B9.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -31294,7 +31294,7 @@
   "strike_type": "greater",
   "sub": "11\u00b0 or above",
   "ticker": "KXLOWCLTFM-26DEC26-T10.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 55.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -31314,7 +31314,7 @@
   "strike_type": "less",
   "sub": "2.9\u00b0 or below",
   "ticker": "KXLOWCLTFM-26DEC26-T3",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -31925,8 +31925,8 @@
   "event": "KXLOWCRJTT-26DEC26",
   "floor": 0.0,
   "last": 0.0,
-  "no_ask": 0.94,
-  "no_bid": 0.82,
+  "no_ask": 0.99,
+  "no_bid": 0.03,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCRJTT",
@@ -31934,10 +31934,10 @@
   "strike_type": "between",
   "sub": "0\u00b0 to 1.9\u00b0",
   "ticker": "KXLOWCRJTT-26DEC26-B0.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.18,
-  "yes_bid": 0.06
+  "yes_ask": 0.97,
+  "yes_bid": 0.01
  },
  "KXLOWCRJTT-26DEC26-B2.95": {
   "cap": 3.9,
@@ -31945,8 +31945,8 @@
   "event": "KXLOWCRJTT-26DEC26",
   "floor": 2.0,
   "last": 0.0,
-  "no_ask": 0.39,
-  "no_bid": 0.21,
+  "no_ask": 0.4,
+  "no_bid": 0.03,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCRJTT",
@@ -31954,10 +31954,10 @@
   "strike_type": "between",
   "sub": "2\u00b0 to 3.9\u00b0",
   "ticker": "KXLOWCRJTT-26DEC26-B2.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.79,
-  "yes_bid": 0.61
+  "yes_ask": 0.97,
+  "yes_bid": 0.6
  },
  "KXLOWCRJTT-26DEC26-B4.95": {
   "cap": 5.9,
@@ -31965,8 +31965,8 @@
   "event": "KXLOWCRJTT-26DEC26",
   "floor": 4.0,
   "last": 0.0,
-  "no_ask": 0.86,
-  "no_bid": 0.73,
+  "no_ask": 0.99,
+  "no_bid": 0.03,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCRJTT",
@@ -31974,10 +31974,10 @@
   "strike_type": "between",
   "sub": "4\u00b0 to 5.9\u00b0",
   "ticker": "KXLOWCRJTT-26DEC26-B4.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.27,
-  "yes_bid": 0.14
+  "yes_ask": 0.97,
+  "yes_bid": 0.01
  },
  "KXLOWCRJTT-26DEC26-B6.95": {
   "cap": 7.9,
@@ -31986,7 +31986,7 @@
   "floor": 6.0,
   "last": 0.0,
   "no_ask": 0.99,
-  "no_bid": 0.9,
+  "no_bid": 0.03,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCRJTT",
@@ -31994,9 +31994,9 @@
   "strike_type": "between",
   "sub": "6\u00b0 to 7.9\u00b0",
   "ticker": "KXLOWCRJTT-26DEC26-B6.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.1,
+  "yes_ask": 0.97,
   "yes_bid": 0.01
  },
  "KXLOWCRJTT-26DEC26-T0": {
@@ -32006,7 +32006,7 @@
   "floor": null,
   "last": 0.0,
   "no_ask": 0.99,
-  "no_bid": 0.9,
+  "no_bid": 0.03,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCRJTT",
@@ -32014,9 +32014,9 @@
   "strike_type": "less",
   "sub": "-0.1\u00b0 or below",
   "ticker": "KXLOWCRJTT-26DEC26-T0",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.1,
+  "yes_ask": 0.97,
   "yes_bid": 0.01
  },
  "KXLOWCRJTT-26DEC26-T7.9": {
@@ -32034,7 +32034,7 @@
   "strike_type": "greater",
   "sub": "8\u00b0 or above",
   "ticker": "KXLOWCRJTT-26DEC26-T7.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -32645,7 +32645,7 @@
   "event": "KXLOWCRKSI-26DEC26",
   "floor": -11.0,
   "last": 0.98,
-  "no_ask": 0.12,
+  "no_ask": 0.1,
   "no_bid": 0.02,
   "oi": 15.0,
   "result": null,
@@ -32654,10 +32654,10 @@
   "strike_type": "between",
   "sub": "-11\u00b0 to -9.1\u00b0",
   "ticker": "KXLOWCRKSI-26DEC26-B-10.05",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 15.0,
   "yes_ask": 0.98,
-  "yes_bid": 0.88
+  "yes_bid": 0.9
  },
  "KXLOWCRKSI-26DEC26-B-12.05": {
   "cap": -11.1,
@@ -32666,7 +32666,7 @@
   "floor": -13.0,
   "last": 0.0,
   "no_ask": 0.98,
-  "no_bid": 0.88,
+  "no_bid": 0.89,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWCRKSI",
@@ -32674,9 +32674,9 @@
   "strike_type": "between",
   "sub": "-13\u00b0 to -11.1\u00b0",
   "ticker": "KXLOWCRKSI-26DEC26-B-12.05",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.12,
+  "yes_ask": 0.11,
   "yes_bid": 0.02
  },
  "KXLOWCRKSI-26DEC26-B-6.05": {
@@ -32694,7 +32694,7 @@
   "strike_type": "between",
   "sub": "-7\u00b0 to -5.1\u00b0",
   "ticker": "KXLOWCRKSI-26DEC26-B-6.05",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -32714,7 +32714,7 @@
   "strike_type": "between",
   "sub": "-9\u00b0 to -7.1\u00b0",
   "ticker": "KXLOWCRKSI-26DEC26-B-8.05",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 28.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -32734,7 +32734,7 @@
   "strike_type": "less",
   "sub": "-13.1\u00b0 or below",
   "ticker": "KXLOWCRKSI-26DEC26-T-13",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.04,
   "yes_bid": 0.01
@@ -32754,7 +32754,7 @@
   "strike_type": "greater",
   "sub": "-5\u00b0 or above",
   "ticker": "KXLOWCRKSI-26DEC26-T-5.1",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -33374,7 +33374,7 @@
   "strike_type": "between",
   "sub": "19\u00b0 to 20.9\u00b0",
   "ticker": "KXLOWCSBGR-26DEC26-B19.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -33394,7 +33394,7 @@
   "strike_type": "between",
   "sub": "21\u00b0 to 22.9\u00b0",
   "ticker": "KXLOWCSBGR-26DEC26-B21.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -33406,7 +33406,7 @@
   "floor": 23.0,
   "last": 0.01,
   "no_ask": 1.0,
-  "no_bid": 0.09,
+  "no_bid": 0.99,
   "oi": 1.0,
   "result": null,
   "series": "KXLOWCSBGR",
@@ -33414,9 +33414,9 @@
   "strike_type": "between",
   "sub": "23\u00b0 to 24.9\u00b0",
   "ticker": "KXLOWCSBGR-26DEC26-B23.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
-  "yes_ask": 0.91,
+  "yes_ask": 0.01,
   "yes_bid": 0.0
  },
  "KXLOWCSBGR-26DEC26-B25.95": {
@@ -33426,7 +33426,7 @@
   "floor": 25.0,
   "last": 0.01,
   "no_ask": 1.0,
-  "no_bid": 0.12,
+  "no_bid": 0.99,
   "oi": 1.0,
   "result": null,
   "series": "KXLOWCSBGR",
@@ -33434,9 +33434,9 @@
   "strike_type": "between",
   "sub": "25\u00b0 to 26.9\u00b0",
   "ticker": "KXLOWCSBGR-26DEC26-B25.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
-  "yes_ask": 0.88,
+  "yes_ask": 0.01,
   "yes_bid": 0.0
  },
  "KXLOWCSBGR-26DEC26-T19": {
@@ -33454,7 +33454,7 @@
   "strike_type": "less",
   "sub": "18.9\u00b0 or below",
   "ticker": "KXLOWCSBGR-26DEC26-T19",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -33466,7 +33466,7 @@
   "floor": 26.9,
   "last": 0.01,
   "no_ask": 1.0,
-  "no_bid": 0.12,
+  "no_bid": 0.99,
   "oi": 1.0,
   "result": null,
   "series": "KXLOWCSBGR",
@@ -33474,9 +33474,9 @@
   "strike_type": "greater",
   "sub": "27\u00b0 or above",
   "ticker": "KXLOWCSBGR-26DEC26-T26.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
-  "yes_ask": 0.88,
+  "yes_ask": 0.01,
   "yes_bid": 0.0
  },
  "KXLOWCVHHH-26DEC21-B11.95": {
@@ -34094,7 +34094,7 @@
   "strike_type": "between",
   "sub": "10\u00b0 to 11.9\u00b0",
   "ticker": "KXLOWCVHHH-26DEC26-B10.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -34114,7 +34114,7 @@
   "strike_type": "between",
   "sub": "12\u00b0 to 13.9\u00b0",
   "ticker": "KXLOWCVHHH-26DEC26-B12.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -34134,7 +34134,7 @@
   "strike_type": "between",
   "sub": "14\u00b0 to 15.9\u00b0",
   "ticker": "KXLOWCVHHH-26DEC26-B14.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -34154,7 +34154,7 @@
   "strike_type": "between",
   "sub": "8\u00b0 to 9.9\u00b0",
   "ticker": "KXLOWCVHHH-26DEC26-B8.95",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -34174,7 +34174,7 @@
   "strike_type": "greater",
   "sub": "16\u00b0 or above",
   "ticker": "KXLOWCVHHH-26DEC26-T15.9",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 1.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -34194,7 +34194,7 @@
   "strike_type": "less",
   "sub": "7.9\u00b0 or below",
   "ticker": "KXLOWCVHHH-26DEC26-T8",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
   "yes_ask": 0.99,
   "yes_bid": 0.01
@@ -34814,7 +34814,7 @@
   "strike_type": "between",
   "sub": "21\u00b0 to 22\u00b0",
   "ticker": "KXLOWTATL-26DEC26-B21.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 62.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -34834,7 +34834,7 @@
   "strike_type": "between",
   "sub": "23\u00b0 to 24\u00b0",
   "ticker": "KXLOWTATL-26DEC26-B23.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 105.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -34844,18 +34844,18 @@
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXLOWTATL-26DEC26",
   "floor": 25.0,
-  "last": 0.02,
+  "last": 0.08,
   "no_ask": 0.98,
   "no_bid": 0.92,
-  "oi": 47.08,
+  "oi": 49.08,
   "result": null,
   "series": "KXLOWTATL",
   "status": "active",
   "strike_type": "between",
   "sub": "25\u00b0 to 26\u00b0",
   "ticker": "KXLOWTATL-26DEC26-B25.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 47.08,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 49.08,
   "yes_ask": 0.08,
   "yes_bid": 0.02
  },
@@ -34865,19 +34865,19 @@
   "event": "KXLOWTATL-26DEC26",
   "floor": 27.0,
   "last": 0.36,
-  "no_ask": 0.72,
-  "no_bid": 0.64,
-  "oi": 93.9,
+  "no_ask": 0.67,
+  "no_bid": 0.46,
+  "oi": 98.9,
   "result": null,
   "series": "KXLOWTATL",
   "status": "active",
   "strike_type": "between",
   "sub": "27\u00b0 to 28\u00b0",
   "ticker": "KXLOWTATL-26DEC26-B27.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 93.9,
-  "yes_ask": 0.36,
-  "yes_bid": 0.28
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 98.9,
+  "yes_ask": 0.54,
+  "yes_bid": 0.33
  },
  "KXLOWTATL-26DEC26-T21": {
   "cap": 21.0,
@@ -34894,7 +34894,7 @@
   "strike_type": "less",
   "sub": "20\u00b0 or below",
   "ticker": "KXLOWTATL-26DEC26-T21",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 13.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -34904,20 +34904,20 @@
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXLOWTATL-26DEC26",
   "floor": 28.0,
-  "last": 0.58,
-  "no_ask": 0.61,
-  "no_bid": 0.44,
-  "oi": 572.28,
+  "last": 0.51,
+  "no_ask": 0.52,
+  "no_bid": 0.35,
+  "oi": 574.28,
   "result": null,
   "series": "KXLOWTATL",
   "status": "active",
   "strike_type": "greater",
   "sub": "29\u00b0 or above",
   "ticker": "KXLOWTATL-26DEC26-T28",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 619.28,
-  "yes_ask": 0.56,
-  "yes_bid": 0.39
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 621.28,
+  "yes_ask": 0.65,
+  "yes_bid": 0.48
  },
  "KXLOWTAUS-26DEC20-B37.5": {
   "cap": 38.0,
@@ -35534,7 +35534,7 @@
   "strike_type": "between",
   "sub": "22\u00b0 to 23\u00b0",
   "ticker": "KXLOWTAUS-26DEC25-B22.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 823.85,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -35554,7 +35554,7 @@
   "strike_type": "between",
   "sub": "24\u00b0 to 25\u00b0",
   "ticker": "KXLOWTAUS-26DEC25-B24.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 281.17,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -35574,7 +35574,7 @@
   "strike_type": "between",
   "sub": "26\u00b0 to 27\u00b0",
   "ticker": "KXLOWTAUS-26DEC25-B26.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 223.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -35594,7 +35594,7 @@
   "strike_type": "between",
   "sub": "28\u00b0 to 29\u00b0",
   "ticker": "KXLOWTAUS-26DEC25-B28.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2383.37,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -35614,7 +35614,7 @@
   "strike_type": "less",
   "sub": "21\u00b0 or below",
   "ticker": "KXLOWTAUS-26DEC25-T22",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2293.61,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -35634,7 +35634,7 @@
   "strike_type": "greater",
   "sub": "30\u00b0 or above",
   "ticker": "KXLOWTAUS-26DEC25-T29",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 153.51,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -35645,8 +35645,8 @@
   "event": "KXLOWTAUS-26DEC26",
   "floor": 37.0,
   "last": 0.12,
-  "no_ask": 0.88,
-  "no_bid": 0.82,
+  "no_ask": 0.85,
+  "no_bid": 0.81,
   "oi": 28.0,
   "result": null,
   "series": "KXLOWTAUS",
@@ -35654,10 +35654,10 @@
   "strike_type": "between",
   "sub": "37\u00b0 to 38\u00b0",
   "ticker": "KXLOWTAUS-26DEC26-B37.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 28.0,
-  "yes_ask": 0.18,
-  "yes_bid": 0.12
+  "yes_ask": 0.19,
+  "yes_bid": 0.15
  },
  "KXLOWTAUS-26DEC26-B39.5": {
   "cap": 40.0,
@@ -35674,7 +35674,7 @@
   "strike_type": "between",
   "sub": "39\u00b0 to 40\u00b0",
   "ticker": "KXLOWTAUS-26DEC26-B39.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 87.0,
   "yes_ask": 0.16,
   "yes_bid": 0.08
@@ -35694,7 +35694,7 @@
   "strike_type": "between",
   "sub": "41\u00b0 to 42\u00b0",
   "ticker": "KXLOWTAUS-26DEC26-B41.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 55.0,
   "yes_ask": 0.13,
   "yes_bid": 0.12
@@ -35714,7 +35714,7 @@
   "strike_type": "between",
   "sub": "43\u00b0 to 44\u00b0",
   "ticker": "KXLOWTAUS-26DEC26-B43.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 106.16,
   "yes_ask": 0.08,
   "yes_bid": 0.02
@@ -35726,7 +35726,7 @@
   "floor": null,
   "last": 0.47,
   "no_ask": 0.63,
-  "no_bid": 0.31,
+  "no_bid": 0.34,
   "oi": 879.32,
   "result": null,
   "series": "KXLOWTAUS",
@@ -35734,9 +35734,9 @@
   "strike_type": "less",
   "sub": "36\u00b0 or below",
   "ticker": "KXLOWTAUS-26DEC26-T37",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 893.58,
-  "yes_ask": 0.69,
+  "yes_ask": 0.66,
   "yes_bid": 0.37
  },
  "KXLOWTAUS-26DEC26-T44": {
@@ -35754,7 +35754,7 @@
   "strike_type": "greater",
   "sub": "45\u00b0 or above",
   "ticker": "KXLOWTAUS-26DEC26-T44",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 155.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -36374,7 +36374,7 @@
   "strike_type": "between",
   "sub": "28\u00b0 to 29\u00b0",
   "ticker": "KXLOWTBOS-26DEC26-B28.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 63.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -36394,7 +36394,7 @@
   "strike_type": "between",
   "sub": "30\u00b0 to 31\u00b0",
   "ticker": "KXLOWTBOS-26DEC26-B30.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 0.0,
   "yes_ask": 0.12,
   "yes_bid": 0.04
@@ -36405,7 +36405,7 @@
   "event": "KXLOWTBOS-26DEC26",
   "floor": 32.0,
   "last": 0.62,
-  "no_ask": 0.76,
+  "no_ask": 0.74,
   "no_bid": 0.44,
   "oi": 133.0,
   "result": null,
@@ -36414,10 +36414,10 @@
   "strike_type": "between",
   "sub": "32\u00b0 to 33\u00b0",
   "ticker": "KXLOWTBOS-26DEC26-B32.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 133.0,
   "yes_ask": 0.56,
-  "yes_bid": 0.24
+  "yes_bid": 0.26
  },
  "KXLOWTBOS-26DEC26-B34.5": {
   "cap": 35.0,
@@ -36425,8 +36425,8 @@
   "event": "KXLOWTBOS-26DEC26",
   "floor": 34.0,
   "last": 0.37,
-  "no_ask": 0.68,
-  "no_bid": 0.32,
+  "no_ask": 0.69,
+  "no_bid": 0.39,
   "oi": 161.0,
   "result": null,
   "series": "KXLOWTBOS",
@@ -36434,10 +36434,10 @@
   "strike_type": "between",
   "sub": "34\u00b0 to 35\u00b0",
   "ticker": "KXLOWTBOS-26DEC26-B34.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 165.0,
-  "yes_ask": 0.68,
-  "yes_bid": 0.32
+  "yes_ask": 0.61,
+  "yes_bid": 0.31
  },
  "KXLOWTBOS-26DEC26-T28": {
   "cap": 28.0,
@@ -36454,7 +36454,7 @@
   "strike_type": "less",
   "sub": "27\u00b0 or below",
   "ticker": "KXLOWTBOS-26DEC26-T28",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 63.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -36474,7 +36474,7 @@
   "strike_type": "greater",
   "sub": "36\u00b0 or above",
   "ticker": "KXLOWTBOS-26DEC26-T35",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 40.0,
   "yes_ask": 0.03,
   "yes_bid": 0.0
@@ -37094,7 +37094,7 @@
   "strike_type": "between",
   "sub": "16\u00b0 to 17\u00b0",
   "ticker": "KXLOWTCHI-26DEC25-B16.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 88.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -37114,7 +37114,7 @@
   "strike_type": "between",
   "sub": "18\u00b0 to 19\u00b0",
   "ticker": "KXLOWTCHI-26DEC25-B18.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1606.63,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -37134,7 +37134,7 @@
   "strike_type": "between",
   "sub": "20\u00b0 to 21\u00b0",
   "ticker": "KXLOWTCHI-26DEC25-B20.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1659.94,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -37154,7 +37154,7 @@
   "strike_type": "between",
   "sub": "22\u00b0 to 23\u00b0",
   "ticker": "KXLOWTCHI-26DEC25-B22.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2262.5,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -37174,7 +37174,7 @@
   "strike_type": "less",
   "sub": "15\u00b0 or below",
   "ticker": "KXLOWTCHI-26DEC25-T16",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 719.63,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -37194,7 +37194,7 @@
   "strike_type": "greater",
   "sub": "24\u00b0 or above",
   "ticker": "KXLOWTCHI-26DEC25-T23",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 167.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -37214,7 +37214,7 @@
   "strike_type": "between",
   "sub": "30\u00b0 to 31\u00b0",
   "ticker": "KXLOWTCHI-26DEC26-B30.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 214.42,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -37234,7 +37234,7 @@
   "strike_type": "between",
   "sub": "32\u00b0 to 33\u00b0",
   "ticker": "KXLOWTCHI-26DEC26-B32.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 371.3,
   "yes_ask": 0.12,
   "yes_bid": 0.03
@@ -37245,8 +37245,8 @@
   "event": "KXLOWTCHI-26DEC26",
   "floor": 34.0,
   "last": 0.37,
-  "no_ask": 0.68,
-  "no_bid": 0.62,
+  "no_ask": 0.67,
+  "no_bid": 0.6,
   "oi": 323.0,
   "result": null,
   "series": "KXLOWTCHI",
@@ -37254,10 +37254,10 @@
   "strike_type": "between",
   "sub": "34\u00b0 to 35\u00b0",
   "ticker": "KXLOWTCHI-26DEC26-B34.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 558.63,
-  "yes_ask": 0.38,
-  "yes_bid": 0.32
+  "yes_ask": 0.4,
+  "yes_bid": 0.33
  },
  "KXLOWTCHI-26DEC26-B36.5": {
   "cap": 37.0,
@@ -37265,8 +37265,8 @@
   "event": "KXLOWTCHI-26DEC26",
   "floor": 36.0,
   "last": 0.47,
-  "no_ask": 0.54,
-  "no_bid": 0.47,
+  "no_ask": 0.61,
+  "no_bid": 0.51,
   "oi": 474.08,
   "result": null,
   "series": "KXLOWTCHI",
@@ -37274,10 +37274,10 @@
   "strike_type": "between",
   "sub": "36\u00b0 to 37\u00b0",
   "ticker": "KXLOWTCHI-26DEC26-B36.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 656.08,
-  "yes_ask": 0.53,
-  "yes_bid": 0.46
+  "yes_ask": 0.49,
+  "yes_bid": 0.39
  },
  "KXLOWTCHI-26DEC26-T30": {
   "cap": 30.0,
@@ -37294,7 +37294,7 @@
   "strike_type": "less",
   "sub": "29\u00b0 or below",
   "ticker": "KXLOWTCHI-26DEC26-T30",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 43.42,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -37314,7 +37314,7 @@
   "strike_type": "greater",
   "sub": "38\u00b0 or above",
   "ticker": "KXLOWTCHI-26DEC26-T37",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 254.5,
   "yes_ask": 0.12,
   "yes_bid": 0.07
@@ -37934,7 +37934,7 @@
   "strike_type": "between",
   "sub": "26\u00b0 to 27\u00b0",
   "ticker": "KXLOWTDAL-26DEC25-B26.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 812.41,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -37954,7 +37954,7 @@
   "strike_type": "between",
   "sub": "28\u00b0 to 29\u00b0",
   "ticker": "KXLOWTDAL-26DEC25-B28.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1874.88,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -37974,7 +37974,7 @@
   "strike_type": "between",
   "sub": "30\u00b0 to 31\u00b0",
   "ticker": "KXLOWTDAL-26DEC25-B30.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 4099.59,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -37994,7 +37994,7 @@
   "strike_type": "between",
   "sub": "32\u00b0 to 33\u00b0",
   "ticker": "KXLOWTDAL-26DEC25-B32.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1395.69,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -38014,7 +38014,7 @@
   "strike_type": "less",
   "sub": "25\u00b0 or below",
   "ticker": "KXLOWTDAL-26DEC25-T26",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 984.61,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -38034,7 +38034,7 @@
   "strike_type": "greater",
   "sub": "34\u00b0 or above",
   "ticker": "KXLOWTDAL-26DEC25-T33",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1359.1,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -38054,7 +38054,7 @@
   "strike_type": "between",
   "sub": "39\u00b0 to 40\u00b0",
   "ticker": "KXLOWTDAL-26DEC26-B39.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 83.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -38065,8 +38065,8 @@
   "event": "KXLOWTDAL-26DEC26",
   "floor": 41.0,
   "last": 0.16,
-  "no_ask": 0.93,
-  "no_bid": 0.8,
+  "no_ask": 0.94,
+  "no_bid": 0.82,
   "oi": 91.0,
   "result": null,
   "series": "KXLOWTDAL",
@@ -38074,30 +38074,30 @@
   "strike_type": "between",
   "sub": "41\u00b0 to 42\u00b0",
   "ticker": "KXLOWTDAL-26DEC26-B41.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 91.0,
-  "yes_ask": 0.2,
-  "yes_bid": 0.07
+  "yes_ask": 0.18,
+  "yes_bid": 0.06
  },
  "KXLOWTDAL-26DEC26-B43.5": {
   "cap": 44.0,
   "close_time": "2026-12-27T05:59:00Z",
   "event": "KXLOWTDAL-26DEC26",
   "floor": 43.0,
-  "last": 0.45,
-  "no_ask": 0.63,
-  "no_bid": 0.52,
-  "oi": 33.0,
+  "last": 0.49,
+  "no_ask": 0.6,
+  "no_bid": 0.51,
+  "oi": 53.0,
   "result": null,
   "series": "KXLOWTDAL",
   "status": "active",
   "strike_type": "between",
   "sub": "43\u00b0 to 44\u00b0",
   "ticker": "KXLOWTDAL-26DEC26-B43.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 33.0,
-  "yes_ask": 0.48,
-  "yes_bid": 0.37
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 53.0,
+  "yes_ask": 0.49,
+  "yes_bid": 0.4
  },
  "KXLOWTDAL-26DEC26-B45.5": {
   "cap": 46.0,
@@ -38114,7 +38114,7 @@
   "strike_type": "between",
   "sub": "45\u00b0 to 46\u00b0",
   "ticker": "KXLOWTDAL-26DEC26-B45.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 421.0,
   "yes_ask": 0.28,
   "yes_bid": 0.26
@@ -38134,7 +38134,7 @@
   "strike_type": "less",
   "sub": "38\u00b0 or below",
   "ticker": "KXLOWTDAL-26DEC26-T39",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 12.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -38154,7 +38154,7 @@
   "strike_type": "greater",
   "sub": "47\u00b0 or above",
   "ticker": "KXLOWTDAL-26DEC26-T46",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 137.0,
   "yes_ask": 0.09,
   "yes_bid": 0.07
@@ -38774,7 +38774,7 @@
   "strike_type": "between",
   "sub": "22\u00b0 to 23\u00b0",
   "ticker": "KXLOWTDC-26DEC26-B22.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 63.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -38794,7 +38794,7 @@
   "strike_type": "between",
   "sub": "24\u00b0 to 25\u00b0",
   "ticker": "KXLOWTDC-26DEC26-B24.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 82.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -38814,7 +38814,7 @@
   "strike_type": "between",
   "sub": "26\u00b0 to 27\u00b0",
   "ticker": "KXLOWTDC-26DEC26-B26.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 116.91,
   "yes_ask": 0.09,
   "yes_bid": 0.03
@@ -38824,20 +38824,20 @@
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXLOWTDC-26DEC26",
   "floor": 28.0,
-  "last": 0.32,
-  "no_ask": 0.73,
-  "no_bid": 0.61,
-  "oi": 178.5,
+  "last": 0.27,
+  "no_ask": 0.72,
+  "no_bid": 0.63,
+  "oi": 180.5,
   "result": null,
   "series": "KXLOWTDC",
   "status": "active",
   "strike_type": "between",
   "sub": "28\u00b0 to 29\u00b0",
   "ticker": "KXLOWTDC-26DEC26-B28.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 178.5,
-  "yes_ask": 0.39,
-  "yes_bid": 0.27
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 180.5,
+  "yes_ask": 0.37,
+  "yes_bid": 0.28
  },
  "KXLOWTDC-26DEC26-T22": {
   "cap": 22.0,
@@ -38854,7 +38854,7 @@
   "strike_type": "less",
   "sub": "21\u00b0 or below",
   "ticker": "KXLOWTDC-26DEC26-T22",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -38864,9 +38864,9 @@
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXLOWTDC-26DEC26",
   "floor": 29.0,
-  "last": 0.66,
-  "no_ask": 0.38,
-  "no_bid": 0.31,
+  "last": 0.72,
+  "no_ask": 0.37,
+  "no_bid": 0.26,
   "oi": 134.0,
   "result": null,
   "series": "KXLOWTDC",
@@ -38874,10 +38874,10 @@
   "strike_type": "greater",
   "sub": "30\u00b0 or above",
   "ticker": "KXLOWTDC-26DEC26-T29",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 222.21,
-  "yes_ask": 0.69,
-  "yes_bid": 0.62
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 254.21,
+  "yes_ask": 0.74,
+  "yes_bid": 0.63
  },
  "KXLOWTDEN-26DEC20-B28.5": {
   "cap": 29.0,
@@ -39494,7 +39494,7 @@
   "strike_type": "between",
   "sub": "21\u00b0 to 22\u00b0",
   "ticker": "KXLOWTDEN-26DEC25-B21.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 61.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -39514,7 +39514,7 @@
   "strike_type": "between",
   "sub": "23\u00b0 to 24\u00b0",
   "ticker": "KXLOWTDEN-26DEC25-B23.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 149.55,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -39534,7 +39534,7 @@
   "strike_type": "between",
   "sub": "25\u00b0 to 26\u00b0",
   "ticker": "KXLOWTDEN-26DEC25-B25.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 657.83,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -39554,7 +39554,7 @@
   "strike_type": "between",
   "sub": "27\u00b0 to 28\u00b0",
   "ticker": "KXLOWTDEN-26DEC25-B27.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1397.29,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -39574,7 +39574,7 @@
   "strike_type": "less",
   "sub": "20\u00b0 or below",
   "ticker": "KXLOWTDEN-26DEC25-T21",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -39594,7 +39594,7 @@
   "strike_type": "greater",
   "sub": "29\u00b0 or above",
   "ticker": "KXLOWTDEN-26DEC25-T28",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1759.19,
   "yes_ask": 1.0,
   "yes_bid": 0.98
@@ -39605,7 +39605,7 @@
   "event": "KXLOWTDEN-26DEC26",
   "floor": 22.0,
   "last": 0.0,
-  "no_ask": 0.9,
+  "no_ask": 0.88,
   "no_bid": 0.78,
   "oi": 0.0,
   "result": null,
@@ -39614,10 +39614,10 @@
   "strike_type": "between",
   "sub": "22\u00b0 to 23\u00b0",
   "ticker": "KXLOWTDEN-26DEC26-B22.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 0.0,
   "yes_ask": 0.22,
-  "yes_bid": 0.1
+  "yes_bid": 0.12
  },
  "KXLOWTDEN-26DEC26-B24.5": {
   "cap": 25.0,
@@ -39625,7 +39625,7 @@
   "event": "KXLOWTDEN-26DEC26",
   "floor": 24.0,
   "last": 0.21,
-  "no_ask": 0.9,
+  "no_ask": 0.87,
   "no_bid": 0.79,
   "oi": 72.5,
   "result": null,
@@ -39634,10 +39634,10 @@
   "strike_type": "between",
   "sub": "24\u00b0 to 25\u00b0",
   "ticker": "KXLOWTDEN-26DEC26-B24.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 147.01,
   "yes_ask": 0.21,
-  "yes_bid": 0.1
+  "yes_bid": 0.13
  },
  "KXLOWTDEN-26DEC26-B26.5": {
   "cap": 27.0,
@@ -39645,8 +39645,8 @@
   "event": "KXLOWTDEN-26DEC26",
   "floor": 26.0,
   "last": 0.18,
-  "no_ask": 0.94,
-  "no_bid": 0.8,
+  "no_ask": 0.92,
+  "no_bid": 0.81,
   "oi": 42.33,
   "result": null,
   "series": "KXLOWTDEN",
@@ -39654,10 +39654,10 @@
   "strike_type": "between",
   "sub": "26\u00b0 to 27\u00b0",
   "ticker": "KXLOWTDEN-26DEC26-B26.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 42.33,
-  "yes_ask": 0.2,
-  "yes_bid": 0.06
+  "yes_ask": 0.19,
+  "yes_bid": 0.08
  },
  "KXLOWTDEN-26DEC26-B28.5": {
   "cap": 29.0,
@@ -39674,7 +39674,7 @@
   "strike_type": "between",
   "sub": "28\u00b0 to 29\u00b0",
   "ticker": "KXLOWTDEN-26DEC26-B28.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 12.0,
   "yes_ask": 0.08,
   "yes_bid": 0.02
@@ -39685,8 +39685,8 @@
   "event": "KXLOWTDEN-26DEC26",
   "floor": null,
   "last": 0.59,
-  "no_ask": 0.48,
-  "no_bid": 0.32,
+  "no_ask": 0.47,
+  "no_bid": 0.33,
   "oi": 749.05,
   "result": null,
   "series": "KXLOWTDEN",
@@ -39694,10 +39694,10 @@
   "strike_type": "less",
   "sub": "21\u00b0 or below",
   "ticker": "KXLOWTDEN-26DEC26-T22",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 775.55,
-  "yes_ask": 0.68,
-  "yes_bid": 0.52
+  "yes_ask": 0.67,
+  "yes_bid": 0.53
  },
  "KXLOWTDEN-26DEC26-T29": {
   "cap": null,
@@ -39714,7 +39714,7 @@
   "strike_type": "greater",
   "sub": "30\u00b0 or above",
   "ticker": "KXLOWTDEN-26DEC26-T29",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 87.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -40334,7 +40334,7 @@
   "strike_type": "between",
   "sub": "25\u00b0 to 26\u00b0",
   "ticker": "KXLOWTEWR-26DEC26-B25.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 55.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -40354,7 +40354,7 @@
   "strike_type": "between",
   "sub": "27\u00b0 to 28\u00b0",
   "ticker": "KXLOWTEWR-26DEC26-B27.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 76.0,
   "yes_ask": 0.08,
   "yes_bid": 0.02
@@ -40365,8 +40365,8 @@
   "event": "KXLOWTEWR-26DEC26",
   "floor": 29.0,
   "last": 0.5,
-  "no_ask": 0.66,
-  "no_bid": 0.28,
+  "no_ask": 0.61,
+  "no_bid": 0.27,
   "oi": 180.0,
   "result": null,
   "series": "KXLOWTEWR",
@@ -40374,10 +40374,10 @@
   "strike_type": "between",
   "sub": "29\u00b0 to 30\u00b0",
   "ticker": "KXLOWTEWR-26DEC26-B29.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 180.0,
-  "yes_ask": 0.72,
-  "yes_bid": 0.34
+  "yes_ask": 0.73,
+  "yes_bid": 0.39
  },
  "KXLOWTEWR-26DEC26-B31.5": {
   "cap": 32.0,
@@ -40385,8 +40385,8 @@
   "event": "KXLOWTEWR-26DEC26",
   "floor": 31.0,
   "last": 0.29,
-  "no_ask": 0.92,
-  "no_bid": 0.56,
+  "no_ask": 0.94,
+  "no_bid": 0.47,
   "oi": 98.0,
   "result": null,
   "series": "KXLOWTEWR",
@@ -40394,10 +40394,10 @@
   "strike_type": "between",
   "sub": "31\u00b0 to 32\u00b0",
   "ticker": "KXLOWTEWR-26DEC26-B31.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 99.0,
-  "yes_ask": 0.44,
-  "yes_bid": 0.08
+  "yes_ask": 0.53,
+  "yes_bid": 0.06
  },
  "KXLOWTEWR-26DEC26-T25": {
   "cap": 25.0,
@@ -40414,7 +40414,7 @@
   "strike_type": "less",
   "sub": "24\u00b0 or below",
   "ticker": "KXLOWTEWR-26DEC26-T25",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -40434,7 +40434,7 @@
   "strike_type": "greater",
   "sub": "33\u00b0 or above",
   "ticker": "KXLOWTEWR-26DEC26-T32",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 281.99,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -41054,7 +41054,7 @@
   "strike_type": "between",
   "sub": "27\u00b0 to 28\u00b0",
   "ticker": "KXLOWTHOU-26DEC25-B27.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 52.99,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -41074,7 +41074,7 @@
   "strike_type": "between",
   "sub": "29\u00b0 to 30\u00b0",
   "ticker": "KXLOWTHOU-26DEC25-B29.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 302.81,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -41094,7 +41094,7 @@
   "strike_type": "between",
   "sub": "31\u00b0 to 32\u00b0",
   "ticker": "KXLOWTHOU-26DEC25-B31.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 574.77,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -41114,7 +41114,7 @@
   "strike_type": "between",
   "sub": "33\u00b0 to 34\u00b0",
   "ticker": "KXLOWTHOU-26DEC25-B33.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1465.81,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -41134,7 +41134,7 @@
   "strike_type": "less",
   "sub": "26\u00b0 or below",
   "ticker": "KXLOWTHOU-26DEC25-T27",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 8.99,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -41154,7 +41154,7 @@
   "strike_type": "greater",
   "sub": "35\u00b0 or above",
   "ticker": "KXLOWTHOU-26DEC25-T34",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 223.68,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -41174,7 +41174,7 @@
   "strike_type": "between",
   "sub": "43\u00b0 to 44\u00b0",
   "ticker": "KXLOWTHOU-26DEC26-B43.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 0.0,
   "yes_ask": 0.05,
   "yes_bid": 0.01
@@ -41186,7 +41186,7 @@
   "floor": 45.0,
   "last": 0.19,
   "no_ask": 0.9,
-  "no_bid": 0.77,
+  "no_bid": 0.78,
   "oi": 154.0,
   "result": null,
   "series": "KXLOWTHOU",
@@ -41194,9 +41194,9 @@
   "strike_type": "between",
   "sub": "45\u00b0 to 46\u00b0",
   "ticker": "KXLOWTHOU-26DEC26-B45.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 154.0,
-  "yes_ask": 0.23,
+  "yes_ask": 0.22,
   "yes_bid": 0.1
  },
  "KXLOWTHOU-26DEC26-B47.5": {
@@ -41214,7 +41214,7 @@
   "strike_type": "between",
   "sub": "47\u00b0 to 48\u00b0",
   "ticker": "KXLOWTHOU-26DEC26-B47.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 77.0,
   "yes_ask": 0.34,
   "yes_bid": 0.14
@@ -41234,7 +41234,7 @@
   "strike_type": "between",
   "sub": "49\u00b0 to 50\u00b0",
   "ticker": "KXLOWTHOU-26DEC26-B49.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 159.84,
   "yes_ask": 0.33,
   "yes_bid": 0.22
@@ -41254,7 +41254,7 @@
   "strike_type": "less",
   "sub": "42\u00b0 or below",
   "ticker": "KXLOWTHOU-26DEC26-T43",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 21.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -41274,7 +41274,7 @@
   "strike_type": "greater",
   "sub": "51\u00b0 or above",
   "ticker": "KXLOWTHOU-26DEC26-T50",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 403.4,
   "yes_ask": 0.29,
   "yes_bid": 0.16
@@ -41894,7 +41894,7 @@
   "strike_type": "between",
   "sub": "42\u00b0 to 43\u00b0",
   "ticker": "KXLOWTLAX-26DEC25-B42.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 5572.42,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -41914,7 +41914,7 @@
   "strike_type": "between",
   "sub": "44\u00b0 to 45\u00b0",
   "ticker": "KXLOWTLAX-26DEC25-B44.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2199.22,
   "yes_ask": 1.0,
   "yes_bid": 0.98
@@ -41934,7 +41934,7 @@
   "strike_type": "between",
   "sub": "46\u00b0 to 47\u00b0",
   "ticker": "KXLOWTLAX-26DEC25-B46.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 876.02,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -41954,7 +41954,7 @@
   "strike_type": "between",
   "sub": "48\u00b0 to 49\u00b0",
   "ticker": "KXLOWTLAX-26DEC25-B48.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 551.49,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -41974,7 +41974,7 @@
   "strike_type": "less",
   "sub": "41\u00b0 or below",
   "ticker": "KXLOWTLAX-26DEC25-T42",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1334.29,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -41994,7 +41994,7 @@
   "strike_type": "greater",
   "sub": "50\u00b0 or above",
   "ticker": "KXLOWTLAX-26DEC25-T49",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 243.51,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -42014,7 +42014,7 @@
   "strike_type": "between",
   "sub": "45\u00b0 to 46\u00b0",
   "ticker": "KXLOWTLAX-26DEC26-B45.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 100.0,
   "yes_ask": 0.24,
   "yes_bid": 0.22
@@ -42034,7 +42034,7 @@
   "strike_type": "between",
   "sub": "47\u00b0 to 48\u00b0",
   "ticker": "KXLOWTLAX-26DEC26-B47.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 64.0,
   "yes_ask": 0.52,
   "yes_bid": 0.45
@@ -42054,7 +42054,7 @@
   "strike_type": "between",
   "sub": "49\u00b0 to 50\u00b0",
   "ticker": "KXLOWTLAX-26DEC26-B49.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 54.0,
   "yes_ask": 0.24,
   "yes_bid": 0.2
@@ -42074,7 +42074,7 @@
   "strike_type": "between",
   "sub": "51\u00b0 to 52\u00b0",
   "ticker": "KXLOWTLAX-26DEC26-B51.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 29.0,
   "yes_ask": 0.04,
   "yes_bid": 0.01
@@ -42094,7 +42094,7 @@
   "strike_type": "less",
   "sub": "44\u00b0 or below",
   "ticker": "KXLOWTLAX-26DEC26-T45",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 7.0,
   "yes_ask": 0.05,
   "yes_bid": 0.01
@@ -42114,7 +42114,7 @@
   "strike_type": "greater",
   "sub": "53\u00b0 or above",
   "ticker": "KXLOWTLAX-26DEC26-T52",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 13.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -42734,7 +42734,7 @@
   "strike_type": "between",
   "sub": "27\u00b0 to 28\u00b0",
   "ticker": "KXLOWTLV-26DEC25-B27.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:17:13Z",
   "volume": 589.37,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -42754,7 +42754,7 @@
   "strike_type": "between",
   "sub": "29\u00b0 to 30\u00b0",
   "ticker": "KXLOWTLV-26DEC25-B29.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:17:13Z",
   "volume": 4080.01,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -42774,7 +42774,7 @@
   "strike_type": "between",
   "sub": "31\u00b0 to 32\u00b0",
   "ticker": "KXLOWTLV-26DEC25-B31.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:17:13Z",
   "volume": 1621.01,
   "yes_ask": 1.0,
   "yes_bid": 0.98
@@ -42794,7 +42794,7 @@
   "strike_type": "between",
   "sub": "33\u00b0 to 34\u00b0",
   "ticker": "KXLOWTLV-26DEC25-B33.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:17:13Z",
   "volume": 3270.74,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -42814,7 +42814,7 @@
   "strike_type": "less",
   "sub": "26\u00b0 or below",
   "ticker": "KXLOWTLV-26DEC25-T27",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:17:13Z",
   "volume": 263.53,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -42834,7 +42834,7 @@
   "strike_type": "greater",
   "sub": "35\u00b0 or above",
   "ticker": "KXLOWTLV-26DEC25-T34",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:17:13Z",
   "volume": 616.76,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -42854,7 +42854,7 @@
   "strike_type": "between",
   "sub": "29\u00b0 to 30\u00b0",
   "ticker": "KXLOWTLV-26DEC26-B29.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:17:13Z",
   "volume": 43.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -42874,7 +42874,7 @@
   "strike_type": "between",
   "sub": "31\u00b0 to 32\u00b0",
   "ticker": "KXLOWTLV-26DEC26-B31.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:17:13Z",
   "volume": 35.0,
   "yes_ask": 0.14,
   "yes_bid": 0.05
@@ -42886,7 +42886,7 @@
   "floor": 33.0,
   "last": 0.54,
   "no_ask": 0.45,
-  "no_bid": 0.42,
+  "no_bid": 0.41,
   "oi": 478.0,
   "result": null,
   "series": "KXLOWTLV",
@@ -42894,9 +42894,9 @@
   "strike_type": "between",
   "sub": "33\u00b0 to 34\u00b0",
   "ticker": "KXLOWTLV-26DEC26-B33.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:17:13Z",
   "volume": 480.0,
-  "yes_ask": 0.58,
+  "yes_ask": 0.59,
   "yes_bid": 0.55
  },
  "KXLOWTLV-26DEC26-B35.5": {
@@ -42904,20 +42904,20 @@
   "close_time": "2026-12-27T07:59:00Z",
   "event": "KXLOWTLV-26DEC26",
   "floor": 35.0,
-  "last": 0.31,
-  "no_ask": 0.74,
+  "last": 0.26,
+  "no_ask": 0.76,
   "no_bid": 0.67,
-  "oi": 108.0,
+  "oi": 107.0,
   "result": null,
   "series": "KXLOWTLV",
   "status": "active",
   "strike_type": "between",
   "sub": "35\u00b0 to 36\u00b0",
   "ticker": "KXLOWTLV-26DEC26-B35.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 109.0,
+  "ts": "2026-12-26T05:17:13Z",
+  "volume": 110.0,
   "yes_ask": 0.33,
-  "yes_bid": 0.26
+  "yes_bid": 0.24
  },
  "KXLOWTLV-26DEC26-T29": {
   "cap": 29.0,
@@ -42934,7 +42934,7 @@
   "strike_type": "less",
   "sub": "28\u00b0 or below",
   "ticker": "KXLOWTLV-26DEC26-T29",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:17:13Z",
   "volume": 12.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -42946,7 +42946,7 @@
   "floor": 36.0,
   "last": 0.07,
   "no_ask": 0.98,
-  "no_bid": 0.93,
+  "no_bid": 0.92,
   "oi": 145.0,
   "result": null,
   "series": "KXLOWTLV",
@@ -42954,9 +42954,9 @@
   "strike_type": "greater",
   "sub": "37\u00b0 or above",
   "ticker": "KXLOWTLV-26DEC26-T36",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:17:13Z",
   "volume": 145.0,
-  "yes_ask": 0.07,
+  "yes_ask": 0.08,
   "yes_bid": 0.02
  },
  "KXLOWTMIA-26DEC21-B61.5": {
@@ -43566,7 +43566,7 @@
   "floor": 51.0,
   "last": 0.14,
   "no_ask": 0.95,
-  "no_bid": 0.71,
+  "no_bid": 0.77,
   "oi": 363.02,
   "result": null,
   "series": "KXLOWTMIA",
@@ -43574,9 +43574,9 @@
   "strike_type": "between",
   "sub": "51\u00b0 to 52\u00b0",
   "ticker": "KXLOWTMIA-26DEC26-B51.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 465.02,
-  "yes_ask": 0.29,
+  "yes_ask": 0.23,
   "yes_bid": 0.05
  },
  "KXLOWTMIA-26DEC26-B53.5": {
@@ -43585,7 +43585,7 @@
   "event": "KXLOWTMIA-26DEC26",
   "floor": 53.0,
   "last": 0.6,
-  "no_ask": 0.45,
+  "no_ask": 0.32,
   "no_bid": 0.08,
   "oi": 563.37,
   "result": null,
@@ -43594,10 +43594,10 @@
   "strike_type": "between",
   "sub": "53\u00b0 to 54\u00b0",
   "ticker": "KXLOWTMIA-26DEC26-B53.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 566.89,
   "yes_ask": 0.92,
-  "yes_bid": 0.55
+  "yes_bid": 0.68
  },
  "KXLOWTMIA-26DEC26-B55.5": {
   "cap": 56.0,
@@ -43607,15 +43607,15 @@
   "last": 0.01,
   "no_ask": 1.0,
   "no_bid": 0.99,
-  "oi": 1158.27,
+  "oi": 1438.82,
   "result": null,
   "series": "KXLOWTMIA",
   "status": "active",
   "strike_type": "between",
   "sub": "55\u00b0 to 56\u00b0",
   "ticker": "KXLOWTMIA-26DEC26-B55.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 1328.27,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 1608.82,
   "yes_ask": 0.01,
   "yes_bid": 0.0
  },
@@ -43634,7 +43634,7 @@
   "strike_type": "between",
   "sub": "57\u00b0 to 58\u00b0",
   "ticker": "KXLOWTMIA-26DEC26-B57.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 654.46,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -43654,7 +43654,7 @@
   "strike_type": "less",
   "sub": "50\u00b0 or below",
   "ticker": "KXLOWTMIA-26DEC26-T51",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 45.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -43674,7 +43674,7 @@
   "strike_type": "greater",
   "sub": "59\u00b0 or above",
   "ticker": "KXLOWTMIA-26DEC26-T58",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 138.81,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -44294,7 +44294,7 @@
   "strike_type": "between",
   "sub": "3\u00b0 to 4\u00b0",
   "ticker": "KXLOWTMIN-26DEC25-B3.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3257.45,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -44314,7 +44314,7 @@
   "strike_type": "between",
   "sub": "5\u00b0 to 6\u00b0",
   "ticker": "KXLOWTMIN-26DEC25-B5.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2880.54,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -44334,7 +44334,7 @@
   "strike_type": "between",
   "sub": "7\u00b0 to 8\u00b0",
   "ticker": "KXLOWTMIN-26DEC25-B7.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2151.09,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -44354,7 +44354,7 @@
   "strike_type": "between",
   "sub": "9\u00b0 to 10\u00b0",
   "ticker": "KXLOWTMIN-26DEC25-B9.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3633.34,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -44374,7 +44374,7 @@
   "strike_type": "greater",
   "sub": "11\u00b0 or above",
   "ticker": "KXLOWTMIN-26DEC25-T10",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 7216.55,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -44394,7 +44394,7 @@
   "strike_type": "less",
   "sub": "2\u00b0 or below",
   "ticker": "KXLOWTMIN-26DEC25-T3",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1704.48,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -44414,7 +44414,7 @@
   "strike_type": "between",
   "sub": "12\u00b0 to 13\u00b0",
   "ticker": "KXLOWTMIN-26DEC26-B12.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 355.07,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -44434,7 +44434,7 @@
   "strike_type": "between",
   "sub": "14\u00b0 to 15\u00b0",
   "ticker": "KXLOWTMIN-26DEC26-B14.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 122.07,
   "yes_ask": 0.05,
   "yes_bid": 0.02
@@ -44454,7 +44454,7 @@
   "strike_type": "between",
   "sub": "16\u00b0 to 17\u00b0",
   "ticker": "KXLOWTMIN-26DEC26-B16.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 76.24,
   "yes_ask": 0.06,
   "yes_bid": 0.03
@@ -44465,8 +44465,8 @@
   "event": "KXLOWTMIN-26DEC26",
   "floor": 18.0,
   "last": 0.18,
-  "no_ask": 0.85,
-  "no_bid": 0.79,
+  "no_ask": 0.87,
+  "no_bid": 0.77,
   "oi": 29.5,
   "result": null,
   "series": "KXLOWTMIN",
@@ -44474,10 +44474,10 @@
   "strike_type": "between",
   "sub": "18\u00b0 to 19\u00b0",
   "ticker": "KXLOWTMIN-26DEC26-B18.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 61.01,
-  "yes_ask": 0.21,
-  "yes_bid": 0.15
+  "yes_ask": 0.23,
+  "yes_bid": 0.13
  },
  "KXLOWTMIN-26DEC26-T12": {
   "cap": 12.0,
@@ -44494,7 +44494,7 @@
   "strike_type": "less",
   "sub": "11\u00b0 or below",
   "ticker": "KXLOWTMIN-26DEC26-T12",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 218.11,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -44514,7 +44514,7 @@
   "strike_type": "greater",
   "sub": "20\u00b0 or above",
   "ticker": "KXLOWTMIN-26DEC26-T19",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 444.33,
   "yes_ask": 0.78,
   "yes_bid": 0.72
@@ -45134,7 +45134,7 @@
   "strike_type": "between",
   "sub": "27\u00b0 to 28\u00b0",
   "ticker": "KXLOWTNOLA-26DEC25-B27.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 400.29,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -45154,7 +45154,7 @@
   "strike_type": "between",
   "sub": "29\u00b0 to 30\u00b0",
   "ticker": "KXLOWTNOLA-26DEC25-B29.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3446.42,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -45174,7 +45174,7 @@
   "strike_type": "between",
   "sub": "31\u00b0 to 32\u00b0",
   "ticker": "KXLOWTNOLA-26DEC25-B31.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1318.51,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -45194,7 +45194,7 @@
   "strike_type": "between",
   "sub": "33\u00b0 to 34\u00b0",
   "ticker": "KXLOWTNOLA-26DEC25-B33.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 868.62,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -45214,7 +45214,7 @@
   "strike_type": "less",
   "sub": "26\u00b0 or below",
   "ticker": "KXLOWTNOLA-26DEC25-T27",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 51.36,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -45234,7 +45234,7 @@
   "strike_type": "greater",
   "sub": "35\u00b0 or above",
   "ticker": "KXLOWTNOLA-26DEC25-T34",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3771.76,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -45254,7 +45254,7 @@
   "strike_type": "between",
   "sub": "30\u00b0 to 31\u00b0",
   "ticker": "KXLOWTNOLA-26DEC26-B30.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 12.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -45266,7 +45266,7 @@
   "floor": 32.0,
   "last": 0.13,
   "no_ask": 0.97,
-  "no_bid": 0.92,
+  "no_bid": 0.93,
   "oi": 60.0,
   "result": null,
   "series": "KXLOWTNOLA",
@@ -45274,9 +45274,9 @@
   "strike_type": "between",
   "sub": "32\u00b0 to 33\u00b0",
   "ticker": "KXLOWTNOLA-26DEC26-B32.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 67.0,
-  "yes_ask": 0.08,
+  "yes_ask": 0.07,
   "yes_bid": 0.03
  },
  "KXLOWTNOLA-26DEC26-B34.5": {
@@ -45285,8 +45285,8 @@
   "event": "KXLOWTNOLA-26DEC26",
   "floor": 34.0,
   "last": 0.28,
-  "no_ask": 0.76,
-  "no_bid": 0.66,
+  "no_ask": 0.85,
+  "no_bid": 0.69,
   "oi": 161.0,
   "result": null,
   "series": "KXLOWTNOLA",
@@ -45294,10 +45294,10 @@
   "strike_type": "between",
   "sub": "34\u00b0 to 35\u00b0",
   "ticker": "KXLOWTNOLA-26DEC26-B34.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 161.0,
-  "yes_ask": 0.34,
-  "yes_bid": 0.24
+  "yes_ask": 0.31,
+  "yes_bid": 0.15
  },
  "KXLOWTNOLA-26DEC26-B36.5": {
   "cap": 37.0,
@@ -45305,7 +45305,7 @@
   "event": "KXLOWTNOLA-26DEC26",
   "floor": 36.0,
   "last": 0.34,
-  "no_ask": 0.74,
+  "no_ask": 0.75,
   "no_bid": 0.62,
   "oi": 68.95,
   "result": null,
@@ -45314,10 +45314,10 @@
   "strike_type": "between",
   "sub": "36\u00b0 to 37\u00b0",
   "ticker": "KXLOWTNOLA-26DEC26-B36.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 70.95,
   "yes_ask": 0.38,
-  "yes_bid": 0.26
+  "yes_bid": 0.25
  },
  "KXLOWTNOLA-26DEC26-T30": {
   "cap": 30.0,
@@ -45334,7 +45334,7 @@
   "strike_type": "less",
   "sub": "29\u00b0 or below",
   "ticker": "KXLOWTNOLA-26DEC26-T30",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 5.05,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -45345,8 +45345,8 @@
   "event": "KXLOWTNOLA-26DEC26",
   "floor": 37.0,
   "last": 0.23,
-  "no_ask": 0.81,
-  "no_bid": 0.71,
+  "no_ask": 0.86,
+  "no_bid": 0.51,
   "oi": 215.0,
   "result": null,
   "series": "KXLOWTNOLA",
@@ -45354,10 +45354,10 @@
   "strike_type": "greater",
   "sub": "38\u00b0 or above",
   "ticker": "KXLOWTNOLA-26DEC26-T37",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 228.61,
-  "yes_ask": 0.29,
-  "yes_bid": 0.19
+  "yes_ask": 0.49,
+  "yes_bid": 0.14
  },
  "KXLOWTNYC-26DEC21-B34.5": {
   "cap": 35.0,
@@ -45965,7 +45965,7 @@
   "event": "KXLOWTNYC-26DEC26",
   "floor": 28.0,
   "last": 0.03,
-  "no_ask": 1.0,
+  "no_ask": 0.98,
   "no_bid": 0.97,
   "oi": 293.88,
   "result": null,
@@ -45974,30 +45974,30 @@
   "strike_type": "between",
   "sub": "28\u00b0 to 29\u00b0",
   "ticker": "KXLOWTNYC-26DEC26-B28.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 293.88,
   "yes_ask": 0.03,
-  "yes_bid": 0.0
+  "yes_bid": 0.02
  },
  "KXLOWTNYC-26DEC26-B30.5": {
   "cap": 31.0,
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXLOWTNYC-26DEC26",
   "floor": 30.0,
-  "last": 0.04,
-  "no_ask": 0.98,
-  "no_bid": 0.95,
-  "oi": 240.28,
+  "last": 0.01,
+  "no_ask": 0.99,
+  "no_bid": 0.96,
+  "oi": 242.29,
   "result": null,
   "series": "KXLOWTNYC",
   "status": "active",
   "strike_type": "between",
   "sub": "30\u00b0 to 31\u00b0",
   "ticker": "KXLOWTNYC-26DEC26-B30.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 240.28,
-  "yes_ask": 0.05,
-  "yes_bid": 0.02
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 242.29,
+  "yes_ask": 0.04,
+  "yes_bid": 0.01
  },
  "KXLOWTNYC-26DEC26-B32.5": {
   "cap": 33.0,
@@ -46005,7 +46005,7 @@
   "event": "KXLOWTNYC-26DEC26",
   "floor": 32.0,
   "last": 0.45,
-  "no_ask": 0.65,
+  "no_ask": 0.64,
   "no_bid": 0.54,
   "oi": 449.73,
   "result": null,
@@ -46014,19 +46014,19 @@
   "strike_type": "between",
   "sub": "32\u00b0 to 33\u00b0",
   "ticker": "KXLOWTNYC-26DEC26-B32.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 557.23,
   "yes_ask": 0.46,
-  "yes_bid": 0.35
+  "yes_bid": 0.36
  },
  "KXLOWTNYC-26DEC26-B34.5": {
   "cap": 35.0,
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXLOWTNYC-26DEC26",
   "floor": 34.0,
-  "last": 0.46,
-  "no_ask": 0.62,
-  "no_bid": 0.53,
+  "last": 0.48,
+  "no_ask": 0.58,
+  "no_bid": 0.51,
   "oi": 730.19,
   "result": null,
   "series": "KXLOWTNYC",
@@ -46034,10 +46034,10 @@
   "strike_type": "between",
   "sub": "34\u00b0 to 35\u00b0",
   "ticker": "KXLOWTNYC-26DEC26-B34.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 803.9,
-  "yes_ask": 0.47,
-  "yes_bid": 0.38
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 804.9,
+  "yes_ask": 0.49,
+  "yes_bid": 0.42
  },
  "KXLOWTNYC-26DEC26-T28": {
   "cap": 28.0,
@@ -46054,7 +46054,7 @@
   "strike_type": "less",
   "sub": "27\u00b0 or below",
   "ticker": "KXLOWTNYC-26DEC26-T28",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 13.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -46074,7 +46074,7 @@
   "strike_type": "greater",
   "sub": "36\u00b0 or above",
   "ticker": "KXLOWTNYC-26DEC26-T35",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 232.26,
   "yes_ask": 0.03,
   "yes_bid": 0.0
@@ -46694,7 +46694,7 @@
   "strike_type": "between",
   "sub": "21\u00b0 to 22\u00b0",
   "ticker": "KXLOWTOKC-26DEC25-B21.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1287.77,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -46714,7 +46714,7 @@
   "strike_type": "between",
   "sub": "23\u00b0 to 24\u00b0",
   "ticker": "KXLOWTOKC-26DEC25-B23.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2607.39,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -46734,7 +46734,7 @@
   "strike_type": "between",
   "sub": "25\u00b0 to 26\u00b0",
   "ticker": "KXLOWTOKC-26DEC25-B25.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1406.63,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -46754,7 +46754,7 @@
   "strike_type": "between",
   "sub": "27\u00b0 to 28\u00b0",
   "ticker": "KXLOWTOKC-26DEC25-B27.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 885.22,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -46774,7 +46774,7 @@
   "strike_type": "less",
   "sub": "20\u00b0 or below",
   "ticker": "KXLOWTOKC-26DEC25-T21",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1096.57,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -46794,7 +46794,7 @@
   "strike_type": "greater",
   "sub": "29\u00b0 or above",
   "ticker": "KXLOWTOKC-26DEC25-T28",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1047.36,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -46814,7 +46814,7 @@
   "strike_type": "between",
   "sub": "34\u00b0 to 35\u00b0",
   "ticker": "KXLOWTOKC-26DEC26-B34.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3.25,
   "yes_ask": 0.17,
   "yes_bid": 0.09
@@ -46825,7 +46825,7 @@
   "event": "KXLOWTOKC-26DEC26",
   "floor": 36.0,
   "last": 0.34,
-  "no_ask": 0.74,
+  "no_ask": 0.71,
   "no_bid": 0.64,
   "oi": 35.0,
   "result": null,
@@ -46834,10 +46834,10 @@
   "strike_type": "between",
   "sub": "36\u00b0 to 37\u00b0",
   "ticker": "KXLOWTOKC-26DEC26-B36.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 36.0,
   "yes_ask": 0.36,
-  "yes_bid": 0.26
+  "yes_bid": 0.29
  },
  "KXLOWTOKC-26DEC26-B38.5": {
   "cap": 39.0,
@@ -46846,7 +46846,7 @@
   "floor": 38.0,
   "last": 0.33,
   "no_ask": 0.7,
-  "no_bid": 0.61,
+  "no_bid": 0.63,
   "oi": 163.0,
   "result": null,
   "series": "KXLOWTOKC",
@@ -46854,9 +46854,9 @@
   "strike_type": "between",
   "sub": "38\u00b0 to 39\u00b0",
   "ticker": "KXLOWTOKC-26DEC26-B38.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 164.0,
-  "yes_ask": 0.39,
+  "yes_ask": 0.37,
   "yes_bid": 0.3
  },
  "KXLOWTOKC-26DEC26-B40.5": {
@@ -46874,7 +46874,7 @@
   "strike_type": "between",
   "sub": "40\u00b0 to 41\u00b0",
   "ticker": "KXLOWTOKC-26DEC26-B40.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1.0,
   "yes_ask": 0.14,
   "yes_bid": 0.04
@@ -46894,7 +46894,7 @@
   "strike_type": "less",
   "sub": "33\u00b0 or below",
   "ticker": "KXLOWTOKC-26DEC26-T34",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 4.62,
   "yes_ask": 0.11,
   "yes_bid": 0.04
@@ -46914,7 +46914,7 @@
   "strike_type": "greater",
   "sub": "42\u00b0 or above",
   "ticker": "KXLOWTOKC-26DEC26-T41",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 70.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -47526,7 +47526,7 @@
   "floor": 36.0,
   "last": 0.0,
   "no_ask": 0.98,
-  "no_bid": 0.89,
+  "no_bid": 0.12,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWTORL",
@@ -47534,9 +47534,9 @@
   "strike_type": "between",
   "sub": "36\u00b0 to 37\u00b0",
   "ticker": "KXLOWTORL-26DEC26-B36.5",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.11,
+  "yes_ask": 0.88,
   "yes_bid": 0.02
  },
  "KXLOWTORL-26DEC26-B38.5": {
@@ -47545,8 +47545,8 @@
   "event": "KXLOWTORL-26DEC26",
   "floor": 38.0,
   "last": 0.4,
-  "no_ask": 0.91,
-  "no_bid": 0.71,
+  "no_ask": 0.96,
+  "no_bid": 0.11,
   "oi": 2.38,
   "result": null,
   "series": "KXLOWTORL",
@@ -47554,10 +47554,10 @@
   "strike_type": "between",
   "sub": "38\u00b0 to 39\u00b0",
   "ticker": "KXLOWTORL-26DEC26-B38.5",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 2.38,
-  "yes_ask": 0.29,
-  "yes_bid": 0.09
+  "yes_ask": 0.89,
+  "yes_bid": 0.04
  },
  "KXLOWTORL-26DEC26-B40.5": {
   "cap": 41.0,
@@ -47565,8 +47565,8 @@
   "event": "KXLOWTORL-26DEC26",
   "floor": 40.0,
   "last": 0.0,
-  "no_ask": 0.58,
-  "no_bid": 0.38,
+  "no_ask": 0.95,
+  "no_bid": 0.08,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWTORL",
@@ -47574,10 +47574,10 @@
   "strike_type": "between",
   "sub": "40\u00b0 to 41\u00b0",
   "ticker": "KXLOWTORL-26DEC26-B40.5",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.62,
-  "yes_bid": 0.42
+  "yes_ask": 0.92,
+  "yes_bid": 0.05
  },
  "KXLOWTORL-26DEC26-B42.5": {
   "cap": 43.0,
@@ -47585,8 +47585,8 @@
   "event": "KXLOWTORL-26DEC26",
   "floor": 42.0,
   "last": 0.0,
-  "no_ask": 0.83,
-  "no_bid": 0.63,
+  "no_ask": 0.95,
+  "no_bid": 0.08,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWTORL",
@@ -47594,10 +47594,10 @@
   "strike_type": "between",
   "sub": "42\u00b0 to 43\u00b0",
   "ticker": "KXLOWTORL-26DEC26-B42.5",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.37,
-  "yes_bid": 0.17
+  "yes_ask": 0.92,
+  "yes_bid": 0.05
  },
  "KXLOWTORL-26DEC26-T36": {
   "cap": 36.0,
@@ -47606,7 +47606,7 @@
   "floor": null,
   "last": 0.0,
   "no_ask": 0.98,
-  "no_bid": 0.9,
+  "no_bid": 0.21,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWTORL",
@@ -47614,9 +47614,9 @@
   "strike_type": "less",
   "sub": "35\u00b0 or below",
   "ticker": "KXLOWTORL-26DEC26-T36",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 0.0,
-  "yes_ask": 0.1,
+  "yes_ask": 0.79,
   "yes_bid": 0.02
  },
  "KXLOWTORL-26DEC26-T43": {
@@ -47626,7 +47626,7 @@
   "floor": 43.0,
   "last": 0.01,
   "no_ask": 1.0,
-  "no_bid": 0.89,
+  "no_bid": 0.09,
   "oi": 101.0,
   "result": null,
   "series": "KXLOWTORL",
@@ -47634,9 +47634,9 @@
   "strike_type": "greater",
   "sub": "44\u00b0 or above",
   "ticker": "KXLOWTORL-26DEC26-T43",
-  "ts": "2026-12-26T04:36:29Z",
+  "ts": "2026-12-26T05:07:55Z",
   "volume": 101.0,
-  "yes_ask": 0.11,
+  "yes_ask": 0.91,
   "yes_bid": 0.0
  },
  "KXLOWTPHIL-26DEC21-B32.5": {
@@ -48254,7 +48254,7 @@
   "strike_type": "between",
   "sub": "23\u00b0 to 24\u00b0",
   "ticker": "KXLOWTPHIL-26DEC26-B23.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 67.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -48274,7 +48274,7 @@
   "strike_type": "between",
   "sub": "25\u00b0 to 26\u00b0",
   "ticker": "KXLOWTPHIL-26DEC26-B25.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 73.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -48294,7 +48294,7 @@
   "strike_type": "between",
   "sub": "27\u00b0 to 28\u00b0",
   "ticker": "KXLOWTPHIL-26DEC26-B27.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 128.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -48314,7 +48314,7 @@
   "strike_type": "between",
   "sub": "29\u00b0 to 30\u00b0",
   "ticker": "KXLOWTPHIL-26DEC26-B29.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 84.86,
   "yes_ask": 0.17,
   "yes_bid": 0.02
@@ -48334,7 +48334,7 @@
   "strike_type": "less",
   "sub": "22\u00b0 or below",
   "ticker": "KXLOWTPHIL-26DEC26-T23",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 22.35,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -48345,7 +48345,7 @@
   "event": "KXLOWTPHIL-26DEC26",
   "floor": 30.0,
   "last": 0.9,
-  "no_ask": 0.27,
+  "no_ask": 0.26,
   "no_bid": 0.02,
   "oi": 128.42,
   "result": null,
@@ -48354,10 +48354,10 @@
   "strike_type": "greater",
   "sub": "31\u00b0 or above",
   "ticker": "KXLOWTPHIL-26DEC26-T30",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 189.84,
   "yes_ask": 0.98,
-  "yes_bid": 0.73
+  "yes_bid": 0.74
  },
  "KXLOWTPHX-26DEC20-B41.5": {
   "cap": 42.0,
@@ -48974,7 +48974,7 @@
   "strike_type": "between",
   "sub": "29\u00b0 to 30\u00b0",
   "ticker": "KXLOWTPHX-26DEC25-B29.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1647.72,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -48994,7 +48994,7 @@
   "strike_type": "between",
   "sub": "31\u00b0 to 32\u00b0",
   "ticker": "KXLOWTPHX-26DEC25-B31.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2874.65,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -49014,7 +49014,7 @@
   "strike_type": "between",
   "sub": "33\u00b0 to 34\u00b0",
   "ticker": "KXLOWTPHX-26DEC25-B33.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 4515.04,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -49034,7 +49034,7 @@
   "strike_type": "between",
   "sub": "35\u00b0 to 36\u00b0",
   "ticker": "KXLOWTPHX-26DEC25-B35.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2495.06,
   "yes_ask": 1.0,
   "yes_bid": 0.98
@@ -49054,7 +49054,7 @@
   "strike_type": "less",
   "sub": "28\u00b0 or below",
   "ticker": "KXLOWTPHX-26DEC25-T29",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 746.2,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -49074,7 +49074,7 @@
   "strike_type": "greater",
   "sub": "37\u00b0 or above",
   "ticker": "KXLOWTPHX-26DEC25-T36",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3935.4,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -49094,7 +49094,7 @@
   "strike_type": "between",
   "sub": "32\u00b0 to 33\u00b0",
   "ticker": "KXLOWTPHX-26DEC26-B32.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 73.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -49114,7 +49114,7 @@
   "strike_type": "between",
   "sub": "34\u00b0 to 35\u00b0",
   "ticker": "KXLOWTPHX-26DEC26-B34.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 134.0,
   "yes_ask": 0.03,
   "yes_bid": 0.0
@@ -49134,7 +49134,7 @@
   "strike_type": "between",
   "sub": "36\u00b0 to 37\u00b0",
   "ticker": "KXLOWTPHX-26DEC26-B36.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 95.0,
   "yes_ask": 0.09,
   "yes_bid": 0.04
@@ -49154,7 +49154,7 @@
   "strike_type": "between",
   "sub": "38\u00b0 to 39\u00b0",
   "ticker": "KXLOWTPHX-26DEC26-B38.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 162.0,
   "yes_ask": 0.65,
   "yes_bid": 0.56
@@ -49174,7 +49174,7 @@
   "strike_type": "less",
   "sub": "31\u00b0 or below",
   "ticker": "KXLOWTPHX-26DEC26-T32",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 12.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -49194,7 +49194,7 @@
   "strike_type": "greater",
   "sub": "40\u00b0 or above",
   "ticker": "KXLOWTPHX-26DEC26-T39",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 188.95,
   "yes_ask": 0.29,
   "yes_bid": 0.19
@@ -49814,7 +49814,7 @@
   "strike_type": "between",
   "sub": "37\u00b0 to 38\u00b0",
   "ticker": "KXLOWTSAN-26DEC25-B37.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1302.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -49834,7 +49834,7 @@
   "strike_type": "between",
   "sub": "39\u00b0 to 40\u00b0",
   "ticker": "KXLOWTSAN-26DEC25-B39.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 951.62,
   "yes_ask": 1.0,
   "yes_bid": 0.98
@@ -49854,7 +49854,7 @@
   "strike_type": "between",
   "sub": "41\u00b0 to 42\u00b0",
   "ticker": "KXLOWTSAN-26DEC25-B41.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1287.66,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -49874,7 +49874,7 @@
   "strike_type": "between",
   "sub": "43\u00b0 to 44\u00b0",
   "ticker": "KXLOWTSAN-26DEC25-B43.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 159.53,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -49894,7 +49894,7 @@
   "strike_type": "less",
   "sub": "36\u00b0 or below",
   "ticker": "KXLOWTSAN-26DEC25-T37",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 393.86,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -49914,7 +49914,7 @@
   "strike_type": "greater",
   "sub": "45\u00b0 or above",
   "ticker": "KXLOWTSAN-26DEC25-T44",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 23.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -49934,7 +49934,7 @@
   "strike_type": "between",
   "sub": "39\u00b0 to 40\u00b0",
   "ticker": "KXLOWTSAN-26DEC26-B39.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 7.0,
   "yes_ask": 0.09,
   "yes_bid": 0.02
@@ -49945,7 +49945,7 @@
   "event": "KXLOWTSAN-26DEC26",
   "floor": 41.0,
   "last": 0.36,
-  "no_ask": 0.69,
+  "no_ask": 0.67,
   "no_bid": 0.59,
   "oi": 485.0,
   "result": null,
@@ -49954,10 +49954,10 @@
   "strike_type": "between",
   "sub": "41\u00b0 to 42\u00b0",
   "ticker": "KXLOWTSAN-26DEC26-B41.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 507.0,
   "yes_ask": 0.41,
-  "yes_bid": 0.31
+  "yes_bid": 0.33
  },
  "KXLOWTSAN-26DEC26-B43.5": {
   "cap": 44.0,
@@ -49965,7 +49965,7 @@
   "event": "KXLOWTSAN-26DEC26",
   "floor": 43.0,
   "last": 0.48,
-  "no_ask": 0.6,
+  "no_ask": 0.62,
   "no_bid": 0.52,
   "oi": 144.0,
   "result": null,
@@ -49974,10 +49974,10 @@
   "strike_type": "between",
   "sub": "43\u00b0 to 44\u00b0",
   "ticker": "KXLOWTSAN-26DEC26-B43.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 144.0,
   "yes_ask": 0.48,
-  "yes_bid": 0.4
+  "yes_bid": 0.38
  },
  "KXLOWTSAN-26DEC26-B45.5": {
   "cap": 46.0,
@@ -49994,7 +49994,7 @@
   "strike_type": "between",
   "sub": "45\u00b0 to 46\u00b0",
   "ticker": "KXLOWTSAN-26DEC26-B45.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 0.0,
   "yes_ask": 0.15,
   "yes_bid": 0.03
@@ -50014,7 +50014,7 @@
   "strike_type": "less",
   "sub": "38\u00b0 or below",
   "ticker": "KXLOWTSAN-26DEC26-T39",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2.0,
   "yes_ask": 0.07,
   "yes_bid": 0.0
@@ -50034,7 +50034,7 @@
   "strike_type": "greater",
   "sub": "47\u00b0 or above",
   "ticker": "KXLOWTSAN-26DEC26-T46",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3.0,
   "yes_ask": 0.06,
   "yes_bid": 0.01
@@ -50654,7 +50654,7 @@
   "strike_type": "between",
   "sub": "24\u00b0 to 25\u00b0",
   "ticker": "KXLOWTSATX-26DEC25-B24.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 585.44,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -50674,7 +50674,7 @@
   "strike_type": "between",
   "sub": "26\u00b0 to 27\u00b0",
   "ticker": "KXLOWTSATX-26DEC25-B26.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1405.99,
   "yes_ask": 1.0,
   "yes_bid": 0.99
@@ -50694,7 +50694,7 @@
   "strike_type": "between",
   "sub": "28\u00b0 to 29\u00b0",
   "ticker": "KXLOWTSATX-26DEC25-B28.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1028.71,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -50714,7 +50714,7 @@
   "strike_type": "between",
   "sub": "30\u00b0 to 31\u00b0",
   "ticker": "KXLOWTSATX-26DEC25-B30.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 278.45,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -50734,7 +50734,7 @@
   "strike_type": "less",
   "sub": "23\u00b0 or below",
   "ticker": "KXLOWTSATX-26DEC25-T24",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 546.7,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -50754,7 +50754,7 @@
   "strike_type": "greater",
   "sub": "32\u00b0 or above",
   "ticker": "KXLOWTSATX-26DEC25-T31",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 652.34,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -50766,7 +50766,7 @@
   "floor": 36.0,
   "last": 0.0,
   "no_ask": 0.98,
-  "no_bid": 0.94,
+  "no_bid": 0.9,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWTSATX",
@@ -50774,9 +50774,9 @@
   "strike_type": "between",
   "sub": "36\u00b0 to 37\u00b0",
   "ticker": "KXLOWTSATX-26DEC26-B36.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 0.0,
-  "yes_ask": 0.06,
+  "yes_ask": 0.1,
   "yes_bid": 0.02
  },
  "KXLOWTSATX-26DEC26-B38.5": {
@@ -50786,7 +50786,7 @@
   "floor": 38.0,
   "last": 0.0,
   "no_ask": 0.94,
-  "no_bid": 0.81,
+  "no_bid": 0.82,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWTSATX",
@@ -50794,9 +50794,9 @@
   "strike_type": "between",
   "sub": "38\u00b0 to 39\u00b0",
   "ticker": "KXLOWTSATX-26DEC26-B38.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 0.0,
-  "yes_ask": 0.19,
+  "yes_ask": 0.18,
   "yes_bid": 0.06
  },
  "KXLOWTSATX-26DEC26-B40.5": {
@@ -50805,7 +50805,7 @@
   "event": "KXLOWTSATX-26DEC26",
   "floor": 40.0,
   "last": 0.33,
-  "no_ask": 0.73,
+  "no_ask": 0.72,
   "no_bid": 0.63,
   "oi": 2.0,
   "result": null,
@@ -50814,10 +50814,10 @@
   "strike_type": "between",
   "sub": "40\u00b0 to 41\u00b0",
   "ticker": "KXLOWTSATX-26DEC26-B40.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2.0,
   "yes_ask": 0.37,
-  "yes_bid": 0.27
+  "yes_bid": 0.28
  },
  "KXLOWTSATX-26DEC26-B42.5": {
   "cap": 43.0,
@@ -50826,7 +50826,7 @@
   "floor": 42.0,
   "last": 0.34,
   "no_ask": 0.81,
-  "no_bid": 0.66,
+  "no_bid": 0.7,
   "oi": 11.82,
   "result": null,
   "series": "KXLOWTSATX",
@@ -50834,9 +50834,9 @@
   "strike_type": "between",
   "sub": "42\u00b0 to 43\u00b0",
   "ticker": "KXLOWTSATX-26DEC26-B42.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 11.82,
-  "yes_ask": 0.34,
+  "yes_ask": 0.3,
   "yes_bid": 0.19
  },
  "KXLOWTSATX-26DEC26-T36": {
@@ -50854,7 +50854,7 @@
   "strike_type": "less",
   "sub": "35\u00b0 or below",
   "ticker": "KXLOWTSATX-26DEC26-T36",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 7.67,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -50865,8 +50865,8 @@
   "event": "KXLOWTSATX-26DEC26",
   "floor": 43.0,
   "last": 0.25,
-  "no_ask": 0.82,
-  "no_bid": 0.72,
+  "no_ask": 0.8,
+  "no_bid": 0.73,
   "oi": 288.0,
   "result": null,
   "series": "KXLOWTSATX",
@@ -50874,10 +50874,10 @@
   "strike_type": "greater",
   "sub": "44\u00b0 or above",
   "ticker": "KXLOWTSATX-26DEC26-T43",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 330.35,
-  "yes_ask": 0.28,
-  "yes_bid": 0.18
+  "yes_ask": 0.27,
+  "yes_bid": 0.2
  },
  "KXLOWTSDF-26DEC21-B31.5": {
   "cap": 32.0,
@@ -51494,7 +51494,7 @@
   "strike_type": "between",
   "sub": "27\u00b0 to 28\u00b0",
   "ticker": "KXLOWTSDF-26DEC26-B27.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 65.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -51514,7 +51514,7 @@
   "strike_type": "between",
   "sub": "29\u00b0 to 30\u00b0",
   "ticker": "KXLOWTSDF-26DEC26-B29.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 64.07,
   "yes_ask": 0.03,
   "yes_bid": 0.01
@@ -51524,18 +51524,18 @@
   "close_time": "2026-12-27T04:59:00Z",
   "event": "KXLOWTSDF-26DEC26",
   "floor": 31.0,
-  "last": 0.13,
+  "last": 0.12,
   "no_ask": 0.88,
   "no_bid": 0.81,
-  "oi": 310.12,
+  "oi": 319.12,
   "result": null,
   "series": "KXLOWTSDF",
   "status": "active",
   "strike_type": "between",
   "sub": "31\u00b0 to 32\u00b0",
   "ticker": "KXLOWTSDF-26DEC26-B31.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 490.28,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 503.28,
   "yes_ask": 0.19,
   "yes_bid": 0.12
  },
@@ -51545,7 +51545,7 @@
   "event": "KXLOWTSDF-26DEC26",
   "floor": 33.0,
   "last": 0.29,
-  "no_ask": 0.83,
+  "no_ask": 0.87,
   "no_bid": 0.58,
   "oi": 59.07,
   "result": null,
@@ -51554,10 +51554,10 @@
   "strike_type": "between",
   "sub": "33\u00b0 to 34\u00b0",
   "ticker": "KXLOWTSDF-26DEC26-B33.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 64.07,
   "yes_ask": 0.42,
-  "yes_bid": 0.17
+  "yes_bid": 0.13
  },
  "KXLOWTSDF-26DEC26-T27": {
   "cap": 27.0,
@@ -51574,7 +51574,7 @@
   "strike_type": "less",
   "sub": "26\u00b0 or below",
   "ticker": "KXLOWTSDF-26DEC26-T27",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 3.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -51585,8 +51585,8 @@
   "event": "KXLOWTSDF-26DEC26",
   "floor": 34.0,
   "last": 0.63,
-  "no_ask": 0.69,
-  "no_bid": 0.27,
+  "no_ask": 0.68,
+  "no_bid": 0.23,
   "oi": 476.03,
   "result": null,
   "series": "KXLOWTSDF",
@@ -51594,10 +51594,10 @@
   "strike_type": "greater",
   "sub": "35\u00b0 or above",
   "ticker": "KXLOWTSDF-26DEC26-T34",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 540.14,
-  "yes_ask": 0.73,
-  "yes_bid": 0.31
+  "yes_ask": 0.77,
+  "yes_bid": 0.32
  },
  "KXLOWTSEA-26DEC20-B30.5": {
   "cap": 31.0,
@@ -52214,7 +52214,7 @@
   "strike_type": "between",
   "sub": "34\u00b0 to 35\u00b0",
   "ticker": "KXLOWTSEA-26DEC25-B34.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 75.35,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -52234,7 +52234,7 @@
   "strike_type": "between",
   "sub": "36\u00b0 to 37\u00b0",
   "ticker": "KXLOWTSEA-26DEC25-B36.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 986.85,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -52245,7 +52245,7 @@
   "event": "KXLOWTSEA-26DEC25",
   "floor": 38.0,
   "last": 0.6,
-  "no_ask": 0.52,
+  "no_ask": 0.49,
   "no_bid": 0.37,
   "oi": 330.31,
   "result": null,
@@ -52254,10 +52254,10 @@
   "strike_type": "between",
   "sub": "38\u00b0 to 39\u00b0",
   "ticker": "KXLOWTSEA-26DEC25-B38.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 426.59,
   "yes_ask": 0.63,
-  "yes_bid": 0.48
+  "yes_bid": 0.51
  },
  "KXLOWTSEA-26DEC25-B40.5": {
   "cap": 41.0,
@@ -52265,8 +52265,8 @@
   "event": "KXLOWTSEA-26DEC25",
   "floor": 40.0,
   "last": 0.47,
-  "no_ask": 0.6,
-  "no_bid": 0.53,
+  "no_ask": 0.65,
+  "no_bid": 0.54,
   "oi": 507.36,
   "result": null,
   "series": "KXLOWTSEA",
@@ -52274,10 +52274,10 @@
   "strike_type": "between",
   "sub": "40\u00b0 to 41\u00b0",
   "ticker": "KXLOWTSEA-26DEC25-B40.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1020.4,
-  "yes_ask": 0.47,
-  "yes_bid": 0.4
+  "yes_ask": 0.46,
+  "yes_bid": 0.35
  },
  "KXLOWTSEA-26DEC25-T34": {
   "cap": 34.0,
@@ -52294,7 +52294,7 @@
   "strike_type": "less",
   "sub": "33\u00b0 or below",
   "ticker": "KXLOWTSEA-26DEC25-T34",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 12.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -52314,7 +52314,7 @@
   "strike_type": "greater",
   "sub": "42\u00b0 or above",
   "ticker": "KXLOWTSEA-26DEC25-T41",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 78.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -52334,7 +52334,7 @@
   "strike_type": "between",
   "sub": "34\u00b0 to 35\u00b0",
   "ticker": "KXLOWTSEA-26DEC26-B34.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 69.0,
   "yes_ask": 0.03,
   "yes_bid": 0.0
@@ -52346,7 +52346,7 @@
   "floor": 36.0,
   "last": 0.17,
   "no_ask": 0.97,
-  "no_bid": 0.85,
+  "no_bid": 0.86,
   "oi": 146.0,
   "result": null,
   "series": "KXLOWTSEA",
@@ -52354,9 +52354,9 @@
   "strike_type": "between",
   "sub": "36\u00b0 to 37\u00b0",
   "ticker": "KXLOWTSEA-26DEC26-B36.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 171.0,
-  "yes_ask": 0.15,
+  "yes_ask": 0.14,
   "yes_bid": 0.03
  },
  "KXLOWTSEA-26DEC26-B38.5": {
@@ -52374,7 +52374,7 @@
   "strike_type": "between",
   "sub": "38\u00b0 to 39\u00b0",
   "ticker": "KXLOWTSEA-26DEC26-B38.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 64.0,
   "yes_ask": 0.36,
   "yes_bid": 0.29
@@ -52384,20 +52384,20 @@
   "close_time": "2026-12-27T07:59:00Z",
   "event": "KXLOWTSEA-26DEC26",
   "floor": 40.0,
-  "last": 0.48,
-  "no_ask": 0.59,
-  "no_bid": 0.51,
-  "oi": 160.0,
+  "last": 0.4,
+  "no_ask": 0.62,
+  "no_bid": 0.55,
+  "oi": 160.5,
   "result": null,
   "series": "KXLOWTSEA",
   "status": "active",
   "strike_type": "between",
   "sub": "40\u00b0 to 41\u00b0",
   "ticker": "KXLOWTSEA-26DEC26-B40.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 170.0,
-  "yes_ask": 0.49,
-  "yes_bid": 0.41
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 173.0,
+  "yes_ask": 0.45,
+  "yes_bid": 0.38
  },
  "KXLOWTSEA-26DEC26-T34": {
   "cap": 34.0,
@@ -52414,7 +52414,7 @@
   "strike_type": "less",
   "sub": "33\u00b0 or below",
   "ticker": "KXLOWTSEA-26DEC26-T34",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 13.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -52426,7 +52426,7 @@
   "floor": 41.0,
   "last": 0.23,
   "no_ask": 0.85,
-  "no_bid": 0.82,
+  "no_bid": 0.77,
   "oi": 214.0,
   "result": null,
   "series": "KXLOWTSEA",
@@ -52434,9 +52434,9 @@
   "strike_type": "greater",
   "sub": "42\u00b0 or above",
   "ticker": "KXLOWTSEA-26DEC26-T41",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 256.5,
-  "yes_ask": 0.18,
+  "yes_ask": 0.23,
   "yes_bid": 0.15
  },
  "KXLOWTSFO-26DEC20-B44.5": {
@@ -53054,7 +53054,7 @@
   "strike_type": "between",
   "sub": "45\u00b0 to 46\u00b0",
   "ticker": "KXLOWTSFO-26DEC25-B45.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 199.51,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -53064,18 +53064,18 @@
   "close_time": "2026-12-26T07:59:00Z",
   "event": "KXLOWTSFO-26DEC25",
   "floor": 47.0,
-  "last": 0.04,
+  "last": 0.01,
   "no_ask": 1.0,
   "no_bid": 0.98,
-  "oi": 1876.9,
+  "oi": 1878.9,
   "result": null,
   "series": "KXLOWTSFO",
   "status": "active",
   "strike_type": "between",
   "sub": "47\u00b0 to 48\u00b0",
   "ticker": "KXLOWTSFO-26DEC25-B47.5",
-  "ts": "2026-12-26T05:06:55Z",
-  "volume": 2303.87,
+  "ts": "2026-12-26T05:18:13Z",
+  "volume": 2323.87,
   "yes_ask": 0.02,
   "yes_bid": 0.0
  },
@@ -53094,7 +53094,7 @@
   "strike_type": "between",
   "sub": "49\u00b0 to 50\u00b0",
   "ticker": "KXLOWTSFO-26DEC25-B49.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1228.38,
   "yes_ask": 1.0,
   "yes_bid": 0.98
@@ -53114,7 +53114,7 @@
   "strike_type": "between",
   "sub": "51\u00b0 to 52\u00b0",
   "ticker": "KXLOWTSFO-26DEC25-B51.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 1001.33,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -53134,7 +53134,7 @@
   "strike_type": "less",
   "sub": "44\u00b0 or below",
   "ticker": "KXLOWTSFO-26DEC25-T45",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 57.0,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -53154,7 +53154,7 @@
   "strike_type": "greater",
   "sub": "53\u00b0 or above",
   "ticker": "KXLOWTSFO-26DEC25-T52",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 167.02,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -53166,7 +53166,7 @@
   "floor": 45.0,
   "last": 0.08,
   "no_ask": 0.96,
-  "no_bid": 0.92,
+  "no_bid": 0.91,
   "oi": 28.0,
   "result": null,
   "series": "KXLOWTSFO",
@@ -53174,9 +53174,9 @@
   "strike_type": "between",
   "sub": "45\u00b0 to 46\u00b0",
   "ticker": "KXLOWTSFO-26DEC26-B45.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 28.0,
-  "yes_ask": 0.08,
+  "yes_ask": 0.09,
   "yes_bid": 0.04
  },
  "KXLOWTSFO-26DEC26-B47.5": {
@@ -53185,7 +53185,7 @@
   "event": "KXLOWTSFO-26DEC26",
   "floor": 47.0,
   "last": 0.42,
-  "no_ask": 0.64,
+  "no_ask": 0.62,
   "no_bid": 0.6,
   "oi": 36.0,
   "result": null,
@@ -53194,10 +53194,10 @@
   "strike_type": "between",
   "sub": "47\u00b0 to 48\u00b0",
   "ticker": "KXLOWTSFO-26DEC26-B47.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 39.0,
   "yes_ask": 0.4,
-  "yes_bid": 0.36
+  "yes_bid": 0.38
  },
  "KXLOWTSFO-26DEC26-B49.5": {
   "cap": 50.0,
@@ -53205,8 +53205,8 @@
   "event": "KXLOWTSFO-26DEC26",
   "floor": 49.0,
   "last": 0.36,
-  "no_ask": 0.65,
-  "no_bid": 0.55,
+  "no_ask": 0.63,
+  "no_bid": 0.56,
   "oi": 424.0,
   "result": null,
   "series": "KXLOWTSFO",
@@ -53214,10 +53214,10 @@
   "strike_type": "between",
   "sub": "49\u00b0 to 50\u00b0",
   "ticker": "KXLOWTSFO-26DEC26-B49.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 424.0,
-  "yes_ask": 0.45,
-  "yes_bid": 0.35
+  "yes_ask": 0.44,
+  "yes_bid": 0.37
  },
  "KXLOWTSFO-26DEC26-B51.5": {
   "cap": 52.0,
@@ -53225,8 +53225,8 @@
   "event": "KXLOWTSFO-26DEC26",
   "floor": 51.0,
   "last": 0.07,
-  "no_ask": 0.95,
-  "no_bid": 0.92,
+  "no_ask": 0.96,
+  "no_bid": 0.93,
   "oi": 76.0,
   "result": null,
   "series": "KXLOWTSFO",
@@ -53234,10 +53234,10 @@
   "strike_type": "between",
   "sub": "51\u00b0 to 52\u00b0",
   "ticker": "KXLOWTSFO-26DEC26-B51.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 76.0,
-  "yes_ask": 0.08,
-  "yes_bid": 0.05
+  "yes_ask": 0.07,
+  "yes_bid": 0.04
  },
  "KXLOWTSFO-26DEC26-T45": {
   "cap": 45.0,
@@ -53254,7 +53254,7 @@
   "strike_type": "less",
   "sub": "44\u00b0 or below",
   "ticker": "KXLOWTSFO-26DEC26-T45",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 64.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -53274,7 +53274,7 @@
   "strike_type": "greater",
   "sub": "53\u00b0 or above",
   "ticker": "KXLOWTSFO-26DEC26-T52",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 13.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -53894,7 +53894,7 @@
   "strike_type": "between",
   "sub": "20\u00b0 to 21\u00b0",
   "ticker": "KXLOWTTTN-26DEC26-B20.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 62.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -53914,7 +53914,7 @@
   "strike_type": "between",
   "sub": "22\u00b0 to 23\u00b0",
   "ticker": "KXLOWTTTN-26DEC26-B22.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 63.0,
   "yes_ask": 0.02,
   "yes_bid": 0.0
@@ -53934,7 +53934,7 @@
   "strike_type": "between",
   "sub": "24\u00b0 to 25\u00b0",
   "ticker": "KXLOWTTTN-26DEC26-B24.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 2.0,
   "yes_ask": 0.13,
   "yes_bid": 0.03
@@ -53946,7 +53946,7 @@
   "floor": 26.0,
   "last": 0.0,
   "no_ask": 0.92,
-  "no_bid": 0.62,
+  "no_bid": 0.68,
   "oi": 0.0,
   "result": null,
   "series": "KXLOWTTTN",
@@ -53954,9 +53954,9 @@
   "strike_type": "between",
   "sub": "26\u00b0 to 27\u00b0",
   "ticker": "KXLOWTTTN-26DEC26-B26.5",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 0.0,
-  "yes_ask": 0.38,
+  "yes_ask": 0.32,
   "yes_bid": 0.08
  },
  "KXLOWTTTN-26DEC26-T20": {
@@ -53974,7 +53974,7 @@
   "strike_type": "less",
   "sub": "19\u00b0 or below",
   "ticker": "KXLOWTTTN-26DEC26-T20",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 5.05,
   "yes_ask": 0.01,
   "yes_bid": 0.0
@@ -53985,8 +53985,8 @@
   "event": "KXLOWTTTN-26DEC26",
   "floor": 27.0,
   "last": 0.74,
-  "no_ask": 0.32,
-  "no_bid": 0.15,
+  "no_ask": 0.31,
+  "no_bid": 0.1,
   "oi": 67.0,
   "result": null,
   "series": "KXLOWTTTN",
@@ -53994,9 +53994,9 @@
   "strike_type": "greater",
   "sub": "28\u00b0 or above",
   "ticker": "KXLOWTTTN-26DEC26-T27",
-  "ts": "2026-12-26T05:06:55Z",
+  "ts": "2026-12-26T05:18:13Z",
   "volume": 67.0,
-  "yes_ask": 0.85,
-  "yes_bid": 0.68
+  "yes_ask": 0.9,
+  "yes_bid": 0.69
  }
 }
