@@ -169,3 +169,11 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-26T06:56:00Z","raw":"METAR KSDF 260656Z 21007KT 10SM FEW300 04/M08 A3026 RMK AO2 SLP250 T00391083 $","station":"KSDF","temp_f":39.0,"ts":"2026-12-26T06:59:36Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-26T06:56:00Z","raw":"METAR KSFO 260656Z 16003KT 10SM FEW035 09/08 A3011 RMK AO2 SLP197 T00940078 $","station":"KSFO","temp_f":48.9,"ts":"2026-12-26T06:59:36Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2026-12-26T06:54:00Z","raw":"METAR KBOS 260654Z 22011G20KT 10SM FEW055 01/M06 A3010 RMK AO2 SLP192 T00111061 $","station":"KBOS","temp_f":34.0,"ts":"2026-12-26T07:03:36Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-26T07:51:00Z","raw":"METAR KPHX 260751Z 11005KT 10SM CLR 06/M02 A3018 RMK AO2 SLP217 T00611017","station":"KPHX","temp_f":43.0,"ts":"2026-12-26T07:53:56Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-26T07:51:00Z","raw":"METAR KNYC 260751Z AUTO 25007KT 10SM CLR 02/M08 A3027 RMK AO2 SLP245 T00171078","station":"KNYC","temp_f":35.1,"ts":"2026-12-26T07:53:56Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-26T07:51:00Z","raw":"METAR KSAT 260751Z 19008KT 10SM CLR 09/06 A3020 RMK AO2 SLP217 T00940056 $","station":"KSAT","temp_f":48.9,"ts":"2026-12-26T07:53:56Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-26T07:51:00Z","raw":"METAR KEWR 260751Z 22008KT 10SM CLR M01/M07 A3028 RMK AO2 SLP251 T10061072 $","station":"KEWR","temp_f":30.9,"ts":"2026-12-26T07:53:56Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-26T07:51:00Z","raw":"METAR KSAN 260751Z 36003KT 10SM CLR 10/07 A3020 RMK AO2 SLP227 T01000067 401890044 $","station":"KSAN","temp_f":50.0,"ts":"2026-12-26T07:53:56Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-26T07:52:00Z","raw":"METAR KDCA 260752Z 19007KT 10SM CLR M01/M08 A3035 RMK AO2 SLP275 T10061078","station":"KDCA","temp_f":30.9,"ts":"2026-12-26T07:54:55Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-26T07:52:00Z","raw":"METAR KOKC 260752Z 19018KT 10SM SCT250 07/M08 A2997 RMK AO2 SLP146 T00721078","station":"KOKC","temp_f":45.0,"ts":"2026-12-26T07:54:55Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2026-12-26T07:52:00Z","raw":"METAR KATL 260752Z 00000KT 10SM FEW250 00/M07 A3040 RMK AO2 SLP300 T00001067 $","station":"KATL","temp_f":32.0,"ts":"2026-12-26T07:54:55Z"}
