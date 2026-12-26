@@ -29256,6 +29256,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "OKC|2026-12-26": {
+  "high": 55,
+  "issued": "2026-12-26T22:11:00+00:00",
+  "low": 38,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "PHL|2026-01-01": {
   "high": 38,
   "low": 24,
@@ -44451,6 +44458,7 @@
  "prod:87c7e1d1-8231-4a23-988e-18a344177dee": 1,
  "prod:883d93d3-beff-45bd-9473-002d28deef74": 1,
  "prod:887c7bf3-e940-4a18-be98-c1f92b91b2a7": 1,
+ "prod:8881480c-dc27-4766-8646-01513211e5cc": 1,
  "prod:8894471e-323d-4a10-96c4-6dfbf34a3fa2": 1,
  "prod:88979626-b9ac-4b7a-9b88-c8fc62d8626f": 1,
  "prod:892eadf0-8fed-46e0-ab10-46b7fec95fcc": 1,
