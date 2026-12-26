@@ -386,6 +386,7 @@
  "KXHIGHTNOLA-26DEC24": "If the maximum temperature recorded at New Orleans (CLIMSY) for Dec 24, 2026, is less than 46\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHTNOLA-26DEC25": "If the maximum temperature recorded at New Orleans (CLIMSY) for Dec 25, 2026, is less than 51\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHTNOLA-26DEC26": "If the maximum temperature recorded at New Orleans (CLIMSY) for Dec 26, 2026, is less than 61\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+ "KXHIGHTNOLA-26DEC27": "If the maximum temperature recorded at New Orleans (CLIMSY) for Dec 27, 2026, is less than 59\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHTOKC-26DEC10": "If the maximum temperature recorded at Oklahoma City (CLIOKC) for Dec 10, 2026, is less than 54\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHTOKC-26DEC11": "If the maximum temperature recorded at Oklahoma City (CLIOKC) for Dec 11, 2026, is less than 60\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHTOKC-26DEC12": "If the maximum temperature recorded at Oklahoma City (CLIOKC) for Dec 12, 2026, is less than 54\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
