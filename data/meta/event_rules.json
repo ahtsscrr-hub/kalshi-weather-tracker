@@ -574,6 +574,7 @@
  "KXLOWCEDDB-26DEC24": "If the minimum temperature recorded at Berlin (EDDB) for Dec 24, 2026 is less than 1\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCEDDB-26DEC25": "If the minimum temperature recorded at Berlin (EDDB) for Dec 25, 2026 is less than 1\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCEDDB-26DEC26": "If the minimum temperature recorded at Berlin (EDDB) for Dec 26, 2026 is less than 3\u00b0C according to The Weather Company, then the market resolves to Yes.",
+ "KXLOWCEDDB-26DEC27": "If the minimum temperature recorded at Berlin (EDDB) for Dec 27, 2026 is less than 0\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCEGLL-26DEC17": "If the minimum temperature recorded at London (EGLL) for Dec 17, 2026 is less than 1\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCEGLL-26DEC18": "If the minimum temperature recorded at London (EGLL) for Dec 18, 2026 is less than 4\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCEGLL-26DEC19": "If the minimum temperature recorded at London (EGLL) for Dec 19, 2026 is less than 4\u00b0C according to The Weather Company, then the market resolves to Yes.",
