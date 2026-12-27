@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-27 14:12 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-27 14:22 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `live_likely_yes`**, $3.37 on $156.63 put in across 39 settled bets (+2.2% ± 59%), not yet distinguishable from breaking even. Live: after the afternoon peak (or morning low) looks done, buy YES on the bracket holding it if it's 90c or less.
 
@@ -313,7 +313,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 17 | 2026-12-27 | 30286 |
+| kalshi | 17 | 2026-12-27 | 30615 |
 | forecasts | 17 | 2026-12-27 | 4456 |
 | obs | 17 | 2026-12-27 | 359 |
 
