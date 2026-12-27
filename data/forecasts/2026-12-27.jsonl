@@ -5694,3 +5694,15 @@
 {"city":"TTN","kind":"low","source":"om_gfs_global","target":"2026-12-28","ts":"2026-12-27T17:33:05Z","value":41.0}
 {"city":"TTN","kind":"high","source":"om_gfs_global","target":"2026-12-29","ts":"2026-12-27T17:33:05Z","value":42.6}
 {"city":"TTN","kind":"low","source":"om_gfs_global","target":"2026-12-29","ts":"2026-12-27T17:33:05Z","value":38.6}
+{"city":"HOU","kind":"high","source":"nws_grid","target":"2026-12-28","ts":"2026-12-27T18:04:26Z","value":62.0}
+{"city":"HOU","kind":"high","source":"nws_grid","target":"2026-12-29","ts":"2026-12-27T18:04:26Z","value":61.0}
+{"city":"HOU","kind":"high","source":"nws_grid","target":"2026-12-30","ts":"2026-12-27T18:04:26Z","value":66.0}
+{"city":"HOU","kind":"low","source":"nws_grid","target":"2026-12-30","ts":"2026-12-27T18:04:26Z","value":42.0}
+{"city":"DCA","kind":"high","source":"nws_grid","target":"2026-12-29","ts":"2026-12-27T18:04:26Z","value":50.0}
+{"city":"DCA","kind":"high","source":"nws_grid","target":"2026-12-30","ts":"2026-12-27T18:04:26Z","value":50.0}
+{"city":"DCA","kind":"low","source":"nws_grid","target":"2026-12-28","ts":"2026-12-27T18:04:26Z","value":38.0}
+{"city":"DCA","kind":"low","source":"nws_grid","target":"2026-12-29","ts":"2026-12-27T18:04:26Z","value":38.0}
+{"city":"MSP","kind":"high","source":"nws_grid","target":"2026-12-27","ts":"2026-12-27T18:04:26Z","value":34.0}
+{"city":"MSP","kind":"low","source":"nws_grid","target":"2026-12-28","ts":"2026-12-27T18:04:26Z","value":25.0}
+{"city":"BOS","kind":"high","source":"om_nbm","target":"2026-12-29","ts":"2026-12-27T18:04:26Z","value":51.3}
+{"city":"MSP","kind":"low","source":"om_nbm","target":"2026-12-28","ts":"2026-12-27T18:04:26Z","value":23.8}
