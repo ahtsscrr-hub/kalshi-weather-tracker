@@ -3674,8 +3674,8 @@
   "src": "nws_cli"
  },
  "AUS|2026-12-27": {
-  "high": 58,
-  "issued": "2026-12-27T13:31:00+00:00",
+  "high": 63,
+  "issued": "2026-12-27T22:31:00+00:00",
   "low": 46,
   "prelim": true,
   "src": "nws_cli"
@@ -7350,6 +7350,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "CHI|2026-12-27": {
+  "high": 45,
+  "issued": "2026-12-27T22:48:00+00:00",
+  "low": 38,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "DAL|2026-01-01": {
   "high": 71,
   "low": 42,
@@ -9182,6 +9189,13 @@
   "issued": "2026-12-27T06:38:00+00:00",
   "low": 44,
   "prelim": false,
+  "src": "nws_cli"
+ },
+ "DAL|2026-12-27": {
+  "high": 58,
+  "issued": "2026-12-27T22:31:00+00:00",
+  "low": 39,
+  "prelim": true,
   "src": "nws_cli"
  },
  "DCA|2026-01-01": {
@@ -16520,6 +16534,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "HOU|2026-12-27": {
+  "high": 65,
+  "issued": "2026-12-27T22:24:00+00:00",
+  "low": 49,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "LAS|2026-01-01": {
   "high": 50,
   "low": 45,
@@ -23856,6 +23877,13 @@
   "issued": "2026-12-27T06:31:00+00:00",
   "low": 23,
   "prelim": false,
+  "src": "nws_cli"
+ },
+ "MSP|2026-12-27": {
+  "high": 40,
+  "issued": "2026-12-27T22:32:00+00:00",
+  "low": 17,
+  "prelim": true,
   "src": "nws_cli"
  },
  "MSY|2026-01-01": {
@@ -36708,8 +36736,8 @@
   "src": "nws_cli"
  },
  "SAT|2026-12-27": {
-  "high": 51,
-  "issued": "2026-12-27T13:31:00+00:00",
+  "high": 65,
+  "issued": "2026-12-27T22:31:00+00:00",
   "low": 36,
   "prelim": true,
   "src": "nws_cli"
@@ -44133,6 +44161,7 @@
  "prod:0d9c282b-9c99-48c4-8cb3-af3d44f03ec6": 1,
  "prod:0e3b2f61-ba3a-4062-8499-9b40cba58294": 1,
  "prod:0e42e09a-4e2b-42f6-ac8d-cc2e90da8efc": 1,
+ "prod:0ead3dd7-aaeb-40a1-92ed-624b73a60bd9": 1,
  "prod:0eb459f3-6362-4106-a280-1c98c018882f": 1,
  "prod:0eb77cca-01b2-496b-98d8-13da9a94ab3f": 1,
  "prod:0f81919c-9f9d-47cb-b539-91d8411629ae": 1,
@@ -44586,6 +44615,7 @@
  "prod:73ceb7ea-9aef-4a73-895f-d7b261dc4a61": 1,
  "prod:746629a9-c817-4a6d-bc7e-03edc74f0732": 1,
  "prod:74c3fa1e-08ec-47a2-afd9-aef594676c82": 1,
+ "prod:74d0a539-1df5-4f3b-b951-bbbea759fb3e": 1,
  "prod:74d3864c-47f9-49d6-9792-68a6d8e7cfe3": 1,
  "prod:74f38622-6edf-458b-a5cd-c981278305b0": 1,
  "prod:75092b03-6eca-4f5b-af40-eada1baf8fa8": 1,
@@ -44603,6 +44633,7 @@
  "prod:7919b933-b0ff-4170-a0b0-6423a0f59f2a": 1,
  "prod:791f05b7-9f0e-4e37-8596-9dcdb52d8ea0": 1,
  "prod:794404d4-335d-47a4-910e-f916e18e678d": 1,
+ "prod:796648d8-0819-4644-bca4-06b983832594": 1,
  "prod:7a462deb-c74b-41f0-b44d-01252e232a2e": 1,
  "prod:7b2a039e-157f-4eb8-82eb-db74d19322b3": 1,
  "prod:7b55d863-e015-422f-b58d-bdb8ace1402d": 1,
@@ -44621,6 +44652,7 @@
  "prod:7d2f6af0-8f03-48f8-95dd-74b56fa9f0c0": 1,
  "prod:7d3f14ce-6299-46a7-a785-c35e3fc6c421": 1,
  "prod:7d682324-bbd6-4373-b867-6d12e1963ced": 1,
+ "prod:7d83a885-0618-44d7-b57e-5f6eaf56a722": 1,
  "prod:7d86c00d-1331-4803-91f5-45b020352761": 1,
  "prod:7df4d1e1-b741-4eb8-a033-75253c04c4e7": 1,
  "prod:7e5af841-490b-47ec-9995-cf08111a32a2": 1,
@@ -44791,6 +44823,7 @@
  "prod:a729d554-45f2-4d5a-8054-788d83714fee": 1,
  "prod:a74cf796-6615-4d75-bbfc-9f39ab723f76": 1,
  "prod:a76b33bc-e6f9-410b-a14d-4abf4b5f6d53": 1,
+ "prod:a7b28932-9efd-4b80-a8f1-2638b0c69f19": 1,
  "prod:a7cb2a64-0625-435b-a53b-8fe66b1c42e8": 1,
  "prod:a8ad3a57-7fc7-4458-9e7d-fb5b014fcb08": 1,
  "prod:a92b2002-dad5-4dc8-9407-73f7e55bd411": 1,
@@ -44981,6 +45014,7 @@
  "prod:d935ea0c-e215-4709-83d4-d10780838dbd": 1,
  "prod:d96e642c-0af0-43d5-9256-1d9d496ab674": 1,
  "prod:d9b879c2-2b99-4ba9-9186-3a5deaacd6d8": 1,
+ "prod:d9d8007a-0a45-41fb-bb22-8012c6ba901a": 1,
  "prod:daf10ae9-86df-4a79-900e-b8e02c84946b": 1,
  "prod:db09b964-de53-4ea9-ad23-ae77fee36f8f": 1,
  "prod:db4d3ae5-e1c8-43a2-aa23-3282715a7692": 1,
