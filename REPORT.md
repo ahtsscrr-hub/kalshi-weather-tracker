@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-27 21:02 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-27 21:12 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `ladder_arb`**, $0.44 on $129.56 put in across 54 settled bets (+0.3% ± 19%), not yet distinguishable from breaking even. Buy YES on every bracket (or NO on every bracket) of a city/day when the whole set costs less than it's guaranteed to pay, after fees.
 
@@ -95,7 +95,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_edge` | 1546 | $4,768.90 | $189.65 | $368.15 (1437 bets) | 32% | 25% | 60% | 11.7% |
 | `blend_obs_edge` | 1520 | $4,741.00 | $188.80 | $367.15 (1411 bets) | 32% | 25% | 59% | 11.7% |
 | `blend_safe_no` | 65 | $572.20 | $4.33 | $22.75 (52 bets) | 89% | 78% | 98% | 4.7% |
-| `blend_maker` | 731 | $2,282.20 | $27.00 | -$257.75 | 32% | 27% | 65% | -10.1% |
+| `blend_maker` | 734 | $2,297.10 | $27.15 | -$258.10 | 32% | 27% | 66% | -10.1% |
 | `calib_edge` | 1289 | $3,412.00 | $145.14 | $249.10 | 28% | 22% | 40% | 11.6% |
 | `fade_nws_edge` | 1277 | $8,758.00 | $165.88 | $376.55 | 70% | 68% | 28% | 6.2% |
 | `fade_blend_edge` | 1294 | $9,188.60 | $157.38 | $349.45 | 72% | 72% | 38% | 5.5% |
@@ -103,7 +103,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `live_likely_yes` | 42 | $177.10 | $2.69 | $10.05 (39 bets) | 43% | 40% | - | 7.2% |
 | `ladder_arb` | 54 | $126.30 | $3.26 | $10.90 | 24% | 24% | - | 11.2% |
 
-Maker orders: 1516 placed, 731 filled, 767 expired unfilled, 18 still resting (fill rate 49% of decided orders).
+Maker orders: 1516 placed, 734 filled, 767 expired unfilled, 15 still resting (fill rate 49% of decided orders).
 
 ## Bias correction by station
 
@@ -313,7 +313,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 17 | 2026-12-27 | 59095 |
+| kalshi | 17 | 2026-12-27 | 59921 |
 | forecasts | 17 | 2026-12-27 | 6774 |
 | obs | 17 | 2026-12-27 | 540 |
 
