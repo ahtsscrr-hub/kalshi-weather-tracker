@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-27 02:41 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-27 02:51 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `ladder_arb`**, $0.44 on $129.56 put in across 54 settled bets (+0.3% ± 19%), not yet distinguishable from breaking even. Buy YES on every bracket (or NO on every bracket) of a city/day when the whole set costs less than it's guaranteed to pay, after fees.
 
@@ -313,7 +313,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 17 | 2026-12-27 | 6075 |
+| kalshi | 17 | 2026-12-27 | 6401 |
 | forecasts | 17 | 2026-12-27 | 1103 |
 | obs | 17 | 2026-12-27 | 49 |
 
