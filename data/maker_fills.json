@@ -301,6 +301,11 @@
   "status": "filled",
   "ts": "2026-12-26T22:15:36Z"
  },
+ "blend_maker|KXHIGHCHI-26DEC27|D0_morning|KXHIGHCHI-26DEC27-B46.5": {
+  "ask_seen": 0.46,
+  "status": "filled",
+  "ts": "2026-12-27T15:18:09Z"
+ },
  "blend_maker|KXHIGHDEN-26DEC12|D-1_evening|KXHIGHDEN-26DEC12-B36.5": {
   "ask_seen": 0.45,
   "status": "filled",
