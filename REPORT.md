@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-27 13:41 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-27 13:51 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `live_likely_yes`**, $3.37 on $156.63 put in across 39 settled bets (+2.2% ± 59%), not yet distinguishable from breaking even. Live: after the afternoon peak (or morning low) looks done, buy YES on the bracket holding it if it's 90c or less.
 
@@ -17,7 +17,7 @@ _ROI ± is one standard error. Anything within about two standard errors of 0% c
 | `blend_edge` | 1393 | 344 | 25% | $4,383.27 | $3,440.00 | -$943.27 | -21.5% ± 8% | 121 ($444.06) |
 | `blend_obs_edge` | 1367 | 343 | 25% | $4,334.35 | $3,430.00 | -$904.35 | -20.9% ± 8% | 121 ($457.26) |
 | `blend_safe_no` | 49 | 38 | 78% | $434.72 | $380.00 | -$54.72 | -12.6% ± 10% | 15 ($132.46) |
-| `blend_maker` | 679 | 179 | 26% | $2,129.50 | $1,790.00 | -$339.50 | -15.9% ± 6% | 50 ($177.04) |
+| `blend_maker` | 679 | 179 | 26% | $2,129.50 | $1,790.00 | -$339.50 | -15.9% ± 6% | 48 ($170.96) |
 | `calib_edge` | 1157 | 249 | 22% | $3,138.73 | $2,490.00 | -$648.73 | -20.7% ± 10% | 102 ($311.14) |
 | `fade_nws_edge` | 1139 | 780 | 68% | $7,996.81 | $7,800.00 | -$196.81 | -2.5% ± 2% | 109 ($744.91) |
 | `fade_blend_edge` | 1153 | 830 | 72% | $8,399.45 | $8,300.00 | -$99.45 | -1.2% ± 2% | 111 ($759.64) |
@@ -36,7 +36,7 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 | `blend_edge / D-1_evening` | 671 | 205 | 31% | $2,549.63 | $2,050.00 | -$499.63 | -19.6% ± 9% | 68 ($292.70) |
 | `blend_edge / D0_morning` | 722 | 139 | 19% | $1,833.64 | $1,390.00 | -$443.64 | -24.2% ± 14% | 53 ($151.36) |
 | `blend_maker / D-1_evening` | 241 | 89 | 37% | $1,002.61 | $890.00 | -$112.61 | -11.2% ± 8% | 14 ($63.62) |
-| `blend_maker / D0_morning` | 438 | 90 | 21% | $1,126.89 | $900.00 | -$226.89 | -20.1% ± 8% | 36 ($113.42) |
+| `blend_maker / D0_morning` | 438 | 90 | 21% | $1,126.89 | $900.00 | -$226.89 | -20.1% ± 8% | 34 ($107.34) |
 | `blend_obs_edge / D-1_evening` | 671 | 205 | 31% | $2,549.63 | $2,050.00 | -$499.63 | -19.6% ± 9% | 68 ($292.70) |
 | `blend_obs_edge / D0_morning` | 696 | 138 | 20% | $1,784.72 | $1,380.00 | -$404.72 | -22.7% ± 14% | 53 ($164.56) |
 | `blend_safe_no / D-1_evening` | 29 | 22 | 76% | $265.11 | $220.00 | -$45.11 | -17.0% ± 9% | 8 ($70.52) |
@@ -95,7 +95,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_edge` | 1514 | $4,642.30 | $185.03 | $363.65 (1405 bets) | 32% | 25% | 60% | 11.8% |
 | `blend_obs_edge` | 1488 | $4,607.70 | $183.91 | $361.65 (1379 bets) | 32% | 25% | 58% | 11.8% |
 | `blend_safe_no` | 64 | $562.90 | $4.28 | $22.40 (51 bets) | 89% | 78% | 99% | 4.7% |
-| `blend_maker` | 714 | $2,226.80 | $26.34 | -$251.75 | 32% | 26% | 65% | -10.1% |
+| `blend_maker` | 715 | $2,230.50 | $26.39 | -$253.30 | 32% | 26% | 65% | -10.2% |
 | `calib_edge` | 1259 | $3,308.70 | $141.17 | $244.20 | 27% | 22% | 39% | 11.6% |
 | `fade_nws_edge` | 1248 | $8,580.20 | $161.52 | $371.15 | 70% | 68% | 28% | 6.2% |
 | `fade_blend_edge` | 1264 | $9,006.20 | $152.89 | $345.05 | 72% | 72% | 38% | 5.5% |
@@ -103,7 +103,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `live_likely_yes` | 40 | $159.90 | $2.51 | $9.40 (37 bets) | 41% | 41% | - | 7.4% |
 | `ladder_arb` | 54 | $126.30 | $3.26 | $10.90 | 24% | 24% | - | 11.2% |
 
-Maker orders: 1484 placed, 714 filled, 755 expired unfilled, 15 still resting (fill rate 49% of decided orders).
+Maker orders: 1484 placed, 715 filled, 757 expired unfilled, 12 still resting (fill rate 49% of decided orders).
 
 ## Bias correction by station
 
@@ -313,7 +313,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 17 | 2026-12-27 | 29253 |
+| kalshi | 17 | 2026-12-27 | 29502 |
 | forecasts | 17 | 2026-12-27 | 4456 |
 | obs | 17 | 2026-12-27 | 334 |
 
