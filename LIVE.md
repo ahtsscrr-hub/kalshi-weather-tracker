@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-27 02:30 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-27 02:41 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -8,31 +8,31 @@ _Updated 2026-12-27 02:30 UTC. DEAD = can no longer win. LOCKED = already won. L
 Exactly one bracket in each city/day pays $1. If buying YES on all of them costs under $1 a set after fees (or NO on all of them costs under $N-1), the profit is locked in. Prices are the current asks; the public feed doesn't show how many contracts are available at them.
 
 
-Checked 92 complete ladders. Locked-in profit available on 0.
+Checked 90 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| KXHIGHTOKC-26DEC27 | 6 | 0.98 | 0.89 | $-0.19 | - |
-| KXLOWTOKC-26DEC26 | 6 | 1.04 | 0.97 | $-0.56 | - |
-| KXLOWTDAL-26DEC26 | 6 | 1.05 | 0.99 | $-0.57 | - |
-| KXLOWTMIN-26DEC26 | 6 | 1.05 | 0.98 | $-0.59 | - |
-| KXLOWTAUS-26DEC27 | 6 | 1.03 | 0.90 | $-0.60 | - |
-| KXLOWTSFO-26DEC26 | 6 | 1.03 | 0.93 | $-0.60 | - |
-| KXHIGHCHI-26DEC27 | 6 | 1.03 | 0.95 | $-0.76 | - |
-| KXHIGHLAX-26DEC27 | 6 | 1.03 | 0.96 | $-0.79 | - |
+| KXLOWTSFO-26DEC26 | 6 | 1.02 | 0.94 | $-0.50 | - |
+| KXHIGHTOKC-26DEC27 | 6 | 1.03 | 0.92 | $-0.68 | - |
+| KXLOWTAUS-26DEC27 | 6 | 1.04 | 0.91 | $-0.70 | - |
+| KXLOWTDEN-26DEC26 | 6 | 1.04 | 0.95 | $-0.70 | - |
+| KXLOWTOKC-26DEC26 | 6 | 1.06 | 0.97 | $-0.74 | - |
+| KXHIGHLAX-26DEC27 | 6 | 1.03 | 0.94 | $-0.79 | - |
 | KXHIGHTATL-26DEC27 | 6 | 1.06 | 0.98 | $-0.83 | - |
-| KXHIGHNY-26DEC27 | 6 | 1.04 | 0.96 | $-0.85 | - |
-| KXHIGHTMIN-26DEC27 | 6 | 1.07 | 0.93 | $-0.96 | - |
+| KXHIGHNY-26DEC27 | 6 | 1.05 | 0.95 | $-0.95 | - |
+| KXLOWTMIA-26DEC27 | 6 | 1.04 | 0.87 | $-0.95 | - |
+| KXHIGHTMIN-26DEC27 | 6 | 1.07 | 0.95 | $-0.96 | - |
 | KXHIGHMIA-26DEC27 | 6 | 1.05 | 0.99 | $-0.99 | - |
 | KXLOWTBOS-26DEC27 | 6 | 1.05 | 0.84 | $-1.00 | - |
 | KXHIGHTBOS-26DEC27 | 6 | 1.06 | 0.94 | $-1.04 | - |
-| KXHIGHTSATX-26DEC27 | 6 | 1.07 | 0.93 | $-1.06 | - |
+| KXHIGHTDAL-26DEC27 | 6 | 1.07 | 0.95 | $-1.10 | - |
+| KXHIGHTDC-26DEC27 | 6 | 1.06 | 0.91 | $-1.12 | - |
 
 ## Today's brackets vs observations
 
 ### Austin (Bergstrom): high on Sat Dec 26
 
-Station KAUS: so far high 75.0°F, low 32.0°F, now 54.0°F at 19:53 local std (20 readings). NWS hourly says the rest of the day peaks near 60°F.
+Station KAUS: so far high 75.0°F, low 32.0°F, now 54.0°F at 19:53 local std (20 readings). NWS hourly says the rest of the day peaks near 59°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -45,7 +45,7 @@ Station KAUS: so far high 75.0°F, low 32.0°F, now 54.0°F at 19:53 local std (
 
 ### Chicago (Midway): high on Sat Dec 26
 
-Station KMDW: so far high 44.1°F, low 36.0°F, now 42.1°F at 19:53 local std (20 readings). NWS hourly says the rest of the day peaks near 41°F.
+Station KMDW: so far high 44.1°F, low 36.0°F, now 42.1°F at 19:53 local std (20 readings). NWS hourly says the rest of the day peaks near 40°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -58,7 +58,7 @@ Station KMDW: so far high 44.1°F, low 36.0°F, now 42.1°F at 19:53 local std (
 
 ### Denver: high on Sat Dec 26
 
-Station KDEN: so far high 44.1°F, low 23.0°F, now 23.0°F at 18:53 local std (19 readings). NWS hourly says the rest of the day peaks near 36°F.
+Station KDEN: so far high 44.1°F, low 23.0°F, now 23.0°F at 18:53 local std (19 readings). NWS hourly says the rest of the day peaks near 33°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -71,7 +71,7 @@ Station KDEN: so far high 44.1°F, low 23.0°F, now 23.0°F at 18:53 local std (
 
 ### Los Angeles (LAX): high on Sat Dec 26
 
-Station KLAX: so far high 72.0°F, low 48.0°F, now 64.0°F at 17:53 local std (18 readings). NWS hourly says the rest of the day peaks near 62°F.
+Station KLAX: so far high 72.0°F, low 48.0°F, now 64.0°F at 17:53 local std (18 readings). NWS hourly says the rest of the day peaks near 60°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -97,7 +97,7 @@ Station KMIA: so far high 75.9°F, low 52.0°F, now 72.0°F at 20:53 local std (
 
 ### New York (Central Park): high on Sat Dec 26
 
-Station KNYC: so far high 46.9°F, low 34.0°F, now 46.0°F at 20:51 local std (21 readings). NWS hourly says the rest of the day peaks near 43°F.
+Station KNYC: so far high 46.9°F, low 34.0°F, now 46.0°F at 20:51 local std (21 readings). NWS hourly says the rest of the day peaks near 42°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -110,7 +110,7 @@ Station KNYC: so far high 46.9°F, low 34.0°F, now 46.0°F at 20:51 local std (
 
 ### Philadelphia: high on Sat Dec 26
 
-Station KPHL: so far high 50.0°F, low 35.1°F, now 43.0°F at 20:54 local std (21 readings). NWS hourly says the rest of the day peaks near 40°F.
+Station KPHL: so far high 50.0°F, low 35.1°F, now 43.0°F at 20:54 local std (21 readings). NWS hourly says the rest of the day peaks near 39°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -123,7 +123,7 @@ Station KPHL: so far high 50.0°F, low 35.1°F, now 43.0°F at 20:54 local std (
 
 ### Atlanta: high on Sat Dec 26
 
-Station KATL: so far high 54.0°F, low 28.0°F, now 46.0°F at 20:52 local std (21 readings). NWS hourly says the rest of the day peaks near 45°F.
+Station KATL: so far high 54.0°F, low 28.0°F, now 46.0°F at 20:52 local std (21 readings). NWS hourly says the rest of the day peaks near 44°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -136,7 +136,7 @@ Station KATL: so far high 54.0°F, low 28.0°F, now 46.0°F at 20:52 local std (
 
 ### Boston: high on Sat Dec 26
 
-Station KBOS: so far high 46.0°F, low 33.1°F, now 42.1°F at 20:54 local std (21 readings). NWS hourly says the rest of the day peaks near 42°F.
+Station KBOS: so far high 46.0°F, low 33.1°F, now 42.1°F at 20:54 local std (21 readings). NWS hourly says the rest of the day peaks near 41°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -162,7 +162,7 @@ Station KDFW: so far high 72.0°F, low 44.1°F, now 55.9°F at 19:53 local std (
 
 ### Washington (DCA): high on Sat Dec 26
 
-Station KDCA: so far high 50.0°F, low 30.9°F, now 42.1°F at 20:52 local std (21 readings). NWS hourly says the rest of the day peaks near 40°F.
+Station KDCA: so far high 50.0°F, low 30.9°F, now 42.1°F at 20:52 local std (21 readings). NWS hourly says the rest of the day peaks near 39°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -175,7 +175,7 @@ Station KDCA: so far high 50.0°F, low 30.9°F, now 42.1°F at 20:52 local std (
 
 ### Newark: high on Sat Dec 26
 
-Station KEWR: so far high 48.0°F, low 30.9°F, now 42.1°F at 20:51 local std (21 readings). NWS hourly says the rest of the day peaks near 43°F.
+Station KEWR: so far high 48.0°F, low 30.9°F, now 42.1°F at 20:51 local std (21 readings). NWS hourly says the rest of the day peaks near 42°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -188,7 +188,7 @@ Station KEWR: so far high 48.0°F, low 30.9°F, now 42.1°F at 20:51 local std (
 
 ### Houston (Hobby): high on Sat Dec 26
 
-Station KHOU: so far high 73.0°F, low 48.0°F, now 64.0°F at 19:53 local std (20 readings). NWS hourly says the rest of the day peaks near 67°F.
+Station KHOU: so far high 73.0°F, low 48.0°F, now 64.0°F at 19:53 local std (20 readings). NWS hourly says the rest of the day peaks near 65°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -199,9 +199,22 @@ Station KHOU: so far high 73.0°F, low 48.0°F, now 64.0°F at 19:53 local std (
 | 76° to 77° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 78° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
+### Las Vegas: high on Sat Dec 26
+
+Station KLAS: so far high 54.0°F, low 32.0°F, now 48.9°F at 17:56 local std (18 readings). NWS hourly says the rest of the day peaks near 48°F.
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 51° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 54.0° |  |
+| 52° to 53° | 0.00 / 0.01 | 1.00 | DEAD | high already 54.0° |  |
+| 54° to 55° | 0.99 / 1.00 | 0.01 | LIKELY | past peak, high 54.0° |  |
+| 56° to 57° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 58° to 59° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 60° or above | 0.00 / 0.01 | 1.00 |  |  |  |
+
 ### Minneapolis: high on Sat Dec 26
 
-Station KMSP: so far high 37.0°F, low 23.0°F, now 30.0°F at 19:53 local std (20 readings). NWS hourly says the rest of the day peaks near 30°F.
+Station KMSP: so far high 37.0°F, low 23.0°F, now 30.0°F at 19:53 local std (20 readings). NWS hourly says the rest of the day peaks near 28°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -219,7 +232,7 @@ Station KMSY: so far high 60.1°F, low 37.9°F, now 57.0°F at 19:53 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 60° or below | 0.99 / 1.00 | 0.01 | LEANING | high 60.1° but within 1° of the next bracket up |  |
-| 61° to 62° | 0.00 / 0.02 | 1.00 |  |  |  |
+| 61° to 62° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 63° to 64° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 65° to 66° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 67° to 68° | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -227,7 +240,7 @@ Station KMSY: so far high 60.1°F, low 37.9°F, now 57.0°F at 19:53 local std (
 
 ### Oklahoma City: high on Sat Dec 26
 
-Station KOKC: so far high 55.0°F, low 37.9°F, now 45.0°F at 19:52 local std (20 readings). NWS hourly says the rest of the day peaks near 44°F.
+Station KOKC: so far high 55.0°F, low 37.9°F, now 45.0°F at 19:52 local std (20 readings). NWS hourly says the rest of the day peaks near 42°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -240,7 +253,7 @@ Station KOKC: so far high 55.0°F, low 37.9°F, now 45.0°F at 19:52 local std (
 
 ### Phoenix: high on Sat Dec 26
 
-Station KPHX: so far high 70.0°F, low 36.0°F, now 59.0°F at 18:51 local std (20 readings). NWS hourly says the rest of the day peaks near 61°F.
+Station KPHX: so far high 70.0°F, low 36.0°F, now 59.0°F at 18:51 local std (20 readings). NWS hourly says the rest of the day peaks near 58°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -253,7 +266,7 @@ Station KPHX: so far high 70.0°F, low 36.0°F, now 59.0°F at 18:51 local std (
 
 ### San Diego: high on Sat Dec 26
 
-Station KSAN: so far high 72.0°F, low 43.0°F, now 61.0°F at 17:51 local std (18 readings). NWS hourly says the rest of the day peaks near 65°F.
+Station KSAN: so far high 72.0°F, low 43.0°F, now 61.0°F at 17:51 local std (18 readings). NWS hourly says the rest of the day peaks near 61°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -266,7 +279,7 @@ Station KSAN: so far high 72.0°F, low 43.0°F, now 61.0°F at 17:51 local std (
 
 ### San Antonio: high on Sat Dec 26
 
-Station KSAT: so far high 73.9°F, low 44.1°F, now 57.0°F at 19:51 local std (21 readings). NWS hourly says the rest of the day peaks near 61°F.
+Station KSAT: so far high 73.9°F, low 44.1°F, now 57.0°F at 19:51 local std (21 readings). NWS hourly says the rest of the day peaks near 58°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -279,7 +292,7 @@ Station KSAT: so far high 73.9°F, low 44.1°F, now 57.0°F at 19:51 local std (
 
 ### Louisville: high on Sat Dec 26
 
-Station KSDF: so far high 54.0°F, low 37.9°F, now 46.0°F at 20:56 local std (21 readings). NWS hourly says the rest of the day peaks near 44°F.
+Station KSDF: so far high 54.0°F, low 37.9°F, now 46.0°F at 20:56 local std (21 readings). NWS hourly says the rest of the day peaks near 43°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -292,7 +305,7 @@ Station KSDF: so far high 54.0°F, low 37.9°F, now 46.0°F at 20:56 local std (
 
 ### Seattle: high on Sat Dec 26
 
-Station KSEA: so far high 50.0°F, low 41.0°F, now 41.0°F at 17:53 local std (20 readings). NWS hourly says the rest of the day peaks near 44°F.
+Station KSEA: so far high 50.0°F, low 41.0°F, now 41.0°F at 17:53 local std (20 readings). NWS hourly says the rest of the day peaks near 43°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -305,7 +318,7 @@ Station KSEA: so far high 50.0°F, low 41.0°F, now 41.0°F at 17:53 local std (
 
 ### San Francisco (SFO): high on Sat Dec 26
 
-Station KSFO: so far high 60.1°F, low 51.1°F, now 55.0°F at 17:56 local std (27 readings). NWS hourly says the rest of the day peaks near 55°F.
+Station KSFO: so far high 60.1°F, low 51.1°F, now 55.0°F at 17:56 local std (27 readings). NWS hourly says the rest of the day peaks near 54°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -318,7 +331,7 @@ Station KSFO: so far high 60.1°F, low 51.1°F, now 55.0°F at 17:56 local std (
 
 ### Trenton: high on Sat Dec 26
 
-Station KTTN: so far high 48.0°F, low 28.9°F, now 39.9°F at 20:53 local std (21 readings). NWS hourly says the rest of the day peaks near 38°F.
+Station KTTN: so far high 48.0°F, low 28.9°F, now 39.9°F at 20:53 local std (21 readings). NWS hourly says the rest of the day peaks near 37°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -368,19 +381,6 @@ Station KBOS: so far high 46.0°F, low 33.1°F, now 42.1°F at 20:54 local std (
 | 34° to 35° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 36° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 33.1° |  |
 
-### Dallas (DFW): low on Sat Dec 26
-
-Station KDFW: so far high 72.0°F, low 44.1°F, now 55.9°F at 19:53 local std (20 readings). NWS hourly says the rest of the day bottoms near 48°F.
-
-| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
-| :--- | ---: | ---: | :--- | :--- | :--- |
-| 38° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 39° to 40° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 41° to 42° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 43° to 44° | 0.98 / 0.99 | 0.02 | LIKELY | past low, low 44.1° |  |
-| 45° to 46° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 47° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 44.1° |  |
-
 ### Washington (DCA): low on Sat Dec 26
 
 Station KDCA: so far high 50.0°F, low 30.9°F, now 42.1°F at 20:52 local std (21 readings). NWS hourly says the rest of the day bottoms near 36°F.
@@ -400,8 +400,8 @@ Station KDEN: so far high 44.1°F, low 23.0°F, now 23.0°F at 18:53 local std (
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 21° or below | 0.77 / 0.86 | 0.23 |  |  |  |
-| 22° to 23° | 0.14 / 0.20 | 0.86 |  |  |  |
+| 21° or below | 0.75 / 0.78 | 0.25 |  |  |  |
+| 22° to 23° | 0.20 / 0.22 | 0.80 |  |  |  |
 | 24° to 25° | 0.00 / 0.01 | 1.00 | DEAD | low already 23.0° |  |
 | 26° to 27° | 0.00 / 0.01 | 1.00 | DEAD | low already 23.0° |  |
 | 28° to 29° | 0.00 / 0.01 | 1.00 | DEAD | low already 23.0° |  |
@@ -440,8 +440,8 @@ Station KLAX: so far high 72.0°F, low 48.0°F, now 64.0°F at 17:53 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 44° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 45° to 46° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 47° to 48° | 0.98 / 1.00 | 0.02 | LIKELY | past low, low 48.0° |  |
+| 45° to 46° | 0.00 / 0.02 | 1.00 |  |  |  |
+| 47° to 48° | 0.99 / 1.00 | 0.01 | LIKELY | past low, low 48.0° |  |
 | 49° to 50° | 0.00 / 0.01 | 1.00 | DEAD | low already 48.0° |  |
 | 51° to 52° | 0.00 / 0.01 | 1.00 | DEAD | low already 48.0° |  |
 | 53° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 48.0° |  |
@@ -471,19 +471,6 @@ Station KMIA: so far high 75.9°F, low 52.0°F, now 72.0°F at 20:53 local std (
 | 55° to 56° | 0.00 / 0.01 | 1.00 | DEAD | low already 52.0° |  |
 | 57° to 58° | 0.00 / 0.01 | 1.00 | DEAD | low already 52.0° |  |
 | 59° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 52.0° |  |
-
-### Minneapolis: low on Sat Dec 26
-
-Station KMSP: so far high 37.0°F, low 23.0°F, now 30.0°F at 19:53 local std (20 readings). NWS hourly says the rest of the day bottoms near 25°F.
-
-| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
-| :--- | ---: | ---: | :--- | :--- | :--- |
-| 11° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 12° to 13° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 14° to 15° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 16° to 17° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 18° to 19° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 20° or above | 0.97 / 0.98 | 0.03 | LIKELY | past low, low 23.0° |  |
 
 ### New Orleans: low on Sat Dec 26
 
@@ -520,7 +507,7 @@ Station KOKC: so far high 55.0°F, low 37.9°F, now 45.0°F at 19:52 local std (
 | 33° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 34° to 35° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 36° to 37° | 0.06 / 0.07 | 0.94 |  |  |  |
-| 38° to 39° | 0.90 / 0.92 | 0.10 | LEANING | low 37.9° but within 1° of the next bracket down |  |
+| 38° to 39° | 0.90 / 0.94 | 0.10 | LEANING | low 37.9° but within 1° of the next bracket down |  |
 | 40° to 41° | 0.00 / 0.01 | 1.00 | DEAD | low already 37.9° |  |
 | 42° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 37.9° |  |
 
@@ -574,7 +561,7 @@ Station KSAT: so far high 73.9°F, low 44.1°F, now 57.0°F at 19:51 local std (
 | 38° to 39° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 40° to 41° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 42° to 43° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 44° or above | 0.98 / 1.00 | 0.02 | LEANING | low 44.1° but within 1° of the next bracket down |  |
+| 44° or above | 0.99 / 1.00 | 0.01 | LEANING | low 44.1° but within 1° of the next bracket down |  |
 
 ### Louisville: low on Sat Dec 26
 
@@ -598,8 +585,8 @@ Station KSEA: so far high 50.0°F, low 41.0°F, now 41.0°F at 17:53 local std (
 | 33° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 34° to 35° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 36° to 37° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 38° to 39° | 0.16 / 0.22 | 0.84 |  |  |  |
-| 40° to 41° | 0.74 / 0.83 | 0.26 |  |  |  |
+| 38° to 39° | 0.23 / 0.36 | 0.77 |  |  |  |
+| 40° to 41° | 0.69 / 0.75 | 0.31 |  |  |  |
 | 42° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 41.0° |  |
 
 ### San Francisco (SFO): low on Sat Dec 26
@@ -609,8 +596,8 @@ Station KSFO: so far high 60.1°F, low 51.1°F, now 55.0°F at 17:56 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 44° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 45° to 46° | 0.02 / 0.04 | 0.98 |  |  |  |
-| 47° to 48° | 0.15 / 0.19 | 0.85 |  |  |  |
+| 45° to 46° | 0.03 / 0.04 | 0.97 |  |  |  |
+| 47° to 48° | 0.15 / 0.18 | 0.85 |  |  |  |
 | 49° to 50° | 0.76 / 0.77 | 0.24 |  |  |  |
 | 51° to 52° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 53° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 51.1° |  |
