@@ -1,15 +1,15 @@
 # Do weather prices lag the news?
-_Updated 2026-12-27 08:28 UTC from 9611 news events._
+_Updated 2026-12-27 09:00 UTC from 9623 news events._
 
 Each row is a kind of news: a forecast changing by 1°F or more, or a station reading setting a new high/low for the day. Numbers are how far the market's implied temperature moved in the news's direction, in °F, measured from 5 minutes before the tracker saw the news. "Before" is the move in the hour before (the market already knew). If "+15 min" is close to "+3 h", the market reacts fast. If the move keeps growing after 15 minutes, there's a lag a bot could trade.
 
 | News | Source | Events | Avg size | Before (−60 to −5 min) | +15 min | +1 h | +3 h | Share of 3h move in first 15 min |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| forecast | om_gfs | 2084 | 1.7° | +0.02° | +0.01° | +0.03° | +0.05° | - |
-| forecast | om_hrrr | 2084 | 1.7° | +0.02° | +0.01° | +0.03° | +0.05° | - |
+| forecast | om_gfs | 2088 | 1.7° | +0.02° | +0.01° | +0.03° | +0.05° | - |
+| forecast | om_hrrr | 2088 | 1.7° | +0.02° | +0.01° | +0.03° | +0.04° | - |
 | new high | metar | 1331 | 2.7° | +0.06° | +0.05° | +0.08° | +0.11° | 42% |
-| forecast | nws_grid | 1018 | 1.5° | +0.00° | +0.01° | +0.01° | +0.02° | - |
-| forecast | nws_hourly | 922 | 1.4° | +0.00° | -0.00° | +0.00° | +0.03° | - |
+| forecast | nws_grid | 1020 | 1.5° | +0.00° | +0.01° | +0.01° | +0.02° | - |
+| forecast | nws_hourly | 924 | 1.4° | +0.00° | -0.00° | +0.00° | +0.03° | - |
 | new low | metar | 901 | 1.9° | +0.13° | +0.14° | +0.22° | +0.28° | 52% |
 | forecast | om_ecmwf | 897 | 1.7° | +0.02° | +0.01° | +0.02° | +0.04° | - |
 | forecast | om_nbm | 374 | 1.6° | +0.01° | +0.00° | -0.01° | -0.06° | -1% |

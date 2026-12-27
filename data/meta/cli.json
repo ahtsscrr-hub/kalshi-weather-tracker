@@ -20141,9 +20141,9 @@
  },
  "LAX|2026-12-26": {
   "high": 72,
-  "issued": "2026-12-27T01:41:00+00:00",
+  "issued": "2026-12-27T08:41:00+00:00",
   "low": 48,
-  "prelim": true,
+  "prelim": false,
   "src": "nws_cli"
  },
  "MIA|2026-01-01": {
@@ -25638,9 +25638,9 @@
  },
  "MSY|2026-12-26": {
   "high": 60,
-  "issued": "2026-12-26T22:50:00+00:00",
+  "issued": "2026-12-27T08:32:00+00:00",
   "low": 36,
-  "prelim": true,
+  "prelim": false,
   "src": "nws_cli"
  },
  "NYC|2026-01-01": {
@@ -42134,9 +42134,9 @@
  },
  "SFO|2026-12-26": {
   "high": 60,
-  "issued": "2026-12-27T00:38:00+00:00",
-  "low": 50,
-  "prelim": true,
+  "issued": "2026-12-27T08:28:00+00:00",
+  "low": 48,
+  "prelim": false,
   "src": "nws_cli"
  },
  "TTN|2026-01-01": {
@@ -43987,6 +43987,7 @@
  "prod:03871463-0bf0-4fa8-94d3-a85aec4713ff": 1,
  "prod:03a1604d-f742-49a3-81d6-63d816ebcb81": 1,
  "prod:03d426db-9a79-4b5d-82a0-5d2504c38338": 1,
+ "prod:03dc3559-68ce-4669-b111-6b54ffb9fbde": 1,
  "prod:041cafd2-2deb-4224-8d68-7b68dd4ad83c": 1,
  "prod:04332893-4fe5-43e9-992a-78c1099126ca": 1,
  "prod:0466b966-2c03-439f-b976-17645e45a9f6": 1,
@@ -44596,6 +44597,7 @@
  "prod:8fab9b91-fd7f-43d8-8642-79a156283ccc": 1,
  "prod:8fffd002-3f98-4afb-88db-27eefa982f5e": 1,
  "prod:9014dcae-af37-4b53-96b5-c026631c47c9": 1,
+ "prod:90bda916-5d6a-4b7d-96ae-2da2757a8af3": 1,
  "prod:90c270b5-7c06-4803-9fe0-5f4b9f3a2175": 1,
  "prod:9102c624-b268-461e-bdc3-7e44b5c64b9c": 1,
  "prod:914f2cb7-5716-42bd-9c5d-11679964dcea": 1,
@@ -44770,6 +44772,7 @@
  "prod:bf277513-3f7a-40a9-9f16-17dc75ba33c7": 1,
  "prod:bf86745f-8e69-4e12-9b00-f25242af62ce": 1,
  "prod:bfddf8a9-5a66-49d1-89e9-cdfe778d8032": 1,
+ "prod:c031ef71-a47b-4926-b0b7-b2f1261dc002": 1,
  "prod:c068e18d-5074-4100-a55a-18b54050e792": 1,
  "prod:c0c2e3c9-51fc-4e36-b41e-2b92746c88e7": 1,
  "prod:c0d6ae60-c48d-4547-b271-045cee2aa6e7": 1,
@@ -44901,6 +44904,7 @@
  "prod:e2b96e9c-1932-4dcf-b75b-441f93ecb1de": 1,
  "prod:e2c40ee3-ae04-4d0a-84e7-0166cec97283": 1,
  "prod:e2e28d9d-0fcb-47b2-9528-1491b14f2030": 1,
+ "prod:e326a756-b58e-42f2-9658-12de20fe2c9f": 1,
  "prod:e32d674e-1004-4e49-9cd5-74fc0f02f002": 1,
  "prod:e33d630f-35e2-4d44-8c99-c9168f7d9858": 1,
  "prod:e350e39f-eaa0-4925-b1e4-bcd405e734a7": 1,
