@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-27 05:28 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-27 05:38 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -12,21 +12,21 @@ Checked 77 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| KXHIGHNY-26DEC27 | 6 | 1.00 | 0.94 | $-0.43 | - |
-| KXHIGHTOKC-26DEC27 | 6 | 1.01 | 0.91 | $-0.45 | - |
-| KXHIGHTATL-26DEC27 | 6 | 1.04 | 0.95 | $-0.56 | - |
-| KXHIGHTMIN-26DEC27 | 6 | 1.04 | 0.96 | $-0.62 | - |
-| KXHIGHCHI-26DEC27 | 6 | 1.02 | 0.92 | $-0.65 | - |
-| KXLOWTMIN-26DEC27 | 6 | 1.03 | 0.80 | $-0.66 | - |
-| KXHIGHMIA-26DEC27 | 6 | 1.02 | 0.95 | $-0.68 | - |
+| KXHIGHTOKC-26DEC27 | 6 | 1.00 | 0.92 | $-0.35 | - |
+| KXHIGHNY-26DEC27 | 6 | 1.01 | 0.94 | $-0.54 | - |
+| KXHIGHTATL-26DEC27 | 6 | 1.04 | 0.96 | $-0.56 | - |
+| KXHIGHMIA-26DEC27 | 6 | 1.01 | 0.94 | $-0.58 | - |
+| KXLOWTOKC-26DEC26 | 6 | 1.06 | 0.99 | $-0.68 | - |
 | KXHIGHTDAL-26DEC27 | 6 | 1.03 | 0.94 | $-0.71 | - |
-| KXLOWTOKC-26DEC26 | 6 | 1.07 | 0.97 | $-0.80 | - |
-| KXLOWTATL-26DEC27 | 6 | 1.06 | 0.94 | $-0.84 | - |
+| KXHIGHTMIN-26DEC27 | 6 | 1.05 | 0.97 | $-0.73 | - |
+| KXHIGHCHI-26DEC27 | 6 | 1.03 | 0.93 | $-0.76 | - |
+| KXHIGHPHIL-26DEC27 | 6 | 1.03 | 0.95 | $-0.82 | - |
+| KXHIGHTBOS-26DEC27 | 6 | 1.04 | 0.93 | $-0.84 | - |
 | KXLOWTMIA-26DEC27 | 6 | 1.03 | 0.75 | $-0.84 | - |
-| KXHIGHTDC-26DEC27 | 6 | 1.04 | 0.87 | $-0.92 | - |
-| KXHIGHTPHX-26DEC27 | 6 | 1.05 | 0.96 | $-0.93 | - |
-| KXHIGHTBOS-26DEC27 | 6 | 1.05 | 0.94 | $-0.94 | - |
+| KXLOWTMIN-26DEC27 | 6 | 1.05 | 0.78 | $-0.87 | - |
+| KXHIGHTDC-26DEC27 | 6 | 1.04 | 0.88 | $-0.93 | - |
 | KXHIGHLAX-26DEC27 | 6 | 1.05 | 0.96 | $-0.98 | - |
+| KXLOWTPHX-26DEC27 | 6 | 1.05 | 0.78 | $-0.99 | - |
 
 ## Today's brackets vs observations
 
@@ -350,8 +350,8 @@ Station KOKC: so far high 55.0°F, low 37.9°F, now 41.0°F at 22:52 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 33° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 34° to 35° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 36° to 37° | 0.02 / 0.04 | 0.98 |  |  |  |
-| 38° to 39° | 0.95 / 0.98 | 0.05 | LEANING | low 37.9° but within 1° of the next bracket down |  |
+| 36° to 37° | 0.01 / 0.02 | 0.99 |  |  |  |
+| 38° to 39° | 0.98 / 0.99 | 0.02 | LEANING | low 37.9° but within 1° of the next bracket down |  |
 | 40° to 41° | 0.00 / 0.01 | 1.00 | DEAD | low already 37.9° |  |
 | 42° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 37.9° |  |
 
@@ -403,8 +403,8 @@ Station KSEA: so far high 50.0°F, low 41.0°F, now 42.1°F at 20:53 local std (
 | 33° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 34° to 35° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 36° to 37° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 38° to 39° | 0.07 / 0.14 | 0.93 |  |  |  |
-| 40° to 41° | 0.88 / 0.94 | 0.12 |  |  |  |
+| 38° to 39° | 0.05 / 0.14 | 0.95 |  |  |  |
+| 40° to 41° | 0.89 / 0.96 | 0.11 |  |  |  |
 | 42° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 41.0° |  |
 
 ### San Francisco (SFO): low on Sat Dec 26
@@ -415,7 +415,7 @@ Station KSFO: so far high 60.1°F, low 51.1°F, now 52.0°F at 20:56 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 44° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 45° to 46° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 47° to 48° | 0.08 / 0.13 | 0.92 |  |  |  |
-| 49° to 50° | 0.88 / 0.92 | 0.12 |  |  |  |
+| 47° to 48° | 0.08 / 0.15 | 0.92 |  |  |  |
+| 49° to 50° | 0.87 / 0.93 | 0.13 |  |  |  |
 | 51° to 52° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 53° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 51.1° |  |
