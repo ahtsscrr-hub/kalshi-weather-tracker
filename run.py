@@ -8,7 +8,7 @@ Each step is isolated so one failing feed never stops the others.
 import sys
 import traceback
 
-from wx import backfill, backtest, kalshi, lag, live, maker, report, strategies, weather
+from wx import backfill, backtest, kalshi, lag, live, maker, nonweather, report, strategies, weather
 
 
 def step(name, fn, *a):
@@ -23,6 +23,7 @@ def step(name, fn, *a):
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "full"
     if mode == "backtest":
+        step("backtest meta", backtest.backfill_meta)
         step("backtest", backtest.collect)
         step("backtest report", backtest.report)
         sys.exit(0)
@@ -37,4 +38,5 @@ if __name__ == "__main__":
         step("maker", maker.update, rows)
     if full:
         step("lag", lag.run)
+        step("nonweather", nonweather.run)
     step("report", report.build)

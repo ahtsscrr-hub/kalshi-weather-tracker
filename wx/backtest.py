@@ -127,7 +127,7 @@ def collect():
                 if pts:
                     rows.append(dict(t=m["ticker"], s=series, c=cat, r=1 if m["result"] == "yes" else 0,
                                      close=end, v=float(m.get("volume_fp") or m.get("volume") or 0),
-                                     st=m.get("strike_type"), p=pts))
+                                     st=m.get("strike_type"), p=pts, **_sched_fields(m)))
             scanned[series] = today.isoformat()
     except StopIteration:
         pass
@@ -135,6 +135,64 @@ def collect():
     write_json("backtest/state.json", state)
     print(f"backtest: {len(rows)} markets added, {BUDGET - bud.left} API calls, "
           f"{sum(1 for v in scanned.values())}/{len(state.get('queue', []))} series scanned")
+
+
+def _ts(v):
+    t = parse_iso(v) if v else None
+    return int(t.timestamp()) if t else None
+
+
+def _sched_fields(m):
+    """When the market was SCHEDULED to close. close_time is the actual close, which for
+    markets that can close early (e.g. "will X happen by Jan 17") moves up to the moment
+    the answer became YES. Measuring "hours before close" from that leaks the answer."""
+    return dict(sched=_ts(m.get("expected_expiration_time")) or _ts(m.get("latest_expiration_time")),
+                early=bool(m.get("can_close_early")), open=_ts(m.get("open_time")))
+
+
+def backfill_meta(budget=4500):
+    """Fetch scheduled-close metadata for markets collected before it was stored."""
+    meta = read_json("backtest/meta.json", default={}) or {}
+    need = defaultdict(set)
+    for r in read_jsonl("backtest/markets.jsonl"):
+        if "sched" not in r and r["t"] not in meta:
+            need[r["s"]].add(r["t"])
+    bud = Budget(budget)
+    got = 0
+    try:
+        for series, tickers in sorted(need.items()):
+            for path in ("/markets", "/historical/markets"):
+                cursor, missing = None, set(tickers) - set(meta)
+                for _ in range(20):
+                    if not missing:
+                        break
+                    params = {"series_ticker": series, "limit": 1000}
+                    if path == "/markets":
+                        params["status"] = "settled"
+                    if cursor:
+                        params["cursor"] = cursor
+                    try:
+                        js = bud.get(KALSHI_API + path, params)
+                    except StopIteration:
+                        raise
+                    except Exception as e:
+                        print("meta", path, series, e)
+                        break
+                    for m in js.get("markets", []) or []:
+                        if m.get("ticker") in missing:
+                            meta[m["ticker"]] = _sched_fields(m)
+                            missing.discard(m["ticker"])
+                            got += 1
+                    cursor = js.get("cursor")
+                    if not cursor:
+                        break
+                for t in missing:
+                    meta.setdefault(t, None) if path == "/historical/markets" else None
+    except StopIteration:
+        pass
+    write_json("backtest/meta.json", meta)
+    left = sum(1 for ts in need.values() for t in ts if t not in meta)
+    print(f"backtest meta: {got} markets filled, {left} still missing, {budget - bud.left} calls")
 
 
 def _num(v):
@@ -208,18 +266,58 @@ def report():
          "(buying NO), after Kalshi's taker fee. A bold flag means that edge is more than two standard errors above zero "
          "with at least 30 samples. Prices from the same market at different hours aren't independent, so treat the "
          "± as optimistic.\n"]
+    meta = read_json("backtest/meta.json", default={}) or {}
+    for m in ms:
+        if "sched" not in m and meta.get(m["t"]):
+            m.update(meta[m["t"]])
     by_cat = defaultdict(list)
     for m in ms:
         by_cat[m["c"]].append(m)
     hdr = ["Price", "Samples", "Avg price", "Won", "Won − price (pts)", "Buy YES edge", "Buy NO edge", ""]
-    L.append("## Summary by category (price 24 hours before close)\n")
+
+    def samples_at(mm, h, anchor):
+        """Price h hours before the anchor, for markets still open at that moment.
+        anchor="sched": the scheduled close, known in advance (no look-ahead).
+        anchor="actual": the actual close; leaks the answer for markets that close early."""
+        out = []
+        for m in mm:
+            ref = m.get("sched") if anchor == "sched" else m["close"]
+            if not ref:
+                continue
+            t = ref - h * 3600
+            if t >= m["close"]:
+                continue  # already closed (resolved early) at that moment: nothing to trade
+            p = _at(m["p"], t)
+            if p and t - p[0] <= 2 * 3600:
+                out.append((p[1], p[2], m["r"]))
+        return out
+
+    with_sched = sum(1 for m in ms if m.get("sched"))
+    early = sum(1 for m in ms if m.get("early"))
+    L.append("## Look-ahead check\n")
+    L.append(f"Kalshi's close time is when a market actually closed. Markets that can close early (\"will X happen by "
+             f"Jan 17?\") close the moment the answer turns YES, so measuring \"24 hours before close\" from the actual "
+             f"close picks a moment when the answer was about to be known. That makes YES look underpriced. The tables "
+             f"below measure from each market's **scheduled** close instead, which a trader knows in advance, and skip "
+             f"markets that had already closed by then. {with_sched} of {len(ms)} markets have a scheduled close on file; "
+             f"{early} of those can close early.\n")
+    comp = []
+    for cat, mm in sorted(by_cat.items(), key=lambda kv: -len(kv[1])):
+        for h in (1, 24):
+            for anchor in ("actual", "sched"):
+                xs = [(b, a, y) for b, a, y in samples_at(mm, h, anchor) if (a + b) / 2 >= 0.95]
+                ys = [(b, a, y) for b, a, y in samples_at(mm, h, anchor) if 0.40 <= (a + b) / 2 < 0.60]
+                if not xs and not ys:
+                    continue
+                f = lambda zs: "-" if not zs else f"{100 * sum(y for *_, y in zs) / len(zs):.1f}% ({len(zs)})"
+                comp.append([cat, f"{h}h", "actual close (old)" if anchor == "actual" else "scheduled close", f(ys), f(xs)])
+    L.append(table(["Category", "Before close", "Measured from", "40-60¢ markets: won", "95¢+ markets: won"], comp)
+             if comp else "_No data._")
+
+    L.append("\n## Summary by category (price 24 hours before scheduled close)\n")
     summ = []
     for cat, mm in sorted(by_cat.items(), key=lambda kv: -len(kv[1])):
-        samples = []
-        for m in mm:
-            p = _at(m["p"], m["close"] - 24 * 3600)
-            if p:
-                samples.append((p[1], p[2], m["r"]))
+        samples = samples_at(mm, 24, "sched")
         if not samples:
             continue
         br = sum(((b + a) / 2 - y) ** 2 for b, a, y in samples) / len(samples)
@@ -229,16 +327,12 @@ def report():
     L.append(table(["Category", "Markets", "Samples at 24h", "Brier score of price", "Long shots (<10¢)"], summ) if summ else "_No data yet._")
 
     for cat, mm in sorted(by_cat.items(), key=lambda kv: -len(kv[1])):
-        L.append(f"\n## {cat} ({len(mm)} markets)\n")
+        L.append(f"\n## {cat} ({len(mm)} markets), measured from scheduled close\n")
         for h in CHECKPOINTS:
-            samples = []
-            for m in mm:
-                p = _at(m["p"], m["close"] - h * 3600)
-                if p:
-                    samples.append((p[1], p[2], m["r"]))
+            samples = samples_at(mm, h, "sched")
             if len(samples) < 20:
                 continue
-            L.append(f"**{h} hour{'s' if h > 1 else ''} before close** ({len(samples)} markets)\n")
+            L.append(f"**{h} hour{'s' if h > 1 else ''} before scheduled close** ({len(samples)} markets)\n")
             L.append(table(hdr, calib_table(samples)))
             L.append("")
 
