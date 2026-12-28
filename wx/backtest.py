@@ -131,10 +131,20 @@ def collect():
             scanned[series] = today.isoformat()
     except StopIteration:
         pass
-    append_jsonl("backtest/markets.jsonl", rows)
+    append_jsonl(f"backtest/markets-{now_utc():%Y-%m}.jsonl", rows)
     write_json("backtest/state.json", state)
     print(f"backtest: {len(rows)} markets added, {BUDGET - bud.left} API calls, "
           f"{sum(1 for v in scanned.values())}/{len(state.get('queue', []))} series scanned")
+
+
+def _all_rows():
+    """markets.jsonl (Dec 2026, frozen) plus monthly markets-YYYY-MM.jsonl files."""
+    d = os.path.join(ROOT, "data", "backtest")
+    rows = []
+    for name in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if name.startswith("markets") and name.endswith(".jsonl"):
+            rows.extend(read_jsonl(f"backtest/{name}"))
+    return rows
 
 
 def _ts(v):
@@ -154,7 +164,7 @@ def backfill_meta(budget=4500):
     """Fetch scheduled-close metadata for markets collected before it was stored."""
     meta = read_json("backtest/meta.json", default={}) or {}
     need = defaultdict(set)
-    for r in read_jsonl("backtest/markets.jsonl"):
+    for r in _all_rows():
         if "sched" not in r and r["t"] not in meta:
             need[r["s"]].add(r["t"])
     bud = Budget(budget)
@@ -237,7 +247,10 @@ def calib_table(samples):
         mid = sum((a + b) / 2 for b, a, _ in xs) / n
         ask = sum(a for _, a, _ in xs) / n
         bid = sum(b for b, _, _ in xs) / n
-        se = math.sqrt(max(rate * (1 - rate), 1e-4) / n)
+        # Laplace-smoothed rate for the error bar: with 0 losses in n, the true loss rate
+        # could still be around 1/n, which matters when the edge is a fraction of a cent
+        pa = (sum(y for _, _, y in xs) + 1) / (n + 2)
+        se = math.sqrt(pa * (1 - pa) / n)
         yes_edge = rate - ask - kalshi_fee(ask, 100) / 100
         no_edge = (1 - rate) - (1 - bid) - kalshi_fee(1 - bid, 100) / 100
         best = max(yes_edge, no_edge)
@@ -251,7 +264,7 @@ def calib_table(samples):
 
 def report():
     from .report import table
-    rows = read_jsonl("backtest/markets.jsonl")
+    rows = _all_rows()
     seen, ms = set(), []
     for r in rows:
         if r["t"] not in seen:
@@ -264,8 +277,9 @@ def report():
          "\"Won\" is how often those markets actually resolved YES. If the market were perfectly calibrated, Won would "
          "equal Price. The last columns are the profit per contract from buying at the ask (YES) or selling at the bid "
          "(buying NO), after Kalshi's taker fee. A bold flag means that edge is more than two standard errors above zero "
-         "with at least 30 samples. Prices from the same market at different hours aren't independent, so treat the "
-         "± as optimistic.\n"]
+         "with at least 30 samples. The ± uses a smoothed win rate, so a perfect record in a few hundred samples still "
+         "allows for the occasional loss. Brackets of the same event move together (one surprise moves all of them), so "
+         "even the ± is optimistic.\n"]
     meta = read_json("backtest/meta.json", default={}) or {}
     for m in ms:
         if "sched" not in m and meta.get(m["t"]):
