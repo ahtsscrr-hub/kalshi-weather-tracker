@@ -938,6 +938,11 @@
   "status": "expired",
   "ts": "2026-12-28T03:01:41Z"
  },
+ "blend_maker|KXHIGHNY-26DEC28|D0_morning|KXHIGHNY-26DEC28-T48": {
+  "ask_seen": 0.36,
+  "status": "filled",
+  "ts": "2026-12-28T12:02:01Z"
+ },
  "blend_maker|KXHIGHPHIL-26DEC12|D-1_evening|KXHIGHPHIL-26DEC12-B48.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
