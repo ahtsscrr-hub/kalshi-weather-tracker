@@ -1835,9 +1835,9 @@
  },
  "ATL|2026-12-27": {
   "high": 44,
-  "issued": "2026-12-28T01:39:00+00:00",
+  "issued": "2026-12-28T09:25:00+00:00",
   "low": 38,
-  "prelim": true,
+  "prelim": false,
   "src": "nws_cli"
  },
  "AUS|2026-01-01": {
@@ -40452,6 +40452,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "SEA|2026-12-27": {
+  "high": 51,
+  "issued": "2026-12-28T09:29:00+00:00",
+  "low": 41,
+  "prelim": false,
+  "src": "nws_cli"
+ },
  "SFO|2026-01-01": {
   "high": 60,
   "low": 51,
@@ -44894,6 +44901,7 @@
  "prod:a7b28932-9efd-4b80-a8f1-2638b0c69f19": 1,
  "prod:a7cb2a64-0625-435b-a53b-8fe66b1c42e8": 1,
  "prod:a8ad3a57-7fc7-4458-9e7d-fb5b014fcb08": 1,
+ "prod:a9163a22-24a3-439b-82e9-737d8e9933f4": 1,
  "prod:a92b2002-dad5-4dc8-9407-73f7e55bd411": 1,
  "prod:a9610244-6853-48d3-82f7-05ee8a45f38c": 1,
  "prod:a988e792-d9cc-49dd-97bc-ee4f544a0f62": 1,
@@ -45035,6 +45043,7 @@
  "prod:cd868422-85d5-47e6-abf3-2c2312c11b06": 1,
  "prod:cd9db628-682b-423b-879d-ca20f0579927": 1,
  "prod:cdb7d3af-e230-438c-8e1a-f2f1211da0a7": 1,
+ "prod:cdd21ccf-a1c1-4a93-bdbe-f7cf2d4a20b1": 1,
  "prod:cdf35c87-010a-4013-8d63-776f95753f47": 1,
  "prod:cdfec7e3-3cd0-47e4-a6d4-bd75065c257f": 1,
  "prod:ce14eb75-3f8b-4e60-a994-21357f23bb0b": 1,
