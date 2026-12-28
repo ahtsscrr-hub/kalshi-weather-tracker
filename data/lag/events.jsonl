@@ -10686,3 +10686,6 @@
 {"city":"CHI","delta":1.1,"event":"KXHIGHCHI-26DEC28","kind":"high","kind_of_news":"new_high","moves":{"-60":0.02,"15":0.11,"180":0.25,"60":0.12},"source":"metar","target":"2026-12-28","ts":"2026-12-28T14:55:53Z"}
 {"city":"AUS","delta":9.0,"event":"KXHIGHAUS-26DEC28","kind":"high","kind_of_news":"new_high","moves":{"-60":0.06,"15":0.0,"180":-0.03,"60":-0.03},"source":"metar","target":"2026-12-28","ts":"2026-12-28T14:55:53Z"}
 {"city":"HOU","delta":4.2,"event":"KXHIGHTHOU-26DEC28","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.03,"15":0.01,"180":-0.2,"60":0.07},"source":"metar","target":"2026-12-28","ts":"2026-12-28T14:55:53Z"}
+{"city":"SAT","delta":1.0,"event":"KXLOWTSATX-26DEC28","kind":"low","kind_of_news":"forecast","moves":{"-60":0.0,"15":0.0,"180":0.0,"60":0.0},"source":"nws_grid","target":"2026-12-28","ts":"2026-12-28T15:46:49Z"}
+{"city":"EWR","delta":-4.0,"event":"KXHIGHTEWR-26DEC28","kind":"high","kind_of_news":"forecast","moves":{"-60":-0.01,"15":-0.07,"180":-0.03,"60":-0.05},"source":"nws_grid","target":"2026-12-28","ts":"2026-12-28T15:46:49Z"}
+{"city":"EWR","delta":1.0,"event":"KXLOWTEWR-26DEC28","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.12,"15":0.06,"180":0.04,"60":0.07},"source":"nws_grid","target":"2026-12-28","ts":"2026-12-28T15:46:49Z"}
