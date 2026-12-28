@@ -1800,6 +1800,11 @@
   "status": "expired",
   "ts": "2026-12-27T18:00:53Z"
  },
+ "blend_maker|KXHIGHTEWR-26DEC28|D-1_evening|KXHIGHTEWR-26DEC28-T48": {
+  "ask_seen": 0.17,
+  "status": "filled",
+  "ts": "2026-12-28T02:56:44Z"
+ },
  "blend_maker|KXHIGHTHOU-26DEC12|D-1_evening|KXHIGHTHOU-26DEC12-B77.5": {
   "ask_seen": 0.54,
   "status": "filled",
