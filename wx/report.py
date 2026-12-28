@@ -11,7 +11,7 @@ from .util import ROOT, now_utc, read_json, read_jsonl, write_json
 
 ORDER = ["market_favorite", "market_safe_no", "market_safe_no_97", "longshot_no", "nws_edge", "blend_edge", "blend_obs_edge", "blend_safe_no",
          "blend_maker", "calib_edge", "fade_nws_edge", "fade_blend_edge", "live_dead_no", "live_likely_yes", "ladder_arb",
-         "fav95_nonweather"]
+         "fav95_nonweather", "gas_longshot_yes"]
 DESCR = {
     "market_favorite": "Buy YES on the bucket the market likes most (baseline: trust the crowd).",
     "market_safe_no": "Buy NO on every bucket priced 90-97c, no model (baseline for high-probability bets).",
@@ -26,6 +26,7 @@ DESCR = {
     "fade_nws_edge": "Take the opposite side of every nws_edge bet, at the ask.",
     "fade_blend_edge": "Take the opposite side of every blend_edge bet, at the ask.",
     "fav95_nonweather": "Outside weather: in Companies, Elections and Financials markets scheduled to close within 24 hours, buy whichever side is offered at 95-99c (backtest idea). By-category results are in the \"Net by city\" table.",
+    "gas_longshot_yes": "Outside weather: buy YES on AAA gas-price brackets priced 5-20c (midpoint) 18-30 hours before their scheduled close (backtest lead from Dec 28).",
     "ladder_arb": "Buy YES on every bracket (or NO on every bracket) of a city/day when the whole set costs less than it's guaranteed to pay, after fees.",
     "live_dead_no": "Live: buy NO on a bracket the observed high/low has already passed (or YES on one already won), whenever it's under 99c.",
     "live_likely_yes": "Live: after the afternoon peak (or morning low) looks done, buy YES on the bracket holding it if it's 90c or less.",
