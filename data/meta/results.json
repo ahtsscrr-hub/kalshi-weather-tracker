@@ -162268,5 +162268,26 @@
   "volume": 7823.82,
   "yes_ask": 1.0,
   "yes_bid": 0.0
+ },
+ "KXUSDMXN15M-26DEC280300-30": {
+  "cap": null,
+  "close_time": "2026-12-28T08:00:00Z",
+  "event": "KXUSDMXN15M-26DEC280300",
+  "expiration_value": "19.91540",
+  "floor": 19.94686,
+  "last": 0.01,
+  "no_ask": 1.0,
+  "no_bid": 0.0,
+  "oi": 1870.8,
+  "result": "no",
+  "series": "KXUSDMXN15M",
+  "status": "finalized",
+  "strike_type": "greater_or_equal",
+  "sub": "Target price: 19.94686",
+  "ticker": "KXUSDMXN15M-26DEC280300-30",
+  "ts": "2026-12-28T08:27:00Z",
+  "volume": 2764.92,
+  "yes_ask": 1.0,
+  "yes_bid": 0.0
  }
 }
