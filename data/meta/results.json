@@ -162248,6 +162248,27 @@
   "yes_ask": 1.0,
   "yes_bid": 0.0
  },
+ "KXUSDJPY15M-26DEC280330-30": {
+  "cap": null,
+  "close_time": "2026-12-28T08:30:00Z",
+  "event": "KXUSDJPY15M-26DEC280330",
+  "expiration_value": "162.857",
+  "floor": 162.783,
+  "last": 0.99,
+  "no_ask": 1.0,
+  "no_bid": 0.0,
+  "oi": 2335.73,
+  "result": "yes",
+  "series": "KXUSDJPY15M",
+  "status": "finalized",
+  "strike_type": "greater_or_equal",
+  "sub": "Target price: 162.783",
+  "ticker": "KXUSDJPY15M-26DEC280330-30",
+  "ts": "2026-12-28T08:58:20Z",
+  "volume": 4548.79,
+  "yes_ask": 1.0,
+  "yes_bid": 0.0
+ },
  "KXUSDMXN15M-26DEC280000-30": {
   "cap": null,
   "close_time": "2026-12-28T05:00:00Z",
