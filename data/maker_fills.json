@@ -2670,6 +2670,11 @@
   "status": "expired",
   "ts": "2026-12-29T13:35:30Z"
  },
+ "blend_maker|KXHIGHTNOLA-26DEC30|D-1_evening|KXHIGHTNOLA-26DEC30-B58.5": {
+  "ask_seen": 0.36,
+  "status": "filled",
+  "ts": "2026-12-29T22:16:44Z"
+ },
  "blend_maker|KXHIGHTOKC-26DEC12|D-1_evening|KXHIGHTOKC-26DEC12-B56.5": {
   "ask_seen": 0.48,
   "status": "filled",
