@@ -1364,6 +1364,10 @@
   "status": "expired",
   "ts": "2026-12-29T13:17:54Z"
  },
+ "blend_maker|KXHIGHTATL-26DEC30|D-1_evening|KXHIGHTATL-26DEC30-B52.5": {
+  "status": "expired",
+  "ts": "2026-12-29T21:36:46Z"
+ },
  "blend_maker|KXHIGHTBOS-26DEC12|D-1_evening|KXHIGHTBOS-26DEC12-B48.5": {
   "ask_seen": 0.23,
   "status": "filled",
@@ -3955,6 +3959,10 @@
   "status": "expired",
   "ts": "2026-12-29T12:35:26Z"
  },
+ "blend_maker|KXHIGHTTTN-26DEC30|D-1_evening|KXHIGHTTTN-26DEC30-B43.5": {
+  "status": "expired",
+  "ts": "2026-12-29T21:36:46Z"
+ },
  "blend_maker|KXLOWTATL-26DEC12|D-1_evening|KXLOWTATL-26DEC12-B35.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
@@ -4110,6 +4118,10 @@
  "blend_maker|KXLOWTATL-26DEC29|D0_morning|KXLOWTATL-26DEC29-B31.5": {
   "status": "expired",
   "ts": "2026-12-29T12:44:22Z"
+ },
+ "blend_maker|KXLOWTATL-26DEC30|D-1_evening|KXLOWTATL-26DEC30-B32.5": {
+  "status": "expired",
+  "ts": "2026-12-29T21:39:48Z"
  },
  "blend_maker|KXLOWTAUS-26DEC12|D-1_evening|KXLOWTAUS-26DEC12-B47.5": {
   "status": "expired",
@@ -4389,6 +4401,10 @@
  "blend_maker|KXLOWTBOS-26DEC29|D0_morning|KXLOWTBOS-26DEC29-B36.5": {
   "status": "expired",
   "ts": "2026-12-29T12:42:24Z"
+ },
+ "blend_maker|KXLOWTBOS-26DEC30|D-1_evening|KXLOWTBOS-26DEC30-B31.5": {
+  "status": "expired",
+  "ts": "2026-12-29T21:36:46Z"
  },
  "blend_maker|KXLOWTCHI-26DEC12|D-1_evening|KXLOWTCHI-26DEC12-B38.5": {
   "ask_seen": 0.44,
@@ -5138,6 +5154,10 @@
   "status": "expired",
   "ts": "2026-12-29T12:34:26Z"
  },
+ "blend_maker|KXLOWTEWR-26DEC30|D-1_evening|KXLOWTEWR-26DEC30-B32.5": {
+  "status": "expired",
+  "ts": "2026-12-29T21:32:44Z"
+ },
  "blend_maker|KXLOWTHOU-26DEC12|D-1_evening|KXLOWTHOU-26DEC12-B60.5": {
   "ask_seen": 0.53,
   "status": "filled",
@@ -5755,6 +5775,10 @@
   "ask_seen": 0.43,
   "status": "filled",
   "ts": "2026-12-29T12:06:52Z"
+ },
+ "blend_maker|KXLOWTMIA-26DEC30|D-1_evening|KXLOWTMIA-26DEC30-T53": {
+  "status": "expired",
+  "ts": "2026-12-29T21:32:44Z"
  },
  "blend_maker|KXLOWTMIN-26DEC12|D-1_evening|KXLOWTMIN-26DEC12-B25.5": {
   "ask_seen": 0.6,
