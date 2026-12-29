@@ -41,6 +41,27 @@
   "yes_ask": 1.0,
   "yes_bid": 0.0
  },
+ "KXEURUSD15M-26DEC290545-30": {
+  "cap": null,
+  "close_time": "2026-12-29T10:45:00Z",
+  "event": "KXEURUSD15M-26DEC290545",
+  "expiration_value": "1.06743",
+  "floor": 1.0679,
+  "last": 0.01,
+  "no_ask": 1.0,
+  "no_bid": 0.0,
+  "oi": 3612.14,
+  "result": "no",
+  "series": "KXEURUSD15M",
+  "status": "finalized",
+  "strike_type": "greater_or_equal",
+  "sub": "Target price: 1.06790",
+  "ticker": "KXEURUSD15M-26DEC290545-30",
+  "ts": "2026-12-29T11:11:57Z",
+  "volume": 5200.78,
+  "yes_ask": 1.0,
+  "yes_bid": 0.0
+ },
  "KXGBPUSDAD-26DEC28-1.2750": {
   "cap": null,
   "close_time": "2026-12-28T22:00:00Z",
