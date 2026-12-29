@@ -3702,8 +3702,8 @@
   "src": "nws_cli"
  },
  "AUS|2026-12-29": {
-  "high": 43,
-  "issued": "2026-12-29T13:32:00+00:00",
+  "high": 58,
+  "issued": "2026-12-29T23:02:00+00:00",
   "low": 27,
   "prelim": true,
   "src": "nws_cli"
@@ -25909,6 +25909,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "MSY|2026-12-29": {
+  "high": 62,
+  "issued": "2026-12-29T22:50:00+00:00",
+  "low": 36,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "NYC|2026-01-01": {
   "high": 36,
   "low": 22,
@@ -29615,7 +29622,7 @@
  },
  "OKC|2026-12-29": {
   "high": 57,
-  "issued": "2026-12-29T22:19:00+00:00",
+  "issued": "2026-12-29T23:11:00+00:00",
   "low": 25,
   "prelim": true,
   "src": "nws_cli"
@@ -37009,8 +37016,8 @@
   "src": "nws_cli"
  },
  "SAT|2026-12-29": {
-  "high": 45,
-  "issued": "2026-12-29T13:32:00+00:00",
+  "high": 60,
+  "issued": "2026-12-29T23:02:00+00:00",
   "low": 33,
   "prelim": true,
   "src": "nws_cli"
@@ -45354,6 +45361,7 @@
  "prod:c6f3ed69-37ef-47fd-8d06-5c552d131d63": 1,
  "prod:c7040f44-eaeb-4572-9c93-c66739ce3a5a": 1,
  "prod:c7122f46-90df-49e5-a80a-d815043ddea9": 1,
+ "prod:c719dc56-f86e-4606-a172-0d220e859bd0": 1,
  "prod:c72f5fcd-cb97-425c-81ca-6a74a49092cf": 1,
  "prod:c7896a1a-48d8-4b0c-919a-6302bd77f693": 1,
  "prod:c7a83b65-0309-40f2-806c-3513a65119ca": 1,
@@ -45366,6 +45374,7 @@
  "prod:c8da3e5e-e7e2-46bc-8fdf-a6bfbf07812c": 1,
  "prod:c90260e9-4b61-41b5-b6e2-56c64e622ee6": 1,
  "prod:c91b9ea4-faf5-42e7-81e0-e30ca7b56f95": 1,
+ "prod:c926e5c5-925a-4aad-8059-2dfc3910ee0e": 1,
  "prod:c94dd9ff-7e2b-4b03-9853-c11f25c11711": 1,
  "prod:c9c865f9-61ff-4583-9697-1262810fdee9": 1,
  "prod:ca070828-2eca-45a8-8028-1cc0b36b4e14": 1,
@@ -45457,6 +45466,7 @@
  "prod:dd080814-ed1a-479a-a653-0ebc9a8cc70c": 1,
  "prod:dd0b79aa-68f2-49b4-8c0d-ae11b2014632": 1,
  "prod:de924018-c3c4-4b66-beb8-d4015bd1cf20": 1,
+ "prod:deac5e8c-6e8e-4c94-b260-2dda4a4979b1": 1,
  "prod:deae54b0-b6cd-4d4f-8e40-bbabd466e24f": 1,
  "prod:ded7cc2a-0632-4cbe-866e-16d8521d39e0": 1,
  "prod:df270869-9d80-441b-933c-cb9c3a4f9de0": 1,
@@ -45489,6 +45499,7 @@
  "prod:e4989285-5949-49c2-9ec5-55aaea4b2aa5": 1,
  "prod:e4b00d38-cee2-4167-a445-56e0415b9dae": 1,
  "prod:e4c3941f-e168-4a44-b0ed-d706088cbd46": 1,
+ "prod:e50438eb-d60b-4e72-ae36-9e3e524a02aa": 1,
  "prod:e5125d71-de16-4d45-befe-7377e26d5b9e": 1,
  "prod:e52351c9-e4d8-4605-bba1-ee0f86651f54": 1,
  "prod:e55c0b16-1f66-407a-8d81-4c3a2139d8a1": 1,
