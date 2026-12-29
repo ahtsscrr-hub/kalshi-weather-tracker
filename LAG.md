@@ -1,5 +1,5 @@
 # Do weather prices lag the news?
-_Updated 2026-12-29 18:11 UTC from 11309 news events._
+_Updated 2026-12-29 18:51 UTC from 11312 news events._
 
 Each row is a kind of news: a forecast changing by 1°F or more, or a station reading setting a new high/low for the day. Numbers are how far the market's implied temperature moved in the news's direction, in °F, measured from 5 minutes before the tracker saw the news. "Before" is the move in the hour before (the market already knew). If "+15 min" is close to "+3 h", the market reacts fast. If the move keeps growing after 15 minutes, there's a lag a bot could trade.
 
@@ -12,6 +12,6 @@ Each row is a kind of news: a forecast changing by 1°F or more, or a station re
 | forecast | nws_hourly | 1067 | 1.4° | +0.01° | -0.00° | +0.00° | +0.03° | - |
 | new low | metar | 1064 | 1.8° | +0.14° | +0.14° | +0.22° | +0.27° | 53% |
 | forecast | om_ecmwf | 1056 | 1.6° | +0.02° | +0.01° | +0.02° | +0.03° | - |
-| forecast | om_nbm | 423 | 1.6° | +0.01° | -0.00° | -0.01° | -0.06° | 4% |
+| forecast | om_nbm | 426 | 1.6° | +0.01° | -0.00° | -0.01° | -0.07° | 4% |
 
 Caveat: forecasts are checked every 30 minutes, so "when the tracker saw it" can be up to 30 minutes after the model actually published. That's still the right clock for a bot running on this setup.
