@@ -11190,3 +11190,10 @@
 {"city":"PHX","delta":-1.1,"event":"KXLOWTPHX-26DEC29","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.02,"15":-0.03,"180":-0.1,"60":-0.08},"source":"om_hrrr","target":"2026-12-29","ts":"2026-12-29T10:08:36Z"}
 {"city":"LAS","delta":1.0,"event":"KXHIGHTLV-26DEC29","kind":"high","kind_of_news":"forecast","moves":{"-60":0.01,"15":0.01,"180":-0.06,"60":0.03},"source":"om_hrrr","target":"2026-12-29","ts":"2026-12-29T10:08:36Z"}
 {"city":"BOS","delta":-1.1,"event":"KXLOWTBOS-26DEC29","kind":"low","kind_of_news":"new_low","moves":{"-60":0.03,"15":-0.0,"180":0.2,"60":0.05},"source":"metar","target":"2026-12-29","ts":"2026-12-29T10:33:34Z"}
+{"city":"SDF","delta":-1.0,"event":"KXHIGHTSDF-26DEC29","kind":"high","kind_of_news":"forecast","moves":{"-60":0.06,"15":0.1,"180":0.41,"60":0.67},"source":"nws_grid","target":"2026-12-29","ts":"2026-12-29T10:40:10Z"}
+{"city":"LAX","delta":-3.1,"event":"KXLOWTLAX-26DEC29","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.04,"15":0.16,"180":0.7,"60":0.12},"source":"metar","target":"2026-12-29","ts":"2026-12-29T10:40:10Z"}
+{"city":"OKC","delta":-1.9,"event":"KXLOWTOKC-26DEC29","kind":"low","kind_of_news":"new_low","moves":{"-60":0.07,"15":0.08,"180":-0.48,"60":0.14},"source":"metar","target":"2026-12-29","ts":"2026-12-29T10:55:03Z"}
+{"city":"AUS","delta":-2.9,"event":"KXLOWTAUS-26DEC29","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.99,"15":0.85,"180":3.09,"60":0.83},"source":"metar","target":"2026-12-29","ts":"2026-12-29T10:57:03Z"}
+{"city":"DEN","delta":1.9,"event":"KXHIGHDEN-26DEC29","kind":"high","kind_of_news":"new_high","moves":{"-60":0.12,"15":-0.03,"180":-0.04,"60":0.01},"source":"metar","target":"2026-12-29","ts":"2026-12-29T10:57:03Z"}
+{"city":"HOU","delta":-1.1,"event":"KXLOWTHOU-26DEC29","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.07,"15":-0.11,"180":-0.95,"60":-0.15},"source":"metar","target":"2026-12-29","ts":"2026-12-29T10:57:03Z"}
+{"city":"LAS","delta":-2.0,"event":"KXLOWTLV-26DEC29","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.06,"15":0.29,"180":0.68,"60":0.43},"source":"metar","target":"2026-12-29","ts":"2026-12-29T10:59:03Z"}
