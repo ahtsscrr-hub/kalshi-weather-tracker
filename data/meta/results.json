@@ -174092,6 +174092,27 @@
   "yes_ask": 1.0,
   "yes_bid": 0.0
  },
+ "KXNASDAQDUD-26DEC28H1600-T28003.51": {
+  "cap": null,
+  "close_time": "2026-12-28T21:00:00Z",
+  "event": "KXNASDAQDUD-26DEC28H1600",
+  "expiration_value": "No",
+  "floor": 28003.51,
+  "last": 0.03,
+  "no_ask": 1.0,
+  "no_bid": 0.0,
+  "oi": 2266.64,
+  "result": "no",
+  "series": "KXNASDAQDUD",
+  "status": "finalized",
+  "strike_type": "greater",
+  "sub": "Above 28003.51",
+  "ticker": "KXNASDAQDUD-26DEC28H1600-T28003.51",
+  "ts": "2026-12-29T01:45:06Z",
+  "volume": 3284.89,
+  "yes_ask": 1.0,
+  "yes_bid": 0.0
+ },
  "KXNZDUSDAD-26DEC28-0.5390": {
   "cap": null,
   "close_time": "2026-12-28T22:00:00Z",
