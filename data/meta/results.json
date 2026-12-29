@@ -174344,6 +174344,27 @@
   "yes_ask": 1.0,
   "yes_bid": 0.0
  },
+ "KXUSDCAD15M-26DEC290000-30": {
+  "cap": null,
+  "close_time": "2026-12-29T05:00:00Z",
+  "event": "KXUSDCAD15M-26DEC290000",
+  "expiration_value": "1.43625",
+  "floor": 1.43596,
+  "last": 0.99,
+  "no_ask": 1.0,
+  "no_bid": 0.0,
+  "oi": 6018.24,
+  "result": "yes",
+  "series": "KXUSDCAD15M",
+  "status": "finalized",
+  "strike_type": "greater_or_equal",
+  "sub": "Target price: 1.43596",
+  "ticker": "KXUSDCAD15M-26DEC290000-30",
+  "ts": "2026-12-29T05:25:22Z",
+  "volume": 8127.13,
+  "yes_ask": 1.0,
+  "yes_bid": 0.0
+ },
  "KXUSDCHFAD-26DEC28-0.8630": {
   "cap": null,
   "close_time": "2026-12-28T22:00:00Z",
