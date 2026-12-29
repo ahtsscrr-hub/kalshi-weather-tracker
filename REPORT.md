@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-29 23:35 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-29 23:45 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `fav95_nonweather`**, $5.53 on $3,374.47 put in across 347 settled bets (+0.2% ± 1%), not yet distinguishable from breaking even. Outside weather: in Companies, Elections and Financials markets scheduled to close within 24 hours, buy whichever side is offered at 95-99c (backtest idea). By-category results are in the "Net by city" table.
 
@@ -101,7 +101,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_edge` | 1750 | $5,406.20 | $215.45 | $407.15 (1641 bets) | 32% | 25% | 60% | 11.5% |
 | `blend_obs_edge` | 1718 | $5,384.40 | $214.75 | $407.75 (1609 bets) | 33% | 25% | 58% | 11.6% |
 | `blend_safe_no` | 70 | $612.10 | $4.67 | $23.85 (57 bets) | 88% | 79% | 98% | 4.7% |
-| `blend_maker` | 820 | $2,601.10 | $30.58 | -$280.05 | 32% | 27% | 65% | -9.6% |
+| `blend_maker` | 821 | $2,603.10 | $30.61 | -$280.15 | 32% | 27% | 65% | -9.6% |
 | `calib_edge` | 1470 | $3,927.20 | $166.97 | $278.00 | 28% | 22% | 40% | 11.3% |
 | `fade_nws_edge` | 1463 | $9,948.30 | $192.72 | $417.75 | 69% | 69% | 27% | 6.1% |
 | `fade_blend_edge` | 1477 | $10,459.30 | $181.12 | $387.05 | 72% | 72% | 39% | 5.4% |
@@ -111,7 +111,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `fav95_nonweather` | 355 | $3,443.20 | $9.26 | $119.90 | 97% | 97% | - | 3.8% |
 | `gas_longshot_yes` | 12 | $12.20 | $0.83 | $5.55 | 11% | - | - | 52.3% |
 
-Maker orders: 1722 placed, 820 filled, 890 expired unfilled, 12 still resting (fill rate 48% of decided orders).
+Maker orders: 1722 placed, 821 filled, 890 expired unfilled, 11 still resting (fill rate 48% of decided orders).
 
 ## Bias correction by station
 
@@ -323,7 +323,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 19 | 2026-12-29 | 78383 |
+| kalshi | 19 | 2026-12-29 | 78865 |
 | forecasts | 19 | 2026-12-29 | 6840 |
 | obs | 19 | 2026-12-29 | 649 |
 
