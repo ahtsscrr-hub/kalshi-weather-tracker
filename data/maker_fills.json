@@ -7717,5 +7717,10 @@
  "blend_maker|KXLOWTTTN-26DEC29|D0_morning|KXLOWTTTN-26DEC29-B38.5": {
   "status": "expired",
   "ts": "2026-12-29T18:11:45Z"
+ },
+ "blend_maker|KXLOWTTTN-26DEC30|D-1_evening|KXLOWTTTN-26DEC30-B29.5": {
+  "ask_seen": 0.54,
+  "status": "filled",
+  "ts": "2026-12-30T02:24:14Z"
  }
 }
