@@ -701,6 +701,19 @@
   ],
   "title": "San Francisco High Temperature Daily"
  },
+ "KXHIGHTTPA": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Highest temperature in Tampa"
+ },
  "KXHIGHTTTN": {
   "fee_multiplier": 1,
   "fee_type": "quadratic",
@@ -739,6 +752,19 @@
    }
   ],
   "title": "Daily high temp Hong Kong"
+ },
+ "KXHIGHTWPB": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Highest temperature in West Palm Beach"
  },
  "KXHIGHTWSSS": {
   "fee_multiplier": 1,
@@ -1606,6 +1632,19 @@
   ],
   "title": "Lowest Temperature San Francisco"
  },
+ "KXLOWTTPA": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest temperature in Tampa"
+ },
  "KXLOWTTTN": {
   "fee_multiplier": 1,
   "fee_type": "quadratic",
@@ -1644,6 +1683,19 @@
    }
   ],
   "title": "Daily low temp Hong Kong"
+ },
+ "KXLOWTWPB": {
+  "fee_multiplier": 1,
+  "fee_type": "quadratic",
+  "frequency": "daily",
+  "mapped": false,
+  "settlement_sources": [
+   {
+    "name": "The Weather Company",
+    "url": "https://weather.com/kalshi"
+   }
+  ],
+  "title": "Lowest temperature in West Palm Beach"
  },
  "KXLOWTWSSS": {
   "fee_multiplier": 1,
@@ -1697,5 +1749,5 @@
   ],
   "title": "Daily low temp Shanghai"
  },
- "_refreshed": "2026-12-29"
+ "_refreshed": "2026-12-30"
 }
