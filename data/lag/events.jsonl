@@ -12038,3 +12038,4 @@
 {"city":"MSY","delta":1.1,"event":"KXHIGHTNOLA-26DEC30","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.09,"15":0.07,"180":0.87,"60":0.1},"source":"metar","target":"2026-12-30","ts":"2026-12-30T14:58:00Z"}
 {"city":"DEN","delta":3.9,"event":"KXHIGHDEN-26DEC30","kind":"high","kind_of_news":"new_high","moves":{"-60":0.12,"15":0.24,"180":0.5,"60":0.28},"source":"metar","target":"2026-12-30","ts":"2026-12-30T14:58:00Z"}
 {"city":"HOU","delta":3.1,"event":"KXHIGHTHOU-26DEC30","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.06,"15":0.04,"180":-0.09,"60":-0.02},"source":"metar","target":"2026-12-30","ts":"2026-12-30T14:58:00Z"}
+{"city":"TTN","delta":1.1,"event":"KXHIGHTTTN-26DEC30","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.23,"15":0.12,"180":0.44,"60":0.17},"source":"metar","target":"2026-12-30","ts":"2026-12-30T15:14:29Z"}
