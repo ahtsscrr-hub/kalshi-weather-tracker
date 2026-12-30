@@ -162,6 +162,7 @@
  "KXHIGHCRKSI-26DEC28": "If the maximum temperature recorded at Seoul (RKSI) for Dec 28, 2026 is less than -1\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHCRKSI-26DEC29": "If the maximum temperature recorded at Seoul (RKSI) for Dec 29, 2026 is less than -1\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHCRKSI-26DEC30": "If the maximum temperature recorded at Seoul (RKSI) for Dec 30, 2026 is less than 1\u00b0C according to The Weather Company, then the market resolves to Yes.",
+ "KXHIGHCRKSI-26DEC31": "If the maximum temperature recorded at Seoul (RKSI) for Dec 31, 2026 is less than 0\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHCSBGR-26DEC17": "If the maximum temperature recorded at S\u00e3o Paulo (SBGR) for Dec 17, 2026 is less than 20\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHCSBGR-26DEC18": "If the maximum temperature recorded at S\u00e3o Paulo (SBGR) for Dec 18, 2026 is less than 24\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHCSBGR-26DEC19": "If the maximum temperature recorded at S\u00e3o Paulo (SBGR) for Dec 19, 2026 is less than 24\u00b0C according to The Weather Company, then the market resolves to Yes.",
