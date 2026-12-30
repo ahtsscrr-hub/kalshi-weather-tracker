@@ -1,18 +1,18 @@
 # Kalshi price-accuracy backtest
-_Updated 2026-12-29 22:13 UTC from 84967 settled markets (last 90 days, at least 100 contracts traded), using Kalshi's hourly bid/ask history._
+_Updated 2026-12-30 01:53 UTC from 85635 settled markets (last 90 days, at least 100 contracts traded), using Kalshi's hourly bid/ask history._
 
 How to read it: each row groups moments when a market's midpoint was in that price range. "Won" is how often those markets actually resolved YES. If the market were perfectly calibrated, Won would equal Price. The last columns are the profit per contract from buying at the ask (YES) or selling at the bid (buying NO), after Kalshi's taker fee. A bold flag means that edge is more than two standard errors above zero with at least 30 samples. The ± uses a smoothed win rate, so a perfect record in a few hundred samples still allows for the occasional loss. Brackets of the same event move together (one surprise moves all of them), so even the ± is optimistic.
 
 ## Look-ahead check
 
-Kalshi's close time is when a market actually closed. Markets that can close early ("will X happen by Jan 17?") close the moment the answer turns YES, so measuring "24 hours before close" from the actual close picks a moment when the answer was about to be known. That makes YES look underpriced. The tables below measure from each market's **scheduled** close instead, which a trader knows in advance, and skip markets that had already closed by then. 84902 of 84967 markets have a scheduled close on file; 84309 of those can close early.
+Kalshi's close time is when a market actually closed. Markets that can close early ("will X happen by Jan 17?") close the moment the answer turns YES, so measuring "24 hours before close" from the actual close picks a moment when the answer was about to be known. That makes YES look underpriced. The tables below measure from each market's **scheduled** close instead, which a trader knows in advance, and skip markets that had already closed by then. 85570 of 85635 markets have a scheduled close on file; 84977 of those can close early.
 
 | Category | Before close | Measured from | 40-60¢ markets: won | 95¢+ markets: won |
 | :--- | ---: | ---: | ---: | ---: |
-| Sports | 1h | actual close (old) | 50.0% (8724) | 98.7% (1639) |
-| Sports | 1h | scheduled close | 46.3% (2008) | 99.7% (2019) |
-| Sports | 24h | actual close (old) | 47.0% (7971) | 95.1% (307) |
-| Sports | 24h | scheduled close | 49.4% (8000) | 96.0% (277) |
+| Sports | 1h | actual close (old) | 49.8% (8842) | 98.7% (1657) |
+| Sports | 1h | scheduled close | 45.6% (2088) | 99.7% (2050) |
+| Sports | 24h | actual close (old) | 47.0% (8024) | 95.1% (307) |
+| Sports | 24h | scheduled close | 49.4% (8052) | 96.0% (277) |
 | Climate and Weather | 1h | actual close (old) | 60.7% (61) | 99.8% (1336) |
 | Climate and Weather | 24h | actual close (old) | 49.1% (1091) | 100.0% (13) |
 | Climate and Weather | 24h | scheduled close | 50.7% (335) | 99.4% (725) |
@@ -24,22 +24,22 @@ Kalshi's close time is when a market actually closed. Markets that can close ear
 | Companies | 1h | scheduled close | 55.6% (18) | 100.0% (28) |
 | Companies | 24h | actual close (old) | 46.4% (472) | 100.0% (824) |
 | Companies | 24h | scheduled close | 53.6% (28) | 100.0% (18) |
-| Entertainment | 1h | actual close (old) | 50.0% (90) | 99.6% (269) |
-| Entertainment | 1h | scheduled close | 31.8% (22) | 100.0% (73) |
-| Entertainment | 24h | actual close (old) | 41.1% (112) | 98.7% (153) |
-| Entertainment | 24h | scheduled close | 35.6% (45) | 99.1% (113) |
-| Elections | 1h | actual close (old) | 54.4% (103) | 100.0% (469) |
+| Entertainment | 1h | actual close (old) | 50.0% (90) | 99.6% (270) |
+| Entertainment | 1h | scheduled close | 31.8% (22) | 100.0% (74) |
+| Entertainment | 24h | actual close (old) | 41.1% (112) | 98.7% (154) |
+| Entertainment | 24h | scheduled close | 35.6% (45) | 99.1% (114) |
+| Elections | 1h | actual close (old) | 54.4% (103) | 100.0% (470) |
 | Elections | 1h | scheduled close | 36.4% (11) | 100.0% (4) |
-| Elections | 24h | actual close (old) | 47.3% (93) | 100.0% (265) |
+| Elections | 24h | actual close (old) | 47.3% (93) | 100.0% (266) |
 | Elections | 24h | scheduled close | 29.4% (17) | 100.0% (11) |
 | Financials | 1h | actual close (old) | 57.5% (167) | 100.0% (517) |
 | Financials | 1h | scheduled close | 54.2% (144) | 100.0% (332) |
 | Financials | 24h | actual close (old) | 57.7% (189) | 100.0% (154) |
 | Financials | 24h | scheduled close | 45.9% (133) | 100.0% (114) |
-| Politics | 1h | actual close (old) | 57.9% (133) | 99.6% (240) |
+| Politics | 1h | actual close (old) | 58.5% (135) | 99.6% (248) |
 | Politics | 1h | scheduled close | 0.0% (1) | 100.0% (17) |
-| Politics | 24h | actual close (old) | 77.1% (96) | 100.0% (121) |
-| Politics | 24h | scheduled close | 58.1% (43) | 100.0% (47) |
+| Politics | 24h | actual close (old) | 76.0% (100) | 100.0% (127) |
+| Politics | 24h | scheduled close | 56.5% (46) | 100.0% (52) |
 | Mentions | 1h | actual close (old) | 47.0% (100) | 100.0% (197) |
 | Mentions | 1h | scheduled close | - | 100.0% (1) |
 | Mentions | 24h | actual close (old) | 49.6% (121) | 100.0% (48) |
@@ -57,72 +57,72 @@ Kalshi's close time is when a market actually closed. Markets that can close ear
 
 | Category | Markets | Samples at 24h | Brier score of price | Long shots (<10¢) |
 | :--- | ---: | ---: | ---: | ---: |
-| Sports | 48364 | 32168 | 0.1733 | 4.9% priced, 5.2% won (5588) |
+| Sports | 48939 | 32292 | 0.1733 | 4.9% priced, 5.1% won (5629) |
 | Climate and Weather | 8255 | 8155 | 0.0424 | 1.1% priced, 0.7% won (5750) |
 | Economics | 7052 | 4695 | 0.1590 | 2.7% priced, 5.1% won (1525) |
 | Companies | 6180 | 170 | 0.1582 | 5.3% priced, 16.0% won (25) |
-| Entertainment | 3323 | 681 | 0.0507 | 1.9% priced, 1.1% won (379) |
-| Elections | 2873 | 66 | 0.0994 | 3.5% priced, 0.0% won (19) |
+| Entertainment | 3378 | 690 | 0.0501 | 1.9% priced, 1.0% won (387) |
+| Elections | 2880 | 66 | 0.0994 | 3.5% priced, 0.0% won (19) |
 | Financials | 2791 | 1153 | 0.1040 | 2.7% priced, 3.4% won (497) |
-| Politics | 2090 | 653 | 0.0856 | 2.7% priced, 2.2% won (357) |
+| Politics | 2121 | 677 | 0.0873 | 2.7% priced, 2.5% won (363) |
 | Mentions | 1566 | 38 | 0.1121 | 3.3% priced, 0.0% won (11) |
 | Science and Technology | 1501 | 648 | 0.0802 | 3.2% priced, 0.0% won (220) |
 | Crypto | 972 | 173 | 0.0509 | 2.0% priced, 0.9% won (116) |
 
-## Sports (48364 markets), measured from scheduled close
+## Sports (48939 markets), measured from scheduled close
 
-**1 hour before scheduled close** (13693 markets)
-
-| Price | Samples | Avg price | Won | Won − price (pts) | Buy YES edge | Buy NO edge |  |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-5¢ | 3655 | 1.2% | 0.3% | -0.9 ± 0.1 | -1.8¢ | +0.1¢ |  |
-| 5-10¢ | 891 | 7.1% | 5.2% | -1.9 ± 0.7 | -5.2¢ | -1.1¢ |  |
-| 10-20¢ | 1262 | 14.3% | 11.3% | -3.0 ± 0.9 | -9.6¢ | -3.0¢ |  |
-| 20-40¢ | 1919 | 29.5% | 23.6% | -6.0 ± 1.0 | -17.6¢ | -5.1¢ |  |
-| 40-60¢ | 2008 | 49.2% | 46.3% | -3.0 ± 1.1 | -23.8¢ | -17.9¢ |  |
-| 60-80¢ | 1068 | 69.4% | 73.0% | +3.6 ± 1.4 | -6.5¢ | -14.3¢ |  |
-| 80-90¢ | 571 | 84.8% | 89.3% | +4.5 ± 1.3 | -2.3¢ | -11.9¢ |  |
-| 90-95¢ | 300 | 92.4% | 95.7% | +3.3 ± 1.2 | -0.0¢ | -7.0¢ |  |
-| 95-100¢ | 2019 | 99.1% | 99.7% | +0.6 ± 0.1 | -0.1¢ | -1.4¢ |  |
-
-**6 hours before scheduled close** (40131 markets)
+**1 hour before scheduled close** (14125 markets)
 
 | Price | Samples | Avg price | Won | Won − price (pts) | Buy YES edge | Buy NO edge |  |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-5¢ | 3521 | 2.5% | 2.9% | +0.4 ± 0.3 | -0.6¢ | -1.3¢ |  |
-| 5-10¢ | 3513 | 7.3% | 8.0% | +0.7 ± 0.5 | -0.9¢ | -2.2¢ |  |
-| 10-20¢ | 5607 | 14.8% | 15.6% | +0.8 ± 0.5 | -1.7¢ | -3.1¢ |  |
-| 20-40¢ | 10711 | 29.0% | 29.7% | +0.7 ± 0.4 | -3.1¢ | -4.3¢ |  |
-| 40-60¢ | 9464 | 49.9% | 49.8% | -0.1 ± 0.5 | -6.1¢ | -5.9¢ |  |
-| 60-80¢ | 4947 | 68.2% | 66.6% | -1.6 ± 0.7 | -5.2¢ | -2.2¢ |  |
-| 80-90¢ | 1308 | 84.3% | 81.8% | -2.5 ± 1.1 | -5.3¢ | -0.5¢ |  |
-| 90-95¢ | 670 | 92.6% | 91.6% | -1.0 ± 1.1 | -2.6¢ | -0.9¢ |  |
-| 95-100¢ | 390 | 96.8% | 96.2% | -0.6 ± 1.0 | -1.7¢ | -0.5¢ |  |
+| 0-5¢ | 3712 | 1.2% | 0.3% | -0.9 ± 0.1 | -1.8¢ | +0.1¢ |  |
+| 5-10¢ | 930 | 7.1% | 5.1% | -2.0 ± 0.7 | -5.3¢ | -0.9¢ |  |
+| 10-20¢ | 1320 | 14.3% | 11.0% | -3.3 ± 0.9 | -9.7¢ | -2.6¢ |  |
+| 20-40¢ | 2018 | 29.5% | 22.9% | -6.6 ± 0.9 | -18.2¢ | -4.4¢ |  |
+| 40-60¢ | 2088 | 49.2% | 45.6% | -3.6 ± 1.1 | -24.2¢ | -17.0¢ |  |
+| 60-80¢ | 1107 | 69.4% | 72.5% | +3.2 ± 1.3 | -6.9¢ | -13.7¢ |  |
+| 80-90¢ | 591 | 84.8% | 88.8% | +4.1 ± 1.3 | -2.7¢ | -11.4¢ |  |
+| 90-95¢ | 309 | 92.4% | 95.1% | +2.8 ± 1.3 | -0.5¢ | -6.4¢ |  |
+| 95-100¢ | 2050 | 99.1% | 99.7% | +0.6 ± 0.1 | -0.1¢ | -1.4¢ |  |
 
-**24 hours before scheduled close** (32168 markets)
+**6 hours before scheduled close** (40642 markets)
 
 | Price | Samples | Avg price | Won | Won − price (pts) | Buy YES edge | Buy NO edge |  |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-5¢ | 2746 | 2.5% | 2.7% | +0.1 ± 0.3 | -1.2¢ | -1.3¢ |  |
-| 5-10¢ | 2842 | 7.2% | 7.6% | +0.4 ± 0.5 | -1.7¢ | -2.3¢ |  |
-| 10-20¢ | 4423 | 14.8% | 15.2% | +0.4 ± 0.5 | -2.6¢ | -3.1¢ |  |
-| 20-40¢ | 8616 | 28.8% | 29.4% | +0.6 ± 0.5 | -3.8¢ | -4.8¢ |  |
-| 40-60¢ | 8000 | 49.9% | 49.4% | -0.5 ± 0.6 | -9.9¢ | -8.9¢ |  |
-| 60-80¢ | 3773 | 67.9% | 66.2% | -1.7 ± 0.8 | -5.7¢ | -2.4¢ |  |
-| 80-90¢ | 964 | 84.3% | 83.0% | -1.3 ± 1.2 | -4.7¢ | -2.3¢ |  |
+| 0-5¢ | 3566 | 2.5% | 3.0% | +0.5 ± 0.3 | -0.6¢ | -1.4¢ |  |
+| 5-10¢ | 3554 | 7.3% | 8.0% | +0.7 ± 0.5 | -0.9¢ | -2.2¢ |  |
+| 10-20¢ | 5665 | 14.8% | 15.6% | +0.8 ± 0.5 | -1.7¢ | -3.1¢ |  |
+| 20-40¢ | 10819 | 29.0% | 29.7% | +0.6 ± 0.4 | -3.2¢ | -4.3¢ |  |
+| 40-60¢ | 9595 | 50.0% | 49.7% | -0.3 ± 0.5 | -6.2¢ | -5.7¢ |  |
+| 60-80¢ | 5016 | 68.2% | 66.6% | -1.6 ± 0.7 | -5.3¢ | -2.2¢ |  |
+| 80-90¢ | 1344 | 84.3% | 81.6% | -2.7 ± 1.1 | -5.5¢ | -0.3¢ |  |
+| 90-95¢ | 688 | 92.6% | 91.7% | -0.9 ± 1.1 | -2.5¢ | -1.0¢ |  |
+| 95-100¢ | 395 | 96.8% | 95.9% | -0.8 ± 1.0 | -1.9¢ | -0.3¢ |  |
+
+**24 hours before scheduled close** (32292 markets)
+
+| Price | Samples | Avg price | Won | Won − price (pts) | Buy YES edge | Buy NO edge |  |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0-5¢ | 2770 | 2.6% | 2.6% | +0.1 ± 0.3 | -1.3¢ | -1.3¢ |  |
+| 5-10¢ | 2859 | 7.2% | 7.6% | +0.4 ± 0.5 | -1.7¢ | -2.3¢ |  |
+| 10-20¢ | 4424 | 14.8% | 15.2% | +0.4 ± 0.5 | -2.6¢ | -3.1¢ |  |
+| 20-40¢ | 8634 | 28.8% | 29.4% | +0.6 ± 0.5 | -3.8¢ | -4.8¢ |  |
+| 40-60¢ | 8052 | 49.9% | 49.4% | -0.5 ± 0.6 | -9.9¢ | -9.0¢ |  |
+| 60-80¢ | 3784 | 67.9% | 66.2% | -1.7 ± 0.8 | -5.6¢ | -2.4¢ |  |
+| 80-90¢ | 965 | 84.3% | 83.0% | -1.3 ± 1.2 | -4.7¢ | -2.3¢ |  |
 | 90-95¢ | 527 | 92.6% | 93.4% | +0.8 ± 1.1 | -1.2¢ | -2.9¢ |  |
 | 95-100¢ | 277 | 96.6% | 96.0% | -0.6 ± 1.2 | -1.8¢ | -0.7¢ |  |
 
-**48 hours before scheduled close** (20110 markets)
+**48 hours before scheduled close** (20229 markets)
 
 | Price | Samples | Avg price | Won | Won − price (pts) | Buy YES edge | Buy NO edge |  |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-5¢ | 1757 | 2.6% | 2.3% | -0.3 ± 0.4 | -2.0¢ | -1.1¢ |  |
-| 5-10¢ | 1598 | 7.1% | 6.9% | -0.2 ± 0.6 | -3.1¢ | -2.3¢ |  |
+| 0-5¢ | 1765 | 2.6% | 2.3% | -0.4 ± 0.4 | -2.0¢ | -1.1¢ |  |
+| 5-10¢ | 1629 | 7.1% | 6.8% | -0.3 ± 0.6 | -3.1¢ | -2.3¢ |  |
 | 10-20¢ | 2563 | 14.8% | 15.2% | +0.4 ± 0.7 | -4.2¢ | -4.6¢ |  |
-| 20-40¢ | 5827 | 29.0% | 30.3% | +1.3 ± 0.6 | -5.4¢ | -7.7¢ |  |
-| 40-60¢ | 5360 | 49.2% | 48.8% | -0.4 ± 0.7 | -17.0¢ | -16.1¢ |  |
-| 60-80¢ | 2121 | 68.3% | 68.1% | -0.2 ± 1.0 | -6.1¢ | -6.0¢ |  |
+| 20-40¢ | 5844 | 29.0% | 30.3% | +1.3 ± 0.6 | -5.4¢ | -7.7¢ |  |
+| 40-60¢ | 5408 | 49.2% | 48.8% | -0.4 ± 0.7 | -16.8¢ | -16.0¢ |  |
+| 60-80¢ | 2136 | 68.3% | 68.3% | -0.0 ± 1.0 | -5.9¢ | -6.1¢ |  |
 | 80-90¢ | 590 | 84.4% | 85.1% | +0.7 ± 1.5 | -3.7¢ | -5.3¢ |  |
 | 90-95¢ | 193 | 92.3% | 94.3% | +2.0 ± 1.7 | -0.3¢ | -4.5¢ |  |
 | 95-100¢ | 101 | 96.6% | 98.0% | +1.4 ± 1.7 | +0.1¢ | -2.8¢ |  |
@@ -276,41 +276,41 @@ Kalshi's close time is when a market actually closed. Markets that can close ear
 | 95-100¢ | 28 | 98.2% | 100.0% | +1.8 ± 3.4 | +0.8¢ | -2.9¢ |  |
 
 
-## Entertainment (3323 markets), measured from scheduled close
+## Entertainment (3378 markets), measured from scheduled close
 
-**1 hour before scheduled close** (258 markets)
+**1 hour before scheduled close** (276 markets)
 
 | Price | Samples | Avg price | Won | Won − price (pts) | Buy YES edge | Buy NO edge |  |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-5¢ | 85 | 1.1% | 0.0% | -1.1 ± 1.2 | -2.3¢ | +0.1¢ |  |
+| 0-5¢ | 93 | 1.1% | 0.0% | -1.1 ± 1.1 | -2.3¢ | +0.1¢ |  |
 | 5-10¢ | 16 | 7.8% | 6.2% | -1.5 ± 7.9 | -7.7¢ | -4.1¢ |  |
-| 10-20¢ | 21 | 14.0% | 4.8% | -9.3 ± 6.1 | -22.5¢ | -2.8¢ |  |
+| 10-20¢ | 30 | 14.3% | 3.3% | -11.0 ± 4.4 | -25.2¢ | -1.9¢ |  |
 | 20-40¢ | 19 | 28.5% | 5.3% | -23.2 ± 6.7 | -45.6¢ | +2.1¢ |  |
 | 40-60¢ | 22 | 47.9% | 31.8% | -16.1 ± 10.1 | -56.2¢ | -23.8¢ |  |
 | 60-80¢ | 10 | 71.0% | 50.0% | -21.1 ± 15.8 | -41.4¢ | -0.4¢ |  |
 | 80-90¢ | 6 | 83.8% | 100.0% | +16.2 ± 13.5 | +2.6¢ | -31.1¢ |  |
 | 90-95¢ | 6 | 93.5% | 100.0% | +6.5 ± 13.5 | +1.7¢ | -11.9¢ |  |
-| 95-100¢ | 73 | 99.2% | 100.0% | +0.8 ± 1.3 | +0.1¢ | -1.7¢ |  |
+| 95-100¢ | 74 | 99.2% | 100.0% | +0.8 ± 1.3 | +0.1¢ | -1.7¢ |  |
 
-**6 hours before scheduled close** (398 markets)
+**6 hours before scheduled close** (416 markets)
 
 | Price | Samples | Avg price | Won | Won − price (pts) | Buy YES edge | Buy NO edge |  |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-5¢ | 136 | 1.1% | 0.7% | -0.4 ± 1.0 | -1.5¢ | -0.7¢ |  |
+| 0-5¢ | 143 | 1.1% | 0.7% | -0.4 ± 1.0 | -1.6¢ | -0.7¢ |  |
 | 5-10¢ | 19 | 7.1% | 0.0% | -7.1 ± 4.9 | -14.1¢ | +0.7¢ |  |
-| 10-20¢ | 40 | 13.1% | 5.0% | -8.1 ± 4.1 | -19.9¢ | -2.6¢ |  |
+| 10-20¢ | 50 | 13.5% | 4.0% | -9.5 ± 3.3 | -22.2¢ | -2.1¢ |  |
 | 20-40¢ | 24 | 27.7% | 4.2% | -23.5 ± 5.4 | -46.1¢ | +2.3¢ |  |
 | 40-60¢ | 40 | 47.5% | 30.0% | -17.5 ± 7.3 | -58.7¢ | -23.3¢ |  |
 | 60-80¢ | 10 | 73.2% | 70.0% | -3.3 ± 14.9 | -23.7¢ | -18.5¢ |  |
 | 80-90¢ | 15 | 85.1% | 86.7% | +1.5 ± 9.8 | -9.4¢ | -13.5¢ |  |
 | 90-95¢ | 8 | 91.4% | 75.0% | -16.4 ± 16.2 | -24.4¢ | +7.4¢ |  |
-| 95-100¢ | 106 | 98.9% | 99.1% | +0.2 ± 1.3 | -0.8¢ | -1.3¢ |  |
+| 95-100¢ | 107 | 98.9% | 99.1% | +0.2 ± 1.3 | -0.8¢ | -1.3¢ |  |
 
-**24 hours before scheduled close** (681 markets)
+**24 hours before scheduled close** (690 markets)
 
 | Price | Samples | Avg price | Won | Won − price (pts) | Buy YES edge | Buy NO edge |  |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-5¢ | 339 | 1.3% | 0.0% | -1.3 ± 0.3 | -2.4¢ | +0.4¢ |  |
+| 0-5¢ | 347 | 1.3% | 0.0% | -1.3 ± 0.3 | -2.4¢ | +0.3¢ |  |
 | 5-10¢ | 40 | 7.0% | 10.0% | +3.0 ± 5.1 | -0.3¢ | -5.9¢ |  |
 | 10-20¢ | 39 | 13.4% | 12.8% | -0.6 ± 5.7 | -6.2¢ | -4.5¢ |  |
 | 20-40¢ | 33 | 28.3% | 15.2% | -13.1 ± 6.6 | -22.9¢ | +3.9¢ |  |
@@ -318,24 +318,24 @@ Kalshi's close time is when a market actually closed. Markets that can close ear
 | 60-80¢ | 29 | 70.6% | 58.6% | -12.0 ± 9.2 | -28.7¢ | -5.6¢ |  |
 | 80-90¢ | 27 | 85.4% | 88.9% | +3.5 ± 6.6 | -3.0¢ | -10.6¢ |  |
 | 90-95¢ | 16 | 92.2% | 100.0% | +7.8 ± 5.7 | +4.8¢ | -11.0¢ |  |
-| 95-100¢ | 113 | 98.4% | 99.1% | +0.7 ± 1.2 | -0.2¢ | -1.7¢ |  |
+| 95-100¢ | 114 | 98.4% | 99.1% | +0.7 ± 1.2 | -0.2¢ | -1.7¢ |  |
 
-**48 hours before scheduled close** (827 markets)
+**48 hours before scheduled close** (840 markets)
 
 | Price | Samples | Avg price | Won | Won − price (pts) | Buy YES edge | Buy NO edge |  |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-5¢ | 389 | 1.3% | 0.3% | -1.1 ± 0.4 | -2.2¢ | +0.1¢ |  |
-| 5-10¢ | 67 | 6.9% | 7.5% | +0.5 ± 3.4 | -3.9¢ | -4.5¢ |  |
+| 0-5¢ | 398 | 1.4% | 0.3% | -1.1 ± 0.4 | -2.3¢ | +0.1¢ |  |
+| 5-10¢ | 70 | 6.9% | 7.1% | +0.3 ± 3.3 | -4.2¢ | -4.3¢ |  |
 | 10-20¢ | 58 | 12.4% | 10.3% | -2.1 ± 4.2 | -8.9¢ | -4.1¢ |  |
 | 20-40¢ | 60 | 29.5% | 25.0% | -4.5 ± 5.6 | -12.8¢ | -3.5¢ |  |
 | 40-60¢ | 44 | 48.8% | 50.0% | +1.2 ± 7.5 | -15.9¢ | -18.3¢ |  |
 | 60-80¢ | 37 | 69.1% | 62.2% | -6.9 ± 8.0 | -19.1¢ | -5.9¢ |  |
 | 80-90¢ | 39 | 85.5% | 84.6% | -0.9 ± 6.0 | -7.3¢ | -6.1¢ |  |
-| 90-95¢ | 21 | 92.4% | 90.5% | -1.9 ± 7.3 | -4.9¢ | -1.4¢ |  |
+| 90-95¢ | 22 | 92.5% | 90.9% | -1.6 ± 7.1 | -4.6¢ | -1.8¢ |  |
 | 95-100¢ | 112 | 98.4% | 99.1% | +0.7 ± 1.2 | -0.3¢ | -1.8¢ |  |
 
 
-## Elections (2873 markets), measured from scheduled close
+## Elections (2880 markets), measured from scheduled close
 
 **1 hour before scheduled close** (29 markets)
 
@@ -453,7 +453,7 @@ Kalshi's close time is when a market actually closed. Markets that can close ear
 | 95-100¢ | 102 | 97.6% | 98.0% | +0.4 ± 1.7 | -1.4¢ | -2.4¢ |  |
 
 
-## Politics (2090 markets), measured from scheduled close
+## Politics (2121 markets), measured from scheduled close
 
 **1 hour before scheduled close** (225 markets)
 
@@ -469,47 +469,47 @@ Kalshi's close time is when a market actually closed. Markets that can close ear
 | 90-95¢ | 5 | 93.3% | 100.0% | +6.7 ± 15.6 | +4.7¢ | -8.9¢ |  |
 | 95-100¢ | 17 | 98.2% | 100.0% | +1.8 ± 5.4 | +0.5¢ | -3.1¢ |  |
 
-**6 hours before scheduled close** (375 markets)
+**6 hours before scheduled close** (383 markets)
 
 | Price | Samples | Avg price | Won | Won − price (pts) | Buy YES edge | Buy NO edge |  |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-5¢ | 200 | 1.4% | 1.0% | -0.4 ± 0.9 | -1.5¢ | -0.5¢ |  |
-| 5-10¢ | 28 | 6.6% | 10.7% | +4.1 ± 6.4 | +1.1¢ | -6.8¢ |  |
-| 10-20¢ | 26 | 13.1% | 3.8% | -9.2 ± 5.1 | -14.0¢ | +4.9¢ |  |
+| 0-5¢ | 201 | 1.4% | 1.0% | -0.4 ± 0.9 | -1.5¢ | -0.5¢ |  |
+| 5-10¢ | 29 | 6.6% | 10.3% | +3.7 ± 6.2 | +0.8¢ | -6.4¢ |  |
+| 10-20¢ | 27 | 13.1% | 7.4% | -5.7 ± 5.9 | -10.7¢ | +1.2¢ |  |
 | 20-40¢ | 35 | 28.5% | 20.0% | -8.5 ± 7.0 | -17.9¢ | -0.5¢ |  |
 | 40-60¢ | 23 | 50.0% | 34.8% | -15.2 ± 10.0 | -34.8¢ | -4.3¢ |  |
-| 60-80¢ | 17 | 71.0% | 88.2% | +17.2 ± 8.8 | +12.0¢ | -22.6¢ |  |
-| 80-90¢ | 9 | 84.5% | 77.8% | -6.7 ± 14.8 | -10.4¢ | +2.7¢ |  |
+| 60-80¢ | 18 | 70.9% | 88.9% | +18.0 ± 8.4 | +12.8¢ | -23.3¢ |  |
+| 80-90¢ | 10 | 84.0% | 80.0% | -4.0 ± 13.7 | -7.6¢ | +0.2¢ |  |
 | 90-95¢ | 9 | 92.6% | 100.0% | +7.4 ± 9.6 | +4.2¢ | -11.0¢ |  |
-| 95-100¢ | 28 | 98.0% | 100.0% | +2.0 ± 3.4 | +0.8¢ | -3.3¢ |  |
+| 95-100¢ | 31 | 97.9% | 100.0% | +2.1 ± 3.1 | +1.0¢ | -3.4¢ |  |
 
-**24 hours before scheduled close** (653 markets)
+**24 hours before scheduled close** (677 markets)
 
 | Price | Samples | Avg price | Won | Won − price (pts) | Buy YES edge | Buy NO edge |  |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-5¢ | 300 | 1.8% | 1.0% | -0.8 ± 0.7 | -1.9¢ | -0.2¢ |  |
-| 5-10¢ | 57 | 7.3% | 8.8% | +1.5 ± 4.0 | -1.0¢ | -3.7¢ |  |
+| 0-5¢ | 304 | 1.8% | 1.0% | -0.8 ± 0.7 | -1.9¢ | -0.1¢ |  |
+| 5-10¢ | 59 | 7.3% | 10.2% | +2.8 ± 4.1 | +0.4¢ | -5.0¢ |  |
 | 10-20¢ | 57 | 13.9% | 28.1% | +14.2 ± 6.0 | +9.9¢ | -18.1¢ |  |
-| 20-40¢ | 61 | 30.7% | 31.1% | +0.4 ± 6.0 | -5.0¢ | -5.6¢ |  |
-| 40-60¢ | 43 | 49.7% | 58.1% | +8.4 ± 7.5 | +0.5¢ | -16.3¢ |  |
-| 60-80¢ | 44 | 70.3% | 75.0% | +4.7 ± 6.6 | -0.7¢ | -10.3¢ |  |
-| 80-90¢ | 24 | 85.7% | 87.5% | +1.8 ± 7.4 | -1.8¢ | -5.7¢ |  |
-| 90-95¢ | 20 | 92.8% | 95.0% | +2.2 ± 6.4 | -0.2¢ | -4.9¢ |  |
-| 95-100¢ | 47 | 97.8% | 100.0% | +2.2 ± 2.1 | +1.1¢ | -3.4¢ |  |
+| 20-40¢ | 64 | 30.7% | 32.8% | +2.1 ± 5.9 | -3.7¢ | -7.7¢ |  |
+| 40-60¢ | 46 | 49.8% | 56.5% | +6.7 ± 7.3 | -1.1¢ | -14.4¢ |  |
+| 60-80¢ | 47 | 70.5% | 74.5% | +4.0 ± 6.4 | -1.4¢ | -9.5¢ |  |
+| 80-90¢ | 26 | 85.8% | 88.5% | +2.6 ± 6.9 | -1.4¢ | -7.0¢ |  |
+| 90-95¢ | 22 | 92.8% | 95.5% | +2.7 ± 5.9 | +0.3¢ | -5.3¢ |  |
+| 95-100¢ | 52 | 97.8% | 100.0% | +2.2 ± 1.9 | +1.1¢ | -3.4¢ |  |
 
-**48 hours before scheduled close** (586 markets)
+**48 hours before scheduled close** (608 markets)
 
 | Price | Samples | Avg price | Won | Won − price (pts) | Buy YES edge | Buy NO edge |  |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0-5¢ | 232 | 2.0% | 1.3% | -0.7 ± 0.9 | -1.7¢ | -0.2¢ |  |
-| 5-10¢ | 52 | 7.1% | 13.5% | +6.3 ± 4.9 | +4.4¢ | -8.1¢ |  |
-| 10-20¢ | 65 | 13.7% | 20.0% | +6.3 ± 5.0 | +2.8¢ | -9.5¢ |  |
-| 20-40¢ | 56 | 29.7% | 44.6% | +15.0 ± 6.6 | +9.9¢ | -19.8¢ |  |
-| 40-60¢ | 46 | 49.2% | 52.2% | +3.0 ± 7.4 | -3.9¢ | -9.9¢ |  |
-| 60-80¢ | 40 | 70.3% | 70.0% | -0.3 ± 7.3 | -4.8¢ | -4.4¢ |  |
-| 80-90¢ | 26 | 85.3% | 73.1% | -12.2 ± 8.9 | -17.1¢ | +6.9¢ |  |
-| 90-95¢ | 17 | 92.5% | 100.0% | +7.5 ± 5.4 | +5.4¢ | -9.7¢ |  |
-| 95-100¢ | 52 | 97.8% | 100.0% | +2.2 ± 1.9 | +1.2¢ | -3.4¢ |  |
+| 0-5¢ | 236 | 2.0% | 1.3% | -0.7 ± 0.8 | -1.7¢ | -0.2¢ |  |
+| 5-10¢ | 54 | 7.1% | 14.8% | +7.7 ± 5.0 | +5.8¢ | -9.4¢ |  |
+| 10-20¢ | 66 | 13.6% | 19.7% | +6.1 ± 5.0 | +2.6¢ | -9.3¢ |  |
+| 20-40¢ | 60 | 30.0% | 46.7% | +16.7 ± 6.4 | +11.6¢ | -21.6¢ |  |
+| 40-60¢ | 49 | 49.4% | 53.1% | +3.6 ± 7.1 | -3.3¢ | -10.5¢ |  |
+| 60-80¢ | 42 | 70.2% | 69.0% | -1.2 ± 7.2 | -5.6¢ | -3.4¢ |  |
+| 80-90¢ | 27 | 85.3% | 74.1% | -11.2 ± 8.6 | -16.0¢ | +6.0¢ |  |
+| 90-95¢ | 19 | 92.4% | 100.0% | +7.6 ± 4.9 | +5.5¢ | -9.7¢ |  |
+| 95-100¢ | 55 | 97.8% | 100.0% | +2.2 ± 1.8 | +1.2¢ | -3.3¢ |  |
 
 
 ## Mentions (1566 markets), measured from scheduled close
