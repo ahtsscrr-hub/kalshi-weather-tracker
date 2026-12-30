@@ -5617,3 +5617,4 @@
 {"city":"TTN","kind":"low","source":"om_gfs_global","target":"2026-12-31","ts":"2026-12-30T17:43:41Z","value":30.8}
 {"city":"TTN","kind":"high","source":"om_gfs_global","target":"2027-01-01","ts":"2026-12-30T17:43:41Z","value":46.0}
 {"city":"TTN","kind":"low","source":"om_gfs_global","target":"2027-01-01","ts":"2026-12-30T17:43:41Z","value":32.4}
+{"city":"LAS","kind":"low","n_hours":14,"source":"nws_hourly","target":"2026-12-30","ts":"2026-12-30T18:15:10Z","value":54.0}
