@@ -671,6 +671,7 @@
  "KXHIGHTSFO-26DEC29": "If the maximum temperature recorded at San Francisco (CLISFO) for Dec 29, 2026, is less than 56\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHTSFO-26DEC30": "If the maximum temperature recorded at San Francisco (CLISFO) for Dec 30, 2026, is less than 56\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHTSFO-26DEC31": "If the maximum temperature recorded at San Francisco (CLISFO) for Dec 31, 2026, is less than 54\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+ "KXHIGHTTPA-26DEC31": "If the maximum temperature recorded at Tampa (CLITPA) for Dec 31, 2026, is less than 63\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHTTTN-26DEC10": "If the maximum temperature recorded at Trenton (CLITTN) for Dec 10, 2026, is less than 49\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHTTTN-26DEC11": "If the maximum temperature recorded at Trenton (CLITTN) for Dec 11, 2026, is less than 45\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHTTTN-26DEC12": "If the maximum temperature recorded at Trenton (CLITTN) for Dec 12, 2026, is less than 44\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
@@ -693,6 +694,7 @@
  "KXHIGHTTTN-26DEC29": "If the maximum temperature recorded at Trenton (CLITTN) for Dec 29, 2026, is less than 45\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHTTTN-26DEC30": "If the maximum temperature recorded at Trenton (CLITTN) for Dec 30, 2026, is less than 39\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXHIGHTTTN-26DEC31": "If the maximum temperature recorded at Trenton (CLITTN) for Dec 31, 2026, is less than 43\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+ "KXHIGHTWPB-26DEC31": "If the maximum temperature recorded at West Palm Beach (CLIDJT) for Dec 31, 2026, is less than 68\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCEBBR-26DEC17": "If the minimum temperature recorded at Brussels (EBBR) for Dec 17, 2026 is less than 3\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCEBBR-26DEC18": "If the minimum temperature recorded at Brussels (EBBR) for Dec 18, 2026 is less than 5\u00b0C according to The Weather Company, then the market resolves to Yes.",
  "KXLOWCEBBR-26DEC19": "If the minimum temperature recorded at Brussels (EBBR) for Dec 19, 2026 is less than 4\u00b0C according to The Weather Company, then the market resolves to Yes.",
@@ -1365,6 +1367,7 @@
  "KXLOWTSFO-26DEC29": "If the minimum temperature recorded at San Francisco (CLISFO) for Dec 29, 2026, is less than 43\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXLOWTSFO-26DEC30": "If the minimum temperature recorded at San Francisco (CLISFO) for Dec 30, 2026, is less than 48\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXLOWTSFO-26DEC31": "If the minimum temperature recorded at San Francisco (CLISFO) for Dec 31, 2026, is less than 45\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+ "KXLOWTTPA-26DEC31": "If the minimum temperature recorded at Tampa (CLITPA) for Dec 31, 2026, is less than 39\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXLOWTTTN-26DEC10": "If the minimum temperature recorded at Trenton (CLITTN) for Dec 10, 2026, is less than 28\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXLOWTTTN-26DEC11": "If the minimum temperature recorded at Trenton (CLITTN) for Dec 11, 2026, is less than 34\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXLOWTTTN-26DEC12": "If the minimum temperature recorded at Trenton (CLITTN) for Dec 12, 2026, is less than 28\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
@@ -1386,5 +1389,6 @@
  "KXLOWTTTN-26DEC28": "If the minimum temperature recorded at Trenton (CLITTN) for Dec 28, 2026, is less than 36\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXLOWTTTN-26DEC29": "If the minimum temperature recorded at Trenton (CLITTN) for Dec 29, 2026, is less than 32\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
  "KXLOWTTTN-26DEC30": "If the minimum temperature recorded at Trenton (CLITTN) for Dec 30, 2026, is less than 23\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
- "KXLOWTTTN-26DEC31": "If the minimum temperature recorded at Trenton (CLITTN) for Dec 31, 2026, is less than 17\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes."
+ "KXLOWTTTN-26DEC31": "If the minimum temperature recorded at Trenton (CLITTN) for Dec 31, 2026, is less than 17\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+ "KXLOWTWPB-26DEC31": "If the minimum temperature recorded at West Palm Beach (CLIDJT) for Dec 31, 2026, is less than 56\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes."
 }
