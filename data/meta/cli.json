@@ -11115,6 +11115,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "DCA|2026-12-30": {
+  "high": 48,
+  "issued": "2026-12-30T21:25:00+00:00",
+  "low": 38,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "DEN|2026-01-01": {
   "high": 64,
   "low": 38,
@@ -38933,6 +38940,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "SDF|2026-12-30": {
+  "high": 40,
+  "issued": "2026-12-30T21:26:00+00:00",
+  "low": 27,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "SEA|2026-01-01": {
   "high": 43,
   "low": 34,
@@ -44498,6 +44512,13 @@
   "prelim": false,
   "src": "nws_cli"
  },
+ "TTN|2026-12-30": {
+  "high": 44,
+  "issued": "2026-12-30T21:30:00+00:00",
+  "low": 32,
+  "prelim": true,
+  "src": "nws_cli"
+ },
  "prod:002ca990-1dbd-4d30-adaf-b49a9e0381b4": 1,
  "prod:0038ef1a-dec4-4610-873e-252412750908": 1,
  "prod:0078cba4-75bb-404f-90c7-48492c4aae6e": 1,
@@ -44532,6 +44553,7 @@
  "prod:0601661e-371a-4819-a845-9992b656c40c": 1,
  "prod:06106dea-4395-4ece-b6aa-2cda84058bca": 1,
  "prod:064d0899-9354-401b-bbe1-3109f19de22e": 1,
+ "prod:0670b4e3-4a58-41dd-b912-fcd390b2113f": 1,
  "prod:067d056a-38aa-48d5-8779-660176caacd3": 1,
  "prod:06823acd-404a-4097-8987-056ad1f6e9bd": 1,
  "prod:06a23821-855b-4b19-8cad-2d9ad58c5038": 1,
@@ -44697,6 +44719,7 @@
  "prod:2464badf-713b-46b8-b4a9-fa69f205b3d9": 1,
  "prod:24f2d075-a2a0-480f-bd6f-69dd33088d01": 1,
  "prod:250612a3-3eff-4ce0-bd6c-6db3757988e5": 1,
+ "prod:255832b9-9378-4693-b605-26811ad2be1a": 1,
  "prod:255f1d9e-21c2-462e-a5b4-4558621cc675": 1,
  "prod:257baf4a-960a-4f49-acc8-daedc67744fc": 1,
  "prod:25d22c0b-bde9-405c-b0f8-6770ff02a1ff": 1,
@@ -44795,6 +44818,7 @@
  "prod:3509bd0a-c5a4-4ad0-bfff-5c2b2089421d": 1,
  "prod:35155bce-ff96-4f04-b037-92c8e35c7e30": 1,
  "prod:355306cf-e001-4fb2-9820-d60168d09192": 1,
+ "prod:368ec711-fb29-4bb0-8dca-2fe5a573d518": 1,
  "prod:3699dfc4-3d8c-407b-acb9-c4dac983defd": 1,
  "prod:369c1478-b903-4b50-8a6d-616bd76ae995": 1,
  "prod:36d1e50a-8e76-42b7-b7a6-b92eab3d14fb": 1,
