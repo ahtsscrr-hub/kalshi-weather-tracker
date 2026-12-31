@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-31 08:18 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-31 08:28 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -13,20 +13,20 @@ Checked 47 complete ladders. Locked-in profit available on 0.
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | KXHIGHTATL-26DEC31 | 6 | 1.04 | 0.86 | $-0.81 | - |
-| KXHIGHTDC-26DEC31 | 6 | 1.07 | 0.68 | $-1.08 | - |
 | KXHIGHTSFO-26DEC31 | 6 | 1.10 | 0.88 | $-1.40 | - |
 | KXHIGHTPHX-26DEC31 | 6 | 1.10 | 0.86 | $-1.41 | - |
 | KXHIGHTHOU-26DEC31 | 6 | 1.10 | 0.86 | $-1.50 | - |
 | KXHIGHTDAL-26DEC31 | 6 | 1.13 | 0.88 | $-1.66 | - |
-| KXHIGHMIA-26DEC31 | 6 | 1.13 | 0.91 | $-1.74 | - |
 | KXHIGHLAX-26DEC31 | 6 | 1.16 | 0.93 | $-1.99 | - |
+| KXHIGHMIA-26DEC31 | 6 | 1.17 | 0.91 | $-2.15 | - |
 | KXHIGHAUS-26DEC31 | 6 | 1.17 | 0.98 | $-2.16 | - |
 | KXHIGHCHI-26DEC31 | 6 | 1.17 | 0.94 | $-2.16 | - |
 | KXLOWTPHIL-26DEC31 | 6 | 1.20 | 0.90 | $-2.16 | - |
 | KXLOWTMIN-26DEC31 | 6 | 1.18 | 0.36 | $-2.20 | - |
 | KXHIGHPHIL-26DEC31 | 6 | 1.19 | 0.88 | $-2.23 | - |
 | KXHIGHDEN-26DEC31 | 6 | 1.18 | 0.75 | $-2.30 | - |
-| KXHIGHNY-26DEC31 | 6 | 1.21 | 0.95 | $-2.62 | - |
+| KXHIGHTDC-26DEC31 | 6 | 1.22 | 0.68 | $-2.60 | - |
+| KXHIGHNY-26DEC31 | 6 | 1.23 | 0.95 | $-2.83 | - |
 
 ## Today's brackets vs observations
 
@@ -77,7 +77,7 @@ Station KMIA: so far high 60.1°F, low 59.0°F, now 59.0°F at 02:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 69° or below | 0.01 / 0.02 | 0.99 |  |  |  |
 | 70° to 71° | 0.09 / 0.12 | 0.91 |  |  |  |
-| 72° to 73° | 0.26 / 0.31 | 0.74 |  |  |  |
+| 72° to 73° | 0.26 / 0.35 | 0.74 |  |  |  |
 | 74° to 75° | 0.55 / 0.65 | 0.45 |  |  |  |
 | 76° to 77° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 78° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -90,7 +90,7 @@ Station KNYC: so far high 35.1°F, low 34.0°F, now 34.0°F at 02:51 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 41° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 42° to 43° | 0.11 / 0.15 | 0.89 |  |  |  |
-| 44° to 45° | 0.35 / 0.41 | 0.65 |  |  |  |
+| 44° to 45° | 0.35 / 0.43 | 0.65 |  |  |  |
 | 46° to 47° | 0.47 / 0.55 | 0.53 |  |  |  |
 | 48° to 49° | 0.02 / 0.08 | 0.98 |  |  |  |
 | 50° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -130,7 +130,7 @@ Station KBOS: so far high 30.0°F, low 28.9°F, now 28.9°F at 02:54 local std (
 | 37° or below | 0.01 / 0.04 | 0.99 |  |  |  |
 | 38° to 39° | 0.30 / 0.50 | 0.70 |  |  |  |
 | 40° to 41° | 0.40 / 0.59 | 0.60 |  |  |  |
-| 42° to 43° | 0.05 / 0.12 | 0.95 |  |  |  |
+| 42° to 43° | 0.05 / 0.15 | 0.95 |  |  |  |
 | 44° to 45° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 46° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
@@ -156,7 +156,7 @@ Station KDCA: so far high 35.1°F, low 33.1°F, now 33.1°F at 02:52 local std (
 | 45° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 46° to 47° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 48° to 49° | 0.51 / 0.67 | 0.49 |  |  |  |
-| 50° to 51° | 0.16 / 0.34 | 0.84 |  |  |  |
+| 50° to 51° | 0.16 / 0.49 | 0.84 |  |  |  |
 | 52° to 53° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 54° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
@@ -199,6 +199,19 @@ Station KMSP: so far high 27.0°F, low 26.1°F, now 26.1°F at 01:53 local std (
 | 42° to 43° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 44° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
+### New Orleans: high on Thu Dec 31
+
+Station KMSY: so far high 43.0°F, low 41.0°F, now 41.0°F at 01:53 local std (2 readings). NWS hourly says the rest of the day peaks near 62°F.
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 59° or below | 0.00 / 0.01 | 1.00 |  |  |  |
+| 60° to 61° | 0.04 / 0.14 | 0.96 |  |  |  |
+| 62° to 63° | 0.68 / 0.81 | 0.32 |  |  |  |
+| 64° to 65° | 0.06 / 0.49 | 0.94 |  |  |  |
+| 66° to 67° | 0.00 / 0.02 | 1.00 |  |  |  |
+| 68° or above | 0.00 / 0.01 | 1.00 |  |  |  |
+
 ### Oklahoma City: high on Thu Dec 31
 
 Station KOKC: so far high 44.1°F, low 43.0°F, now 43.0°F at 01:52 local std (2 readings). NWS hourly says the rest of the day peaks near 65°F.
@@ -227,7 +240,7 @@ Station KPHX: so far high 55.0°F, low 55.0°F, now 55.0°F at 00:51 local std (
 
 ### San Antonio: high on Thu Dec 31
 
-Station KSAT: so far high 54.0°F, low 53.1°F, now 54.0°F at 01:59 local std (6 readings). NWS hourly says the rest of the day peaks near 71°F.
+Station KSAT: so far high 54.0°F, low 53.1°F, now 54.0°F at 02:20 local std (7 readings). NWS hourly says the rest of the day peaks near 71°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -474,7 +487,7 @@ Station KPHX: so far high 55.0°F, low 55.0°F, now 55.0°F at 00:51 local std (
 
 ### San Antonio: low on Thu Dec 31
 
-Station KSAT: so far high 54.0°F, low 53.1°F, now 54.0°F at 01:59 local std (6 readings). NWS hourly says the rest of the day bottoms near 45°F.
+Station KSAT: so far high 54.0°F, low 53.1°F, now 54.0°F at 02:20 local std (7 readings). NWS hourly says the rest of the day bottoms near 45°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
