@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-31 20:06 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-31 20:16 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `fade_blend_edge`**, $35.14 on $10,884.86 put in across 1510 settled bets (+0.3% ± 2%), not yet distinguishable from breaking even. Take the opposite side of every blend_edge bet, at the ask.
 
@@ -323,7 +323,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 21 | 2026-12-31 | 63516 |
+| kalshi | 21 | 2026-12-31 | 64374 |
 | forecasts | 21 | 2026-12-31 | 6575 |
 | obs | 21 | 2026-12-31 | 568 |
 
