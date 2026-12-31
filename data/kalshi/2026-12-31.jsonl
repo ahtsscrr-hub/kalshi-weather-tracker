@@ -25470,3 +25470,4 @@
 {"last":0.01,"no_ask":1.0,"no_bid":0.41,"oi":8.1,"ticker":"KXLOWCEHAM-26DEC31-B5.95","ts":"2026-12-31T08:38:56Z","volume":62.3,"yes_ask":0.59,"yes_bid":0.0}
 {"last":0.02,"no_ask":0.99,"no_bid":0.1,"oi":122.02,"ticker":"KXLOWTWPB-26DEC31-B60.5","ts":"2026-12-31T08:38:56Z","volume":122.02,"yes_ask":0.9,"yes_bid":0.01}
 {"last":0.02,"no_ask":0.99,"no_bid":0.1,"oi":3.0,"ticker":"KXLOWTWPB-26DEC31-B62.5","ts":"2026-12-31T08:38:56Z","volume":3.0,"yes_ask":0.9,"yes_bid":0.01}
+{"last":0.07,"no_ask":1.0,"no_bid":0.91,"oi":329.55,"ticker":"KXLOWTNYC-26DEC31-B28.5","ts":"2026-12-31T08:53:26Z","volume":329.55,"yes_ask":0.09,"yes_bid":0.0}
