@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-31 08:28 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-31 08:38 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -8,25 +8,25 @@ _Updated 2026-12-31 08:28 UTC. DEAD = can no longer win. LOCKED = already won. L
 Exactly one bracket in each city/day pays $1. If buying YES on all of them costs under $1 a set after fees (or NO on all of them costs under $N-1), the profit is locked in. Prices are the current asks; the public feed doesn't show how many contracts are available at them.
 
 
-Checked 47 complete ladders. Locked-in profit available on 0.
+Checked 48 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | KXHIGHTATL-26DEC31 | 6 | 1.04 | 0.86 | $-0.81 | - |
-| KXHIGHTSFO-26DEC31 | 6 | 1.10 | 0.88 | $-1.40 | - |
 | KXHIGHTPHX-26DEC31 | 6 | 1.10 | 0.86 | $-1.41 | - |
 | KXHIGHTHOU-26DEC31 | 6 | 1.10 | 0.86 | $-1.50 | - |
 | KXHIGHTDAL-26DEC31 | 6 | 1.13 | 0.88 | $-1.66 | - |
 | KXHIGHLAX-26DEC31 | 6 | 1.16 | 0.93 | $-1.99 | - |
-| KXHIGHMIA-26DEC31 | 6 | 1.17 | 0.91 | $-2.15 | - |
 | KXHIGHAUS-26DEC31 | 6 | 1.17 | 0.98 | $-2.16 | - |
 | KXHIGHCHI-26DEC31 | 6 | 1.17 | 0.94 | $-2.16 | - |
 | KXLOWTPHIL-26DEC31 | 6 | 1.20 | 0.90 | $-2.16 | - |
 | KXLOWTMIN-26DEC31 | 6 | 1.18 | 0.36 | $-2.20 | - |
-| KXHIGHPHIL-26DEC31 | 6 | 1.19 | 0.88 | $-2.23 | - |
 | KXHIGHDEN-26DEC31 | 6 | 1.18 | 0.75 | $-2.30 | - |
 | KXHIGHTDC-26DEC31 | 6 | 1.22 | 0.68 | $-2.60 | - |
+| KXHIGHMIA-26DEC31 | 6 | 1.22 | 0.91 | $-2.67 | - |
 | KXHIGHNY-26DEC31 | 6 | 1.23 | 0.95 | $-2.83 | - |
+| KXHIGHPHIL-26DEC31 | 6 | 1.25 | 0.88 | $-2.84 | - |
+| KXHIGHTSFO-26DEC31 | 6 | 1.28 | 0.88 | $-3.28 | - |
 
 ## Today's brackets vs observations
 
@@ -76,7 +76,7 @@ Station KMIA: so far high 60.1°F, low 59.0°F, now 59.0°F at 02:53 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 69° or below | 0.01 / 0.02 | 0.99 |  |  |  |
-| 70° to 71° | 0.09 / 0.12 | 0.91 |  |  |  |
+| 70° to 71° | 0.09 / 0.17 | 0.91 |  |  |  |
 | 72° to 73° | 0.26 / 0.35 | 0.74 |  |  |  |
 | 74° to 75° | 0.55 / 0.65 | 0.45 |  |  |  |
 | 76° to 77° | 0.00 / 0.02 | 1.00 |  |  |  |
@@ -103,7 +103,7 @@ Station KPHL: so far high 34.0°F, low 32.0°F, now 32.0°F at 02:54 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 43° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 44° to 45° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 46° to 47° | 0.20 / 0.34 | 0.80 |  |  |  |
+| 46° to 47° | 0.20 / 0.40 | 0.80 |  |  |  |
 | 48° to 49° | 0.67 / 0.80 | 0.33 |  |  |  |
 | 50° to 51° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 52° or above | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -238,9 +238,22 @@ Station KPHX: so far high 55.0°F, low 55.0°F, now 55.0°F at 00:51 local std (
 | 75° to 76° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 77° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
+### San Diego: high on Thu Dec 31
+
+Station KSAN: so far high 61.0°F, low 61.0°F, now 61.0°F at 00:30 local std (1 readings).
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 63° or below | 0.00 / 0.01 | 1.00 |  |  |  |
+| 64° to 65° | 0.01 / 0.20 | 0.99 |  |  |  |
+| 66° to 67° | 0.31 / 0.75 | 0.69 |  |  |  |
+| 68° to 69° | 0.05 / 0.49 | 0.95 |  |  |  |
+| 70° to 71° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 72° or above | 0.00 / 0.01 | 1.00 |  |  |  |
+
 ### San Antonio: high on Thu Dec 31
 
-Station KSAT: so far high 54.0°F, low 53.1°F, now 54.0°F at 02:20 local std (7 readings). NWS hourly says the rest of the day peaks near 71°F.
+Station KSAT: so far high 54.0°F, low 53.1°F, now 54.0°F at 02:31 local std (8 readings). NWS hourly says the rest of the day peaks near 71°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -440,7 +453,7 @@ Station KNYC: so far high 35.1°F, low 34.0°F, now 34.0°F at 02:51 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 27° or below | 0.00 / 0.03 | 1.00 |  |  |  |
-| 28° to 29° | 0.06 / 0.07 | 0.94 |  |  |  |
+| 28° to 29° | 0.06 / 0.09 | 0.94 |  |  |  |
 | 30° to 31° | 0.05 / 0.29 | 0.95 |  |  |  |
 | 32° to 33° | 0.77 / 0.90 | 0.23 |  |  |  |
 | 34° to 35° | 0.03 / 0.06 | 0.97 |  |  |  |
@@ -485,16 +498,29 @@ Station KPHX: so far high 55.0°F, low 55.0°F, now 55.0°F at 00:51 local std (
 | 48° to 49° | 0.45 / 0.90 | 0.55 |  |  |  |
 | 50° or above | 0.21 / 0.46 | 0.79 |  |  |  |
 
+### San Diego: low on Thu Dec 31
+
+Station KSAN: so far high 61.0°F, low 61.0°F, now 61.0°F at 00:30 local std (1 readings).
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 52° or below | 0.00 / 0.03 | 1.00 |  |  |  |
+| 53° to 54° | 0.00 / 0.03 | 1.00 |  |  |  |
+| 55° to 56° | 0.01 / 0.11 | 0.99 |  |  |  |
+| 57° to 58° | 0.05 / 0.64 | 0.95 |  |  |  |
+| 59° to 60° | 0.05 / 0.71 | 0.95 |  |  |  |
+| 61° or above | 0.08 / 0.64 | 0.92 |  |  |  |
+
 ### San Antonio: low on Thu Dec 31
 
-Station KSAT: so far high 54.0°F, low 53.1°F, now 54.0°F at 02:20 local std (7 readings). NWS hourly says the rest of the day bottoms near 45°F.
+Station KSAT: so far high 54.0°F, low 53.1°F, now 54.0°F at 02:31 local std (8 readings). NWS hourly says the rest of the day bottoms near 45°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 40° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 41° to 42° | 0.00 / 0.03 | 1.00 |  |  |  |
 | 43° to 44° | 0.03 / 0.26 | 0.97 |  |  |  |
-| 45° to 46° | 0.05 / 0.09 | 0.95 |  |  |  |
+| 45° to 46° | 0.05 / 0.26 | 0.95 |  |  |  |
 | 47° to 48° | 0.05 / 0.59 | 0.95 |  |  |  |
 | 49° or above | 0.36 / 0.74 | 0.64 |  |  |  |
 
