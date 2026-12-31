@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-31 09:31 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-31 09:41 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -8,12 +8,11 @@ _Updated 2026-12-31 09:31 UTC. DEAD = can no longer win. LOCKED = already won. L
 Exactly one bracket in each city/day pays $1. If buying YES on all of them costs under $1 a set after fees (or NO on all of them costs under $N-1), the profit is locked in. Prices are the current asks; the public feed doesn't show how many contracts are available at them.
 
 
-Checked 47 complete ladders. Locked-in profit available on 0.
+Checked 46 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | KXHIGHTATL-26DEC31 | 6 | 1.04 | 0.86 | $-0.81 | - |
-| KXHIGHTPHX-26DEC31 | 6 | 1.10 | 0.86 | $-1.41 | - |
 | KXHIGHTHOU-26DEC31 | 6 | 1.10 | 0.86 | $-1.50 | - |
 | KXHIGHTDAL-26DEC31 | 6 | 1.13 | 0.88 | $-1.66 | - |
 | KXHIGHLAX-26DEC31 | 6 | 1.16 | 0.93 | $-1.99 | - |
@@ -27,6 +26,7 @@ Checked 47 complete ladders. Locked-in profit available on 0.
 | KXHIGHNY-26DEC31 | 6 | 1.23 | 0.95 | $-2.83 | - |
 | KXHIGHPHIL-26DEC31 | 6 | 1.25 | 0.88 | $-2.84 | - |
 | KXHIGHTSFO-26DEC31 | 6 | 1.28 | 0.88 | $-3.28 | - |
+| KXLOWTNOLA-26DEC31 | 6 | 1.29 | 0.73 | $-3.28 | - |
 
 ## Today's brackets vs observations
 
@@ -71,7 +71,7 @@ Station KDEN: so far high 39.0°F, low 30.9°F, now 39.0°F at 01:53 local std (
 
 ### Los Angeles (LAX): high on Thu Dec 31
 
-Station KLAX: so far high 63.0°F, low 62.1°F, now 62.1°F at 01:26 local std (2 readings).
+Station KLAX: so far high 63.0°F, low 62.1°F, now 62.1°F at 01:33 local std (3 readings).
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -251,19 +251,6 @@ Station KOKC: so far high 44.1°F, low 42.1°F, now 42.1°F at 02:52 local std (
 | 69° to 70° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 71° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
-### Phoenix: high on Thu Dec 31
-
-Station KPHX: so far high 55.0°F, low 53.1°F, now 53.1°F at 01:51 local std (2 readings). NWS hourly says the rest of the day peaks near 71°F.
-
-| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
-| :--- | ---: | ---: | :--- | :--- | :--- |
-| 68° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 69° to 70° | 0.45 / 0.55 | 0.55 |  |  |  |
-| 71° to 72° | 0.40 / 0.50 | 0.60 |  |  |  |
-| 73° to 74° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 75° to 76° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 77° or above | 0.00 / 0.01 | 1.00 |  |  |  |
-
 ### San Diego: high on Thu Dec 31
 
 Station KSAN: so far high 61.0°F, low 59.0°F, now 59.0°F at 01:24 local std (3 readings).
@@ -433,6 +420,19 @@ Station KDEN: so far high 39.0°F, low 30.9°F, now 39.0°F at 01:53 local std (
 | 33° to 34° | 0.00 / 0.01 | 1.00 | DEAD | low already 30.9° |  |
 | 35° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 30.9° |  |
 
+### Newark: low on Thu Dec 31
+
+Station KEWR: so far high 34.0°F, low 30.0°F, now 30.0°F at 03:51 local std (4 readings). NWS hourly says the rest of the day bottoms near 31°F.
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 23° or below | 0.00 / 0.01 | 1.00 |  |  |  |
+| 24° to 25° | 0.00 / 0.02 | 1.00 |  |  |  |
+| 26° to 27° | 0.03 / 0.26 | 0.97 |  |  |  |
+| 28° to 29° | 0.11 / 0.64 | 0.89 |  |  |  |
+| 30° to 31° | 0.05 / 0.80 | 0.95 |  |  |  |
+| 32° or above | 0.03 / 0.64 | 0.97 | DEAD | low already 30.0° | **NO at 0.97** |
+
 ### Houston (Hobby): low on Thu Dec 31
 
 Station KHOU: so far high 55.0°F, low 53.1°F, now 55.0°F at 02:53 local std (3 readings). NWS hourly says the rest of the day bottoms near 51°F.
@@ -445,19 +445,6 @@ Station KHOU: so far high 55.0°F, low 53.1°F, now 55.0°F at 02:53 local std (
 | 49° to 50° | 0.05 / 0.62 | 0.95 |  |  |  |
 | 51° to 52° | 0.05 / 0.59 | 0.95 |  |  |  |
 | 53° or above | 0.00 / 0.01 | 1.00 |  |  |  |
-
-### Los Angeles (LAX): low on Thu Dec 31
-
-Station KLAX: so far high 63.0°F, low 62.1°F, now 62.1°F at 01:26 local std (2 readings).
-
-| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
-| :--- | ---: | ---: | :--- | :--- | :--- |
-| 50° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 51° to 52° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 53° to 54° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 55° to 56° | 0.01 / 0.15 | 0.99 |  |  |  |
-| 57° to 58° | 0.05 / 0.69 | 0.95 |  |  |  |
-| 59° or above | 0.26 / 0.64 | 0.74 |  |  |  |
 
 ### Las Vegas: low on Thu Dec 31
 
