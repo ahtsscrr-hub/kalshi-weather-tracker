@@ -6268,6 +6268,11 @@
   "status": "filled",
   "ts": "2026-12-30T21:06:11Z"
  },
+ "blend_maker|KXLOWTMIA-26DEC31|D0_morning|KXLOWTMIA-26DEC31-B57.5": {
+  "ask_seen": 0.03,
+  "status": "filled",
+  "ts": "2026-12-31T13:18:14Z"
+ },
  "blend_maker|KXLOWTMIN-26DEC12|D-1_evening|KXLOWTMIN-26DEC12-B25.5": {
   "ask_seen": 0.6,
   "status": "filled",
