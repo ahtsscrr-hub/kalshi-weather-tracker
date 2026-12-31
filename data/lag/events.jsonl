@@ -12332,3 +12332,6 @@
 {"city":"SFO","delta":2.0,"event":"KXLOWTSFO-26DEC30","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.01,"15":0.06,"180":0.22,"60":0.29},"source":"om_hrrr","target":"2026-12-30","ts":"2026-12-30T22:37:04Z"}
 {"city":"LAS","delta":-1.8,"event":"KXHIGHTLV-26DEC30","kind":"high","kind_of_news":"forecast","moves":{"-60":1.09,"15":0.01,"180":0.02,"60":0.01},"source":"om_hrrr","target":"2026-12-30","ts":"2026-12-30T22:37:04Z"}
 {"city":"SAT","delta":1.5,"event":"KXHIGHTSATX-26DEC30","kind":"high","kind_of_news":"forecast","moves":{"-60":-0.02,"15":-0.03,"180":-0.03,"60":-0.03},"source":"om_hrrr","target":"2026-12-30","ts":"2026-12-30T22:37:04Z"}
+{"city":"MSY","delta":1.0,"event":"KXHIGHTNOLA-26DEC30","kind":"high","kind_of_news":"forecast","moves":{"-60":-0.0,"15":0.0,"180":0.0,"60":0.0},"source":"nws_grid","target":"2026-12-30","ts":"2026-12-30T23:08:36Z"}
+{"city":"MSY","delta":-1.0,"event":"KXHIGHTNOLA-26DEC31","kind":"high","kind_of_news":"forecast","moves":{"-60":0.01,"15":-0.0,"180":-0.08,"60":-0.0},"source":"nws_grid","target":"2026-12-31","ts":"2026-12-30T23:08:36Z"}
+{"city":"MSY","delta":-1.0,"event":"KXHIGHTNOLA-26DEC31","kind":"high","kind_of_news":"forecast","moves":{"-60":0.01,"15":-0.0,"180":-0.08,"60":-0.0},"source":"nws_hourly","target":"2026-12-31","ts":"2026-12-30T23:08:36Z"}
