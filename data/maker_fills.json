@@ -7613,6 +7613,11 @@
   "status": "filled",
   "ts": "2026-12-30T13:07:06Z"
  },
+ "blend_maker|KXLOWTSDF-26DEC31|D-1_evening|KXLOWTSDF-26DEC31-B23.5": {
+  "ask_seen": 0.43,
+  "status": "filled",
+  "ts": "2026-12-31T00:07:04Z"
+ },
  "blend_maker|KXLOWTSEA-26DEC12|D-1_evening|KXLOWTSEA-26DEC12-B34.5": {
   "ask_seen": 0.54,
   "status": "filled",
