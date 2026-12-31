@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-31 09:09 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-31 09:21 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `ladder_arb`**, $0.44 on $129.56 put in across 54 settled bets (+0.3% ± 19%), not yet distinguishable from breaking even. Buy YES on every bracket (or NO on every bracket) of a city/day when the whole set costs less than it's guaranteed to pay, after fees.
 
@@ -131,7 +131,7 @@ Average correction added to the blend's forecasts for each settlement station, i
 | PHX | +1.4 | +1.0 | +4.0 | +3.6 |
 | SAN | +0.3 | +0.0 | -0.1 | -0.8 |
 | SEA | +1.7 | +1.7 | +0.2 | +0.4 |
-| SFO | +0.8 | +0.3 | +0.5 | +0.2 |
+| SFO | +0.8 | +0.3 | +0.6 | +0.3 |
 | ATL | +1.7 | +1.7 | +0.3 | +0.0 |
 | BOS | +1.5 | +1.2 | +1.0 | +0.8 |
 | DCA | +1.5 | +1.3 | +1.0 | +0.4 |
@@ -150,31 +150,31 @@ Error = official value minus forecast, in °F. The market row uses the temperatu
 
 | Source | Window | Days | Avg miss °F | Bias °F (+ = ran cold) | Within 1°F |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| market (price-implied) | D-1_evening | 912 | 1.16 | -0.09 | 55% |
-| blend_edge (bias-corrected) | D-1_evening | 912 | 1.72 | -0.14 | 39% |
-| nws_hourly | D-1_evening | 912 | 1.96 | -0.07 | 16% |
-| om_nbm | D-1_evening | 912 | 2.13 | -0.09 | 29% |
-| nws_grid | D-1_evening | 912 | 2.36 | -0.15 | 16% |
-| nws_text | D-1_evening | 912 | 2.36 | -0.15 | 16% |
-| om_icon | D-1_evening | 912 | 2.37 | +0.30 | 26% |
-| nws_edge (bias-corrected) | D-1_evening | 912 | 2.42 | +0.15 | 30% |
-| om_hrrr | D-1_evening | 912 | 2.74 | +0.91 | 23% |
-| om_best | D-1_evening | 912 | 2.74 | +0.91 | 23% |
-| om_gfs | D-1_evening | 912 | 2.74 | +0.91 | 23% |
-| om_ecmwf | D-1_evening | 912 | 3.02 | +0.62 | 19% |
-| om_gem | D-1_evening | 912 | 3.65 | +2.50 | 20% |
-| market (price-implied) | D0_morning | 946 | 0.90 | +0.06 | 70% |
-| blend_edge (bias-corrected) | D0_morning | 946 | 1.52 | +0.05 | 45% |
-| om_nbm | D0_morning | 946 | 1.99 | -0.49 | 35% |
-| om_icon | D0_morning | 946 | 2.14 | +0.25 | 27% |
-| om_best | D0_morning | 946 | 2.16 | +0.67 | 29% |
-| om_gfs | D0_morning | 946 | 2.16 | +0.67 | 29% |
-| om_hrrr | D0_morning | 946 | 2.16 | +0.67 | 29% |
-| nws_text | D0_morning | 946 | 2.36 | -0.08 | 19% |
-| nws_grid | D0_morning | 946 | 2.37 | -0.09 | 19% |
-| nws_edge (bias-corrected) | D0_morning | 946 | 2.38 | +0.18 | 33% |
-| om_ecmwf | D0_morning | 946 | 2.88 | +0.32 | 21% |
-| om_gem | D0_morning | 946 | 3.31 | +2.30 | 22% |
+| market (price-implied) | D-1_evening | 914 | 1.16 | -0.09 | 55% |
+| blend_edge (bias-corrected) | D-1_evening | 914 | 1.72 | -0.13 | 39% |
+| nws_hourly | D-1_evening | 914 | 1.97 | -0.07 | 16% |
+| om_nbm | D-1_evening | 914 | 2.13 | -0.08 | 29% |
+| nws_grid | D-1_evening | 914 | 2.36 | -0.15 | 16% |
+| nws_text | D-1_evening | 914 | 2.36 | -0.15 | 16% |
+| om_icon | D-1_evening | 914 | 2.37 | +0.30 | 26% |
+| nws_edge (bias-corrected) | D-1_evening | 914 | 2.41 | +0.15 | 31% |
+| om_hrrr | D-1_evening | 914 | 2.74 | +0.91 | 23% |
+| om_best | D-1_evening | 914 | 2.74 | +0.91 | 23% |
+| om_gfs | D-1_evening | 914 | 2.74 | +0.91 | 23% |
+| om_ecmwf | D-1_evening | 914 | 3.01 | +0.62 | 19% |
+| om_gem | D-1_evening | 914 | 3.65 | +2.50 | 20% |
+| market (price-implied) | D0_morning | 948 | 0.90 | +0.06 | 70% |
+| blend_edge (bias-corrected) | D0_morning | 948 | 1.52 | +0.05 | 45% |
+| om_nbm | D0_morning | 948 | 1.99 | -0.48 | 35% |
+| om_icon | D0_morning | 948 | 2.13 | +0.24 | 28% |
+| om_best | D0_morning | 948 | 2.17 | +0.68 | 29% |
+| om_gfs | D0_morning | 948 | 2.17 | +0.68 | 29% |
+| om_hrrr | D0_morning | 948 | 2.17 | +0.68 | 29% |
+| nws_text | D0_morning | 948 | 2.36 | -0.08 | 19% |
+| nws_grid | D0_morning | 948 | 2.36 | -0.09 | 19% |
+| nws_edge (bias-corrected) | D0_morning | 948 | 2.38 | +0.18 | 33% |
+| om_ecmwf | D0_morning | 948 | 2.88 | +0.32 | 21% |
+| om_gem | D0_morning | 948 | 3.31 | +2.31 | 22% |
 
 ## Why: are the model's probabilities better than the market's?
 
@@ -324,7 +324,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
 | kalshi | 21 | 2026-12-31 | 25480 |
-| forecasts | 21 | 2026-12-31 | 3107 |
+| forecasts | 21 | 2026-12-31 | 3378 |
 | obs | 21 | 2026-12-31 | 243 |
 
 Kalshi temperature series seen: 134. Tracked with weather data: 61. Prices only (not mapped to a US station yet): KXHIGHCEBBR, KXHIGHCEDDB, KXHIGHCEGLL, KXHIGHCEHAM, KXHIGHCLSGG, KXHIGHCLTFM, KXHIGHCMMMX, KXHIGHCRJTT, KXHIGHCRKSI, KXHIGHCSBGR, KXHIGHCVHHH, KXHIGHTCYYZ, KXHIGHTEBBR, KXHIGHTEDDB, KXHIGHTEDDF, KXHIGHTEGLL, KXHIGHTEHAM, KXHIGHTLFPG, KXHIGHTLSGG, KXHIGHTLTFM, KXHIGHTMEM, KXHIGHTMMMX, KXHIGHTOMDB, KXHIGHTORL, KXHIGHTRJTT, KXHIGHTRKSI, KXHIGHTSBGR, KXHIGHTTPA, KXHIGHTVABB, KXHIGHTVHHH, KXHIGHTWPB, KXHIGHTWSSS, KXHIGHTYSSY, KXHIGHTZBAA, KXHIGHTZSPD, KXHIGHUS, KXLOWCEBBR, KXLOWCEDDB, KXLOWCEGLL, KXLOWCEHAM, KXLOWCLSGG, KXLOWCLTFM, KXLOWCMMMX, KXLOWCRJTT, KXLOWCRKSI, KXLOWCSBGR, KXLOWCVHHH, KXLOWTCYYZ, KXLOWTEBBR, KXLOWTEDDB, KXLOWTEDDF, KXLOWTEGLL, KXLOWTEHAM, KXLOWTLFPG, KXLOWTLSGG, KXLOWTLSSG, KXLOWTLTFM, KXLOWTMEM, KXLOWTMMMX, KXLOWTOMDB, KXLOWTORL, KXLOWTPERIOD, KXLOWTRJTT, KXLOWTRKSI, KXLOWTSBGR, KXLOWTTPA, KXLOWTVABB, KXLOWTVHHH, KXLOWTWPB, KXLOWTWSSS, KXLOWTYSSY, KXLOWTZBAA, KXLOWTZSPD.

@@ -42778,9 +42778,9 @@
  },
  "SFO|2026-12-30": {
   "high": 60,
-  "issued": "2026-12-31T00:40:00+00:00",
-  "low": 54,
-  "prelim": true,
+  "issued": "2026-12-31T08:47:00+00:00",
+  "low": 52,
+  "prelim": false,
   "src": "nws_cli"
  },
  "TTN|2026-01-01": {
@@ -45412,6 +45412,7 @@
  "prod:8f76abaf-5822-4cb3-a78f-87d294d75218": 1,
  "prod:8fab9b91-fd7f-43d8-8642-79a156283ccc": 1,
  "prod:8fffd002-3f98-4afb-88db-27eefa982f5e": 1,
+ "prod:900cf9a0-3524-44bf-9fa3-d9032230d365": 1,
  "prod:9014dcae-af37-4b53-96b5-c026631c47c9": 1,
  "prod:90bda916-5d6a-4b7d-96ae-2da2757a8af3": 1,
  "prod:90c270b5-7c06-4803-9fe0-5f4b9f3a2175": 1,

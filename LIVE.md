@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-31 09:09 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-31 09:21 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -8,7 +8,7 @@ _Updated 2026-12-31 09:09 UTC. DEAD = can no longer win. LOCKED = already won. L
 Exactly one bracket in each city/day pays $1. If buying YES on all of them costs under $1 a set after fees (or NO on all of them costs under $N-1), the profit is locked in. Prices are the current asks; the public feed doesn't show how many contracts are available at them.
 
 
-Checked 47 complete ladders. Locked-in profit available on 0.
+Checked 48 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -224,6 +224,19 @@ Station KMSP: so far high 27.0°F, low 26.1°F, now 26.1°F at 02:53 local std (
 | 40° to 41° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 42° to 43° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 44° or above | 0.00 / 0.01 | 1.00 |  |  |  |
+
+### New Orleans: high on Thu Dec 31
+
+Station KMSY: so far high 43.0°F, low 41.0°F, now 41.0°F at 02:53 local std (3 readings). NWS hourly says the rest of the day peaks near 62°F.
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 59° or below | 0.00 / 0.01 | 1.00 |  |  |  |
+| 60° to 61° | 0.04 / 0.14 | 0.96 |  |  |  |
+| 62° to 63° | 0.68 / 0.81 | 0.32 |  |  |  |
+| 64° to 65° | 0.06 / 0.49 | 0.94 |  |  |  |
+| 66° to 67° | 0.00 / 0.02 | 1.00 |  |  |  |
+| 68° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### Oklahoma City: high on Thu Dec 31
 
