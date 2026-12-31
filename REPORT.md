@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-31 22:14 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-31 22:24 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `fade_blend_edge`**, $35.14 on $10,884.86 put in across 1510 settled bets (+0.3% ± 2%), not yet distinguishable from breaking even. Take the opposite side of every blend_edge bet, at the ask.
 
@@ -17,7 +17,7 @@ _ROI ± is one standard error. Anything within about two standard errors of 0% c
 | `blend_edge` | 1789 | 439 | 25% | $5,728.46 | $4,390.00 | -$1,338.46 | -23.4% ± 7% | 138 ($471.75) |
 | `blend_obs_edge` | 1756 | 439 | 25% | $5,698.62 | $4,390.00 | -$1,308.62 | -23.0% ± 7% | 138 ($477.40) |
 | `blend_safe_no` | 61 | 48 | 79% | $539.65 | $480.00 | -$59.65 | -11.1% ± 8% | 13 ($114.43) |
-| `blend_maker` | 858 | 227 | 26% | $2,748.08 | $2,270.00 | -$478.08 | -17.4% ± 5% | 87 ($306.97) |
+| `blend_maker` | 858 | 227 | 26% | $2,748.08 | $2,270.00 | -$478.08 | -17.4% ± 5% | 86 ($303.93) |
 | `calib_edge` | 1509 | 326 | 22% | $4,196.33 | $3,260.00 | -$936.33 | -22.3% ± 8% | 127 ($393.08) |
 | `fade_nws_edge` | 1499 | 1036 | 69% | $10,381.34 | $10,360.00 | -$21.34 | -0.2% ± 2% | 128 ($841.29) |
 | `fade_blend_edge` | 1510 | 1092 | 72% | $10,884.86 | $10,920.00 | $35.14 | +0.3% ± 2% | 122 ($834.04) |
@@ -37,7 +37,7 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `blend_edge / D-1_evening` | 871 | 266 | 31% | $3,377.79 | $2,660.00 | -$717.79 | -21.3% ± 7% | 83 ($357.50) |
 | `blend_edge / D0_morning` | 918 | 173 | 19% | $2,350.67 | $1,730.00 | -$620.67 | -26.4% ± 11% | 55 ($114.25) |
-| `blend_maker / D-1_evening` | 306 | 112 | 37% | $1,295.54 | $1,120.00 | -$175.54 | -13.5% ± 7% | 52 ($223.60) |
+| `blend_maker / D-1_evening` | 306 | 112 | 37% | $1,295.54 | $1,120.00 | -$175.54 | -13.5% ± 7% | 51 ($220.56) |
 | `blend_maker / D0_morning` | 552 | 115 | 21% | $1,452.54 | $1,150.00 | -$302.54 | -20.8% ± 7% | 35 ($83.37) |
 | `blend_obs_edge / D-1_evening` | 871 | 266 | 31% | $3,377.79 | $2,660.00 | -$717.79 | -21.3% ± 7% | 83 ($357.50) |
 | `blend_obs_edge / D0_morning` | 885 | 173 | 20% | $2,320.83 | $1,730.00 | -$590.83 | -25.5% ± 11% | 55 ($119.90) |
@@ -101,7 +101,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `blend_edge` | 1927 | $5,963.30 | $236.91 | $440.15 (1818 bets) | 32% | 25% | 60% | 11.4% |
 | `blend_obs_edge` | 1894 | $5,939.80 | $236.22 | $439.20 (1785 bets) | 33% | 25% | 58% | 11.4% |
 | `blend_safe_no` | 74 | $649.20 | $4.88 | $24.35 (61 bets) | 88% | 79% | 98% | 4.5% |
-| `blend_maker` | 918 | $2,913.70 | $34.15 | -$309.35 | 32% | 26% | 65% | -9.4% |
+| `blend_maker` | 919 | $2,919.20 | $34.20 | -$309.50 | 32% | 26% | 65% | -9.4% |
 | `calib_edge` | 1636 | $4,403.50 | $185.91 | $304.15 | 28% | 22% | 40% | 11.1% |
 | `fade_nws_edge` | 1627 | $11,006.70 | $215.93 | $456.65 | 69% | 69% | 26% | 6.1% |
 | `fade_blend_edge` | 1632 | $11,518.20 | $200.70 | $417.70 | 72% | 72% | 38% | 5.4% |
@@ -111,7 +111,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `fav95_nonweather` | 1023 | $9,936.50 | $25.58 | $752.75 | 97% | 86% | - | 7.8% |
 | `gas_longshot_yes` | 21 | $21.50 | $1.46 | $10.10 | 11% | 0% | - | 53.8% |
 
-Maker orders: 1902 placed, 918 filled, 957 expired unfilled, 27 still resting (fill rate 49% of decided orders).
+Maker orders: 1902 placed, 919 filled, 958 expired unfilled, 25 still resting (fill rate 49% of decided orders).
 
 ## Bias correction by station
 
@@ -323,7 +323,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 21 | 2026-12-31 | 73141 |
+| kalshi | 21 | 2026-12-31 | 73781 |
 | forecasts | 21 | 2026-12-31 | 7089 |
 | obs | 21 | 2026-12-31 | 625 |
 
