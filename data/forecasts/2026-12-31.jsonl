@@ -3675,3 +3675,7 @@
 {"city":"TTN","kind":"low","source":"om_gem","target":"2027-01-01","ts":"2026-12-31T10:15:40Z","value":20.1}
 {"city":"TTN","kind":"high","source":"om_gem","target":"2027-01-02","ts":"2026-12-31T10:15:40Z","value":41.2}
 {"city":"TTN","kind":"low","source":"om_gem","target":"2027-01-02","ts":"2026-12-31T10:15:40Z","value":24.4}
+{"city":"MSY","kind":"high","source":"nws_grid","target":"2027-01-01","ts":"2026-12-31T10:47:07Z","value":70.0}
+{"city":"MSY","kind":"low","source":"nws_grid","target":"2026-12-31","ts":"2026-12-31T10:47:07Z","value":41.0}
+{"city":"MSY","kind":"low","source":"nws_text","target":"2026-12-31","ts":"2026-12-31T10:47:07Z","value":41.0}
+{"city":"MSY","kind":"high","source":"nws_text","target":"2027-01-01","ts":"2026-12-31T10:47:07Z","value":70.0}
