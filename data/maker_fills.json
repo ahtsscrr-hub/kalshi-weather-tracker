@@ -2962,6 +2962,10 @@
   "status": "filled",
   "ts": "2026-12-31T13:07:09Z"
  },
+ "blend_maker|KXHIGHTNOLA-27JAN01|D-1_evening|KXHIGHTNOLA-27JAN01-B72.5": {
+  "status": "expired",
+  "ts": "2026-12-31T22:41:38Z"
+ },
  "blend_maker|KXHIGHTOKC-26DEC12|D-1_evening|KXHIGHTOKC-26DEC12-B56.5": {
   "ask_seen": 0.48,
   "status": "filled",
@@ -5052,6 +5056,10 @@
   "status": "expired",
   "ts": "2026-12-30T22:31:27Z"
  },
+ "blend_maker|KXLOWTCHI-27JAN01|D-1_evening|KXLOWTCHI-27JAN01-T35": {
+  "status": "expired",
+  "ts": "2026-12-31T22:43:39Z"
+ },
  "blend_maker|KXLOWTDAL-26DEC12|D-1_evening|KXLOWTDAL-26DEC12-B49.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
@@ -6403,6 +6411,10 @@
   "status": "filled",
   "ts": "2026-12-31T13:18:14Z"
  },
+ "blend_maker|KXLOWTMIA-27JAN01|D-1_evening|KXLOWTMIA-27JAN01-B58.5": {
+  "status": "expired",
+  "ts": "2026-12-31T22:45:43Z"
+ },
  "blend_maker|KXLOWTMIN-26DEC12|D-1_evening|KXLOWTMIN-26DEC12-B25.5": {
   "ask_seen": 0.6,
   "status": "filled",
@@ -7070,6 +7082,11 @@
   "status": "filled",
   "ts": "2026-12-31T13:56:38Z"
  },
+ "blend_maker|KXLOWTOKC-27JAN01|D-1_evening|KXLOWTOKC-27JAN01-T38": {
+  "ask_seen": 0.47,
+  "status": "filled",
+  "ts": "2026-12-31T22:36:59Z"
+ },
  "blend_maker|KXLOWTPHIL-26DEC12|D-1_evening|KXLOWTPHIL-26DEC12-B35.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
@@ -7240,6 +7257,11 @@
   "ask_seen": 0.07,
   "status": "filled",
   "ts": "2026-12-31T13:15:10Z"
+ },
+ "blend_maker|KXLOWTPHIL-27JAN01|D-1_evening|KXLOWTPHIL-27JAN01-B26.5": {
+  "ask_seen": 0.58,
+  "status": "filled",
+  "ts": "2026-12-31T22:36:59Z"
  },
  "blend_maker|KXLOWTPHX-26DEC12|D-1_evening|KXLOWTPHX-26DEC12-B45.5": {
   "status": "expired",
@@ -7929,6 +7951,11 @@
   "ask_seen": 0.01,
   "status": "filled",
   "ts": "2026-12-31T13:48:38Z"
+ },
+ "blend_maker|KXLOWTSDF-27JAN01|D-1_evening|KXLOWTSDF-27JAN01-B30.5": {
+  "ask_seen": 0.55,
+  "status": "filled",
+  "ts": "2026-12-31T22:36:59Z"
  },
  "blend_maker|KXLOWTSEA-26DEC12|D-1_evening|KXLOWTSEA-26DEC12-B34.5": {
   "ask_seen": 0.54,
