@@ -1,5 +1,5 @@
 # Kalshi weather paper-trading report
-_Updated 2026-12-31 15:23 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
+_Updated 2026-12-31 15:33 UTC. Paper trading only: no real orders. Each bet is 10 contracts at the ask, with Kalshi's taker fee._
 
 **Most convincing so far: `fade_blend_edge`**, $18.01 on $10,781.99 put in across 1495 settled bets (+0.2% ± 2%), not yet distinguishable from breaking even. Take the opposite side of every blend_edge bet, at the ask.
 
@@ -17,7 +17,7 @@ _ROI ± is one standard error. Anything within about two standard errors of 0% c
 | `blend_edge` | 1769 | 436 | 25% | $5,669.85 | $4,360.00 | -$1,309.85 | -23.1% ± 7% | 127 ($412.26) |
 | `blend_obs_edge` | 1736 | 436 | 25% | $5,638.11 | $4,360.00 | -$1,278.11 | -22.7% ± 7% | 127 ($419.81) |
 | `blend_safe_no` | 61 | 48 | 79% | $539.65 | $480.00 | -$59.65 | -11.1% ± 8% | 12 ($105.55) |
-| `blend_maker` | 846 | 224 | 26% | $2,705.59 | $2,240.00 | -$465.59 | -17.2% ± 5% | 76 ($253.70) |
+| `blend_maker` | 846 | 224 | 26% | $2,705.59 | $2,240.00 | -$465.59 | -17.2% ± 5% | 75 ($250.76) |
 | `calib_edge` | 1490 | 323 | 22% | $4,141.99 | $3,230.00 | -$911.99 | -22.0% ± 8% | 116 ($333.09) |
 | `fade_nws_edge` | 1483 | 1025 | 69% | $10,273.47 | $10,250.00 | -$23.47 | -0.2% ± 2% | 111 ($743.47) |
 | `fade_blend_edge` | 1495 | 1080 | 72% | $10,781.99 | $10,800.00 | $18.01 | +0.2% ± 2% | 106 ($726.14) |
@@ -38,7 +38,7 @@ Money in = contract cost + fees. Money out = $1 per winning contract.
 | `blend_edge / D-1_evening` | 861 | 264 | 31% | $3,333.68 | $2,640.00 | -$693.68 | -20.8% ± 7% | 62 ($283.51) |
 | `blend_edge / D0_morning` | 908 | 172 | 19% | $2,336.17 | $1,720.00 | -$616.17 | -26.4% ± 11% | 65 ($128.75) |
 | `blend_maker / D-1_evening` | 302 | 111 | 37% | $1,277.34 | $1,110.00 | -$167.34 | -13.1% ± 7% | 26 ($125.39) |
-| `blend_maker / D0_morning` | 544 | 113 | 21% | $1,428.25 | $1,130.00 | -$298.25 | -20.9% ± 7% | 50 ($128.31) |
+| `blend_maker / D0_morning` | 544 | 113 | 21% | $1,428.25 | $1,130.00 | -$298.25 | -20.9% ± 7% | 49 ($125.37) |
 | `blend_obs_edge / D-1_evening` | 861 | 264 | 31% | $3,333.68 | $2,640.00 | -$693.68 | -20.8% ± 7% | 62 ($283.51) |
 | `blend_obs_edge / D0_morning` | 875 | 172 | 20% | $2,304.43 | $1,720.00 | -$584.43 | -25.4% ± 11% | 65 ($136.30) |
 | `blend_safe_no / D-1_evening` | 35 | 28 | 80% | $321.49 | $280.00 | -$41.49 | -12.9% ± 7% | 6 ($51.82) |
@@ -111,7 +111,7 @@ Every paper bet buys at the ask (maker orders at their limit). Spread paid = ask
 | `fav95_nonweather` | 871 | $8,461.40 | $21.64 | $664.55 | 97% | 95% | - | 8.1% |
 | `gas_longshot_yes` | 21 | $21.50 | $1.46 | $10.10 | 11% | 0% | - | 53.8% |
 
-Maker orders: 1868 placed, 908 filled, 946 expired unfilled, 14 still resting (fill rate 49% of decided orders).
+Maker orders: 1868 placed, 908 filled, 947 expired unfilled, 13 still resting (fill rate 49% of decided orders).
 
 ## Bias correction by station
 
@@ -323,7 +323,7 @@ Brier score (lower is better) on every bucket. If the model beats the market her
 
 | Feed | Days stored | Latest file | Rows in latest file |
 | :--- | ---: | ---: | ---: |
-| kalshi | 21 | 2026-12-31 | 41140 |
+| kalshi | 21 | 2026-12-31 | 41894 |
 | forecasts | 21 | 2026-12-31 | 5100 |
 | obs | 21 | 2026-12-31 | 423 |
 
