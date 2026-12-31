@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-31 09:00 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-31 09:09 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -404,7 +404,7 @@ Station KDCA: so far high 35.1°F, low 32.0°F, now 32.0°F at 03:52 local std (
 | 24° to 25° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 26° to 27° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 28° to 29° | 0.03 / 0.13 | 0.97 |  |  |  |
-| 30° to 31° | 0.47 / 0.90 | 0.53 |  |  |  |
+| 30° to 31° | 0.31 / 0.90 | 0.69 |  |  |  |
 | 32° or above | 0.19 / 0.64 | 0.81 |  |  |  |
 
 ### Denver: low on Thu Dec 31
@@ -442,7 +442,7 @@ Station KHOU: so far high 55.0°F, low 53.1°F, now 55.0°F at 02:53 local std (
 | 44° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 45° to 46° | 0.00 / 0.03 | 1.00 |  |  |  |
 | 47° to 48° | 0.05 / 0.20 | 0.95 |  |  |  |
-| 49° to 50° | 0.39 / 0.62 | 0.61 |  |  |  |
+| 49° to 50° | 0.05 / 0.62 | 0.95 |  |  |  |
 | 51° to 52° | 0.05 / 0.59 | 0.95 |  |  |  |
 | 53° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
@@ -457,7 +457,7 @@ Station KLAX: so far high 63.0°F, low 63.0°F, now 63.0°F at 00:53 local std (
 | 53° to 54° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 55° to 56° | 0.01 / 0.15 | 0.99 |  |  |  |
 | 57° to 58° | 0.05 / 0.69 | 0.95 |  |  |  |
-| 59° or above | 0.38 / 0.64 | 0.62 |  |  |  |
+| 59° or above | 0.26 / 0.64 | 0.74 |  |  |  |
 
 ### Las Vegas: low on Thu Dec 31
 
@@ -598,7 +598,7 @@ Station KSDF: so far high 27.0°F, low 24.1°F, now 24.1°F at 03:56 local std (
 | 18° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 19° to 20° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 21° to 22° | 0.03 / 0.26 | 0.97 |  |  |  |
-| 23° to 24° | 0.47 / 0.70 | 0.53 |  |  |  |
+| 23° to 24° | 0.31 / 0.70 | 0.69 |  |  |  |
 | 25° to 26° | 0.04 / 0.59 | 0.96 |  |  |  |
 | 27° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 24.1° |  |
 
@@ -611,7 +611,7 @@ Station KSEA: so far high 41.0°F, low 41.0°F, now 41.0°F at 00:53 local std (
 | 31° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 32° to 33° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 34° to 35° | 0.03 / 0.21 | 0.97 |  |  |  |
-| 36° to 37° | 0.40 / 0.69 | 0.60 |  |  |  |
+| 36° to 37° | 0.33 / 0.69 | 0.67 |  |  |  |
 | 38° to 39° | 0.05 / 0.69 | 0.95 |  |  |  |
 | 40° or above | 0.03 / 0.09 | 0.97 |  |  |  |
 
@@ -624,7 +624,7 @@ Station KSFO: so far high 57.0°F, low 57.0°F, now 57.0°F at 00:56 local std (
 | 44° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 45° to 46° | 0.01 / 0.02 | 0.99 |  |  |  |
 | 47° to 48° | 0.05 / 0.59 | 0.95 |  |  |  |
-| 49° to 50° | 0.41 / 0.75 | 0.59 |  |  |  |
+| 49° to 50° | 0.05 / 0.75 | 0.95 |  |  |  |
 | 51° to 52° | 0.05 / 0.52 | 0.95 |  |  |  |
 | 53° or above | 0.00 / 0.02 | 1.00 |  |  |  |
 
@@ -639,4 +639,4 @@ Station KTTN: so far high 30.0°F, low 26.1°F, now 26.1°F at 03:53 local std (
 | 19° to 20° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 21° to 22° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 23° to 24° | 0.03 / 0.52 | 0.97 |  |  |  |
-| 25° or above | 0.77 / 0.97 | 0.23 |  |  |  |
+| 25° or above | 0.57 / 0.97 | 0.43 |  |  |  |
