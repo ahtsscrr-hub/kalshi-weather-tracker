@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-31 08:38 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-31 08:50 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -32,7 +32,7 @@ Checked 48 complete ladders. Locked-in profit available on 0.
 
 ### Austin (Bergstrom): high on Thu Dec 31
 
-Station KAUS: so far high 45.0°F, low 44.1°F, now 44.1°F at 01:53 local std (4 readings). NWS hourly says the rest of the day peaks near 71°F.
+Station KAUS: so far high 51.1°F, low 44.1°F, now 51.1°F at 02:41 local std (5 readings). NWS hourly says the rest of the day peaks near 71°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -58,7 +58,7 @@ Station KMDW: so far high 28.9°F, low 28.9°F, now 28.9°F at 01:53 local std (
 
 ### Denver: high on Thu Dec 31
 
-Station KDEN: so far high 30.9°F, low 30.9°F, now 30.9°F at 00:53 local std (1 readings).
+Station KDEN: so far high 30.9°F, low 30.9°F, now 30.9°F at 00:53 local std (1 readings). NWS hourly says the rest of the day peaks near 59°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -227,7 +227,7 @@ Station KOKC: so far high 44.1°F, low 43.0°F, now 43.0°F at 01:52 local std (
 
 ### Phoenix: high on Thu Dec 31
 
-Station KPHX: so far high 55.0°F, low 55.0°F, now 55.0°F at 00:51 local std (1 readings).
+Station KPHX: so far high 55.0°F, low 55.0°F, now 55.0°F at 00:51 local std (1 readings). NWS hourly says the rest of the day peaks near 71°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -253,7 +253,7 @@ Station KSAN: so far high 61.0°F, low 61.0°F, now 61.0°F at 00:30 local std (
 
 ### San Antonio: high on Thu Dec 31
 
-Station KSAT: so far high 54.0°F, low 53.1°F, now 54.0°F at 02:31 local std (8 readings). NWS hourly says the rest of the day peaks near 71°F.
+Station KSAT: so far high 54.0°F, low 53.1°F, now 54.0°F at 02:43 local std (9 readings). NWS hourly says the rest of the day peaks near 71°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -305,7 +305,7 @@ Station KATL: so far high 33.1°F, low 30.9°F, now 30.9°F at 02:52 local std (
 
 ### Austin (Bergstrom): low on Thu Dec 31
 
-Station KAUS: so far high 45.0°F, low 44.1°F, now 44.1°F at 01:53 local std (4 readings). NWS hourly says the rest of the day bottoms near 43°F.
+Station KAUS: so far high 51.1°F, low 44.1°F, now 51.1°F at 02:41 local std (5 readings). NWS hourly says the rest of the day bottoms near 43°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -370,7 +370,7 @@ Station KDCA: so far high 35.1°F, low 33.1°F, now 33.1°F at 02:52 local std (
 
 ### Denver: low on Thu Dec 31
 
-Station KDEN: so far high 30.9°F, low 30.9°F, now 30.9°F at 00:53 local std (1 readings).
+Station KDEN: so far high 30.9°F, low 30.9°F, now 30.9°F at 00:53 local std (1 readings). NWS hourly says the rest of the day bottoms near 34°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -487,7 +487,7 @@ Station KPHL: so far high 34.0°F, low 32.0°F, now 32.0°F at 02:54 local std (
 
 ### Phoenix: low on Thu Dec 31
 
-Station KPHX: so far high 55.0°F, low 55.0°F, now 55.0°F at 00:51 local std (1 readings).
+Station KPHX: so far high 55.0°F, low 55.0°F, now 55.0°F at 00:51 local std (1 readings). NWS hourly says the rest of the day bottoms near 48°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -513,7 +513,7 @@ Station KSAN: so far high 61.0°F, low 61.0°F, now 61.0°F at 00:30 local std (
 
 ### San Antonio: low on Thu Dec 31
 
-Station KSAT: so far high 54.0°F, low 53.1°F, now 54.0°F at 02:31 local std (8 readings). NWS hourly says the rest of the day bottoms near 45°F.
+Station KSAT: so far high 54.0°F, low 53.1°F, now 54.0°F at 02:43 local std (9 readings). NWS hourly says the rest of the day bottoms near 45°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
