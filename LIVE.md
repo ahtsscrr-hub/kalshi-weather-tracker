@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2026-12-31 05:40 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2026-12-31 05:51 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -8,25 +8,25 @@ _Updated 2026-12-31 05:40 UTC. DEAD = can no longer win. LOCKED = already won. L
 Exactly one bracket in each city/day pays $1. If buying YES on all of them costs under $1 a set after fees (or NO on all of them costs under $N-1), the profit is locked in. Prices are the current asks; the public feed doesn't show how many contracts are available at them.
 
 
-Checked 78 complete ladders. Locked-in profit available on 0.
+Checked 74 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| KXHIGHLAX-26DEC31 | 6 | 1.02 | 0.96 | $-0.61 | - |
-| KXHIGHLAX-26DEC30 | 6 | 1.06 | 0.98 | $-0.68 | - |
+| KXHIGHTPHX-26DEC31 | 6 | 1.00 | 0.94 | $-0.42 | - |
+| KXLOWTNOLA-26DEC31 | 6 | 1.02 | 0.89 | $-0.67 | - |
+| KXHIGHLAX-26DEC30 | 6 | 1.06 | 0.96 | $-0.68 | - |
 | KXHIGHTATL-26DEC31 | 6 | 1.03 | 0.95 | $-0.70 | - |
-| KXHIGHTPHX-26DEC31 | 6 | 1.03 | 0.96 | $-0.72 | - |
-| KXLOWTNOLA-26DEC31 | 6 | 1.03 | 0.89 | $-0.77 | - |
+| KXHIGHLAX-26DEC31 | 6 | 1.03 | 0.96 | $-0.71 | - |
+| KXLOWTMIN-26DEC31 | 6 | 1.02 | 0.83 | $-0.73 | - |
 | KXHIGHNY-26DEC31 | 6 | 1.03 | 0.97 | $-0.78 | - |
-| KXHIGHTSATX-26DEC31 | 6 | 1.03 | 0.89 | $-0.80 | - |
-| KXHIGHTDAL-26DEC31 | 6 | 1.05 | 0.94 | $-0.86 | - |
-| KXHIGHTSEA-26DEC31 | 6 | 1.04 | 0.93 | $-0.90 | - |
-| KXLOWTMIN-26DEC31 | 6 | 1.04 | 0.85 | $-0.93 | - |
-| KXLOWTLV-26DEC31 | 6 | 1.05 | 0.92 | $-0.94 | - |
-| KXHIGHTLV-26DEC31 | 6 | 1.04 | 0.98 | $-0.96 | - |
-| KXHIGHTBOS-26DEC31 | 6 | 1.05 | 0.94 | $-0.97 | - |
-| KXLOWTPHX-26DEC31 | 6 | 1.05 | 0.87 | $-0.97 | - |
+| KXLOWTAUS-26DEC31 | 6 | 1.02 | 0.84 | $-0.79 | $-2.10 |
+| KXHIGHTDAL-26DEC31 | 6 | 1.05 | 0.93 | $-0.86 | - |
+| KXLOWTPHX-26DEC31 | 6 | 1.04 | 0.90 | $-0.88 | - |
+| KXHIGHTSATX-26DEC31 | 6 | 1.04 | 0.86 | $-0.90 | - |
+| KXLOWTLV-26DEC31 | 6 | 1.05 | 0.91 | $-0.94 | - |
+| KXHIGHTBOS-26DEC31 | 6 | 1.05 | 0.93 | $-0.98 | - |
 | KXHIGHTDC-26DEC31 | 6 | 1.06 | 0.98 | $-0.98 | - |
+| KXHIGHTSEA-26DEC31 | 6 | 1.05 | 0.94 | $-1.00 | - |
 
 ## Today's brackets vs observations
 
@@ -58,7 +58,7 @@ Station KMDW: so far high 43.0°F, low 27.0°F, now 30.0°F at 22:53 local std (
 
 ### Denver: high on Wed Dec 30
 
-Station KDEN: so far high 55.0°F, low 21.9°F, now 33.1°F at 21:53 local std (22 readings). NWS hourly says the rest of the day peaks near 39°F.
+Station KDEN: so far high 55.0°F, low 21.9°F, now 33.1°F at 21:53 local std (22 readings). NWS hourly says the rest of the day peaks near 37°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -76,7 +76,7 @@ Station KLAX: so far high 64.0°F, low 54.0°F, now 63.0°F at 20:53 local std (
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 62° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 64.0° |  |
-| 63° to 64° | 0.97 / 0.99 | 0.03 |  |  |  |
+| 63° to 64° | 0.95 / 0.99 | 0.05 |  |  |  |
 | 65° to 66° | 0.01 / 0.03 | 0.99 |  |  |  |
 | 67° to 68° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 69° to 70° | 0.00 / 0.01 | 1.00 |  |  |  |
@@ -121,32 +121,6 @@ Station KLAS: so far high 62.1°F, low 50.0°F, now 54.0°F at 20:56 local std (
 | 66° to 67° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 68° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
-### Minneapolis: high on Wed Dec 30
-
-Station KMSP: so far high 33.1°F, low 27.0°F, now 28.0°F at 22:53 local std (35 readings). NWS hourly says the rest of the day peaks near 31°F.
-
-| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
-| :--- | ---: | ---: | :--- | :--- | :--- |
-| 31° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 33.1° |  |
-| 32° to 33° | 0.99 / 1.00 | 0.01 | LEANING | high 33.1° but within 1° of the next bracket up |  |
-| 34° to 35° | 0.00 / 0.03 | 1.00 |  |  |  |
-| 36° to 37° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 38° to 39° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 40° or above | 0.00 / 0.01 | 1.00 |  |  |  |
-
-### New Orleans: high on Wed Dec 30
-
-Station KMSY: so far high 60.1°F, low 42.1°F, now 42.1°F at 22:53 local std (23 readings). NWS hourly says the rest of the day peaks near 46°F.
-
-| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
-| :--- | ---: | ---: | :--- | :--- | :--- |
-| 55° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 60.1° |  |
-| 56° to 57° | 0.00 / 0.01 | 1.00 | DEAD | high already 60.1° |  |
-| 58° to 59° | 0.00 / 0.01 | 1.00 | DEAD | high already 60.1° |  |
-| 60° to 61° | 0.99 / 1.00 | 0.01 | LIKELY | past peak, high 60.1° |  |
-| 62° to 63° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 64° or above | 0.00 / 0.01 | 1.00 |  |  |  |
-
 ### Oklahoma City: high on Wed Dec 30
 
 Station KOKC: so far high 57.9°F, low 34.0°F, now 43.0°F at 22:52 local std (23 readings). NWS hourly says the rest of the day peaks near 46°F.
@@ -162,7 +136,7 @@ Station KOKC: so far high 57.9°F, low 34.0°F, now 43.0°F at 22:52 local std (
 
 ### Phoenix: high on Wed Dec 30
 
-Station KPHX: so far high 70.0°F, low 46.9°F, now 59.0°F at 21:51 local std (22 readings). NWS hourly says the rest of the day peaks near 57°F.
+Station KPHX: so far high 70.0°F, low 46.9°F, now 59.0°F at 21:51 local std (22 readings). NWS hourly says the rest of the day peaks near 56°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -326,8 +300,8 @@ Station KMSP: so far high 33.1°F, low 27.0°F, now 28.0°F at 22:53 local std (
 | 19° to 20° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 21° to 22° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 23° to 24° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 25° to 26° | 0.02 / 0.06 | 0.98 |  |  |  |
-| 27° or above | 0.93 / 1.00 | 0.07 |  |  |  |
+| 25° to 26° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 27° or above | 0.99 / 1.00 | 0.01 |  |  |  |
 
 ### New Orleans: low on Wed Dec 30
 
@@ -337,9 +311,9 @@ Station KMSY: so far high 60.1°F, low 42.1°F, now 42.1°F at 22:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 34° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 35° to 36° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 37° to 38° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 39° to 40° | 0.10 / 0.26 | 0.90 |  |  |  |
-| 41° to 42° | 0.69 / 0.84 | 0.31 |  |  |  |
+| 37° to 38° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 39° to 40° | 0.06 / 0.16 | 0.94 |  |  |  |
+| 41° to 42° | 0.85 / 0.95 | 0.15 |  |  |  |
 | 43° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### Oklahoma City: low on Wed Dec 30
@@ -415,7 +389,7 @@ Station KSFO: so far high 60.1°F, low 54.0°F, now 54.0°F at 20:56 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 47° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 48° to 49° | 0.01 / 0.02 | 0.99 |  |  |  |
-| 50° to 51° | 0.08 / 0.16 | 0.92 |  |  |  |
-| 52° to 53° | 0.78 / 0.90 | 0.22 |  |  |  |
-| 54° to 55° | 0.04 / 0.05 | 0.96 |  |  |  |
+| 50° to 51° | 0.07 / 0.15 | 0.93 |  |  |  |
+| 52° to 53° | 0.75 / 0.89 | 0.25 |  |  |  |
+| 54° to 55° | 0.04 / 0.14 | 0.96 |  |  |  |
 | 56° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 54.0° |  |

@@ -12376,3 +12376,7 @@
 {"city":"EWR","delta":1.6,"event":"KXHIGHTEWR-26DEC30","kind":"high","kind_of_news":"forecast","moves":{"-60":0.0,"15":0.0,"180":0.0,"60":0.0},"source":"om_ecmwf","target":"2026-12-30","ts":"2026-12-31T01:29:20Z"}
 {"city":"SDF","delta":-1.0,"event":"KXHIGHTSDF-26DEC30","kind":"high","kind_of_news":"forecast","moves":{"-60":-0.0,"15":-0.0,"180":-0.0,"60":-0.0},"source":"om_ecmwf","target":"2026-12-30","ts":"2026-12-31T01:29:20Z"}
 {"city":"TTN","delta":1.2,"event":"KXHIGHTTTN-26DEC30","kind":"high","kind_of_news":"forecast","moves":{"-60":0.0,"15":0.0,"180":0.0,"60":0.0},"source":"om_ecmwf","target":"2026-12-30","ts":"2026-12-31T01:29:20Z"}
+{"city":"NYC","delta":-1.0,"event":"KXHIGHNY-26DEC30","kind":"high","kind_of_news":"forecast","moves":{"-60":-0.0,"15":-0.0,"180":-0.0,"60":-0.0},"source":"nws_grid","target":"2026-12-30","ts":"2026-12-31T02:01:30Z"}
+{"city":"MSP","delta":-2.0,"event":"KXLOWTMIN-26DEC31","kind":"low","kind_of_news":"forecast","moves":{"-60":0.06,"15":-0.1,"180":0.66,"60":0.01},"source":"nws_grid","target":"2026-12-31","ts":"2026-12-31T02:01:30Z"}
+{"city":"MSP","delta":-2.0,"event":"KXLOWTMIN-26DEC31","kind":"low","kind_of_news":"forecast","moves":{"-60":0.06,"15":-0.1,"180":0.66,"60":0.01},"source":"nws_hourly","target":"2026-12-31","ts":"2026-12-31T02:01:30Z"}
+{"city":"EWR","delta":-2.0,"event":"KXHIGHTEWR-26DEC30","kind":"high","kind_of_news":"forecast","moves":{"-60":-0.0,"15":-0.0,"180":-0.0,"60":-0.0},"source":"nws_grid","target":"2026-12-30","ts":"2026-12-31T02:01:30Z"}
