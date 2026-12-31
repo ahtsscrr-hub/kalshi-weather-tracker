@@ -4159,3 +4159,4 @@
 {"city":"BOS","kind":"low","source":"om_nbm","target":"2027-01-02","ts":"2026-12-31T12:21:36Z","value":32.8}
 {"city":"MSY","kind":"low","source":"om_nbm","target":"2027-01-02","ts":"2026-12-31T12:21:36Z","value":54.1}
 {"city":"OKC","kind":"low","source":"om_nbm","target":"2027-01-02","ts":"2026-12-31T12:21:36Z","value":51.8}
+{"city":"SAT","kind":"low","n_hours":18,"source":"nws_hourly","target":"2026-12-31","ts":"2026-12-31T12:54:12Z","value":47.0}
