@@ -13815,3 +13815,8 @@
 {"city":"AUS","delta":2.0,"event":"KXHIGHAUS-27JAN01","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.37,"15":0.11,"180":1.63,"60":0.28},"source":"metar","target":"2027-01-01","ts":"2027-01-01T19:56:25Z"}
 {"city":"CHI","delta":1.1,"event":"KXHIGHCHI-27JAN01","kind":"high","kind_of_news":"new_high","moves":{"-60":0.05,"15":0.03,"180":-0.07,"60":-0.04},"source":"metar","target":"2027-01-01","ts":"2027-01-01T19:56:25Z"}
 {"city":"SEA","delta":2.0,"event":"KXHIGHTSEA-27JAN01","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.62,"15":0.06,"180":-0.22,"60":-0.05},"source":"metar","target":"2027-01-01","ts":"2027-01-01T19:56:25Z"}
+{"city":"BOS","delta":-1.0,"event":"KXHIGHTBOS-27JAN01","kind":"high","kind_of_news":"forecast","moves":{"-60":-0.04,"15":0.02,"180":0.02,"60":0.02},"source":"nws_grid","target":"2027-01-01","ts":"2027-01-01T19:59:06Z"}
+{"city":"BOS","delta":-2.0,"event":"KXHIGHTBOS-27JAN02","kind":"high","kind_of_news":"forecast","moves":{"-60":-0.04,"15":0.06,"180":0.02,"60":0.02},"source":"nws_hourly","target":"2027-01-02","ts":"2027-01-01T19:59:06Z"}
+{"city":"BOS","delta":-2.0,"event":"KXLOWTBOS-27JAN02","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.08,"15":-0.1,"180":0.3,"60":0.06},"source":"nws_hourly","target":"2027-01-02","ts":"2027-01-01T19:59:06Z"}
+{"city":"PHL","delta":1.0,"event":"KXHIGHPHIL-27JAN01","kind":"high","kind_of_news":"new_high","moves":{"-60":0.36,"15":0.58,"180":-0.48,"60":1.23},"source":"metar","target":"2027-01-01","ts":"2027-01-01T19:59:06Z"}
+{"city":"SDF","delta":1.1,"event":"KXHIGHTSDF-27JAN01","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.1,"15":-0.26,"180":-0.11,"60":-0.05},"source":"metar","target":"2027-01-01","ts":"2027-01-01T19:59:06Z"}

@@ -3886,6 +3886,11 @@
   "status": "expired",
   "ts": "2027-01-01T15:16:04Z"
  },
+ "blend_maker|KXHIGHTSATX-27JAN02|D-1_evening|KXHIGHTSATX-27JAN02-B76.5": {
+  "ask_seen": 0.48,
+  "status": "filled",
+  "ts": "2027-01-01T23:44:07Z"
+ },
  "blend_maker|KXHIGHTSDF-26DEC12|D-1_evening|KXHIGHTSDF-26DEC12-B58.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
