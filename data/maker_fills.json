@@ -4378,6 +4378,10 @@
   "status": "expired",
   "ts": "2027-01-01T01:07:05Z"
  },
+ "blend_maker|KXHIGHTSFO-27JAN01|D0_morning|KXHIGHTSFO-27JAN01-B53.5": {
+  "status": "expired",
+  "ts": "2027-01-01T15:34:05Z"
+ },
  "blend_maker|KXHIGHTTTN-26DEC12|D-1_evening|KXHIGHTTTN-26DEC12-B48.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
