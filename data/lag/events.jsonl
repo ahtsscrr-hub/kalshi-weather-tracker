@@ -13469,3 +13469,5 @@
 {"city":"OKC","delta":-3.1,"event":"KXLOWTOKC-27JAN01","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.09,"15":0.21,"180":0.16,"60":1.04},"source":"metar","target":"2027-01-01","ts":"2027-01-01T10:55:27Z"}
 {"city":"LAX","delta":1.0,"event":"KXHIGHLAX-27JAN01","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.13,"15":0.18,"180":0.13,"60":0.23},"source":"metar","target":"2027-01-01","ts":"2027-01-01T10:55:27Z"}
 {"city":"LAS","delta":-1.9,"event":"KXLOWTLV-27JAN01","kind":"low","kind_of_news":"new_low","moves":{"-60":-0.33,"15":-0.2,"180":-0.63,"60":-0.06},"source":"metar","target":"2027-01-01","ts":"2027-01-01T10:59:27Z"}
+{"city":"OKC","delta":-1.1,"event":"KXLOWTOKC-27JAN01","kind":"low","kind_of_news":"new_low","moves":{"-60":-1.04,"15":0.14,"180":-0.83,"60":-0.67},"source":"metar","target":"2027-01-01","ts":"2027-01-01T11:39:53Z"}
+{"city":"NYC","delta":-1.1,"event":"KXLOWTNYC-27JAN01","kind":"low","kind_of_news":"new_low","moves":{"-60":0.01,"15":1.41,"180":1.39,"60":1.38},"source":"metar","target":"2027-01-01","ts":"2027-01-01T11:53:16Z"}
