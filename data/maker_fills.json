@@ -1547,6 +1547,11 @@
   "status": "filled",
   "ts": "2026-12-31T22:02:28Z"
  },
+ "blend_maker|KXHIGHTATL-27JAN01|D0_morning|KXHIGHTATL-27JAN01-B56.5": {
+  "ask_seen": 0.43,
+  "status": "filled",
+  "ts": "2027-01-01T12:50:10Z"
+ },
  "blend_maker|KXHIGHTBOS-26DEC12|D-1_evening|KXHIGHTBOS-26DEC12-B48.5": {
   "ask_seen": 0.23,
   "status": "filled",
