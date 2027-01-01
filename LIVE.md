@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2027-01-01 02:24 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2027-01-01 02:34 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -8,25 +8,25 @@ _Updated 2027-01-01 02:24 UTC. DEAD = can no longer win. LOCKED = already won. L
 Exactly one bracket in each city/day pays $1. If buying YES on all of them costs under $1 a set after fees (or NO on all of them costs under $N-1), the profit is locked in. Prices are the current asks; the public feed doesn't show how many contracts are available at them.
 
 
-Checked 94 complete ladders. Locked-in profit available on 0.
+Checked 92 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | KXHIGHTSAN-26DEC31 | 6 | 1.04 | 0.98 | $-0.46 | - |
-| KXLOWTAUS-27JAN01 | 6 | 1.00 | 0.73 | $-0.58 | $-3.15 |
-| KXHIGHDEN-27JAN01 | 6 | 1.08 | 0.98 | $-1.39 | $-0.75 |
+| KXHIGHTDAL-27JAN01 | 6 | 1.02 | 0.90 | $-0.70 | - |
 | KXHIGHTEWR-27JAN01 | 6 | 1.04 | 0.81 | $-0.79 | - |
-| KXHIGHTSEA-27JAN01 | 6 | 1.03 | 0.96 | $-0.81 | - |
-| KXLOWTDAL-27JAN01 | 6 | 1.03 | 0.87 | $-0.83 | - |
-| KXLOWTCHI-27JAN01 | 6 | 1.03 | 0.89 | $-0.84 | - |
-| KXHIGHMIA-27JAN01 | 6 | 1.05 | 0.98 | $-0.90 | - |
-| KXHIGHTDAL-27JAN01 | 6 | 1.04 | 0.91 | $-0.91 | - |
-| KXHIGHTSFO-27JAN01 | 6 | 1.04 | 0.96 | $-0.91 | - |
-| KXLOWTNOLA-27JAN01 | 6 | 1.04 | 0.85 | $-0.94 | - |
-| KXHIGHCHI-27JAN01 | 6 | 1.05 | 0.99 | $-0.96 | - |
-| KXHIGHPHIL-27JAN01 | 6 | 1.06 | 0.96 | $-0.98 | - |
-| KXHIGHLAX-27JAN01 | 6 | 1.06 | 1.00 | $-0.99 | - |
-| KXHIGHAUS-27JAN01 | 6 | 1.05 | 0.93 | $-1.02 | - |
+| KXHIGHDEN-27JAN01 | 6 | 1.08 | 0.97 | $-1.39 | $-0.85 |
+| KXHIGHTSEA-27JAN01 | 6 | 1.04 | 0.98 | $-0.91 | - |
+| KXLOWTDAL-27JAN01 | 6 | 1.04 | 0.89 | $-0.93 | - |
+| KXLOWTPHIL-27JAN01 | 6 | 1.05 | 0.97 | $-0.93 | - |
+| KXHIGHTATL-27JAN01 | 6 | 1.05 | 0.95 | $-0.94 | - |
+| KXLOWTNYC-27JAN01 | 6 | 1.05 | 0.95 | $-0.96 | - |
+| KXHIGHMIA-27JAN01 | 6 | 1.06 | 0.97 | $-1.00 | - |
+| KXHIGHAUS-27JAN01 | 6 | 1.05 | 0.94 | $-1.02 | - |
+| KXHIGHTMIN-27JAN01 | 6 | 1.08 | 1.00 | $-1.03 | - |
+| KXLOWTLAX-26DEC31 | 6 | 1.09 | 0.98 | $-1.05 | - |
+| KXHIGHTDC-27JAN01 | 6 | 1.07 | 1.00 | $-1.07 | - |
+| KXHIGHTHOU-27JAN01 | 6 | 1.06 | 0.96 | $-1.07 | - |
 
 ## Today's brackets vs observations
 
@@ -316,18 +316,18 @@ Station KSEA: so far high 48.0°F, low 37.0°F, now 43.0°F at 17:53 local std (
 | 50° to 51° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 52° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
-### San Francisco (SFO): high on Thu Dec 31
+### Trenton: high on Thu Dec 31
 
-Station KSFO: so far high 57.0°F, low 51.1°F, now 54.0°F at 17:56 local std (19 readings). NWS hourly says the rest of the day peaks near 51°F.
+Station KTTN: so far high 46.9°F, low 24.1°F, now 36.0°F at 20:53 local std (21 readings). NWS hourly says the rest of the day peaks near 32°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 53° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 57.0° |  |
-| 54° to 55° | 0.00 / 0.01 | 1.00 | DEAD | high already 57.0° |  |
-| 56° to 57° | 0.00 / 0.01 | 1.00 | LEANING | high 57.0° but within 1° of the next bracket up |  |
-| 58° to 59° | 0.99 / 1.00 | 0.01 |  |  |  |
-| 60° to 61° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 62° or above | 0.00 / 0.01 | 1.00 |  |  |  |
+| 42° or below | 0.00 / 0.01 | 1.00 | DEAD | high already 46.9° |  |
+| 43° to 44° | 0.00 / 0.01 | 1.00 | DEAD | high already 46.9° |  |
+| 45° to 46° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 47° to 48° | 0.99 / 1.00 | 0.01 | LIKELY | past peak, high 46.9° |  |
+| 49° to 50° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 51° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### Atlanta: low on Thu Dec 31
 
@@ -394,26 +394,13 @@ Station KDFW: so far high 66.9°F, low 46.9°F, now 61.0°F at 19:53 local std (
 | 46° to 47° | 0.99 / 1.00 | 0.01 | LIKELY | past low, low 46.9° |  |
 | 48° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 46.9° |  |
 
-### Washington (DCA): low on Thu Dec 31
-
-Station KDCA: so far high 48.9°F, low 30.9°F, now 37.9°F at 20:52 local std (21 readings). NWS hourly says the rest of the day bottoms near 34°F.
-
-| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
-| :--- | ---: | ---: | :--- | :--- | :--- |
-| 23° or below | 0.00 / 0.01 | 1.00 |  |  |  |
-| 24° to 25° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 26° to 27° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 28° to 29° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 30° to 31° | 0.97 / 1.00 | 0.03 | LIKELY | past low, low 30.9° |  |
-| 32° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 30.9° |  |
-
 ### Denver: low on Thu Dec 31
 
 Station KDEN: so far high 61.0°F, low 28.0°F, now 42.1°F at 18:53 local std (19 readings). NWS hourly says the rest of the day bottoms near 37°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
-| 26° or below | 0.01 / 0.03 | 0.99 |  |  |  |
+| 26° or below | 0.00 / 0.03 | 1.00 |  |  |  |
 | 27° to 28° | 0.97 / 1.00 | 0.03 | LIKELY | past low, low 28.0° |  |
 | 29° to 30° | 0.00 / 0.01 | 1.00 | DEAD | low already 28.0° |  |
 | 31° to 32° | 0.00 / 0.01 | 1.00 | DEAD | low already 28.0° |  |
@@ -469,7 +456,7 @@ Station KLAS: so far high 64.0°F, low 53.1°F, now 59.0°F at 17:56 local std (
 | 43° to 44° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 45° to 46° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 47° to 48° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 49° to 50° | 0.01 / 0.03 | 0.99 |  |  |  |
+| 49° to 50° | 0.00 / 0.03 | 1.00 |  |  |  |
 | 51° or above | 0.97 / 1.00 | 0.03 |  |  |  |
 
 ### Miami: low on Thu Dec 31
@@ -573,7 +560,7 @@ Station KSAN: so far high 66.0°F, low 59.0°F, now 64.0°F at 18:12 local std (
 | 53° to 54° | 0.00 / 0.03 | 1.00 |  |  |  |
 | 55° to 56° | 0.00 / 0.05 | 1.00 |  |  |  |
 | 57° to 58° | 0.01 / 0.05 | 0.99 |  |  |  |
-| 59° to 60° | 0.95 / 0.98 | 0.05 |  |  |  |
+| 59° to 60° | 0.96 / 0.98 | 0.04 |  |  |  |
 | 61° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 59.0° |  |
 
 ### San Antonio: low on Thu Dec 31
@@ -610,7 +597,7 @@ Station KSEA: so far high 48.0°F, low 37.0°F, now 43.0°F at 17:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 31° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 32° to 33° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 34° to 35° | 0.01 / 0.02 | 0.99 |  |  |  |
+| 34° to 35° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 36° to 37° | 0.98 / 1.00 | 0.02 | LIKELY | past low, low 37.0° |  |
 | 38° to 39° | 0.00 / 0.01 | 1.00 | DEAD | low already 37.0° |  |
 | 40° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 37.0° |  |
@@ -624,8 +611,8 @@ Station KSFO: so far high 57.0°F, low 51.1°F, now 54.0°F at 17:56 local std (
 | 44° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 45° to 46° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 47° to 48° | 0.01 / 0.03 | 0.99 |  |  |  |
-| 49° to 50° | 0.49 / 0.50 | 0.51 |  |  |  |
-| 51° to 52° | 0.44 / 0.51 | 0.56 |  |  |  |
+| 49° to 50° | 0.50 / 0.52 | 0.50 |  |  |  |
+| 51° to 52° | 0.46 / 0.51 | 0.54 |  |  |  |
 | 53° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 51.1° |  |
 
 ### Trenton: low on Thu Dec 31
