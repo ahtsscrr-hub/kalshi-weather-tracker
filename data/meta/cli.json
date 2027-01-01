@@ -5595,9 +5595,9 @@
  },
  "BOS|2026-12-31": {
   "high": 43,
-  "issued": "2026-12-31T21:37:00+00:00",
+  "issued": "2027-01-01T05:31:00+00:00",
   "low": 27,
-  "prelim": true,
+  "prelim": false,
   "src": "nws_cli"
  },
  "CHI|2026-01-01": {
@@ -45078,6 +45078,7 @@
  "prod:2c7748ab-a40a-4087-922e-93d4fe97a4b4": 1,
  "prod:2c7963c7-0404-4bb2-9049-bcbee7baa181": 1,
  "prod:2cadb35b-cb51-477b-bc21-a1f9581ab503": 1,
+ "prod:2cdea85d-782b-4de3-9621-624ec79b1fde": 1,
  "prod:2d008ffd-1546-456c-8e6b-9a44758825cc": 1,
  "prod:2d0d84e2-4986-4aba-a4b8-958ba7968ae4": 1,
  "prod:2d499243-937b-4804-ae43-dd616f993bc8": 1,
