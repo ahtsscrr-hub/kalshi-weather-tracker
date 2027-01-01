@@ -13140,3 +13140,10 @@
 {"city":"DEN","delta":-1.4,"event":"KXLOWTDEN-27JAN01","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.16,"15":0.03,"180":0.13,"60":-0.0},"source":"om_hrrr","target":"2027-01-01","ts":"2026-12-31T23:39:55Z"}
 {"city":"SFO","delta":1.1,"event":"KXLOWTSFO-26DEC31","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.01,"15":-0.01,"180":0.5,"60":0.03},"source":"om_hrrr","target":"2026-12-31","ts":"2026-12-31T23:39:55Z"}
 {"city":"SAT","delta":1.8,"event":"KXHIGHTSATX-26DEC31","kind":"high","kind_of_news":"forecast","moves":{"-60":0.0,"15":0.0,"180":0.0,"60":0.0},"source":"om_hrrr","target":"2026-12-31","ts":"2026-12-31T23:39:55Z"}
+{"city":"NYC","delta":5.0,"event":"KXHIGHNY-26DEC31","kind":"high","kind_of_news":"forecast","moves":{"-60":0.0,"15":0.0,"180":0.0,"60":0.0},"source":"nws_grid","target":"2026-12-31","ts":"2027-01-01T00:11:55Z"}
+{"city":"NYC","delta":-1.0,"event":"KXLOWTNYC-27JAN01","kind":"low","kind_of_news":"forecast","moves":{"-60":0.17,"15":-0.02,"180":-0.21,"60":-0.1},"source":"nws_grid","target":"2027-01-01","ts":"2027-01-01T00:11:55Z"}
+{"city":"DAL","delta":3.0,"event":"KXHIGHTDAL-26DEC31","kind":"high","kind_of_news":"forecast","moves":{"-60":0.0,"15":0.0,"180":0.0,"60":0.0},"source":"nws_grid","target":"2026-12-31","ts":"2027-01-01T00:11:55Z"}
+{"city":"DCA","delta":2.0,"event":"KXLOWTDC-27JAN01","kind":"low","kind_of_news":"forecast","moves":{"-60":0.08,"15":0.0,"180":-0.05,"60":-0.05},"source":"nws_grid","target":"2027-01-01","ts":"2027-01-01T00:11:55Z"}
+{"city":"DCA","delta":2.0,"event":"KXLOWTDC-27JAN01","kind":"low","kind_of_news":"forecast","moves":{"-60":0.08,"15":0.0,"180":-0.05,"60":-0.05},"source":"nws_hourly","target":"2027-01-01","ts":"2027-01-01T00:11:55Z"}
+{"city":"EWR","delta":4.0,"event":"KXHIGHTEWR-26DEC31","kind":"high","kind_of_news":"forecast","moves":{"-60":0.0,"15":0.0,"180":0.0,"60":0.0},"source":"nws_grid","target":"2026-12-31","ts":"2027-01-01T00:11:55Z"}
+{"city":"EWR","delta":-1.0,"event":"KXLOWTEWR-27JAN01","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.08,"15":0.08,"180":-0.08,"60":-0.03},"source":"nws_grid","target":"2027-01-01","ts":"2027-01-01T00:11:55Z"}
