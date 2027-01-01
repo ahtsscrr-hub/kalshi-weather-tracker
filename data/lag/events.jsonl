@@ -13496,3 +13496,4 @@
 {"city":"SEA","delta":-2.0,"event":"KXLOWTSEA-27JAN01","kind":"low","kind_of_news":"new_low","moves":{"-60":0.01,"15":0.02,"180":-0.37,"60":0.04},"source":"metar","target":"2027-01-01","ts":"2027-01-01T11:57:16Z"}
 {"city":"BOS","delta":-1.1,"event":"KXLOWTBOS-27JAN01","kind":"low","kind_of_news":"new_low","moves":{"-60":0.03,"15":-0.17,"180":-0.47,"60":-0.27},"source":"metar","target":"2027-01-01","ts":"2027-01-01T11:58:14Z"}
 {"city":"SDF","delta":1.1,"event":"KXHIGHTSDF-27JAN01","kind":"high","kind_of_news":"new_high","moves":{"-60":0.1,"15":0.04,"180":0.13,"60":0.07},"source":"metar","target":"2027-01-01","ts":"2027-01-01T11:59:13Z"}
+{"city":"SDF","delta":1.9,"event":"KXHIGHTSDF-27JAN01","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.07,"15":-0.01,"180":0.52,"60":-0.04},"source":"metar","target":"2027-01-01","ts":"2027-01-01T13:00:02Z"}
