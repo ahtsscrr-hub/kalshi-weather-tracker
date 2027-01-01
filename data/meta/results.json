@@ -103298,6 +103298,27 @@
   "yes_ask": 1.0,
   "yes_bid": 0.0
  },
+ "KXINXPOS-26DEC31H1900-T6845.5": {
+  "cap": null,
+  "close_time": "2027-01-01T00:00:00Z",
+  "event": "KXINXPOS-26DEC31H1900",
+  "expiration_value": "Yes",
+  "floor": 6845.5,
+  "last": 0.99,
+  "no_ask": 1.0,
+  "no_bid": 0.0,
+  "oi": 976331.69,
+  "result": "yes",
+  "series": "KXINXPOS",
+  "status": "finalized",
+  "strike_type": "greater",
+  "sub": "Positive Growth",
+  "ticker": "KXINXPOS-26DEC31H1900-T6845.5",
+  "ts": "2027-01-01T01:02:32Z",
+  "volume": 3249375.11,
+  "yes_ask": 1.0,
+  "yes_bid": 0.0
+ },
  "KXINXTHRESHOLD-28DEC26-BETWEEN": {
   "cap": 7500.0,
   "close_time": "2026-12-28T21:00:00Z",
