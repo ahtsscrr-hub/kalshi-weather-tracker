@@ -13092,3 +13092,8 @@
 {"city":"MSP","delta":1.1,"event":"KXHIGHTMIN-26DEC31","kind":"high","kind_of_news":"new_high","moves":{"-60":0.11,"15":0.22,"180":-0.12,"60":0.07},"source":"metar","target":"2026-12-31","ts":"2026-12-31T20:56:37Z"}
 {"city":"SEA","delta":1.1,"event":"KXHIGHTSEA-26DEC31","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.7,"15":-0.17,"180":-0.23,"60":-0.21},"source":"metar","target":"2026-12-31","ts":"2026-12-31T20:56:37Z"}
 {"city":"SDF","delta":1.0,"event":"KXHIGHTSDF-26DEC31","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.16,"15":-0.0,"180":-0.04,"60":-0.04},"source":"metar","target":"2026-12-31","ts":"2026-12-31T21:00:15Z"}
+{"city":"SAT","delta":1.9,"event":"KXHIGHTSATX-26DEC31","kind":"high","kind_of_news":"new_high","moves":{"-60":-1.0,"15":-0.0,"180":-0.02,"60":-0.02},"source":"metar","target":"2026-12-31","ts":"2026-12-31T21:54:25Z"}
+{"city":"PHX","delta":2.0,"event":"KXHIGHTPHX-26DEC31","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.29,"15":0.12,"180":0.58,"60":0.58},"source":"metar","target":"2026-12-31","ts":"2026-12-31T21:54:25Z"}
+{"city":"AUS","delta":1.9,"event":"KXHIGHAUS-26DEC31","kind":"high","kind_of_news":"new_high","moves":{"-60":-1.15,"15":-0.08,"180":-0.1,"60":-0.1},"source":"metar","target":"2026-12-31","ts":"2026-12-31T21:57:24Z"}
+{"city":"DAL","delta":2.0,"event":"KXHIGHTDAL-26DEC31","kind":"high","kind_of_news":"new_high","moves":{"-60":0.46,"15":-0.08,"180":-0.26,"60":-0.26},"source":"metar","target":"2026-12-31","ts":"2026-12-31T21:57:24Z"}
+{"city":"LAS","delta":1.9,"event":"KXHIGHTLV-26DEC31","kind":"high","kind_of_news":"new_high","moves":{"-60":-1.07,"15":0.0,"180":0.0,"60":0.0},"source":"metar","target":"2026-12-31","ts":"2026-12-31T21:59:27Z"}
