@@ -4071,3 +4071,7 @@
 {"city":"MSY","kind":"low","source":"om_nbm","target":"2027-01-03","ts":"2027-01-01T12:23:56Z","value":58.0}
 {"city":"EWR","kind":"low","source":"om_nbm","target":"2027-01-03","ts":"2027-01-01T12:23:56Z","value":28.7}
 {"city":"TTN","kind":"low","source":"om_nbm","target":"2027-01-03","ts":"2027-01-01T12:23:56Z","value":23.9}
+{"city":"CHI","kind":"high","n_hours":18,"source":"nws_hourly","target":"2027-01-01","ts":"2027-01-01T12:55:43Z","value":44.0}
+{"city":"CHI","kind":"low","n_hours":18,"source":"nws_hourly","target":"2027-01-01","ts":"2027-01-01T12:55:43Z","value":37.0}
+{"city":"MSY","kind":"low","n_hours":18,"source":"nws_hourly","target":"2027-01-01","ts":"2027-01-01T12:55:43Z","value":52.0}
+{"city":"SDF","kind":"low","n_hours":17,"source":"nws_hourly","target":"2027-01-01","ts":"2027-01-01T12:55:43Z","value":33.0}
