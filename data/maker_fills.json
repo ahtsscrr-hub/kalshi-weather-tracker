@@ -7893,6 +7893,10 @@
   "status": "expired",
   "ts": "2026-12-31T19:00:09Z"
  },
+ "blend_maker|KXLOWTSATX-27JAN01|D-1_evening|KXLOWTSATX-27JAN01-T60": {
+  "status": "expired",
+  "ts": "2027-01-01T04:00:44Z"
+ },
  "blend_maker|KXLOWTSDF-26DEC12|D-1_evening|KXLOWTSDF-26DEC12-B36.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
