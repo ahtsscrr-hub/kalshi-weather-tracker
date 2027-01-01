@@ -598,6 +598,11 @@
   "status": "expired",
   "ts": "2027-01-01T05:00:49Z"
  },
+ "blend_maker|KXHIGHDEN-27JAN01|D0_morning|KXHIGHDEN-27JAN01-B61.5": {
+  "ask_seen": 0.61,
+  "status": "filled",
+  "ts": "2027-01-01T16:57:39Z"
+ },
  "blend_maker|KXHIGHLAX-26DEC12|D-1_evening|KXHIGHLAX-26DEC12-B69.5": {
   "ask_seen": 0.44,
   "status": "filled",
