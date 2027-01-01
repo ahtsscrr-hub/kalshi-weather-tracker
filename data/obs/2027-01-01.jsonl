@@ -253,3 +253,4 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2027-01-01T09:02:00Z","raw":"SPECI KMSP 010902Z 06004KT 4SM BR OVC005 M01/M02 A3007 RMK AO2 T10111022 ","station":"KMSP","temp_f":30.0,"ts":"2027-01-01T09:03:48Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2027-01-01T09:11:00Z","raw":"SPECI KSAN 010911Z 14012KT 10SM SCT024 BKN039 BKN048 17/14 A2982 RMK AO2 T01720139 $","station":"KSAN","temp_f":63.0,"ts":"2027-01-01T09:15:28Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2027-01-01T09:13:00Z","raw":"SPECI KLAX 010913Z 16010G16KT 4SM -RA BR FEW005 SCT011 OVC022 17/15 A2972 RMK AO2 P0007 T01670150 $","station":"KLAX","temp_f":62.1,"ts":"2027-01-01T09:17:14Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2027-01-01T09:40:00Z","raw":"SPECI KHOU 010940Z 16006KT 1SM BR VV004 16/16 A3007 RMK AO1 T01610161","station":"KHOU","temp_f":61.0,"ts":"2027-01-01T09:42:13Z"}
