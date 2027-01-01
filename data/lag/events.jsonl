@@ -13238,3 +13238,6 @@
 {"city":"SAT","delta":-2.1,"event":"KXLOWTSATX-27JAN01","kind":"low","kind_of_news":"forecast","moves":{"-60":-0.05,"15":0.04,"180":-0.39,"60":-0.18},"source":"om_hrrr","target":"2027-01-01","ts":"2027-01-01T03:08:16Z"}
 {"city":"OKC","delta":-1.1,"event":"KXHIGHTOKC-27JAN01","kind":"high","kind_of_news":"forecast","moves":{"-60":-0.16,"15":-0.13,"180":0.35,"60":-0.1},"source":"om_nbm","target":"2027-01-01","ts":"2027-01-01T03:08:16Z"}
 {"city":"SDF","delta":-1.1,"event":"KXHIGHTSDF-27JAN01","kind":"high","kind_of_news":"forecast","moves":{"-60":0.01,"15":0.01,"180":0.15,"60":0.1},"source":"om_nbm","target":"2027-01-01","ts":"2027-01-01T03:08:16Z"}
+{"city":"HOU","delta":2.0,"event":"KXLOWTHOU-27JAN01","kind":"low","kind_of_news":"forecast","moves":{"-60":0.01,"15":-0.11,"180":0.68,"60":-0.03},"source":"nws_grid","target":"2027-01-01","ts":"2027-01-01T04:11:14Z"}
+{"city":"HOU","delta":-1.0,"event":"KXHIGHTHOU-27JAN01","kind":"high","kind_of_news":"forecast","moves":{"-60":0.03,"15":-0.01,"180":-0.0,"60":-0.02},"source":"nws_hourly","target":"2027-01-01","ts":"2027-01-01T04:11:14Z"}
+{"city":"HOU","delta":1.0,"event":"KXLOWTHOU-27JAN01","kind":"low","kind_of_news":"forecast","moves":{"-60":0.01,"15":-0.11,"180":0.68,"60":-0.03},"source":"nws_hourly","target":"2027-01-01","ts":"2027-01-01T04:11:14Z"}
