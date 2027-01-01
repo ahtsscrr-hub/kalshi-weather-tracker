@@ -13675,3 +13675,5 @@
 {"city":"PHL","delta":2.2,"event":"KXHIGHPHIL-27JAN01","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.09,"15":-0.27,"180":-0.8,"60":-0.12},"source":"metar","target":"2027-01-01","ts":"2027-01-01T16:56:37Z"}
 {"city":"BOS","delta":2.9,"event":"KXHIGHTBOS-27JAN01","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.04,"15":0.8,"180":-0.01,"60":0.83},"source":"metar","target":"2027-01-01","ts":"2027-01-01T16:56:37Z"}
 {"city":"SDF","delta":2.9,"event":"KXHIGHTSDF-27JAN01","kind":"high","kind_of_news":"new_high","moves":{"-60":0.15,"15":0.3,"180":-0.6,"60":0.07},"source":"metar","target":"2027-01-01","ts":"2027-01-01T16:59:37Z"}
+{"city":"DAL","delta":-1.0,"event":"KXHIGHTDAL-27JAN02","kind":"high","kind_of_news":"forecast","moves":{"-60":-0.01,"15":0.0,"180":0.09,"60":-0.07},"source":"nws_hourly","target":"2027-01-02","ts":"2027-01-01T17:42:47Z"}
+{"city":"DAL","delta":3.0,"event":"KXHIGHTDAL-27JAN01","kind":"high","kind_of_news":"new_high","moves":{"-60":-0.25,"15":0.14,"180":0.84,"60":0.81},"source":"metar","target":"2027-01-01","ts":"2027-01-01T17:42:47Z"}
