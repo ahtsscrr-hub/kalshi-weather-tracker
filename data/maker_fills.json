@@ -6343,6 +6343,11 @@
   "status": "expired",
   "ts": "2027-01-01T22:39:56Z"
  },
+ "blend_maker|KXLOWTHOU-27JAN02|D0_morning|KXLOWTHOU-27JAN02-T58": {
+  "ask_seen": 0.01,
+  "status": "filled",
+  "ts": "2027-01-02T13:46:12Z"
+ },
  "blend_maker|KXLOWTLAX-26DEC12|D-1_evening|KXLOWTLAX-26DEC12-B51.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
