@@ -1870,7 +1870,7 @@
  },
  "ATL|2027-01-01": {
   "high": 59,
-  "issued": "2027-01-01T21:36:00+00:00",
+  "issued": "2027-01-02T01:35:00+00:00",
   "low": 31,
   "prelim": true,
   "src": "nws_cli"
@@ -24343,7 +24343,7 @@
  },
  "MSP|2027-01-01": {
   "high": 33,
-  "issued": "2027-01-01T22:30:00+00:00",
+  "issued": "2027-01-02T01:40:00+00:00",
   "low": 30,
   "prelim": true,
   "src": "nws_cli"
@@ -45362,6 +45362,7 @@
  "prod:3e660a5f-49e0-41b0-8703-254dec7555ac": 1,
  "prod:3e90bdd2-5e58-4cf6-969d-4767858efe32": 1,
  "prod:3eb027de-b6e7-4498-bb7a-83c4e0e602b7": 1,
+ "prod:3eef9179-b750-4a7e-ab0c-6ab7e807fc71": 1,
  "prod:3ef4ce1b-4aca-4286-896a-9aa3c3f2e9da": 1,
  "prod:3effbc3f-a5cc-452a-b088-1657e3811ce3": 1,
  "prod:3f32b330-a30d-463d-bcf6-f56b64b57908": 1,
@@ -45760,6 +45761,7 @@
  "prod:8ab5b8ba-18bb-499e-bf45-c1feb5208e29": 1,
  "prod:8abebc9e-1c88-41ce-acab-54842176a675": 1,
  "prod:8aec6e43-c143-4523-b5d4-8f873b04bf47": 1,
+ "prod:8b209f52-d6e6-4a72-bd4c-ca967e282774": 1,
  "prod:8b6e2568-d124-4132-b466-fa1eaa5c9d1a": 1,
  "prod:8b81bc83-1881-47aa-bc35-df2eaeb4df2c": 1,
  "prod:8bce87c7-8c99-4c63-bcf3-a956383f1aa2": 1,

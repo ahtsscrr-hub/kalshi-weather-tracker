@@ -7325,6 +7325,10 @@
   "status": "expired",
   "ts": "2027-01-01T18:00:36Z"
  },
+ "blend_maker|KXLOWTNYC-27JAN02|D-1_evening|KXLOWTNYC-27JAN02-B34.5": {
+  "status": "expired",
+  "ts": "2027-01-02T02:13:41Z"
+ },
  "blend_maker|KXLOWTOKC-26DEC12|D-1_evening|KXLOWTOKC-26DEC12-B38.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
