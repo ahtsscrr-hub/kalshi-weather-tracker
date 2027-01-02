@@ -1,6 +1,6 @@
 # Live bracket tracker
 
-_Updated 2027-01-02 02:26 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
+_Updated 2027-01-02 02:36 UTC. DEAD = can no longer win. LOCKED = already won. LIKELY = holds today's high/low, the peak (or low point) looks done, and the reading is at least 1° clear of the next bracket. LEANING = same, but too close to the edge to bet on (the true value can fall between hourly readings). Readings are hourly METARs, which can only understate the true high, so DEAD/LOCKED wait for a full degree of margin. Kalshi settles on The Weather Company's figure, which can differ from NWS by a degree._
 
 
 ## Bracket-sum check
@@ -8,25 +8,25 @@ _Updated 2027-01-02 02:26 UTC. DEAD = can no longer win. LOCKED = already won. L
 Exactly one bracket in each city/day pays $1. If buying YES on all of them costs under $1 a set after fees (or NO on all of them costs under $N-1), the profit is locked in. Prices are the current asks; the public feed doesn't show how many contracts are available at them.
 
 
-Checked 94 complete ladders. Locked-in profit available on 0.
+Checked 96 complete ladders. Locked-in profit available on 0.
 
 | Event | Brackets | Sum of YES asks | Sum of YES bids | Buy all YES: profit per 10 sets | Buy all NO: profit per 10 sets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
+| KXHIGHTHOU-27JAN02 | 6 | 1.03 | 0.96 | $-0.58 | - |
 | KXLOWTOKC-27JAN01 | 6 | 1.05 | 0.98 | $-0.59 | - |
-| KXHIGHTPHX-27JAN02 | 6 | 1.01 | 0.92 | $-0.63 | - |
-| KXHIGHPHIL-27JAN02 | 6 | 1.02 | 0.92 | $-0.65 | - |
-| KXLOWTSEA-27JAN01 | 6 | 1.02 | 0.85 | $-0.66 | - |
-| KXHIGHTHOU-27JAN02 | 6 | 1.04 | 0.96 | $-0.69 | - |
-| KXHIGHMIA-27JAN02 | 6 | 1.04 | 0.97 | $-0.71 | - |
+| KXHIGHMIA-27JAN02 | 6 | 1.03 | 0.97 | $-0.61 | - |
+| KXHIGHTPHX-27JAN02 | 6 | 1.01 | 0.93 | $-0.63 | - |
+| KXHIGHPHIL-27JAN02 | 6 | 1.02 | 0.91 | $-0.65 | - |
 | KXHIGHTMIN-27JAN02 | 6 | 1.05 | 0.98 | $-0.71 | - |
-| KXLOWTNYC-27JAN01 | 6 | 1.06 | 0.96 | $-0.71 | - |
-| KXHIGHTBOS-27JAN02 | 6 | 1.03 | 0.93 | $-0.77 | - |
+| KXLOWTNYC-27JAN01 | 6 | 1.06 | 0.97 | $-0.71 | - |
+| KXHIGHTBOS-27JAN02 | 6 | 1.03 | 0.94 | $-0.77 | - |
 | KXHIGHTSFO-27JAN01 | 6 | 1.07 | 0.96 | $-0.78 | - |
 | KXLOWTSFO-27JAN01 | 6 | 1.07 | 0.98 | $-0.78 | - |
 | KXHIGHNY-27JAN02 | 6 | 1.04 | 0.96 | $-0.81 | - |
-| KXLOWTCHI-27JAN01 | 6 | 1.08 | 0.93 | $-0.93 | - |
-| KXHIGHTATL-27JAN02 | 6 | 1.04 | 0.94 | $-0.96 | - |
+| KXHIGHLAX-27JAN02 | 6 | 1.04 | 0.98 | $-0.82 | - |
+| KXHIGHTATL-27JAN02 | 6 | 1.04 | 0.93 | $-0.96 | - |
 | KXHIGHCHI-27JAN02 | 6 | 1.06 | 0.98 | $-1.02 | - |
+| KXHIGHTSFO-27JAN02 | 6 | 1.07 | 0.99 | $-1.02 | - |
 
 ## Today's brackets vs observations
 
@@ -45,7 +45,7 @@ Station KAUS: so far high 80.1°F, low 64.0°F, now 68.0°F at 19:53 local std (
 
 ### Chicago (Midway): high on Fri Jan 01
 
-Station KMDW: so far high 44.1°F, low 35.1°F, now 39.0°F at 19:53 local std (23 readings). NWS hourly says the rest of the day peaks near 39°F.
+Station KMDW: so far high 44.1°F, low 35.1°F, now 39.0°F at 20:28 local std (24 readings). NWS hourly says the rest of the day peaks near 39°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -383,7 +383,7 @@ Station KBOS: so far high 41.0°F, low 28.9°F, now 35.1°F at 20:54 local std (
 
 ### Chicago (Midway): low on Fri Jan 01
 
-Station KMDW: so far high 44.1°F, low 35.1°F, now 39.0°F at 19:53 local std (23 readings). NWS hourly says the rest of the day bottoms near 37°F.
+Station KMDW: so far high 44.1°F, low 35.1°F, now 39.0°F at 20:28 local std (24 readings). NWS hourly says the rest of the day bottoms near 37°F.
 
 | Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
 | :--- | ---: | ---: | :--- | :--- | :--- |
@@ -391,7 +391,7 @@ Station KMDW: so far high 44.1°F, low 35.1°F, now 39.0°F at 19:53 local std (
 | 28° to 29° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 30° to 31° | 0.00 / 0.03 | 1.00 |  |  |  |
 | 32° to 33° | 0.01 / 0.06 | 0.99 |  |  |  |
-| 34° to 35° | 0.92 / 0.96 | 0.08 | LIKELY | past low, low 35.1° |  |
+| 34° to 35° | 0.93 / 0.98 | 0.07 | LIKELY | past low, low 35.1° |  |
 | 36° or above | 0.00 / 0.01 | 1.00 |  |  |  |
 
 ### Dallas (DFW): low on Fri Jan 01
@@ -467,9 +467,9 @@ Station KLAX: so far high 64.0°F, low 55.9°F, now 55.9°F at 17:53 local std (
 | :--- | ---: | ---: | :--- | :--- | :--- |
 | 48° or below | 0.00 / 0.02 | 1.00 |  |  |  |
 | 49° to 50° | 0.03 / 0.07 | 0.97 |  |  |  |
-| 51° to 52° | 0.37 / 0.48 | 0.63 |  |  |  |
-| 53° to 54° | 0.44 / 0.54 | 0.56 |  |  |  |
-| 55° to 56° | 0.03 / 0.11 | 0.97 |  |  |  |
+| 51° to 52° | 0.42 / 0.53 | 0.58 |  |  |  |
+| 53° to 54° | 0.43 / 0.52 | 0.57 |  |  |  |
+| 55° to 56° | 0.04 / 0.11 | 0.96 |  |  |  |
 | 57° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 55.9° |  |
 
 ### Las Vegas: low on Fri Jan 01
@@ -481,9 +481,9 @@ Station KLAS: so far high 62.1°F, low 52.0°F, now 54.0°F at 17:56 local std (
 | 42° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 43° to 44° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 45° to 46° | 0.09 / 0.10 | 0.91 |  |  |  |
-| 47° to 48° | 0.44 / 0.56 | 0.56 |  |  |  |
+| 47° to 48° | 0.44 / 0.55 | 0.56 |  |  |  |
 | 49° to 50° | 0.34 / 0.37 | 0.66 |  |  |  |
-| 51° or above | 0.05 / 0.10 | 0.95 |  |  |  |
+| 51° or above | 0.05 / 0.09 | 0.95 |  |  |  |
 
 ### Miami: low on Fri Jan 01
 
@@ -508,8 +508,21 @@ Station KMSP: so far high 33.1°F, low 30.0°F, now 32.0°F at 20:00 local std (
 | 22° to 23° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 24° to 25° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 26° to 27° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 28° to 29° | 0.01 / 0.05 | 0.99 |  |  |  |
-| 30° or above | 0.95 / 1.00 | 0.05 |  |  |  |
+| 28° to 29° | 0.04 / 0.11 | 0.96 |  |  |  |
+| 30° or above | 0.91 / 0.96 | 0.09 |  |  |  |
+
+### New Orleans: low on Fri Jan 01
+
+Station KMSY: so far high 71.1°F, low 46.9°F, now 60.1°F at 19:53 local std (21 readings). NWS hourly says the rest of the day bottoms near 57°F.
+
+| Bracket | YES bid / ask | NO ask | Status | Why | Paper bet |
+| :--- | ---: | ---: | :--- | :--- | :--- |
+| 40° or below | 0.00 / 0.01 | 1.00 |  |  |  |
+| 41° to 42° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 43° to 44° | 0.00 / 0.01 | 1.00 |  |  |  |
+| 45° to 46° | 0.99 / 1.00 | 0.01 |  |  |  |
+| 47° to 48° | 0.00 / 0.01 | 1.00 | LEANING | low 46.9° but within 1° of the next bracket down |  |
+| 49° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 46.9° |  |
 
 ### New York (Central Park): low on Fri Jan 01
 
@@ -520,8 +533,8 @@ Station KNYC: so far high 44.1°F, low 32.0°F, now 39.9°F at 20:51 local std (
 | 25° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 26° to 27° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 28° to 29° | 0.00 / 0.01 | 1.00 |  |  |  |
-| 30° to 31° | 0.02 / 0.06 | 0.98 |  |  |  |
-| 32° to 33° | 0.94 / 0.96 | 0.06 | LEANING | low 32.0° but within 1° of the next bracket down |  |
+| 30° to 31° | 0.02 / 0.05 | 0.98 |  |  |  |
+| 32° to 33° | 0.95 / 0.97 | 0.05 | LEANING | low 32.0° but within 1° of the next bracket down |  |
 | 34° or above | 0.00 / 0.01 | 1.00 | DEAD | low already 32.0° |  |
 
 ### Oklahoma City: low on Fri Jan 01
@@ -574,7 +587,7 @@ Station KSAN: so far high 69.1°F, low 55.9°F, now 55.9°F at 17:51 local std (
 | 48° to 49° | 0.00 / 0.02 | 1.00 |  |  |  |
 | 50° to 51° | 0.00 / 0.06 | 1.00 |  |  |  |
 | 52° to 53° | 0.18 / 0.39 | 0.82 |  |  |  |
-| 54° or above | 0.52 / 0.68 | 0.48 |  |  |  |
+| 54° or above | 0.50 / 0.68 | 0.50 |  |  |  |
 
 ### San Antonio: low on Fri Jan 01
 
@@ -587,7 +600,7 @@ Station KSAT: so far high 82.0°F, low 63.0°F, now 70.0°F at 19:51 local std (
 | 55° to 56° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 57° to 58° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 59° to 60° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 61° or above | 0.99 / 1.00 | 0.01 | LIKELY | past low, low 63.0° |  |
+| 61° or above | 0.98 / 1.00 | 0.02 | LIKELY | past low, low 63.0° |  |
 
 ### Louisville: low on Fri Jan 01
 
@@ -611,9 +624,9 @@ Station KSEA: so far high 48.9°F, low 39.0°F, now 41.0°F at 17:53 local std (
 | 30° or below | 0.00 / 0.01 | 1.00 |  |  |  |
 | 31° to 32° | 0.00 / 0.01 | 1.00 |  |  |  |
 | 33° to 34° | 0.00 / 0.02 | 1.00 |  |  |  |
-| 35° to 36° | 0.08 / 0.10 | 0.92 |  |  |  |
-| 37° to 38° | 0.49 / 0.50 | 0.51 |  |  |  |
-| 39° or above | 0.28 / 0.38 | 0.72 |  |  |  |
+| 35° to 36° | 0.11 / 0.15 | 0.89 |  |  |  |
+| 37° to 38° | 0.47 / 0.50 | 0.53 |  |  |  |
+| 39° or above | 0.27 / 0.38 | 0.73 |  |  |  |
 
 ### San Francisco (SFO): low on Fri Jan 01
 
