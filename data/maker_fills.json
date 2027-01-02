@@ -8998,6 +8998,11 @@
   "status": "expired",
   "ts": "2027-01-02T06:00:39Z"
  },
+ "blend_maker|KXLOWTSFO-27JAN02|D0_morning|KXLOWTSFO-27JAN02-B49.5": {
+  "ask_seen": 0.11,
+  "status": "filled",
+  "ts": "2027-01-02T16:31:55Z"
+ },
  "blend_maker|KXLOWTTTN-26DEC12|D-1_evening|KXLOWTTTN-26DEC12-B32.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
