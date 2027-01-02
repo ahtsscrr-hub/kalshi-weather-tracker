@@ -194,3 +194,4 @@
 {"max6_f":null,"min6_f":null,"obs_time":"2027-01-02T07:03:00Z","raw":"SPECI KLAS 020703Z 00000KT 9SM -RA OVC036 09/08 A2946 RMK AO2 P0000 T00890078","station":"KLAS","temp_f":48.0,"ts":"2027-01-02T07:05:46Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2027-01-02T07:16:00Z","raw":"SPECI KSAT 020716Z 18015G25KT 10SM OVC016 20/17 A3005 RMK AO2 T02000172 $","station":"KSAT","temp_f":68.0,"ts":"2027-01-02T07:18:48Z"}
 {"max6_f":null,"min6_f":null,"obs_time":"2027-01-02T07:19:00Z","raw":"SPECI KDFW 020719Z 19015KT 9SM BKN010 17/16 A2997 RMK AO2 T01720156","station":"KDFW","temp_f":63.0,"ts":"2027-01-02T07:21:46Z"}
+{"max6_f":null,"min6_f":null,"obs_time":"2027-01-02T07:29:00Z","raw":"SPECI KDFW 020729Z 19017G22KT 9SM OVC008 17/16 A2998 RMK AO2 T01720161","station":"KDFW","temp_f":63.0,"ts":"2027-01-02T07:33:15Z"}
