@@ -1043,6 +1043,11 @@
   "status": "filled",
   "ts": "2027-01-02T12:50:11Z"
  },
+ "blend_maker|KXHIGHMIA-27JAN03|D-1_evening|KXHIGHMIA-27JAN03-B76.5": {
+  "ask_seen": 0.37,
+  "status": "filled",
+  "ts": "2027-01-02T21:04:55Z"
+ },
  "blend_maker|KXHIGHNY-26DEC12|D-1_evening|KXHIGHNY-26DEC12-B48.5": {
   "ask_seen": 0.47,
   "status": "filled",
