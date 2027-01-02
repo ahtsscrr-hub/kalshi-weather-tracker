@@ -8635,6 +8635,10 @@
   "status": "expired",
   "ts": "2027-01-02T03:00:06Z"
  },
+ "blend_maker|KXLOWTSDF-27JAN02|D0_morning|KXLOWTSDF-27JAN02-B34.5": {
+  "status": "expired",
+  "ts": "2027-01-02T18:01:09Z"
+ },
  "blend_maker|KXLOWTSEA-26DEC12|D-1_evening|KXLOWTSEA-26DEC12-B34.5": {
   "ask_seen": 0.54,
   "status": "filled",
