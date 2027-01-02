@@ -8017,6 +8017,11 @@
   "status": "filled",
   "ts": "2027-01-01T17:14:08Z"
  },
+ "blend_maker|KXLOWTSAN-27JAN02|D-1_evening|KXLOWTSAN-27JAN02-T52": {
+  "ask_seen": 0.17,
+  "status": "filled",
+  "ts": "2027-01-02T00:05:58Z"
+ },
  "blend_maker|KXLOWTSATX-26DEC12|D-1_evening|KXLOWTSATX-26DEC12-T54": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
