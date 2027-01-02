@@ -3519,6 +3519,10 @@
   "status": "filled",
   "ts": "2027-01-01T14:05:59Z"
  },
+ "blend_maker|KXHIGHTPHX-27JAN02|D-1_evening|KXHIGHTPHX-27JAN02-B66.5": {
+  "status": "expired",
+  "ts": "2027-01-02T01:38:11Z"
+ },
  "blend_maker|KXHIGHTSAN-26DEC12|D-1_evening|KXHIGHTSAN-26DEC12-B69.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
