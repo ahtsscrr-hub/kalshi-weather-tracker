@@ -2593,3 +2593,7 @@
 {"city":"TTN","kind":"high","source":"nws_grid","target":"2027-01-04","ts":"2027-01-02T07:27:26Z","value":44.0}
 {"city":"TTN","kind":"low","source":"nws_grid","target":"2027-01-04","ts":"2027-01-02T07:27:26Z","value":25.0}
 {"city":"TTN","kind":"low","source":"nws_grid","target":"2027-01-05","ts":"2027-01-02T07:27:26Z","value":26.0}
+{"city":"AUS","kind":"high","source":"nws_grid","target":"2027-01-01","ts":"2027-01-02T07:58:49Z","value":78.0}
+{"city":"LAX","kind":"high","n_hours":1,"source":"nws_hourly","target":"2027-01-01","ts":"2027-01-02T07:58:49Z","value":55.0}
+{"city":"SAN","kind":"high","n_hours":1,"source":"nws_hourly","target":"2027-01-01","ts":"2027-01-02T07:58:49Z","value":53.0}
+{"city":"SEA","kind":"high","n_hours":1,"source":"nws_hourly","target":"2027-01-01","ts":"2027-01-02T07:58:49Z","value":38.0}
