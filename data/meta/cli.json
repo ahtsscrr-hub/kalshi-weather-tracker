@@ -16851,9 +16851,9 @@
  },
  "HOU|2027-01-01": {
   "high": 78,
-  "issued": "2027-01-01T22:32:00+00:00",
+  "issued": "2027-01-02T07:59:00+00:00",
   "low": 57,
-  "prelim": true,
+  "prelim": false,
   "src": "nws_cli"
  },
  "LAS|2026-01-01": {
@@ -46259,6 +46259,7 @@
  "prod:e99c4fae-c62c-47e2-a186-13bb553426d2": 1,
  "prod:e99e74e2-9720-4e8e-b6b9-8175fab992ba": 1,
  "prod:e9b294a4-7fb9-4627-985b-31fc0a00b630": 1,
+ "prod:ea191172-fcfa-4832-9fb3-30b3f0fd6724": 1,
  "prod:ea1be9af-59f0-4e3e-a42b-7f3e6ea6f096": 1,
  "prod:ea673839-81a5-45fb-a810-8dad7cadab6b": 1,
  "prod:eab55fad-8e5c-43ec-9589-1006a0708606": 1,
