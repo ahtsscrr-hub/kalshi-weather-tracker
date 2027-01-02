@@ -2033,6 +2033,10 @@
   "status": "expired",
   "ts": "2027-01-01T22:37:56Z"
  },
+ "blend_maker|KXHIGHTDAL-27JAN02|D0_morning|KXHIGHTDAL-27JAN02-B74.5": {
+  "status": "expired",
+  "ts": "2027-01-02T13:59:34Z"
+ },
  "blend_maker|KXHIGHTDC-26DEC12|D-1_evening|KXHIGHTDC-26DEC12-B51.5": {
   "status": "expired",
   "ts": "2026-12-12T06:45:51Z"
